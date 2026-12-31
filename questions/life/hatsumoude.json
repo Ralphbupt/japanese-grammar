@@ -1,0 +1,1121 @@
+{
+ "slug": "hatsumoude",
+ "ja": "{初詣|はつもうで}",
+ "zh": "初诣：新年第一次参拜",
+ "en": "The first shrine visit of the year",
+ "nz": "新年第一次去神社或寺庙参拜叫「初詣」。常投五日元硬币，因为「五円」和「ご縁」（缘分）同音。",
+ "ne": "The first visit to a shrine or temple in the new year is called hatsumoude. Many people offer a five-yen coin: 「五円」 sounds like 「ご縁」, a good connection.",
+ "pic": "New Year morning at a small shrine, offering box, queue",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{羊|ひつじ}の {絵馬|えま}",
+   "tz": "画着羊的「絵馬」",
+   "te": "A horse with a sheep on it",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{一日|ついたち}の {朝|あさ}です。リンさんと けんさんは {神社|じんじゃ}に {来|き}ました。リンさんは {小|ちい}さい {店|みせ}で、{絵|え}が ある {木|き}の {板|いた}を {買|か}いました。",
+     "1 月 1 日的早上，小琳和阿健来到神社。小琳在小店里买了一块画着画的木板。",
+     "It is the morning of January 1. Lin and Ken have come to a shrine. At a small stall Lin has bought a wooden board with a picture on it."
+    ],
+    [
+     "女",
+     "けんさん、{見|み}て ください。かわいい {羊|ひつじ}です。{私|わたし}の {部屋|へや}に {置|お}きます。",
+     "阿健，你看，多可爱的羊。我要摆在房间里。",
+     "Look, Ken. What a cute sheep! I'm going to put it in my room."
+    ],
+    [
+     "男",
+     "リンさん、それは {絵馬|えま}です。お{願|ねが}いを {書|か}いて、{神社|じんじゃ}に {置|お}いて {帰|かえ}りますよ。",
+     "小琳，那是「絵馬」。写上愿望，留在神社再回去的。",
+     "Lin, that's an \"ema\". You write a wish on it and leave it here at the shrine."
+    ],
+    [
+     "女",
+     "えま？",
+     "「えま」？",
+     "Ema?"
+    ],
+    [
+     "男",
+     "「{絵|え}」と「{馬|うま}」です。",
+     "就是「絵」（画）和「馬」（马）。",
+     "\"E\" is a picture and \"ma\" is a horse."
+    ],
+    [
+     "女",
+     "{馬|うま}？ でも、これは {羊|ひつじ}ですよ。",
+     "马？可这是羊啊。",
+     "A horse? But this is a sheep."
+    ],
+    [
+     "男",
+     "{今年|ことし}は {羊|ひつじ}の {年|とし}ですから。",
+     "因为今年是羊年。",
+     "That's because it's the Year of the Sheep."
+    ],
+    [
+     "女",
+     "……{難|むずか}しい {馬|うま}ですね。",
+     "……好难懂的马啊。",
+     "… What a difficult horse."
+    ],
+    [
+     "",
+     "けんさんも {絵馬|えま}を {買|か}いました。{二人|ふたり}は ペンで お{願|ねが}いを {書|か}きました。",
+     "阿健也买了一块。两人用笔写下了愿望。",
+     "Ken bought an ema too. They took pens and wrote their wishes."
+    ],
+    [
+     "男",
+     "{私|わたし}は「{料理|りょうり}が {上手|じょうず}に なりたいです」。リンさんは？",
+     "我写的是「想把菜做好」。小琳呢？",
+     "Mine is \"I want to be good at cooking.\" And yours?"
+    ],
+    [
+     "女",
+     "「{今年|ことし}は {一人|ひとり}で {旅行|りょこう}に {行|い}きたいです」。",
+     "「今年想一个人去旅行」。",
+     "\"This year I want to go on a trip by myself.\""
+    ],
+    [
+     "",
+     "リンさんは けんさんの {絵馬|えま}にも、{小|ちい}さい {字|じ}で {書|か}きました。「{早|はや}く お{願|ねが}いします。おなかが すきました。リン」",
+     "小琳在阿健的绘马上也用小字写道：「请快一点。我肚子饿了。小琳」。",
+     "Lin wrote something on Ken's ema too, in small letters: \"Please hurry. I'm hungry. Lin.\""
+    ],
+    [
+     "男",
+     "……これは だれに {書|か}きましたか。{神様|かみさま}ですか、{私|わたし}ですか。",
+     "……这是写给谁的？神明，还是我？",
+     "… Who is this for? The god, or me?"
+    ],
+    [
+     "女",
+     "もちろん、{二人|ふたり}にです。",
+     "当然是你们两位。",
+     "Both of you, of course."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは はじめに、{絵馬|えま}を どこに {置|お}きたかったですか。",
+     "o": [
+      "{神社|じんじゃ}の {中|なか}",
+      "{自分|じぶん}の {部屋|へや}",
+      "けんさんの {部屋|へや}",
+      "{小|ちい}さい {店|みせ}の {前|まえ}"
+     ],
+     "a": 2,
+     "x": "「私の部屋に置きます」。小琳以为是装饰品，阿健才告诉她要「神社に置いて帰ります」。",
+     "xe": "「私の部屋に置きます」. She took it for a souvenir, until Ken told her: 「神社に置いて帰ります」."
+    },
+    {
+     "q": "けんさんの {絵馬|えま}に、リンさんは {何|なに}を お{願|ねが}いしましたか。",
+     "o": [
+      "{一人|ひとり}で {旅行|りょこう}に {行|い}きたいです",
+      "{羊|ひつじ}の {絵|え}を かいて ください",
+      "きれいな {字|じ}で {書|か}いて ください",
+      "{早|はや}く {料理|りょうり}が {上手|じょうず}に なって ください"
+     ],
+     "a": 4,
+     "x": "写在阿健「料理が上手になりたいです」下面的「早くお願いします。おなかがすきました」，就是催他快点学会做菜。去旅行写在她自己的那块上。",
+     "xe": "Under his 「料理が上手になりたいです」 she wrote 「早くお願いします。おなかがすきました」: learn fast, please. The trip is on her own ema."
+    }
+   ],
+   "v": [
+    [
+     "神社",
+     "神社",
+     "じんじゃ",
+     "神社",
+     "shrine"
+    ],
+    [
+     "板",
+     "板",
+     "いた",
+     "木板",
+     "board"
+    ],
+    [
+     "羊",
+     "羊",
+     "ひつじ",
+     "羊",
+     "sheep"
+    ],
+    [
+     "馬",
+     "馬",
+     "うま",
+     "马（「絵馬」里读「ま」）",
+     "horse (read ま in 絵馬)"
+    ],
+    [
+     "お願い",
+     "お願い",
+     "おねがい",
+     "愿望，请求",
+     "wish, request"
+    ],
+    [
+     "旅行",
+     "旅行",
+     "りょこう",
+     "旅行",
+     "trip, travel"
+    ],
+    [
+     "おなかが すきました",
+     "おなかがすく",
+     "おなかがすく",
+     "肚子饿",
+     "to be hungry"
+    ]
+   ],
+   "g": [
+    [
+     "〜たい",
+     "lesson12#6",
+     "「一人で旅行に行きたいです」＝想一个人去旅行。自己的愿望。",
+     "「行きたいです」: I want to go. Your own wish."
+    ],
+    [
+     "〜くなる / 〜になる",
+     "lesson08#4",
+     "「上手になりたいです」＝想变得擅长。「上手」是な形容词，用「に」。",
+     "「上手になりたいです」: I want to become good. 上手 is a な-adjective, so it takes に."
+    ],
+    [
+     "〜てください",
+     "lesson05#2",
+     "「見てください」＝请看。",
+     "「見てください」: please look."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{神様|かみさま}に{五円|ごえん}",
+   "tz": "给神明的五日元",
+   "te": "Five Yen for the Gods",
+   "s": [
+    [
+     "",
+     "{元日|がんじつ}の{朝|あさ}、{近所|きんじょ}の{神社|じんじゃ}の{前|まえ}には{長|なが}い{列|れつ}ができていました。さくらさんとお{父|とう}さんは、{三十分|さんじゅっぷん}{並|なら}んで、やっと{一番|いちばん}{前|まえ}まで{来|き}ました。",
+     "元旦早上，附近的神社前排起了长队。小樱和爸爸排了三十分钟，终于排到了最前面。",
+     "On New Year's morning there was a long line at the neighbourhood shrine. After thirty minutes Sakura and her father had finally reached the front."
+    ],
+    [
+     "男",
+     "あ、しまった。さくら、{五円玉|ごえんだま}、{持|も}ってない？",
+     "啊，糟了。小樱，你有五日元硬币吗？",
+     "Oh no. Sakura, do you have a five-yen coin?"
+    ],
+    [
+     "女",
+     "{一|ひと}つだけね。お{父|とう}さん、お{金|かね}は？",
+     "就一个。爸，你的钱呢？",
+     "Just one. Where's your money, Dad?"
+    ],
+    [
+     "男",
+     "{一万円札|いちまんえんさつ}が{一枚|いちまい}だけ。{最近|さいきん}、{何|なん}でもスマホで{払|はら}っているから。",
+     "只有一张一万日元的钞票。最近什么都用手机付嘛。",
+     "Only a ten-thousand-yen note. I pay for everything by phone these days."
+    ],
+    [
+     "女",
+     "じゃあ、それを{入|い}れたらどう？ {神様|かみさま}、{喜|よろこ}ぶよ。",
+     "那就把它投进去呗？神明会高兴的。",
+     "Then why not put that in? The gods would be delighted."
+    ],
+    [
+     "男",
+     "それはちょっと……。その{五円|ごえん}、{貸|か}してくれない？",
+     "那可有点……那五日元，能借给我吗？",
+     "Well, that's a bit... Could you lend me those five yen?"
+    ],
+    [
+     "女",
+     "やだ。{私|わたし}が{入|い}れるの。",
+     "不要，我自己要投的。",
+     "No way. I'm putting it in myself."
+    ],
+    [
+     "",
+     "でも、{後|うし}ろの{人|ひと}たちが{待|ま}っています。さくらさんは{五円玉|ごえんだま}をお{父|とう}さんの{手|て}に{置|お}いて、{自分|じぶん}は{十円玉|じゅうえんだま}を{入|い}れました。",
+     "可是后面的人都在等着。小樱把五日元硬币放到爸爸手里，自己投了一个十日元的。",
+     "But people were waiting behind them. Sakura put the five-yen coin in her father's hand and threw in a ten-yen coin herself."
+    ],
+    [
+     "男",
+     "ありがとう。{五円|ごえん}で、いい「ご{縁|えん}」がありそうだ。",
+     "谢谢。有了五日元，看来会有好「ご縁」（缘分）呢。",
+     "Thanks. Five yen, \"go-en\", should bring me good \"go-en\", good luck with people."
+    ],
+    [
+     "女",
+     "はいはい。{早|はや}くお{願|ねが}いして。",
+     "好好好，快许愿吧。",
+     "Yes, yes. Hurry up and make your wish."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{手|て}を{合|あ}わせました。お{父|とう}さんは、とてもまじめな{顔|かお}です。",
+     "两人双手合十。爸爸的表情非常认真。",
+     "They put their hands together. Her father looked very serious."
+    ],
+    [
+     "女",
+     "ずいぶんまじめだったね。{何|なに}をお{願|ねが}いしたの？",
+     "好认真啊。你许了什么愿？",
+     "You looked so serious. What did you wish for?"
+    ],
+    [
+     "男",
+     "「さくらに{五円|ごえん}{返|かえ}すのを、{忘|わす}れませんように」って。",
+     "「希望我别忘了还小樱五日元。」",
+     "\"Please don't let me forget to pay Sakura back her five yen.\""
+    ],
+    [
+     "女",
+     "えー、もっと{大|おお}きいことをお{願|ねが}いしてよ。",
+     "啊？许个大点儿的愿嘛。",
+     "What? Ask for something bigger!"
+    ],
+    [
+     "男",
+     "{五円|ごえん}で{大|おお}きいことをお{願|ねが}いしたら、{悪|わる}いだろう。さくらは？",
+     "才五日元就求大事，不好意思吧。你呢？",
+     "For five yen? That would be rude. What about you?"
+    ],
+    [
+     "女",
+     "「お{年玉|としだま}が{去年|きょねん}より{多|おお}くなりますように」。",
+     "「希望压岁钱比去年多。」",
+     "\"Please let my New Year's money be more than last year.\""
+    ],
+    [
+     "男",
+     "あ、お{年玉|としだま}……。{五円|ごえん}でいい？ いいご{縁|えん}があるよ。",
+     "啊，压岁钱……五日元行吗？会有好缘分哦。",
+     "Oh, New Year's money... Would five yen do? It brings good luck."
+    ],
+    [
+     "女",
+     "{神様|かみさま}、{今|いま}の、{聞|き}きましたか。",
+     "神明大人，刚才的话您听见了吗？",
+     "Gods, did you hear that?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どうして{十円玉|じゅうえんだま}を{入|い}れましたか。",
+     "o": [
+      "{十円|じゅうえん}のほうがいいご{縁|えん}があるから",
+      "お{年玉|としだま}がたくさんほしいから",
+      "{五円玉|ごえんだま}をお{父|とう}さんに{貸|か}したから",
+      "{五円玉|ごえんだま}を{持|も}っていなかったから"
+     ],
+     "a": 3,
+     "x": "「五円玉をお父さんの手に置いて、自分は十円玉を入れました」：她唯一的五日元给了爸爸，并不是一开始就没有。",
+     "xe": "「五円玉をお父さんの手に置いて、自分は十円玉を入れました」: she gave her only five-yen coin to her father. She did have one at first."
+    },
+    {
+     "q": "お{父|とう}さんは、{神様|かみさま}に{何|なに}をお{願|ねが}いしましたか。",
+     "o": [
+      "{五円|ごえん}を{返|かえ}すのを{忘|わす}れないこと",
+      "さくらさんといいご{縁|えん}があること",
+      "{今年|ことし}お{金|かね}が{多|おお}くなること",
+      "さくらさんが{五円|ごえん}を{貸|か}してくれること"
+     ],
+     "a": 1,
+     "x": "「さくらに五円返すのを、忘れませんように」。希望钱变多的是小樱，借五日元是许愿之前的事。",
+     "xe": "「さくらに五円返すのを、忘れませんように」. Wanting more money is Sakura's wish, and he borrowed the coin before he prayed."
+    }
+   ],
+   "v": [
+    [
+     "神社",
+     "神社",
+     "じんじゃ",
+     "神社",
+     "Shinto shrine"
+    ],
+    [
+     "列",
+     "列",
+     "れつ",
+     "队伍，行列",
+     "line, queue"
+    ],
+    [
+     "並んで",
+     "並ぶ",
+     "ならぶ",
+     "排队",
+     "to line up"
+    ],
+    [
+     "払って",
+     "払う",
+     "はらう",
+     "付（钱）",
+     "to pay"
+    ],
+    [
+     "喜ぶ",
+     "喜ぶ",
+     "よろこぶ",
+     "高兴",
+     "to be glad"
+    ],
+    [
+     "貸して",
+     "貸す",
+     "かす",
+     "借给（别人）",
+     "to lend"
+    ],
+    [
+     "ご縁",
+     "ご縁",
+     "ごえん",
+     "缘分（和「五円」同音）",
+     "a bond with people, luck in meeting them (sounds like 五円)"
+    ],
+    [
+     "返す",
+     "返す",
+     "かえす",
+     "归还",
+     "to give back"
+    ],
+    [
+     "お年玉",
+     "お年玉",
+     "おとしだま",
+     "压岁钱",
+     "New Year's money for children"
+    ]
+   ],
+   "g": [
+    [
+     "〜たらどう",
+     "lesson33#5",
+     "「それを入れたらどう？」＝把那个投进去怎么样？给对方出主意，这里是开玩笑。",
+     "「それを入れたらどう？」: why not put that in? A suggestion, here a teasing one."
+    ],
+    [
+     "〜てくれる",
+     "lesson20#3",
+     "「貸してくれない？」＝能借给我吗？请对方为自己做某事。",
+     "「貸してくれない？」: could you lend it to me? Asks someone to do something for you."
+    ],
+    [
+     "〜そうだ（样态）",
+     "lesson13#3",
+     "「いいご縁がありそうだ」＝看来会有好缘分。「ある」变成「ありそう」。",
+     "「ありそうだ」: it looks as if there will be. ある becomes ありそう."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{五百円|ごひゃくえん}のお{願|ねが}い",
+   "tz": "五百日元的愿望",
+   "te": "A 500-yen wish",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{元日|がんじつ}の{午後|ごご}。{美咲|みさき}さんと{健太|けんた}さんは、{小|ちい}さな{神社|じんじゃ}の{長|なが}い{列|れつ}に{並|なら}び、やっと{一番|いちばん}{前|まえ}まで{来|き}た。",
+     "元旦下午。美咲和健太在一座小神社前排了长长的队，终于排到了最前面。",
+     "The afternoon of New Year's Day. After a long queue at a small shrine, Misaki and Kenta had finally reached the front."
+    ],
+    [
+     "男",
+     "あれ、{五円玉|ごえんだま}がない！ さっきまで{手|て}に{持|も}ってたのに。",
+     "咦，五日元硬币不见了！刚才还拿在手里的。",
+     "Hey, my five-yen coin's gone! I had it in my hand a second ago."
+    ],
+    [
+     "女",
+     "{今|いま}、{投|な}げたじゃない。ちゃんと{見|み}てたよ。",
+     "你刚刚不是投进去了吗？我看着呢。",
+     "You just threw it in. I was watching."
+    ],
+    [
+     "男",
+     "じゃあ、これは？ ……{五円玉|ごえんだま}だ。ということは、{今|いま}{投|な}げたのは……{五百円玉|ごひゃくえんだま}？",
+     "那这个是？……是五日元。这么说，刚才投的是……五百日元？",
+     "Then what's this? … A five-yen coin. So what I just threw was … 500 yen?"
+    ],
+    [
+     "女",
+     "そういうことになるね。",
+     "看来是这样。",
+     "It would seem so."
+    ],
+    [
+     "男",
+     "どうしよう。{返|かえ}してもらうわけにはいかないよね。",
+     "怎么办？总不能要回来吧。",
+     "What do I do? I can't very well ask for it back."
+    ],
+    [
+     "女",
+     "{神様|かみさま}に？ やめておいたほうがいいよ。",
+     "跟神要？还是算了吧。",
+     "From the god? I wouldn't."
+    ],
+    [
+     "男",
+     "わかった。じゃあ、{五百円分|ごひゃくえんぶん}、しっかりお{願|ねが}いする。",
+     "知道了。那我就好好许个五百日元的愿。",
+     "All right. Then I'll make a proper 500 yen's worth of wishes."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは{目|め}を{閉|と}じたまま、なかなか{動|うご}かなかった。{後|うし}ろの{人|ひと}が、{小|ちい}さくせきをした。",
+     "健太闭着眼睛，半天没动。后面的人轻轻咳了一声。",
+     "Kenta stood with his eyes shut and didn't move for quite some time. Someone behind them coughed quietly."
+    ],
+    [
+     "女",
+     "{長|なが}かったね。{何|なに}をお{願|ねが}いしたの？",
+     "好久啊。你许了什么愿？",
+     "That took a while. What did you wish for?"
+    ],
+    [
+     "男",
+     "{今年|ことし}こそ、{社長|しゃちょう}に{迷惑|めいわく}をかけませんように、って。{大事|だいじ}なことだから、{三回|さんかい}{言|い}っておいた。",
+     "希望今年一定不再给社长添麻烦。这事很重要，所以我说了三遍。",
+     "That this year, at last, I won't cause the company president any trouble. It's important, so I said it three times."
+    ],
+    [
+     "女",
+     "それが{五百円|ごひゃくえん}なら、{安|やす}いくらいだよ。",
+     "这个愿望才五百日元，算便宜的了。",
+     "For 500 yen, that's a bargain."
+    ],
+    [
+     "男",
+     "よし、{次|つぎ}はおみくじだ。{百円|ひゃくえん}だって。",
+     "好，接下来抽签。说是一百日元。",
+     "Right, fortune slips next. It says 100 yen."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{箱|はこ}にお{金|かね}を{入|い}れて、{一枚|いちまい}ずつ{引|ひ}いた。",
+     "两人往箱子里投了钱，各抽了一张。",
+     "They put their money in the box and drew one each."
+    ],
+    [
+     "女",
+     "{私|わたし}は{小吉|しょうきち}。「{急|いそ}がなければ、うまくいく」だって。",
+     "我是小吉。上面说「不着急就会顺利」。",
+     "Mine's \"small luck\". \"All will go well if you do not hurry.\""
+    ],
+    [
+     "男",
+     "{僕|ぼく}のは「お{金|かね}、{思|おも}わぬ{出費|しゅっぴ}に{注意|ちゅうい}」。すごい、{当|あ}たってる！",
+     "我的写着「财运：小心意外支出」。厉害，真准！",
+     "Mine says \"Money: beware of unexpected spending\". Wow, it's right!"
+    ],
+    [
+     "女",
+     "おみくじって、これから{起|お}きることを{言|い}うものだけどね。",
+     "不过签说的是接下来要发生的事哦。",
+     "Fortune slips are about things that haven't happened yet, though."
+    ],
+    [
+     "男",
+     "もう{終|お}わったから、{大丈夫|だいじょうぶ}だよ。……あれ？ {百円玉|ひゃくえんだま}が、まだここにある。",
+     "已经发生过了，没事的。……咦？一百日元硬币怎么还在这儿？",
+     "It's over and done with, so I'm fine. … Huh? My 100-yen coin is still here."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんはおみくじの{箱|はこ}を{見|み}て、それから{健太|けんた}さんの{顔|かお}を{見|み}た。",
+     "美咲看了看签箱，又看了看健太的脸。",
+     "Misaki looked at the slip box, and then at Kenta's face."
+    ],
+    [
+     "女",
+     "……よく{当|あ}たる{神社|じんじゃ}だね。",
+     "……这神社，真灵啊。",
+     "… They're very accurate, this shrine."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、{神様|かみさま}に{何|なに}をお{願|ねが}いしましたか。",
+     "o": [
+      "{五円玉|ごえんだま}が{見|み}つかること",
+      "お{金|かね}がたくさん{入|はい}ること",
+      "{美咲|みさき}さんの{運|うん}がよくなること",
+      "{社長|しゃちょう}に{迷惑|めいわく}をかけないこと"
+     ],
+     "a": 4,
+     "x": "「今年こそ、社長に迷惑をかけませんように」。五日元硬币后来就在他自己手里，不是愿望。",
+     "xe": "「今年こそ、社長に迷惑をかけませんように」. The five-yen coin turned up in his own hand; it was not the wish."
+    },
+    {
+     "q": "{最後|さいご}に、{健太|けんた}さんは{何|なに}に{気|き}がつきましたか。",
+     "o": [
+      "おみくじの{箱|はこ}にも、{五百円玉|ごひゃくえんだま}を{入|い}れてしまった",
+      "おみくじの{箱|はこ}に、お{金|かね}を{入|い}れるのを{忘|わす}れた",
+      "おみくじを、{二枚|にまい}も{引|ひ}いてしまった",
+      "おみくじの{意味|いみ}を、{間違|まちが}えて{読|よ}んでいた"
+     ],
+     "a": 1,
+     "x": "两人都往箱子里投了钱，可是「百円玉が、まだここにある」，美咲又说「よく当たる」：签上的「思わぬ出費」再次应验，投的又是五百日元。",
+     "xe": "They both put money in, yet 「百円玉が、まだここにある」, and Misaki says 「よく当たる」: the 「思わぬ出費」 has come true again, so it was another 500 yen."
+    }
+   ],
+   "v": [
+    [
+     "元日",
+     "元日",
+     "がんじつ",
+     "元旦，1 月 1 日",
+     "New Year's Day"
+    ],
+    [
+     "列",
+     "列",
+     "れつ",
+     "队列",
+     "queue, line"
+    ],
+    [
+     "投げた",
+     "投げる",
+     "なげる",
+     "投，扔",
+     "to throw"
+    ],
+    [
+     "迷惑",
+     "迷惑",
+     "めいわく",
+     "麻烦，打扰；「迷惑をかける」添麻烦",
+     "trouble, bother; 「迷惑をかける」 cause trouble"
+    ],
+    [
+     "せき",
+     "せき",
+     "せき",
+     "咳嗽",
+     "cough"
+    ],
+    [
+     "引いた",
+     "引く",
+     "ひく",
+     "抽（签），拉",
+     "to draw (a lot), pull"
+    ],
+    [
+     "思わぬ",
+     "思わぬ",
+     "おもわぬ",
+     "意想不到的",
+     "unexpected"
+    ],
+    [
+     "出費",
+     "出費",
+     "しゅっぴ",
+     "开销，支出",
+     "expense"
+    ],
+    [
+     "当たってる",
+     "当たる",
+     "あたる",
+     "（预言等）说中，灵验",
+     "to come true, be right"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけにはいかない",
+     "lesson56#1",
+     "「返してもらうわけにはいかない」＝（给神的钱）总不能要回来。情理上不行。",
+     "「返してもらうわけにはいかない」: he can't ask for it back; it wouldn't be right."
+    ],
+    [
+     "〜まま",
+     "lesson49#1",
+     "「目を閉じたまま」＝一直闭着眼睛。",
+     "「目を閉じたまま」: with his eyes still shut."
+    ],
+    [
+     "〜こそ",
+     "lesson52#2",
+     "「今年こそ」＝今年一定（去年没做到）。",
+     "「今年こそ」: this year, for once."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "神様への敬語",
+   "tz": "对神明说敬语",
+   "te": "Polite language for a god",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{参拝客|さんぱいきゃく}"
+   },
+   "s": [
+    [
+     "",
+     "元日の朝、神社の前には長い列ができていた。その中で、陳さんは手袋の手を合わせ、さっきから小声で何かつぶやいている。",
+     "元旦早上，神社前排起了长队。队伍里，小陈合着戴手套的双手，从刚才起就在小声嘀咕着什么。",
+     "On New Year's morning there was a long queue in front of the shrine. In it stood Ms. Chen, gloved hands together, murmuring something to herself."
+    ],
+    [
+     "女",
+     "今年こそ、新しい企画を担当させていただきたく、お願いに参りました。……「伺いました」のほうがいいかな。",
+     "今年希望务必让我负责新的企划，特来拜求。……还是说「伺いました」更好？",
+     "\"I have come to ask that this year I be permitted to take charge of a new project.\" … Or is 「伺いました」 better?"
+    ],
+    [
+     "男",
+     "失礼ですが、どなたかとお電話中ですか。",
+     "冒昧问一句，您是在跟谁打电话吗？",
+     "Excuse me, are you on the phone with someone?"
+    ],
+    [
+     "女",
+     "あ、いえ。神様にお願いする練習です。失礼があってはいけないと思いまして。",
+     "啊，不是。我在练习怎么向神明许愿，怕失礼。",
+     "Oh, no. I'm practising my prayer. I don't want to be rude to the god."
+    ],
+    [
+     "男",
+     "ほう、敬語でねえ。ちょっと、初めから聞かせてごらんなさい。",
+     "哦，用敬语啊。来，从头说给我听听。",
+     "Polite language, eh? Let me hear it from the beginning."
+    ],
+    [
+     "女",
+     "「寒さ厳しき折、神様におかれましては、ますますご清祥のこととお喜び申し上げます。さて、このたびは……」",
+     "「时值严寒，敬祝神明愈发康泰。此次……」",
+     "\"In this season of severe cold, I am delighted to learn that the god is enjoying ever better health. Now, on this occasion …\""
+    ],
+    [
+     "男",
+     "長い！ 後ろがつかえますよ。私は四十年営業をやりましたがね、用件は先に言うものです。",
+     "太长了！后面的人要堵住了。我做了四十年销售，事情要先说。",
+     "Too long! You'll hold up the queue. I was in sales for forty years, and one says one's business first."
+    ],
+    [
+     "女",
+     "では……「今年、私に企画を一つ任せてください」。",
+     "那……「今年请交给我一个企划」。",
+     "Then … \"This year, please put me in charge of one project.\""
+    ],
+    [
+     "男",
+     "うん、いい。で、お名前とご住所は？",
+     "嗯，不错。那，您的姓名和住址呢？",
+     "Good. And your name and address?"
+    ],
+    [
+     "女",
+     "あっ、忘れておりました。それでは、どこの誰の願いかわかりませんね。",
+     "啊，我忘了。那样就不知道是哪里的谁许的愿了。",
+     "Oh, I forgot! The god wouldn't know whose wish it was."
+    ],
+    [
+     "男",
+     "連絡先のない企画書と同じですよ。それから、頼むだけじゃなくて、去年のお礼も言わないと。",
+     "跟没写联系方式的企划书一样。还有，不能光求人，也得谢谢去年的关照。",
+     "It's like a proposal with no contact details. And don't only ask. Say thank you for last year too."
+    ],
+    [
+     "女",
+     "勉強になります。さすが、慣れていらっしゃいますね。",
+     "受教了。您不愧是老手。",
+     "I'm learning a lot. You really know how it's done."
+    ],
+    [
+     "男",
+     "いやいや、もう引退した身です。会社のことなんか、きれいに忘れましたよ。",
+     "哪里哪里，我都退休了，公司的事早忘得一干二净。",
+     "No, no, I'm retired. I've clean forgotten everything about the office."
+    ],
+    [
+     "",
+     "やがて、二人の番が来た。男の人は五円玉を入れ、堂々と二回お辞儀をし、二回手を打った。そして、張りのある声で言った。",
+     "不久，轮到他们俩了。男人投入一枚五日元硬币，大大方方地鞠了两次躬，拍了两下手，然后声音洪亮地说：",
+     "Before long their turn came. The man dropped in a five-yen coin, bowed twice with great dignity and clapped twice. Then, in a ringing voice, he said:"
+    ],
+    [
+     "男",
+     "いつも大変お世話になっております！",
+     "「一直承蒙您多多关照！」",
+     "\"Thank you, as always, for your continued business!\""
+    ],
+    [
+     "",
+     "陳さんは吹き出しそうになりながら、隣で深く頭を下げた。",
+     "小陈差点笑出声来，在一旁深深低下了头。",
+     "Ms. Chen nearly burst out laughing, and bowed her head low beside him."
+    ],
+    [
+     "女",
+     "……こちらこそ、本年もよろしくお願いいたします。",
+     "……彼此彼此，今年也请多多关照。",
+     "… Likewise. I look forward to working with you again this year."
+    ],
+    [
+     "",
+     "神様に言ったのか、男の人に言ったのか、自分でもよくわからなかった。",
+     "这话是对神明说的，还是对那位男士说的，她自己也不太清楚。",
+     "Whether she had said it to the god or to the man, she wasn't quite sure herself."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男の人は、陳さんのお願いのどこがよくないと最初に言ったか。",
+     "o": [
+      "敬語が間違っているところ",
+      "声が小さくて聞こえないところ",
+      "前置きが長く、用件が後になるところ",
+      "去年のお礼を言っていないところ"
+     ],
+     "a": 3,
+     "x": "他先说「長い！」，又说「用件は先に言うものです」。去年的感谢是后来才补充的，敬语的对错他没有提。",
+     "xe": "His first words are 「長い！」 and 「用件は先に言うものです」. The thanks for last year come later, and he never says the keigo is wrong."
+    },
+    {
+     "q": "陳さんが吹き出しそうになったのは、なぜか。",
+     "o": [
+      "会社を忘れたと言った人が、仕事のあいさつをしたから",
+      "男の人が、お辞儀と手を打つ回数を間違えたから",
+      "男の人が、陳さんの願いを代わりに言ってくれたから",
+      "自分の敬語が、神様に通じたと思ったから"
+     ],
+     "a": 1,
+     "x": "他刚说「会社のことなんか、きれいに忘れましたよ」，开口却是商务寒暄「いつも大変お世話になっております」。",
+     "xe": "He has just said 「会社のことなんか、きれいに忘れましたよ」, and then comes the standard business greeting 「いつも大変お世話になっております」."
+    }
+   ],
+   "v": [
+    [
+     "つぶやいて",
+     "つぶやく",
+     "つぶやく",
+     "小声嘀咕",
+     "murmur"
+    ],
+    [
+     "担当",
+     "担当",
+     "たんとう",
+     "负责，担任",
+     "being in charge"
+    ],
+    [
+     "企画",
+     "企画",
+     "きかく",
+     "企划，方案",
+     "project, plan"
+    ],
+    [
+     "つかえます",
+     "つかえる",
+     "つかえる",
+     "堵住，堵塞",
+     "get held up, be blocked"
+    ],
+    [
+     "用件",
+     "用件",
+     "ようけん",
+     "（要办、要说的）事情",
+     "one's business, the matter"
+    ],
+    [
+     "引退",
+     "引退",
+     "いんたい",
+     "退休，引退",
+     "retirement"
+    ],
+    [
+     "堂々と",
+     "堂々と",
+     "どうどうと",
+     "大大方方地",
+     "with dignity, boldly"
+    ],
+    [
+     "吹き出し",
+     "吹き出す",
+     "ふきだす",
+     "忍不住笑出来",
+     "burst out laughing"
+    ]
+   ],
+   "g": [
+    [
+     "〜させていただく",
+     "lesson28#3",
+     "「担当させていただきたく」＝希望允许我负责。请求对方许可的谦让说法。",
+     "「担当させていただきたく」: hoping to be allowed to take charge. Humble, asking for permission."
+    ],
+    [
+     "〜そうになる",
+     "lesson71#8",
+     "「吹き出しそうになりながら」＝差点笑出来。",
+     "「吹き出しそうになりながら」: on the point of bursting out laughing."
+    ],
+    [
+     "〜ものだ",
+     "lesson56#5",
+     "「用件は先に言うものです」＝事情就该先说。讲一般的道理。",
+     "「用件は先に言うものです」: that is how it is done. A general rule."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "最後尾の男",
+   "tz": "站在队尾的男人",
+   "te": "The man at the end of the line",
+   "s": [
+    [
+     "",
+     "元日の神社は、鳥居の外まで人であふれていた。列のいちばん後ろで「最後尾」の{札|ふだ}を掲げているのは、十八年目になるという警備員の男性だ。今年、百人に話を聞くと決めた私の、二人目である。",
+     "元旦的神社，人一直挤到鸟居外面。在队伍最后举着「队尾」牌子的，是一位据说已经干了十八年的保安。我决定今年采访一百个人，他是第二位。",
+     "On New Year's Day the crowd at the shrine spilled out past the gate. Holding up the \"End of Line\" sign at the very back was a security guard in his eighteenth year. I have decided to interview a hundred people this year, and he is my second."
+    ],
+    [
+     "女",
+     "この仕事、難しいのはどんなところですか。",
+     "这份工作，难在哪里？",
+     "What's difficult about this job?"
+    ],
+    [
+     "男",
+     "動けないことですね。私が立っているところが、列の終わりになってしまうので。",
+     "难在不能动。因为我站在哪儿，哪儿就成了队尾。",
+     "Not being able to move. Wherever I stand becomes the end of the line."
+    ],
+    [
+     "女",
+     "といいますと。",
+     "怎么说？",
+     "Meaning?"
+    ],
+    [
+     "男",
+     "新人のころ、寒さのあまり、{札|ふだ}を持ったまま、向かいの自動販売機まで行ったんです。缶コーヒーを買って、さあ戻ろうと振り返ったら。",
+     "刚入行时，有次实在太冷，我举着牌子就去了对面的自动售货机。买了罐咖啡，正要回去，一转身……",
+     "When I was new, I was so cold that I went over to the vending machine across the way with the sign still in my hand. I bought a can of coffee, turned to go back, and …"
+    ],
+    [
+     "女",
+     "……まさか。",
+     "……不会吧。",
+     "… Surely not."
+    ],
+    [
+     "男",
+     "四十人ほど、きれいに並んでいらっしゃいました。自動販売機に向かって。",
+     "四十来个人，整整齐齐地排好了。对着自动售货机。",
+     "About forty people, in a beautifully straight line. Facing the vending machine."
+    ],
+    [
+     "女",
+     "皆さん、おかしいと思わなかったんでしょうか。",
+     "大家就没觉得奇怪吗？",
+     "Didn't anyone find it odd?"
+    ],
+    [
+     "男",
+     "お一人だけ。「ここは、何のご利益があるんですか」と聞かれました。",
+     "只有一位。他问我：「这里保佑什么呀？」",
+     "Just one. \"What blessing do you get here?\" I was asked."
+    ],
+    [
+     "女",
+     "なんとお答えに。",
+     "您怎么回答的？",
+     "What did you say?"
+    ],
+    [
+     "男",
+     "「体が温まります」と。……以来、動くことはおろか、よそ見もしません。列は先頭が作ると思われがちですが、並ぶ{方|かた}が見ているのは、この{札|ふだ}だけですから。",
+     "「能暖身子。」……从那以后，别说走动，我连眼睛都不乱瞟。人们总以为队伍是排头决定的，其实来排队的人眼里只有这块牌子。",
+     "\"It warms you up.\" … Since then I haven't so much as glanced aside, let alone moved. People tend to think the front makes the line, but all that those joining it look at is this sign."
+    ],
+    [
+     "",
+     "そこまで話すと、男性は急に落ち着かない様子になり、社務所のほうへちらりと目をやった。",
+     "说到这里，他忽然坐立不安起来，朝神社办事处那边瞥了一眼。",
+     "At this point he suddenly grew restless and stole a glance towards the shrine office."
+    ],
+    [
+     "男",
+     "あの、まことに申し上げにくいのですが、三分だけ、これを持っていていただけませんか。朝から一度も、お手洗いに行けていなくて。",
+     "那个，实在难以启齿，能请您帮我举三分钟吗？我从早上起一次洗手间都没去成。",
+     "Er, this is terribly awkward, but could you hold this for just three minutes? I haven't been able to get to the toilet once since morning."
+    ],
+    [
+     "女",
+     "私が、ですか。……立っているだけで、いいんですね。",
+     "我吗？……只要站着就行，对吧。",
+     "Me? … I only have to stand here, right?"
+    ],
+    [
+     "男",
+     "ええ。くれぐれも、動かずに。",
+     "对。千万别动。",
+     "Yes. And whatever you do, don't move."
+    ],
+    [
+     "",
+     "男性が戻ってきたのは、二十分後だった。お手洗いにも、最後尾があったのだという。その{間|あいだ}、私は六十人あまりを迎え、一度だけ、ここは何のご利益があるのかと聞かれた。体が温まります、と答えておいた。",
+     "他回来时已是二十分钟后。他说，洗手间那边也有队尾。这期间我迎来了六十多个人，还有一次被问到这里保佑什么。我回答说：能暖身子。",
+     "He came back twenty minutes later. The toilets, it turned out, had an end of the line too. In the meantime I had welcomed some sixty people and was asked just once what blessing you get here. It warms you up, I told them."
+    ]
+   ],
+   "q": [
+    {
+     "q": "四十人ほどの人が、自動販売機の前に並んだのはなぜか。",
+     "o": [
+      "温かい飲み物が欲しかったから",
+      "ご利益があると聞いたから",
+      "男性が{札|ふだ}を持って、そこへ行ったから",
+      "男性に、そこへ並ぶよう言われたから"
+     ],
+     "a": 3,
+     "x": "「札を持ったまま、向かいの自動販売機まで行った」，而人们「見ているのは、この札だけ」。牌子到哪儿，队就排到哪儿。",
+     "xe": "He went there 「札を持ったまま」, and people joining a line look only at the sign: 「見ているのは、この札だけ」."
+    },
+    {
+     "q": "三分のはずが、二十分かかったのはなぜか。",
+     "o": [
+      "お手洗いにも列ができていたから",
+      "自動販売機に寄っていたから",
+      "社務所で話し込んでいたから",
+      "参拝の列に並び直していたから"
+     ],
+     "a": 1,
+     "x": "「お手洗いにも、最後尾があった」＝洗手间也要排队。",
+     "xe": "「お手洗いにも、最後尾があった」: there was a queue for the toilets as well."
+    }
+   ],
+   "v": [
+    [
+     "最後尾",
+     "最後尾",
+     "さいこうび",
+     "队尾",
+     "the end of a line"
+    ],
+    [
+     "掲げて",
+     "掲げる",
+     "かかげる",
+     "高举，举起",
+     "to hold up"
+    ],
+    [
+     "振り返ったら",
+     "振り返る",
+     "ふりかえる",
+     "回头",
+     "to turn round"
+    ],
+    [
+     "ご利益",
+     "ご利益",
+     "ごりやく",
+     "（神佛的）保佑，灵验",
+     "blessing, divine favour"
+    ],
+    [
+     "よそ見",
+     "よそ見",
+     "よそみ",
+     "东张西望，分心看别处",
+     "looking away"
+    ],
+    [
+     "先頭",
+     "先頭",
+     "せんとう",
+     "排头，最前面",
+     "the front, the head"
+    ],
+    [
+     "目をやった",
+     "目をやる",
+     "めをやる",
+     "朝……看一眼",
+     "to cast a glance"
+    ],
+    [
+     "申し上げにくい",
+     "申し上げにくい",
+     "もうしあげにくい",
+     "难以启齿（谦让）",
+     "awkward to say (humble)"
+    ],
+    [
+     "くれぐれも",
+     "くれぐれも",
+     "くれぐれも",
+     "千万，务必",
+     "by all means, be sure to"
+    ]
+   ],
+   "g": [
+    [
+     "〜はおろか",
+     "lesson77#4",
+     "「動くことはおろか、よそ見もしません」＝别说走动，连眼睛都不乱看。",
+     "「動くことはおろか、よそ見もしません」: let alone move, he doesn't even look away."
+    ],
+    [
+     "〜あまり",
+     "lesson60#1",
+     "「寒さのあまり」＝因为实在太冷。",
+     "「寒さのあまり」: out of sheer cold."
+    ],
+    [
+     "〜がちだ",
+     "lesson42#1",
+     "「思われがち」＝往往被人这么以为。",
+     "「思われがち」: people tend to think so."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{警備員|けいびいん}"
+   }
+  }
+ ]
+}

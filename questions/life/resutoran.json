@@ -1,0 +1,1140 @@
+{
+ "slug": "resutoran",
+ "ja": "{予約|よやく}の{電話|でんわ}",
+ "zh": "订餐厅",
+ "en": "Booking a table",
+ "nz": "打电话订位要说四件事：日期、几点、几个人、名字。结账各付各的，说「別々でお願いします」。",
+ "ne": "To book by phone give the day, the time, the number of people and your name. To pay separately: 「別々でお願いします」.",
+ "pic": "A small Japanese restaurant in the evening before opening: a wooden table laid for two with chopsticks and small plates, a telephone on the counter, a cloth curtain at the door without writing, warm lamps",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{寒|さむ}い {日|ひ}の ボタン",
+   "tz": "冷天的按钮",
+   "te": "The button for cold days",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の {夜|よる}、けんさんは {三十分|さんじゅっぷん} {遅|おく}れて レストランに {来|き}ました。リンさんの テーブルに、スープの お{皿|さら}が {四|よっ}つ あります。",
+     "星期四晚上，阿健晚了三十分钟才到餐厅。小琳的桌上有四个汤盘。",
+     "On Thursday evening Ken came to the restaurant half an hour late. On Lin's table were four soup plates."
+    ],
+    [
+     "男",
+     "{遅|おく}れて すみません。……{友|とも}だちも {来|き}ましたか。",
+     "对不起我来晚了。……朋友也来了吗？",
+     "Sorry I'm late. … Did some friends come too?"
+    ],
+    [
+     "女",
+     "いいえ、{私|わたし} {一人|ひとり}です。",
+     "没有，就我一个人。",
+     "No, just me."
+    ],
+    [
+     "男",
+     "スープが {四|よっ}つですよ。",
+     "汤可有四份呢。",
+     "But there are four soups."
+    ],
+    [
+     "女",
+     "この {席|せき}は {寒|さむ}かったです。ドアの {近|ちか}くですから。それで、この ボタンを {押|お}しました。",
+     "这个座位刚才好冷，因为靠近门。所以我按了这个按钮。",
+     "This seat was cold. It's near the door. So I pressed this button."
+    ],
+    [
+     "男",
+     "ボタン？",
+     "按钮？",
+     "Button?"
+    ],
+    [
+     "女",
+     "はい。{暖|あたた}かく なる ボタンです。でも、すぐ {店|みせ}の {人|ひと}が {来|き}て、「{何|なに}に しますか」と {聞|き}きました。",
+     "对，会变暖和的按钮。可是店员马上就来了，问我「您要点什么」。",
+     "Yes, the button that makes it warm. But a waiter came right away and asked, \"What would you like?\""
+    ],
+    [
+     "男",
+     "それは {店|みせ}の {人|ひと}を {呼|よ}ぶ ボタンですよ。",
+     "那是叫店员的按钮。",
+     "That's the button to call the waiter."
+    ],
+    [
+     "女",
+     "えっ！ まだ {寒|さむ}かったですから、{四回|よんかい} {押|お}しました。",
+     "啊！我还是冷，所以按了四次。",
+     "What? I was still cold, so I pressed it four times."
+    ],
+    [
+     "男",
+     "それで、スープが {四|よっ}つですか。",
+     "所以有四份汤？",
+     "And so, four soups?"
+    ],
+    [
+     "女",
+     "はい。{店|みせ}の {人|ひと}が {来|き}ましたから、{何|なに}か {言|い}わなければ なりませんでした。",
+     "对。店员来了，总得说点什么呀。",
+     "Yes. Somebody came every time, so I had to say something."
+    ],
+    [
+     "男",
+     "{大変|たいへん}でしたね。まだ {寒|さむ}いですか。",
+     "真不容易。还冷吗？",
+     "Poor you. Are you still cold?"
+    ],
+    [
+     "女",
+     "いいえ。スープを {四|よっ}つ {飲|の}みましたから、とても {暖|あたた}かいです。",
+     "不冷了。我喝了四份汤，现在很暖和。",
+     "No. I've had four soups, so I'm very warm."
+    ],
+    [
+     "男",
+     "……リンさん。それは やっぱり、{暖|あたた}かく なる ボタンですね。",
+     "……小琳，那果然还是会变暖和的按钮。",
+     "… Lin, then it really is the button that makes you warm."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして ボタンを {押|お}しましたか。",
+     "o": [
+      "{寒|さむ}かったですから",
+      "スープが ほしかったですから",
+      "{店|みせ}の {人|ひと}と {話|はな}したかったですから",
+      "けんさんが {遅|おく}れましたから"
+     ],
+     "a": 1,
+     "x": "「この席は寒かったです」「それで、このボタンを押しました」：她以为按了会变暖和。汤是店员来了以后才点的。",
+     "xe": "「この席は寒かったです」「それで、このボタンを押しました」: she thought it would make the place warm. She ordered soup only because a waiter came."
+    },
+    {
+     "q": "それは {本当|ほんとう}は {何|なん}の ボタンですか。",
+     "o": [
+      "ドアを {開|あ}ける ボタン",
+      "{電気|でんき}を つける ボタン",
+      "{店|みせ}の {人|ひと}を {呼|よ}ぶ ボタン",
+      "{席|せき}を かえる ボタン"
+     ],
+     "a": 3,
+     "x": "「それは店の人を呼ぶボタンですよ」。阿健最后说「暖かくなるボタン」是开玩笑。",
+     "xe": "「それは店の人を呼ぶボタンですよ」. When Ken calls it 「暖かくなるボタン」 at the end, he is joking."
+    }
+   ],
+   "v": [
+    [
+     "遅れて",
+     "遅れる",
+     "おくれる",
+     "迟到",
+     "to be late"
+    ],
+    [
+     "お皿",
+     "お皿",
+     "おさら",
+     "盘子",
+     "plate"
+    ],
+    [
+     "席",
+     "席",
+     "せき",
+     "座位",
+     "seat"
+    ],
+    [
+     "押しました",
+     "押す",
+     "おす",
+     "按，推",
+     "to press, to push"
+    ],
+    [
+     "暖かく",
+     "暖かい",
+     "あたたかい",
+     "暖和",
+     "warm"
+    ],
+    [
+     "呼ぶ",
+     "呼ぶ",
+     "よぶ",
+     "叫",
+     "to call"
+    ]
+   ],
+   "g": [
+    [
+     "〜なければならない",
+     "lesson06#2",
+     "「何か言わなければなりませんでした」＝当时必须说点什么。",
+     "「言わなければなりませんでした」: I had to say something."
+    ],
+    [
+     "〜から（原因）",
+     "lesson15#5",
+     "「スープを四つ飲みましたから、とても暖かいです」＝因为喝了四份汤，所以很暖和。",
+     "「飲みましたから、暖かいです」: I've had soup, so I'm warm. から comes after the reason."
+    ],
+    [
+     "〜くなる",
+     "lesson08#4",
+     "「暖かくなる」＝变暖和。「暖かい」变成「暖かく」。",
+     "「暖かくなる」: to get warm. 暖かい becomes 暖かく."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{二人|ふたり}の{秘密|ひみつ}",
+   "tz": "两个人的秘密",
+   "te": "Two Secrets",
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}は、お{父|とう}さんの{誕生日|たんじょうび}です。{木曜日|もくようび}の{夕方|ゆうがた}、さくらさんは、{駅前|えきまえ}のレストランに{電話|でんわ}をかけました。",
+     "星期天是爸爸的生日。星期四傍晚，小樱给车站前的餐厅打了电话。",
+     "Sunday was Dad's birthday. On Thursday evening Sakura phoned the restaurant near the station."
+    ],
+    [
+     "女",
+     "{日曜日|にちようび}の{六時|ろくじ}に、{二人|ふたり}で{予約|よやく}をお{願|ねが}いしたいんですが。",
+     "我想预约星期天六点，两个人。",
+     "I'd like to book a table for two, on Sunday at six."
+    ],
+    [
+     "男",
+     "{申|もう}し{訳|わけ}ございません。もう{席|せき}がいっぱいでして。",
+     "非常抱歉，已经订满了。",
+     "I'm very sorry. We're already full."
+    ],
+    [
+     "女",
+     "そうですか……。{父|ちち}の{誕生日|たんじょうび}なんです。",
+     "这样啊……是我爸的生日。",
+     "Oh, I see... It's my father's birthday."
+    ],
+    [
+     "男",
+     "では、お{名前|なまえ}を{伺|うかが}えますか。{席|せき}が{空|あ}きましたら、ご{連絡|れんらく}いたします。",
+     "那么，能请问您的名字吗？有了空位就跟您联系。",
+     "Then may I have your name? If a table comes free, we'll call you."
+    ],
+    [
+     "女",
+     "さくらです。",
+     "我叫小樱。",
+     "It's Sakura."
+    ],
+    [
+     "男",
+     "さくら{様|さま}……。{失礼|しつれい}ですが、お{父|とう}{様|さま}は、よくだじゃれをおっしゃいますか。",
+     "小樱小姐……冒昧问一句，令尊是不是常说谐音笑话？",
+     "Miss Sakura... Excuse me, but does your father make a lot of puns?"
+    ],
+    [
+     "女",
+     "はい、{毎日|まいにち}。……えっ、どうして？",
+     "是，每天都说……咦，您怎么知道？",
+     "Yes, every day... Wait, why?"
+    ],
+    [
+     "男",
+     "{昨日|きのう}、{予約|よやく}のお{電話|でんわ}をいただきました。「{娘|むすめ}のさくらに、さくらんぼのケーキを」と。{日曜日|にちようび}の{六時|ろくじ}、{二名|にめい}{様|さま}です。",
+     "昨天有位先生来电预约，说「给我女儿小樱（さくら）准备樱桃（さくらんぼ）蛋糕」。星期天六点，两位。",
+     "We had a call yesterday. \"A cherry cake, sakuranbo, for my daughter Sakura.\" Sunday at six, a table for two."
+    ],
+    [
+     "女",
+     "それ、{父|ちち}です！",
+     "那就是我爸！",
+     "That's my father!"
+    ],
+    [
+     "男",
+     "アルバイトが{決|き}まったお{祝|いわ}いだと、{伺|うかが}っております。",
+     "听说是庆祝您找到了兼职。",
+     "He said it was to celebrate your new job."
+    ],
+    [
+     "女",
+     "{自分|じぶん}の{誕生日|たんじょうび}なのに……。{忘|わす}れてるんだ。",
+     "明明是他自己的生日……他忘了。",
+     "But it's his own birthday... He's forgotten."
+    ],
+    [
+     "男",
+     "あっ。……「{娘|むすめ}には{言|い}わないで」と{言|い}われておりました。",
+     "啊……他交代过「别告诉我女儿」的。",
+     "Oh... He told me, \"Don't tell my daughter.\""
+    ],
+    [
+     "女",
+     "じゃあ、{私|わたし}は{何|なに}も{聞|き}いていません。でも、ケーキに「お{父|とう}さん、おめでとう」と{書|か}いていただけますか。{父|ちち}には、{秘密|ひみつ}で。",
+     "那我就什么都没听见。不过，能请您在蛋糕上写「爸爸，生日快乐」吗？对我爸保密。",
+     "Then I haven't heard a thing. But could you write \"Happy birthday, Dad\" on the cake? And don't tell my father."
+    ],
+    [
+     "男",
+     "かしこまりました。……{秘密|ひみつ}が、{二|ふた}つですね。",
+     "明白了……这就有两个秘密了。",
+     "Certainly... That makes two secrets."
+    ],
+    [
+     "",
+     "その{夜|よる}、お{父|とう}さんが{聞|き}きました。「{日曜日|にちようび}の{夜|よる}は、{暇|ひま}？」さくらさんは、{本|ほん}を{見|み}たまま、「たぶんね」と{答|こた}えました。",
+     "那天晚上，爸爸问：「星期天晚上有空吗？」小樱眼睛没离开书，答道：「大概吧。」",
+     "That night Dad asked, \"Are you free on Sunday evening?\" Without looking up from her book she said, \"Maybe.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうしてレストランを{予約|よやく}しましたか。",
+     "o": [
+      "{自分|じぶん}の{誕生日|たんじょうび}だから",
+      "さくらさんに{頼|たの}まれたから",
+      "さくらんぼのケーキが{好|す}きだから",
+      "さくらさんのお{祝|いわ}いをしたいから"
+     ],
+     "a": 4,
+     "x": "「アルバイトが決まったお祝いだと、伺っております」。自己的生日他反而忘了。",
+     "xe": "「アルバイトが決まったお祝いだと、伺っております」. He has forgotten that it's his own birthday."
+    },
+    {
+     "q": "さくらさんは、{店|みせ}の{人|ひと}に{何|なに}を{頼|たの}みましたか。",
+     "o": [
+      "{予約|よやく}の{時間|じかん}を{変|か}えること",
+      "{席|せき}をもう{一|ひと}つ{用意|ようい}すること",
+      "ケーキにお{父|とう}さんへの{言葉|ことば}を{書|か}くこと",
+      "お{父|とう}さんに{電話|でんわ}をすること"
+     ],
+     "a": 3,
+     "x": "「ケーキに『お父さん、おめでとう』と書いていただけますか」，而且要对爸爸保密。",
+     "xe": "「ケーキに『お父さん、おめでとう』と書いていただけますか」, and her father mustn't know."
+    }
+   ],
+   "v": [
+    [
+     "誕生日",
+     "誕生日",
+     "たんじょうび",
+     "生日",
+     "birthday"
+    ],
+    [
+     "席",
+     "席",
+     "せき",
+     "座位",
+     "seat, table"
+    ],
+    [
+     "空きましたら",
+     "空く",
+     "あく",
+     "空出来",
+     "to become free"
+    ],
+    [
+     "ご連絡",
+     "連絡",
+     "れんらく",
+     "联系",
+     "contact, getting in touch"
+    ],
+    [
+     "失礼ですが",
+     "失礼ですが",
+     "しつれいですが",
+     "冒昧问一句",
+     "excuse me, but..."
+    ],
+    [
+     "さくらんぼ",
+     "さくらんぼ",
+     "さくらんぼ",
+     "樱桃",
+     "cherry"
+    ],
+    [
+     "決まった",
+     "決まる",
+     "きまる",
+     "定下来",
+     "to be decided"
+    ],
+    [
+     "お祝い",
+     "お祝い",
+     "おいわい",
+     "庆祝",
+     "celebration"
+    ],
+    [
+     "秘密",
+     "秘密",
+     "ひみつ",
+     "秘密",
+     "secret"
+    ]
+   ],
+   "g": [
+    [
+     "謙譲語（伺う・いたす）",
+     "lesson28#1",
+     "「お名前を伺えますか」「ご連絡いたします」：店员压低自己来表示尊敬。",
+     "「伺えますか」, 「ご連絡いたします」: the waiter lowers himself to be polite."
+    ],
+    [
+     "尊敬語（おっしゃる）",
+     "lesson27#2",
+     "「だじゃれをおっしゃいますか」：「おっしゃる」是「言う」的尊敬语。",
+     "「おっしゃいますか」: おっしゃる is the respectful word for 言う."
+    ],
+    [
+     "〜たまま",
+     "lesson24#7",
+     "「本を見たまま」＝眼睛一直看着书。保持那个状态。",
+     "「本を見たまま」: still looking at her book. The state doesn't change."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{店員|てんいん}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{隣|となり}の{席|せき}の{客|きゃく}",
+   "tz": "邻桌的客人",
+   "te": "The man at the next table",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の{夜|よる}、{健太|けんた}さんは「いつものお{礼|れい}に」と、{美咲|みさき}さんをレストランに{誘|さそ}った。{席|せき}と{席|せき}の{間|あいだ}には、{低|ひく}い{壁|かべ}がある。その{壁|かべ}の{向|む}こうの{客|きゃく}を{見|み}て、{美咲|みさき}さんは{息|いき}を{止|と}めた。",
+     "星期四晚上，健太说「感谢你一直以来的关照」，请美咲去餐厅吃饭。座位之间隔着矮墙。看到墙那边的客人，美咲屏住了呼吸。",
+     "On Thursday evening Kenta took Misaki to a restaurant, \"to thank you for everything\". There was a low wall between the tables. When Misaki saw the customer behind it, she held her breath."
+    ],
+    [
+     "",
+     "カフェによく{来|く}るその{人|ひと}は、{健太|けんた}さんの{会社|かいしゃ}の{社長|しゃちょう}だった。{健太|けんた}さんは、まったく{気|き}づいていない。",
+     "那位常来咖啡馆的客人，正是健太公司的社长。健太完全没有发现。",
+     "He often came to her café, and he was the president of Kenta's company. Kenta hadn't noticed a thing."
+    ],
+    [
+     "女",
+     "{健太|けんた}、{今日|きょう}は{小|ちい}さい{声|こえ}で{話|はな}そうか。",
+     "健太，今天我们小声说话吧。",
+     "Kenta, let's keep our voices down tonight."
+    ],
+    [
+     "男",
+     "どうして？ そうだ、{社長|しゃちょう}のことなんだけどね。",
+     "为什么？对了，说到我们社长啊。",
+     "Why? Oh, that reminds me, about our president."
+    ],
+    [
+     "女",
+     "その{話|はなし}は、あとにしない？",
+     "这个待会儿再说？",
+     "Couldn't that wait?"
+    ],
+    [
+     "男",
+     "いや、{聞|き}いてよ。{僕|ぼく}、{社長|しゃちょう}を、ずっと{怖|こわ}い{人|ひと}だと{思|おも}ってたんだ。",
+     "不，你听我说。我以前一直觉得社长很可怕。",
+     "No, listen. I'd always thought he was a frightening man."
+    ],
+    [
+     "",
+     "{壁|かべ}の{向|む}こうで、フォークの{音|おと}が{止|と}まった。",
+     "墙那边，叉子的声音停了。",
+     "Behind the wall the sound of a fork stopped."
+    ],
+    [
+     "女",
+     "……そうなの？",
+     "……是吗？",
+     "… Had you?"
+    ],
+    [
+     "男",
+     "{去年|きょねん}、{社長|しゃちょう}へのメールを、{間違|まちが}えて{母|はは}に{送|おく}っただろう。{謝|あやま}りに{行|い}ったら、{社長|しゃちょう}、{何|なん}て{言|い}ったと{思|おも}う？",
+     "去年我不是把给社长的邮件误发给我妈了吗。我去道歉，你猜社长说什么？",
+     "Last year I sent my mother that mail that was meant for him. When I went to apologise, what do you think he said?"
+    ],
+    [
+     "女",
+     "{何|なん}て{言|い}ったの？",
+     "说了什么？",
+     "What did he say?"
+    ],
+    [
+     "男",
+     "「お{母|かあ}さん、{喜|よろこ}んだでしょうね」って。それだけ。{怒|おこ}りもしなかった。",
+     "「你母亲一定很高兴吧。」就这一句，连火都没发。",
+     "\"Your mother must have been pleased.\" That was all. He wasn't even angry."
+    ],
+    [
+     "女",
+     "……いい{人|ひと}だね。",
+     "……人真好。",
+     "… He's a good man."
+    ],
+    [
+     "男",
+     "うん。{怖|こわ}いどころか、この{前|まえ}は、{犬|いぬ}の{話|はなし}をたくさんしてくれた。{飼|か}ってもいないのに。{僕|ぼく}も、いつかあんな{人|ひと}になりたいなあ。",
+     "嗯。哪里可怕，前些日子还陪我聊了好多狗的话题，明明自己没养狗。我也希望有一天能成为那样的人。",
+     "He is. Far from being frightening, he talked to me about dogs for ages the other day, and he doesn't even have one. I'd like to be like that some day."
+    ],
+    [
+     "女",
+     "……{健太|けんた}、もう{少|すこ}し{大|おお}きい{声|こえ}で{言|い}ってもいいよ。",
+     "……健太，可以再大声一点说。",
+     "… Kenta, you could say that a little louder."
+    ],
+    [
+     "男",
+     "えっ、さっきは{小|ちい}さい{声|こえ}でって。",
+     "咦？刚才你还叫我小声点。",
+     "What? You just told me to keep it down."
+    ],
+    [
+     "",
+     "しばらくして、{隣|となり}の{客|きゃく}は{静|しず}かに{帰|かえ}っていった。{食事|しょくじ}が{終|お}わり、{健太|けんた}さんはレジへ{行|い}ったが、すぐに{戻|もど}ってきた。",
+     "过了一会儿，邻桌的客人静静地离开了。吃完饭，健太去结账，却马上又回来了。",
+     "After a while the man at the next table quietly left. When they had finished, Kenta went to pay, but he was back at once."
+    ],
+    [
+     "男",
+     "もう、{払|はら}ってあるって。{隣|となり}にいた{人|ひと}が、{一緒|いっしょ}に{払|はら}ってくれたらしい。",
+     "说是已经付过了。好像是邻桌的人一起付的。",
+     "They say it's been paid. Apparently the person next to us paid for ours as well."
+    ],
+    [
+     "女",
+     "へえ。{何|なに}か{言|い}ってた？",
+     "是吗。他留了什么话吗？",
+     "Really? Did they leave a message?"
+    ],
+    [
+     "男",
+     "{手紙|てがみ}があるよ。ええと……「お{母|かあ}さんによろしく」。",
+     "有张字条。我看看……「代我向你母亲问好。」",
+     "There's a note. Let's see … \"Give my regards to your mother.\""
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、その{短|みじか}い{手紙|てがみ}を{三回|さんかい}{読|よ}んだ。{顔|かお}が、だんだん{白|しろ}くなっていった。",
+     "健太把那短短的字条读了三遍，脸色渐渐发白。",
+     "Kenta read the short note three times. His face grew paler and paler."
+    ],
+    [
+     "男",
+     "……{美咲|みさき}。{僕|ぼく}、{今日|きょう}、{変|へん}なこと{言|い}わなかった？",
+     "……美咲。我今天，没说什么奇怪的话吧？",
+     "… Misaki. I didn't say anything strange tonight, did I?"
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}。{一|ひと}つも{言|い}わなかったよ。",
+     "放心吧，一句都没有。",
+     "Don't worry. Not a single thing."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんは、どうして「もう{少|すこ}し{大|おお}きい{声|こえ}で」と{言|い}いましたか。",
+     "o": [
+      "{壁|かべ}があって、よく{聞|き}こえなかったから",
+      "{健太|けんた}さんが{社長|しゃちょう}をほめていたから",
+      "ほかの{客|きゃく}の{声|こえ}が、うるさかったから",
+      "{店|みせ}の{人|ひと}を{呼|よ}んでほしかったから"
+     ],
+     "a": 2,
+     "x": "她知道社长就在旁边。健太说「あんな人になりたい」，这样的话正好让他听见。",
+     "xe": "She knows the president is next to them, and 「あんな人になりたい」 is something he may well hear."
+    },
+    {
+     "q": "{食事|しょくじ}のお{金|かね}を{払|はら}ったのは、だれですか。",
+     "o": [
+      "{健太|けんた}さん",
+      "{健太|けんた}さんのお{母|かあ}さん",
+      "{健太|けんた}さんの{会社|かいしゃ}の{社長|しゃちょう}",
+      "{美咲|みさき}さん"
+     ],
+     "a": 3,
+     "x": "付钱的是「隣にいた人」，也就是社长。字条「お母さんによろしく」也只有知道邮件一事的人才写得出来。",
+     "xe": "「隣にいた人」 paid, and that was the president. Only someone who knew about the mail could write 「お母さんによろしく」."
+    }
+   ],
+   "v": [
+    [
+     "誘った",
+     "誘う",
+     "さそう",
+     "邀请",
+     "to invite"
+    ],
+    [
+     "息を止めた",
+     "息を止める",
+     "いきをとめる",
+     "屏住呼吸",
+     "to hold one's breath"
+    ],
+    [
+     "気づいて",
+     "気づく",
+     "きづく",
+     "发觉，注意到",
+     "to notice"
+    ],
+    [
+     "怒り",
+     "怒る",
+     "おこる",
+     "生气",
+     "to get angry"
+    ],
+    [
+     "よろしく",
+     "よろしく",
+     "よろしく",
+     "（代我）问好",
+     "give my regards"
+    ],
+    [
+     "食事",
+     "食事",
+     "しょくじ",
+     "用餐，饭",
+     "meal"
+    ],
+    [
+     "払って",
+     "払う",
+     "はらう",
+     "付（钱）",
+     "to pay"
+    ],
+    [
+     "変な",
+     "変",
+     "へん",
+     "奇怪",
+     "strange"
+    ]
+   ],
+   "g": [
+    [
+     "〜らしい",
+     "lesson14#3",
+     "「払ってくれたらしい」＝好像替我们付了（听店里人说的）。",
+     "「払ってくれたらしい」: apparently they paid for us (so he was told)."
+    ],
+    [
+     "〜どころか",
+     "lesson39#4",
+     "「怖いどころか」＝哪里是可怕，（其实正相反）。",
+     "「怖いどころか」: far from being frightening, quite the opposite."
+    ],
+    [
+     "〜ていく / 〜てくる",
+     "lesson30#3",
+     "「白くなっていった」＝渐渐变白下去。",
+     "「白くなっていった」: grew paler and paler."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "二十三名様",
+   "tz": "二十三位客人",
+   "te": "A party of twenty-three",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店主|てんしゅ}"
+   },
+   "s": [
+    [
+     "",
+     "木曜日の夜七時。遅い新年会の幹事を務める陳さんは、居酒屋の座敷をのぞいて、足を止めた。座布団が、見渡す限り並んでいる。",
+     "星期四晚上七点。小陈是这场迟来的新年会的干事。她往居酒屋的和室里一看，停住了脚步。坐垫一眼望不到头地排着。",
+     "Seven o'clock on Thursday evening. Ms. Chen, the organiser of a rather late New Year party, looked into the tatami room of the restaurant and stopped short. There were cushions as far as the eye could see."
+    ],
+    [
+     "女",
+     "あの、ほかのお客様と、ご一緒でしょうか。",
+     "请问，我们是和其他客人一起吗？",
+     "Um, are we sharing with other guests?"
+    ],
+    [
+     "男",
+     "いえ、貸し切りです。二十三名様で、承っております。",
+     "不，是包场。我们接到的预约是二十三位。",
+     "No, it's all yours. I have you down for twenty-three."
+    ],
+    [
+     "女",
+     "二十三名？ 私どもは、十二名ですが。",
+     "二十三位？我们是十二个人啊。",
+     "Twenty-three? There are twelve of us."
+    ],
+    [
+     "男",
+     "えっ。お電話で、「十一名、十二名で」とおっしゃいましたよね。足して、二十三名様。",
+     "啊？您在电话里说的是「十一位、十二位」吧。加起来二十三位。",
+     "What? On the phone you said \"eleven, twelve\". Add them up, and that's twenty-three."
+    ],
+    [
+     "女",
+     "「十一名、いえ、十二名で」と申し上げたんです。",
+     "我说的是「十一位，不，十二位」。",
+     "I said \"eleven, no, twelve\"."
+    ],
+    [
+     "男",
+     "「いえ」が、ありましたか……。",
+     "原来中间有个「不」啊……",
+     "There was a \"no\" in it …"
+    ],
+    [
+     "女",
+     "声が小さかったんです。私の責任です。",
+     "是我声音太小了，是我的责任。",
+     "I didn't say it loudly enough. It's my fault."
+    ],
+    [
+     "男",
+     "いいえ、確かめなかった私が悪い。鍋の材料、全部切ってしまいましたが……余った分は、私がかぶります。",
+     "不，没有确认是我不好。火锅的材料都切好了……多出来的，由我来承担。",
+     "No, I'm to blame for not checking. I've cut up everything for the hot pots, but … I'll bear the cost of what's left."
+    ],
+    [
+     "",
+     "陳さんは、時計を見た。乾杯まで、あと三十分。それから、覚悟を決めたように、電話を取り出した。",
+     "小陈看了看表，离干杯还有三十分钟。然后，她像是下定了决心，掏出了手机。",
+     "Ms. Chen looked at her watch. Thirty minutes until the toast. Then, as if she had made up her mind, she took out her phone."
+    ],
+    [
+     "女",
+     "今から、あと十一人、集めてもよろしいでしょうか。会費は、きちんと集めますので。",
+     "我现在再召集十一个人，可以吗？会费我会一分不少地收齐。",
+     "May I find eleven more people, starting now? I'll see that everyone pays their share."
+    ],
+    [
+     "男",
+     "今から？ 平日の、この時間に？",
+     "现在？工作日的这个时间？",
+     "Now? At this hour on a weekday?"
+    ],
+    [
+     "女",
+     "今ごろ一人で晩ご飯を食べている{方|かた}なら、何人も存じ上げております。",
+     "这会儿正一个人吃晚饭的人，我认识好几位。",
+     "I know quite a few people who are eating supper alone just about now."
+    ],
+    [
+     "",
+     "最初に来たのは、近所の八百屋の主人だった。売れ残りのねぎを、山ほど抱えている。続いて、陳さんの上の階に住む人が、遠慮がちに顔を出した。会社のアルバイトの学生は、一人暮らしの友達を七人も連れてきた。",
+     "最先来的是附近蔬菜店的老板，抱着一大堆没卖完的葱。接着，住在小陈楼上的人有些拘谨地露了面。在公司打工的学生，竟带来了七个独自生活的朋友。",
+     "The first to come was the greengrocer from her neighbourhood, his arms full of unsold leeks. Next the man who lived above Ms. Chen put his head shyly round the door. The student who worked part-time at her office brought no fewer than seven friends, all living on their own."
+    ],
+    [
+     "",
+     "課長はもう、知らない人とビールをつぎ合っている。",
+     "科长已经在和不认识的人互相斟啤酒了。",
+     "The section chief was already pouring beer for someone he had never met, and having his own glass filled."
+    ],
+    [
+     "男",
+     "驚いたな。……ええと、二十二名様。惜しい、あとお一人だ。",
+     "真没想到。……我数数，二十二位。可惜，还差一位。",
+     "I don't believe it. … Let me see, twenty-two. So close! Just one short."
+    ],
+    [
+     "女",
+     "いいえ、もう、そろっております。",
+     "不，已经到齐了。",
+     "No, everyone's here."
+    ],
+    [
+     "男",
+     "え？ どちらに。",
+     "啊？在哪儿？",
+     "Eh? Where?"
+    ],
+    [
+     "女",
+     "ご主人です。お夕飯、まだですよね。",
+     "是您啊。您还没吃晚饭吧？",
+     "You. You haven't had your supper yet, have you?"
+    ],
+    [
+     "男",
+     "私？ いやいや、私は仕事中ですから。",
+     "我？不不，我在工作呢。",
+     "Me? No, no, I'm working."
+    ],
+    [
+     "女",
+     "「二十三名様で、承っております」と、おっしゃいましたよね。",
+     "您说过「我们接到的预约是二十三位」吧。",
+     "You did say, \"I have you down for twenty-three.\""
+    ],
+    [
+     "",
+     "店主は、しばらく{空|あ}いた座布団を見つめていた。それから、ゆっくりと前掛けを外した。",
+     "店主盯着那个空着的坐垫看了好一会儿，然后慢慢地解下了围裙。",
+     "For a while he gazed at the empty cushion. Then, slowly, he took off his apron."
+    ],
+    [
+     "男",
+     "……確かに、承りました。",
+     "……确实，承蒙预约。",
+     "… So I did. Your booking is confirmed."
+    ]
+   ],
+   "q": [
+    {
+     "q": "予約の人数が、二十三名になってしまったのは、なぜか。",
+     "o": [
+      "陳さんが、参加する人数を数え間違えたから",
+      "同じ時間に、別の団体の予約が入っていたから",
+      "言い直した人数を、店主が足してしまったから",
+      "陳さんが、近所の人たちも招待していたから"
+     ],
+     "a": 3,
+     "x": "她说的是「十一名、いえ、十二名で」，店主没听见「いえ」，就「足して」成了二十三。其他人是后来才叫的。",
+     "xe": "She had said 「十一名、いえ、十二名で」. He missed the 「いえ」 and added them. The others were only called afterwards."
+    },
+    {
+     "q": "二十三人目は、誰だったか。",
+     "o": [
+      "遅れて着いた、会社の同僚",
+      "店を開けている、店主自身",
+      "学生が連れてきた、友達",
+      "ねぎを抱えてきた、八百屋の主人"
+     ],
+     "a": 2,
+     "x": "小陈说「ご主人です。お夕飯、まだですよね」，店主便「前掛けを外した」，坐到了空位上。学生的朋友已经算在二十二位里了。",
+     "xe": "Ms. Chen says 「ご主人です。お夕飯、まだですよね」, and he takes off his apron, 「前掛けを外した」. The student's friends are already among the twenty-two."
+    }
+   ],
+   "v": [
+    [
+     "務める",
+     "務める",
+     "つとめる",
+     "担任",
+     "serve as"
+    ],
+    [
+     "座敷",
+     "座敷",
+     "ざしき",
+     "（铺榻榻米的）和室",
+     "tatami room"
+    ],
+    [
+     "座布団",
+     "座布団",
+     "ざぶとん",
+     "坐垫",
+     "floor cushion"
+    ],
+    [
+     "貸し切り",
+     "貸し切り",
+     "かしきり",
+     "包场",
+     "booked for private use"
+    ],
+    [
+     "かぶります",
+     "かぶる",
+     "かぶる",
+     "承担（损失、责任）",
+     "bear (a loss)"
+    ],
+    [
+     "乾杯",
+     "乾杯",
+     "かんぱい",
+     "干杯",
+     "toast"
+    ],
+    [
+     "会費",
+     "会費",
+     "かいひ",
+     "会费，份子钱",
+     "each person's share, fee"
+    ],
+    [
+     "存じ上げて",
+     "存じ上げる",
+     "ぞんじあげる",
+     "认识（人）（谦让语）",
+     "know (a person) (humble)"
+    ],
+    [
+     "惜しい",
+     "惜しい",
+     "おしい",
+     "可惜，差一点",
+     "so close, a pity"
+    ],
+    [
+     "前掛け",
+     "前掛け",
+     "まえかけ",
+     "围裙",
+     "apron"
+    ]
+   ],
+   "g": [
+    [
+     "承る",
+     "lesson28#6",
+     "「二十三名様で、承っております」＝接受了二十三位的预约。",
+     "「二十三名様で、承っております」: we have taken a booking for twenty-three."
+    ],
+    [
+     "謙譲語（特殊动词）",
+     "lesson28#1",
+     "「申し上げた」「存じ上げております」：「言う」「知っている」的谦让语。",
+     "「申し上げた」「存じ上げております」: the humble forms of 言う and 知っている."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "八枚の皿",
+   "tz": "八只盘子",
+   "te": "Eight plates",
+   "s": [
+    [
+     "",
+     "昼どきを過ぎ、客の引いたレストランで、給仕長の男性が、声を落として話し始めた。九年間、店の誰にも打ち明けられずにきたことだという。",
+     "过了午餐时间，客人散去的餐厅里，领班压低声音讲了起来。他说，这件事九年来没能向店里任何人坦白。",
+     "Lunchtime was over, and in the now empty restaurant the head waiter lowered his voice and began. For nine years, he said, he had been unable to confess it to anyone here."
+    ],
+    [
+     "男",
+     "両家の顔合わせのお席でした。{八名|はちめい}様。どちらのお父さまも、ひと言もお話しにならない。聞こえるのは、スープをすくう匙の音だけです。",
+     "那是两家人初次见面的宴席，八位客人。双方的父亲都一言不发。能听见的，只有舀汤的勺子声。",
+     "Two families were meeting before a wedding. A party of eight. Neither father said a word. All you could hear was the spoons in the soup."
+    ],
+    [
+     "女",
+     "胃が、痛くなりそうですね。",
+     "光听着胃都要疼了。",
+     "It makes one's stomach ache."
+    ],
+    [
+     "男",
+     "私も新人で、すっかり気をのまれてしまいまして。メインの皿を、取り違えたんです。{八名|はちめい}様、一人残らず。",
+     "我也是新人，完全被那气氛镇住了。主菜的盘子，我上错了。八位，一个不落。",
+     "I was new, and quite overawed. I mixed up the main courses. All eight. Every single one."
+    ],
+    [
+     "女",
+     "……全員。",
+     "……全部？",
+     "… All of them."
+    ],
+    [
+     "男",
+     "給仕ともあろう者が、お恥ずかしい。魚の{方|かた}に肉、肉の{方|かた}に魚。血の気が引きました。ところが、どなたも「違う」とおっしゃらない。横目で、そっと隣の皿をうかがっている。",
+     "身为服务员，真是惭愧。点鱼的上了肉，点肉的上了鱼。我脸都白了。可是，没有一位说「不对」，都斜着眼悄悄看旁边的盘子。",
+     "For a waiter, of all people, it's shameful. Meat for fish, fish for meat. The blood drained from my face. But nobody said, \"This is wrong.\" They just glanced sideways at each other's plates."
+    ],
+    [
+     "女",
+     "言い出せる空気では、なかったんですね。",
+     "那种气氛下，没人敢开口。",
+     "It wasn't the moment to speak up."
+    ],
+    [
+     "男",
+     "そのとき、花嫁さんのおばあさまが、ご自分の皿をひょいと持ち上げて、「私の鴨、そちらへ遊びに行ってるみたい」と。それを合図に、食卓じゅうで皿が回り始めたんです。「お父さん、それは私の」「せっかくだから、ひと口どうぞ」と。",
+     "就在这时，新娘的奶奶轻轻端起自己的盘子说：「我的鸭子，好像跑到您那边玩去了。」以此为信号，整张桌子的盘子都转了起来。「爸，那是我的。」「难得嘛，您尝一口。」",
+     "Just then the bride's grandmother picked up her plate. \"My duck,\" she said, \"seems to have gone over to your side to play.\" That was the signal. Plates began to travel all round the table. \"Dad, that's mine.\" \"While it's here, do have a bite.\""
+    ],
+    [
+     "女",
+     "失敗が、皆さんを近づけた。",
+     "失误反倒拉近了大家。",
+     "Your mistake brought them together."
+    ],
+    [
+     "男",
+     "お帰りの際、花婿のお父さまに手を握られました。「見事な演出でした。わざと、間違えてくださったんでしょう」。",
+     "临走时，新郎的父亲握住我的手说：「安排得真妙。您是故意上错的吧？」",
+     "As they left, the groom's father took my hand. \"Brilliantly staged. You got them wrong on purpose, didn't you?\""
+    ],
+    [
+     "女",
+     "……何と、お答えになったんですか。",
+     "……您怎么回答的？",
+     "… And what did you say?"
+    ],
+    [
+     "男",
+     "「恐れ入ります」と。",
+     "我说：「不敢当。」",
+     "\"You are too kind.\""
+    ],
+    [
+     "",
+     "気の毒に思いながらも、私は笑いを禁じ得なかった。その話が評判になり、彼は二年後、給仕長に選ばれたのだという。",
+     "我虽然觉得他可怜，却忍不住笑了。听说这事传为佳话，两年后他被选为领班。",
+     "I felt for him, but I couldn't help laughing. The story had made his name, and two years later he was chosen as head waiter."
+    ],
+    [
+     "男",
+     "あのおばあさまは、今も月に一度、お一人で見えます。……噂をすれば。",
+     "那位奶奶现在每个月还独自来一次。……说曹操，曹操到。",
+     "She still comes once a month, on her own. … And speak of the devil."
+    ],
+    [
+     "",
+     "小柄な老婦人が、窓際の席に着いた。やがて給仕長が、背筋を伸ばして鴨を運んでいく。老婦人は皿を見て、にっこりと彼を見上げた。「あら。今日は、合ってるわね」。",
+     "一位身材娇小的老太太，在靠窗的座位坐下了。不一会儿，领班挺直腰背把鸭子端了过去。老太太看看盘子，笑眯眯地抬头望着他说：「哎呀，今天没上错呢。」",
+     "A small old lady took her seat by the window. Presently the head waiter, very upright, carried over the duck. She looked at the plate, then smiled up at him. \"Oh. You've got it right today.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "八人が「違う」と言わなかったのは、なぜだと考えられるか。",
+     "o": [
+      "出された料理のほうが、おいしそうだったから",
+      "店の演出だと、初めから気づいていたから",
+      "重い空気の中で、言い出しにくかったから",
+      "おばあさまに、止められていたから"
+     ],
+     "a": 3,
+     "x": "两家人之间「ひと言もお話しにならない」，大家只是「横目で、そっと隣の皿をうかがっている」。",
+     "xe": "The fathers 「ひと言もお話しにならない」, and people only glanced: 「横目で、そっと隣の皿をうかがっている」."
+    },
+    {
+     "q": "老婦人の最後の言葉から、何がわかるか。",
+     "o": [
+      "あの日の取り違えが、失敗だと知っていた",
+      "給仕長が、また皿を間違えると思っていた",
+      "今日の料理は、注文したものと違っていた",
+      "給仕長に、もう一度演出を頼んでいた"
+     ],
+     "a": 1,
+     "x": "「今日は、合ってるわね」＝那天是上错了。她早就知道那不是什么安排。",
+     "xe": "「今日は、合ってるわね」: today it's right, so that day it was simply wrong. She had known all along."
+    }
+   ],
+   "v": [
+    [
+     "客の引いた",
+     "客が引く",
+     "きゃくがひく",
+     "客人散去",
+     "the customers leave"
+    ],
+    [
+     "打ち明けられず",
+     "打ち明ける",
+     "うちあける",
+     "坦白，吐露",
+     "to confess, to confide"
+    ],
+    [
+     "顔合わせ",
+     "顔合わせ",
+     "かおあわせ",
+     "（两家人）初次见面",
+     "first formal meeting (of two families)"
+    ],
+    [
+     "気をのまれて",
+     "気をのまれる",
+     "きをのまれる",
+     "被气氛镇住",
+     "to be overawed"
+    ],
+    [
+     "取り違えた",
+     "取り違える",
+     "とりちがえる",
+     "弄错，拿错",
+     "to mix up"
+    ],
+    [
+     "血の気が引きました",
+     "血の気が引く",
+     "ちのけがひく",
+     "脸色煞白",
+     "the blood drains from one's face"
+    ],
+    [
+     "横目",
+     "横目",
+     "よこめ",
+     "斜眼",
+     "a sidelong glance"
+    ],
+    [
+     "演出",
+     "演出",
+     "えんしゅつ",
+     "安排，编排",
+     "staging, stage management"
+    ],
+    [
+     "恐れ入ります",
+     "恐れ入る",
+     "おそれいる",
+     "不敢当",
+     "to be much obliged (humble)"
+    ],
+    [
+     "噂をすれば",
+     "噂をすれば影",
+     "うわさをすればかげ",
+     "说曹操，曹操到",
+     "speak of the devil"
+    ]
+   ],
+   "g": [
+    [
+     "〜ともあろう者が",
+     "lesson91#2",
+     "「給仕ともあろう者が」＝身为服务员竟然……",
+     "「給仕ともあろう者が」: a waiter, of all people."
+    ],
+    [
+     "〜を禁じ得ない",
+     "lesson84#5",
+     "「笑いを禁じ得なかった」＝忍不住笑。",
+     "「笑いを禁じ得なかった」: I could not help laughing."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{給仕長|きゅうじちょう}"
+   }
+  }
+ ]
+}

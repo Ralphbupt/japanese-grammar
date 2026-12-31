@@ -1,0 +1,1169 @@
+{
+ "slug": "tanjoubi",
+ "ja": "{誕生日|たんじょうび}",
+ "zh": "生日礼物",
+ "en": "A birthday present",
+ "nz": "送礼时常说「気に入ってもらえるとうれしいです」（希望你喜欢）。收到以后先问一句「開けてもいい？」再打开。",
+ "ne": "When giving a present people say 「気に入ってもらえるとうれしいです」 (I hope you like it). Before opening one, ask: 「開けてもいい？」.",
+ "pic": "A small wrapped present with a ribbon on a kitchen table beside a little round cake with one unlit candle, two plates, an apron over a chair, winter evening light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "けんさんの そば",
+   "tz": "阿健的荞麦面",
+   "te": "Ken's soba",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}は けんさんの {誕生日|たんじょうび}です。リンさんが プレゼントを {持|も}って {来|き}ました。{昨日|きのう}、{一人|ひとり}で {旅行|りょこう}に {行|い}って、{買|か}いました。",
+     "星期天是阿健的生日。小琳带来了礼物，是昨天一个人去旅行时买的。",
+     "Sunday is Ken's birthday. Lin has brought him a present. She bought it yesterday, on her trip."
+    ],
+    [
+     "女",
+     "おめでとうございます！",
+     "生日快乐！",
+     "Happy birthday!"
+    ],
+    [
+     "男",
+     "ありがとうございます。{何|なん}でしょう。……あ、そばですね。",
+     "谢谢。是什么呢？……啊，是荞麦面。",
+     "Thank you. What can it be? … Oh. Soba."
+    ],
+    [
+     "女",
+     "{山|やま}の {有名|ゆうめい}な そばです。",
+     "是山里有名的荞麦面。",
+     "It's famous soba from the mountains."
+    ],
+    [
+     "男",
+     "……うれしいです。",
+     "……我很高兴。",
+     "… I'm very happy."
+    ],
+    [
+     "女",
+     "あっ！ けんさんは そばが {好|す}きじゃないですよね！",
+     "啊！你不喜欢荞麦面！",
+     "Oh! You don't like soba!"
+    ],
+    [
+     "男",
+     "{大丈夫|だいじょうぶ}です。{今日|きょう}は {私|わたし}が {作|つく}りますから。",
+     "没关系，今天我来做。",
+     "It's all right. I'll cook it today."
+    ],
+    [
+     "",
+     "けんさんは お{湯|ゆ}を {沸|わ}かして、{野菜|やさい}を {切|き}って、{卵|たまご}も {入|い}れました。{三十分後|さんじゅっぷんご}、{温|あたた}かい そばが {二|ふた}つ できました。",
+     "阿健烧了水，切了菜，还放了鸡蛋。三十分钟后，两碗热腾腾的荞麦面做好了。",
+     "Ken boiled water, cut some vegetables and put in eggs, too. Half an hour later there were two hot bowls of soba."
+    ],
+    [
+     "女",
+     "いただきます。……おいしい！",
+     "我开动了。……好吃！",
+     "Thank you for the meal. … It's good!"
+    ],
+    [
+     "男",
+     "……あれ？ おいしいですね。",
+     "……咦？真好吃。",
+     "… Huh? It really is."
+    ],
+    [
+     "女",
+     "そばが {好|す}きに なりましたか。",
+     "你喜欢上荞麦面了？",
+     "Do you like soba now?"
+    ],
+    [
+     "男",
+     "いいえ。でも、{私|わたし}の そばは {好|す}きです。",
+     "没有。不过，我做的荞麦面我喜欢。",
+     "No. But I like my soba."
+    ],
+    [
+     "",
+     "リンさんは {冷凍庫|れいとうこ}から {雪|ゆき}だるまを {出|だ}しました。{雪|ゆき}の {日|ひ}に {作|つく}った {雪|ゆき}だるまです。{頭|あたま}に ろうそくを {立|た}てました。",
+     "小琳从冷冻室里拿出一个雪人，是下雪那天堆的。她在雪人头上插了一根蜡烛。",
+     "Lin took a snowman out of the freezer. She had made it on the day it snowed. She put a candle on its head."
+    ],
+    [
+     "女",
+     "ケーキです！ {早|はや}く {消|け}して ください。{小|ちい}さく なりますから！",
+     "这是蛋糕！快吹蜡烛，它要变小了！",
+     "Here's your cake! Quick, blow it out. It's getting smaller!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは プレゼントを {見|み}て、どうして すぐに {喜|よろこ}びませんでしたか。",
+     "o": [
+      "そばが あまり {好|す}きじゃないですから",
+      "プレゼントが {小|ちい}さかったですから",
+      "そばを {昨日|きのう} {食|た}べましたから",
+      "{山|やま}が {好|す}きじゃないですから"
+     ],
+     "a": 1,
+     "x": "小琳接着就想起来：「けんさんはそばが好きじゃないですよね」。他是不想让她失望。",
+     "xe": "Lin remembers a moment later: 「けんさんはそばが好きじゃないですよね」. He didn't want to disappoint her."
+    },
+    {
+     "q": "{雪|ゆき}だるまは {今日|きょう}、{何|なに}に なりましたか。",
+     "o": [
+      "そばの {水|みず}",
+      "{山|やま}の おみやげ",
+      "アイスクリーム",
+      "{誕生日|たんじょうび}の ケーキ"
+     ],
+     "a": 4,
+     "x": "头上插了蜡烛，小琳说「ケーキです」。",
+     "xe": "With a candle on its head, Lin calls it 「ケーキです」."
+    }
+   ],
+   "v": [
+    [
+     "誕生日",
+     "誕生日",
+     "たんじょうび",
+     "生日",
+     "birthday"
+    ],
+    [
+     "有名な",
+     "有名",
+     "ゆうめい",
+     "有名",
+     "famous"
+    ],
+    [
+     "旅行",
+     "旅行",
+     "りょこう",
+     "旅行",
+     "trip"
+    ],
+    [
+     "卵",
+     "卵",
+     "たまご",
+     "鸡蛋",
+     "egg"
+    ],
+    [
+     "温かい",
+     "温かい",
+     "あたたかい",
+     "热乎的",
+     "warm, hot"
+    ],
+    [
+     "頭",
+     "頭",
+     "あたま",
+     "头",
+     "head"
+    ],
+    [
+     "消して",
+     "消す",
+     "けす",
+     "熄灭，关掉",
+     "to put out, to turn off"
+    ],
+    [
+     "小さく",
+     "小さい",
+     "ちいさい",
+     "小",
+     "small"
+    ]
+   ],
+   "g": [
+    [
+     "〜でしょう",
+     "lesson13#1",
+     "「何でしょう」＝会是什么呢？比「何ですか」多一点猜想的语气。",
+     "「何でしょう」: what can it be? Softer and more curious than 何ですか."
+    ],
+    [
+     "な形容词 + になる",
+     "lesson08#4",
+     "「好きになりましたか」＝喜欢上了吗？",
+     "「好きになりましたか」: have you come to like it?"
+    ],
+    [
+     "が（好き）",
+     "lesson01#3",
+     "「そばが好きじゃないです」：喜欢、不喜欢的对象用「が」。",
+     "「そばが好きじゃないです」: what you like or don't like takes が."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{捨|す}てたはずのメモ",
+   "tz": "早该扔掉的字条",
+   "te": "The Notes She Threw Away",
+   "s": [
+    [
+     "",
+     "{一月三十一日|いちがつさんじゅういちにち}は、お{父|とう}さんの{誕生日|たんじょうび}です。{日曜日|にちようび}の{朝|あさ}、テーブルの{上|うえ}に、リボンの{付|つ}いた{箱|はこ}がありました。{中|なか}に{何|なに}が{入|はい}っているか、お{父|とう}さんはもう{知|し}っています。",
+     "一月三十一日是爸爸的生日。星期天早上，桌上放着一个系着丝带的盒子。里面是什么，爸爸已经知道了。",
+     "January 31 is Dad's birthday. On Sunday morning there was a box with a ribbon on the table. Dad already knew what was in it."
+    ],
+    [
+     "男",
+     "わあ、{手袋|てぶくろ}だ！ びっくりした！",
+     "哇，是手套！吓我一跳！",
+     "Oh! Gloves! What a surprise!"
+    ],
+    [
+     "女",
+     "まだ{開|あ}けてないよ。",
+     "你还没打开呢。",
+     "You haven't opened it yet."
+    ],
+    [
+     "男",
+     "あ。……わあ、{手袋|てぶくろ}だ！",
+     "啊……哇，是手套！",
+     "Oh... Oh! Gloves!"
+    ],
+    [
+     "女",
+     "{下手|へた}だなあ。",
+     "演得真差。",
+     "You're so bad at this."
+    ],
+    [
+     "男",
+     "うれしいのは、{本当|ほんとう}だよ。ありがとう。",
+     "高兴可是真的。谢谢你。",
+     "I really am happy, though. Thank you."
+    ],
+    [
+     "女",
+     "……もう{一|ひと}つあるんだけど。いらなかったら、{捨|す}てて。",
+     "……还有一样。不要的话就扔了吧。",
+     "...There's one more thing. If you don't want it, throw it away."
+    ],
+    [
+     "",
+     "さくらさんは、{古|ふる}いノートをテーブルに{置|お}いて、{窓|まど}の{外|そと}を{見|み}ました。お{父|とう}さんがノートを{開|ひら}くと、{小|ちい}さい{紙|かみ}が、たくさんはってありました。",
+     "小樱把一本旧笔记本放在桌上，望向窗外。爸爸翻开本子，里面贴着好多小纸条。",
+     "Sakura put an old notebook on the table and looked out of the window. When Dad opened it, there were lots of small pieces of paper stuck in it."
+    ],
+    [
+     "男",
+     "これ……お{父|とう}さんのメモだ。{弁当|べんとう}に{入|い}れた。",
+     "这个……是我写的字条，放在便当里的。",
+     "These are... my notes. The ones I put in your lunch."
+    ],
+    [
+     "女",
+     "うん。",
+     "嗯。",
+     "Yes."
+    ],
+    [
+     "男",
+     "「{今日|きょう}は、とりにく。とりあえず、{食|た}べて」。……{一年生|いちねんせい}の{四月|しがつ}だ。",
+     "「今天是とりにく（鸡肉），とりあえず（总之）先吃吧。」……这是你高一四月的。",
+     "\"Today it's toriniku, chicken. Toriaezu, just eat it.\" ...That's from April, your first year."
+    ],
+    [
+     "女",
+     "「{卵|たまご}は、たまに{残|のこ}してもいい」。それは、まあまあ。",
+     "「たまご（鸡蛋），たまに（偶尔）剩下也行。」这个嘛，还凑合。",
+     "\"Tamago, egg: tamani, now and then, you may leave some.\" That one's not bad."
+    ],
+    [
+     "男",
+     "{恥|は}ずかしいから、すぐに{捨|す}てるって、{言|い}っていたのに。",
+     "你明明说太丢人了，马上就扔掉。",
+     "But you said they were embarrassing. You said you threw them away at once."
+    ],
+    [
+     "女",
+     "{言|い}ったよ。……{言|い}っただけ。",
+     "是说过……只是说说。",
+     "I did say that... I only said it."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、しばらく{何|なに}も{言|い}わないで、ページを{見|み}ていました。{最後|さいご}のページは、まだ{白|しろ}いままでした。",
+     "爸爸好一会儿没说话，一页一页地看着。最后一页还是空白的。",
+     "For a while Dad said nothing and looked at the pages. The last page was still white."
+    ],
+    [
+     "男",
+     "ここは？",
+     "这里呢？",
+     "What about this one?"
+    ],
+    [
+     "女",
+     "{明日|あした}の{分|ぶん}。",
+     "是明天的。",
+     "That's for tomorrow."
+    ],
+    [
+     "男",
+     "……よし。{明日|あした}のおかずは、{何|なに}がいい？",
+     "……好。明天的菜，你想吃什么？",
+     "...Right. What would you like for lunch tomorrow?"
+    ],
+    [
+     "女",
+     "{何|なん}でもいいよ。でも、いかはやめて。もう{三枚|さんまい}あるから。",
+     "什么都行。不过别再做墨鱼了，已经有三张了。",
+     "Anything. But no squid. I've got three of those already."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、{弁当|べんとう}のメモをどうしていましたか。",
+     "o": [
+      "{恥|は}ずかしいので、すぐに{捨|す}てていた",
+      "{捨|す}てないで、ノートにはっていた",
+      "{読|よ}まないで、{弁当|べんとう}の{箱|はこ}に{残|のこ}していた",
+      "お{父|とう}さんに{毎日|まいにち}{返|かえ}していた"
+     ],
+     "a": 2,
+     "x": "本子里「小さい紙が、たくさんはってありました」。扔掉只是嘴上说的：「言っただけ」。",
+     "xe": "In the notebook 「小さい紙が、たくさんはってありました」. She only said that she threw them away: 「言っただけ」."
+    },
+    {
+     "q": "{最後|さいご}のページは、どうして{白|しろ}かったのですか。",
+     "o": [
+      "お{父|とう}さんがメモを{忘|わす}れた{日|ひ}だから",
+      "さくらさんが{一枚|いちまい}なくしたから",
+      "いかのメモだけ{捨|す}てたから",
+      "これから{書|か}くメモのためだから"
+     ],
+     "a": 4,
+     "x": "「明日の分」：留给明天便当里的字条。",
+     "xe": "「明日の分」: it's kept for the note in tomorrow's lunch."
+    }
+   ],
+   "v": [
+    [
+     "箱",
+     "箱",
+     "はこ",
+     "盒子",
+     "box"
+    ],
+    [
+     "びっくりした",
+     "びっくりする",
+     "びっくりする",
+     "吓一跳，吃惊",
+     "to be surprised"
+    ],
+    [
+     "捨てて",
+     "捨てる",
+     "すてる",
+     "扔掉",
+     "to throw away"
+    ],
+    [
+     "とりあえず",
+     "とりあえず",
+     "とりあえず",
+     "总之先，暂且",
+     "for now, first of all"
+    ],
+    [
+     "たまに",
+     "たまに",
+     "たまに",
+     "偶尔",
+     "now and then"
+    ],
+    [
+     "残しても",
+     "残す",
+     "のこす",
+     "剩下",
+     "to leave (food)"
+    ],
+    [
+     "恥ずかしい",
+     "恥ずかしい",
+     "はずかしい",
+     "难为情",
+     "embarrassing"
+    ],
+    [
+     "分",
+     "分",
+     "ぶん",
+     "份",
+     "portion, share"
+    ],
+    [
+     "おかず",
+     "おかず",
+     "おかず",
+     "菜（配饭的）",
+     "dish eaten with rice"
+    ]
+   ],
+   "g": [
+    [
+     "〜てある",
+     "lesson24#2",
+     "「たくさんはってありました」＝贴着好多。是小樱一张张贴上去的。",
+     "「はってありました」: they were stuck in. Sakura had put them there."
+    ],
+    [
+     "疑問詞＋でも",
+     "lesson16#1",
+     "「何でもいい」＝什么都行。",
+     "「何でもいい」: anything will do."
+    ],
+    [
+     "〜てもいい",
+     "lesson05#3",
+     "「残してもいい」＝剩下也可以。",
+     "「残してもいい」: you may leave some."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{名前|なまえ}のない{看板|かんばん}",
+   "tz": "没有名字的招牌",
+   "te": "A sign without a name",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}は、{美咲|みさき}さんの{誕生|たんじょう}{日|び}だった。{夜|よる}、カフェの{仕事|しごと}を{終|お}えて{外|そと}に{出|で}ると、{健太|けんた}さんが、{大|おお}きな{紙袋|かみぶくろ}を{持|も}って{待|ま}っていた。",
+     "星期天是美咲的生日。晚上，她下班走出咖啡馆，健太正提着一个大纸袋等在外面。",
+     "Sunday was Misaki's birthday. When she left the café that evening after work, Kenta was waiting outside with a big paper bag."
+    ],
+    [
+     "男",
+     "{誕生|たんじょう}{日|び}おめでとう。……これ。{笑|わら}わないでよ。",
+     "生日快乐。……这个给你。不许笑哦。",
+     "Happy birthday. … Here. Don't laugh."
+    ],
+    [
+     "女",
+     "{重|おも}いね。{開|あ}けてもいい？",
+     "好重啊。可以打开吗？",
+     "It's heavy. Can I open it?"
+    ],
+    [
+     "",
+     "{中|なか}には、{木|き}の{板|いた}が{入|はい}っていた。{少|すこ}し{曲|ま}がった{字|じ}で、「{営業中|えいぎょうちゅう}」と{書|か}いてある。",
+     "里面是一块木板，用有点歪的字写着「营业中」。",
+     "Inside was a wooden board. On it, in slightly crooked letters, was written \"Open\"."
+    ],
+    [
+     "女",
+     "これ、お{店|みせ}の……。",
+     "这是，店里用的……",
+     "This is for a shop …"
+    ],
+    [
+     "男",
+     "うん、{看板|かんばん}。いつか{自分|じぶん}の{店|みせ}を{持|も}つんだろう？ {昨日|きのう}、{旅行|りょこう}で{行|い}った{店|みせ}の{札|ふだ}を{見|み}て、{思|おも}いついたんだ。",
+     "嗯，招牌。你不是说总有一天要开自己的店吗？昨天旅行时看到那家店的牌子，我就想到了。",
+     "Yes, a sign. You're going to have your own shop some day, aren't you? I got the idea yesterday on our trip, from the sign on that restaurant."
+    ],
+    [
+     "女",
+     "{昨日|きのう}？ じゃあ、{一晩|ひとばん}で{作|つく}ったの？",
+     "昨天？那是一晚上做出来的？",
+     "Yesterday? You mean you made this in one night?"
+    ],
+    [
+     "男",
+     "{朝|あさ}までかかったよ。{字|じ}は、{七回|ななかい}{書|か}き{直|なお}した。",
+     "一直做到早上。字重写了七遍。",
+     "It took me till morning. I did the letters over seven times."
+    ],
+    [
+     "女",
+     "……{店|みせ}の{名前|なまえ}は？ どこにも{書|か}いてないけど。",
+     "……店名呢？哪儿都没写啊。",
+     "… What about the name? It isn't on here anywhere."
+    ],
+    [
+     "男",
+     "まだ{決|き}まってないだろう？ だから、{上|うえ}を{空|あ}けておいた。",
+     "不是还没定吗？所以上面给你空着。",
+     "You haven't decided yet, have you? So I left the top empty."
+    ],
+    [
+     "女",
+     "……{何年|なんねん}{先|さき}になるか、わからないよ。",
+     "……还不知道是几年以后的事呢。",
+     "… It could be years from now, you know."
+    ],
+    [
+     "男",
+     "うん。だから、{裏|うら}も{作|つく}った。",
+     "嗯。所以，背面我也做了。",
+     "I know. That's why I did the back too."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんが{板|いた}を{裏返|うらがえ}してみると、そこには、「{準備中|じゅんびちゅう}」と{書|か}いてあった。",
+     "美咲把木板翻过来一看，那一面写着「准备中」。",
+     "Misaki turned the board over. There it said \"Getting ready\"."
+    ],
+    [
+     "女",
+     "……こっちのほうが、{字|じ}がきれい。",
+     "……这一面，字更漂亮。",
+     "… The writing's better on this side."
+    ],
+    [
+     "男",
+     "そっちを、{先|さき}に{使|つか}うと{思|おも}ったから。",
+     "因为我想你会先用那一面。",
+     "I thought you'd be using that side first."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは{手袋|てぶくろ}を{脱|ぬ}いで、その{字|じ}を{指|ゆび}でそっとなでた。それから、{長|なが}い{間|あいだ}、{顔|かお}を{上|あ}げなかった。",
+     "美咲摘下手套，用手指轻轻抚过那几个字。然后，她很久没有抬起头。",
+     "Misaki took off her glove and ran a finger gently over the letters. Then, for a long time, she did not look up."
+    ],
+    [
+     "男",
+     "……{気|き}に{入|い}らなかった？",
+     "……不喜欢吗？",
+     "… Don't you like it?"
+    ],
+    [
+     "女",
+     "ううん。……ねえ、これ、どうやってかけるの？",
+     "不是。……哎，这个要怎么挂？",
+     "It's not that. … Tell me, how do I hang it up?"
+    ],
+    [
+     "男",
+     "あっ。ひもをつけるのを{忘|わす}れた。",
+     "啊，我忘了穿绳子。",
+     "Oh. I forgot the string."
+    ],
+    [
+     "女",
+     "よかった。いつもの{健太|けんた}だ。",
+     "太好了。还是平时那个健太。",
+     "Good. You're still you."
+    ],
+    [
+     "",
+     "その{夜|よる}、{美咲|みさき}さんは{自分|じぶん}でひもをつけて、{部屋|へや}のドアに{看板|かんばん}をかけた。{正月|しょうがつ}に{手|て}に{入|い}れた{小|ちい}さな{鈴|すず}も、{一緒|いっしょ}につけた。",
+     "那天夜里，美咲自己穿上绳子，把招牌挂在了房间的门上。新年得到的那只小铃铛，也一起挂了上去。",
+     "That night Misaki put a string on it herself and hung the sign on the door of her room. With it she hung the little bell she had got at New Year."
+    ],
+    [
+     "",
+     "{表|おもて}にしたのは、もちろん「{準備中|じゅんびちゅう}」のほうだ。",
+     "朝外的，当然是「准备中」那一面。",
+     "The side facing out was, of course, \"Getting ready\"."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{看板|かんばん}に{店|みせ}の{名前|なまえ}を{書|か}きませんでしたか。",
+     "o": [
+      "{美咲|みさき}さんが、まだ{名前|なまえ}を{決|き}めていないから",
+      "{字|じ}を{書|か}くのが、{下手|へた}だったから",
+      "{朝|あさ}になって、{時間|じかん}がなくなったから",
+      "{名前|なまえ}を{書|か}くのを、{忘|わす}れてしまったから"
+     ],
+     "a": 1,
+     "x": "「まだ決まってないだろう？ だから、上を空けておいた」：是故意留空的。他忘的是绳子。",
+     "xe": "「まだ決まってないだろう？ だから、上を空けておいた」: left empty on purpose. What he forgot was the string."
+    },
+    {
+     "q": "「{準備中|じゅんびちゅう}」の{字|じ}のほうがきれいなのは、なぜですか。",
+     "o": [
+      "{美咲|みさき}さんが、{自分|じぶん}で{書|か}き{直|なお}したから",
+      "{旅行|りょこう}で{行|い}った{店|みせ}の{人|ひと}が、{書|か}いたから",
+      "「{営業中|えいぎょうちゅう}」より、{簡単|かんたん}な{字|じ}だから",
+      "{先|さき}に{使|つか}う{面|めん}だと、{健太|けんた}さんが{考|かんが}えたから"
+     ],
+     "a": 4,
+     "x": "「そっちを、先に使うと思ったから」：离开店还有好几年，眼下用的是「準備中」，所以写得格外用心。",
+     "xe": "「そっちを、先に使うと思ったから」: the shop is still years away, so 「準備中」 is the side she needs now."
+    }
+   ],
+   "v": [
+    [
+     "看板",
+     "看板",
+     "かんばん",
+     "招牌",
+     "sign, signboard"
+    ],
+    [
+     "板",
+     "板",
+     "いた",
+     "木板",
+     "board"
+    ],
+    [
+     "曲がった",
+     "曲がる",
+     "まがる",
+     "弯，歪",
+     "to be bent, crooked"
+    ],
+    [
+     "営業中",
+     "営業中",
+     "えいぎょうちゅう",
+     "营业中",
+     "open for business"
+    ],
+    [
+     "思いついた",
+     "思いつく",
+     "おもいつく",
+     "想到，想出",
+     "to think of, hit on"
+    ],
+    [
+     "裏",
+     "裏",
+     "うら",
+     "背面",
+     "back, reverse side"
+    ],
+    [
+     "なでた",
+     "なでる",
+     "なでる",
+     "抚摸",
+     "to stroke"
+    ],
+    [
+     "ひも",
+     "ひも",
+     "ひも",
+     "绳子",
+     "string"
+    ],
+    [
+     "手に入れた",
+     "手に入れる",
+     "てにいれる",
+     "得到，弄到手",
+     "to get, obtain"
+    ]
+   ],
+   "g": [
+    [
+     "〜ておく",
+     "lesson24#1",
+     "「空けておいた」＝特意先空着，留到以后用。",
+     "「空けておいた」: left empty on purpose, for later."
+    ],
+    [
+     "〜直す",
+     "lesson54#8",
+     "「書き直した」＝重写。",
+     "「書き直した」: wrote it over again."
+    ],
+    [
+     "〜てみると / 〜てみたら",
+     "lesson54#7",
+     "「裏返してみると」＝翻过来一看，（发现）……",
+     "「裏返してみると」: when she turned it over, she found …"
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "ゼロ歳の花束",
+   "tz": "零岁的花束",
+   "te": "Flowers for a newborn",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店主|てんしゅ}"
+   },
+   "s": [
+    [
+     "",
+     "日曜日の夕方、小さな花屋。陳さんは、ガラスケースの前でさんざん迷った末に、一番小さな花束を指さした。",
+     "星期天傍晚，一家小花店。小陈在玻璃柜前犹豫了半天，最后指了指最小的一束花。",
+     "Sunday evening in a small flower shop. After a great deal of hesitation in front of the glass case, Ms. Chen pointed to the smallest bouquet."
+    ],
+    [
+     "女",
+     "これを、{誕生日用|たんじょうびよう}にお願いします。",
+     "请把这个包成生日花束。",
+     "This one, please, for a birthday."
+    ],
+    [
+     "男",
+     "おめでとうございます。カードのお名前は、どうなさいますか。",
+     "恭喜。卡片上写什么名字呢？",
+     "Congratulations. What name shall I put on the card?"
+    ],
+    [
+     "女",
+     "「ただいま」と、お願いします。",
+     "请写「我回来了」。",
+     "\"I'm home\", please."
+    ],
+    [
+     "男",
+     "「ただいま」様……。失礼ですが、お子様で？",
+     "「我回来了」……女士？冒昧问一下，是您的孩子吗？",
+     "Ms. \"I'm home\" … Forgive me, is this for a child?"
+    ],
+    [
+     "女",
+     "土鍋です。今朝、最初の一つが、無事に窯から出てきたと、職人さんから電話があったんです。",
+     "是砂锅。今天早上匠人打电话来说，第一口平安出窑了。",
+     "It's an earthenware pot. The potter phoned this morning to say the very first one had come out of the kiln safe and sound."
+    ],
+    [
+     "男",
+     "なるほど、土鍋様でしたか。では、今日で、ゼロ歳。",
+     "原来如此，是砂锅大人啊。那么今天是零岁。",
+     "I see, it's for a pot. So today it's zero years old."
+    ],
+    [
+     "女",
+     "はい。私が、初めて一人で任された仕事なんです。やっと、生まれました。",
+     "是的。这是第一次由我一个人负责的工作，终于诞生了。",
+     "Yes. It's the first job I've ever been trusted with alone. At last it's born."
+    ],
+    [
+     "男",
+     "それは、お祝いしないわけにはいきませんね。お年の数だけ、ばらをお{足|た}ししましょうか。",
+     "那可不能不庆祝。要不要按岁数加几枝玫瑰？",
+     "Then it must be celebrated. Shall I add roses, one for each year?"
+    ],
+    [
+     "女",
+     "ゼロ歳ですから……ゼロ本、でしょうか。",
+     "零岁的话……零枝？",
+     "It's zero, so … no roses?"
+    ],
+    [
+     "男",
+     "ゼロ本では寂しいですから、一本お入れしましょう。来年の分を、前払いで。",
+     "零枝太冷清了，给您放一枝吧，算是预付明年的。",
+     "No roses would be sad. Let me put in one. Next year's, paid in advance."
+    ],
+    [
+     "女",
+     "すてきです。あ、会員カードがありました。使えますか。",
+     "真好。啊，我有会员卡，能用吗？",
+     "That's lovely. Oh, I have a member's card. Can I use it?"
+    ],
+    [
+     "",
+     "店主はカードを機械に通し、画面を見て、ふと手を止めた。それから、何も言わずに奥へ入っていった。",
+     "店主把卡在机器上刷了一下，看着屏幕，忽然停住了手。然后什么也没说，走进了里间。",
+     "The owner put the card through the machine, looked at the screen, and paused. Then, without a word, he went into the back."
+    ],
+    [
+     "女",
+     "あの、会員カード、使えませんでしたか。",
+     "请问，会员卡不能用吗？",
+     "Um, didn't the member's card work?"
+    ],
+    [
+     "男",
+     "いえ、大丈夫です。お祝いのカードを、もう一枚だけ、書いておりまして。",
+     "不，没问题。我只是在再写一张贺卡。",
+     "No, it's fine. I'm just writing one more card for the flowers."
+    ],
+    [
+     "女",
+     "もう一枚？ 頼んでおりませんが。",
+     "再写一张？我没有要啊。",
+     "One more? But I didn't ask for it."
+    ],
+    [
+     "男",
+     "ええ。ですが、会員カードを拝見しましたら、お誕生日が、一月三十一日とございましたので。",
+     "是的。不过，我看了一下会员卡，上面写着您的生日是一月三十一日。",
+     "No. But when I looked at your member's card, it gave your birthday as January 31."
+    ],
+    [
+     "女",
+     "……あ。今日、私の……。",
+     "……啊。今天，是我的……",
+     "… Oh. Today's my …"
+    ],
+    [
+     "男",
+     "お忘れでしたか。",
+     "您忘了吗？",
+     "Had you forgotten?"
+    ],
+    [
+     "女",
+     "一か月ずっと、鍋のことばかり考えていたものですから。",
+     "这一个月，我满脑子都是锅的事。",
+     "All month long I've thought of nothing but the pot."
+    ],
+    [
+     "",
+     "小さな花束の中に、カードが二枚、窮屈そうに並んでいた。一枚には「ただいま」。もう一枚には、「おかえりなさい」と書いてあった。",
+     "小小的花束里，挤挤挨挨地并排插着两张卡片。一张写着「我回来了」，另一张写着「欢迎回来」。",
+     "In the little bouquet two cards stood squeezed side by side. One said, \"I'm home.\" On the other was written, \"Welcome back.\""
+    ],
+    [
+     "男",
+     "「ただいま」に返事がないのは、寂しいですからね。……ばら、お客様の分は、{何本|なんぼん}お入れしましょうか。",
+     "「我回来了」没有人回应，多寂寞啊。……玫瑰，您那份要几枝呢？",
+     "It's sad when nobody answers \"I'm home.\" … And how many roses for you?"
+    ],
+    [
+     "女",
+     "……一本で、お願いします。来年の分を、前払いで。",
+     "……请给我一枝。算是预付明年的。",
+     "… One, please. Next year's, paid in advance."
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんは、もともと何のお祝いに花を買いに来たのか。",
+     "o": [
+      "自分の誕生日",
+      "職人の誕生日",
+      "新しい土鍋の完成",
+      "花屋の開店"
+     ],
+     "a": 3,
+     "x": "「土鍋です。今朝、最初の一つが、無事に窯から出てきた」。自己的生日她忘了，是店主从卡上看到的。",
+     "xe": "「土鍋です。今朝、最初の一つが、無事に窯から出てきた」. She had forgotten her own birthday; the owner saw it on the card."
+    },
+    {
+     "q": "店主が、もう一枚カードを書いたのは、なぜか。",
+     "o": [
+      "一枚目の字を、書き間違えたから",
+      "陳さんの誕生日だと、わかったから",
+      "会員カードの、特典だったから",
+      "陳さんに、追加で頼まれたから"
+     ],
+     "a": 2,
+     "x": "「会員カードを拝見しましたら、お誕生日が、一月三十一日とございました」。小陈说过「頼んでおりません」。",
+     "xe": "「会員カードを拝見しましたら、お誕生日が、一月三十一日とございました」. She hadn't asked for it: 「頼んでおりません」."
+    }
+   ],
+   "v": [
+    [
+     "さんざん",
+     "さんざん",
+     "さんざん",
+     "（程度）很，半天",
+     "at great length, thoroughly"
+    ],
+    [
+     "指さした",
+     "指さす",
+     "ゆびさす",
+     "用手指",
+     "point at"
+    ],
+    [
+     "無事に",
+     "無事",
+     "ぶじ",
+     "平安",
+     "safe"
+    ],
+    [
+     "窯",
+     "窯",
+     "かま",
+     "窑",
+     "kiln"
+    ],
+    [
+     "任された",
+     "任せる",
+     "まかせる",
+     "托付，交给",
+     "entrust"
+    ],
+    [
+     "前払い",
+     "前払い",
+     "まえばらい",
+     "预付",
+     "payment in advance"
+    ],
+    [
+     "会員",
+     "会員",
+     "かいいん",
+     "会员",
+     "member"
+    ],
+    [
+     "窮屈",
+     "窮屈",
+     "きゅうくつ",
+     "拥挤，局促",
+     "cramped"
+    ]
+   ],
+   "g": [
+    [
+     "〜末に",
+     "lesson69#6",
+     "「さんざん迷った末に」＝犹豫了半天，最后……。",
+     "「さんざん迷った末に」: after much hesitation, finally."
+    ],
+    [
+     "〜ないわけにはいかない",
+     "lesson64#1",
+     "「お祝いしないわけにはいきません」＝不能不庆祝。",
+     "「お祝いしないわけにはいきません」: we can't not celebrate."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "板に書く言葉",
+   "tz": "写在巧克力牌上的话",
+   "te": "Words for the cake",
+   "s": [
+    [
+     "",
+     "一月最後の日曜。洋菓子店の奥で、主人が、誕生日のケーキにのせるチョコレートの板に、細い線で字を書いている。四十年、頼まれた言葉をそのまま書いてきたという。私にとっては、三十二人目の人である。",
+     "一月最后一个星期天。西点店的里间，店主正用细细的线条，在生日蛋糕用的巧克力牌上写字。他说四十年来，客人要写什么，他就写什么。他是我采访的第三十二个人。",
+     "The last Sunday in January. At the back of a cake shop the owner was writing in fine lines on the little chocolate plate that goes on a birthday cake. For forty years, he told me, he has written whatever words people ask for, exactly as they ask. He is my thirty-second."
+    ],
+    [
+     "女",
+     "「おめでとう」のほかには、どんな言葉がありますか。",
+     "除了「生日快乐」，还有什么话？",
+     "What do people ask for, apart from \"Happy birthday\"?"
+    ],
+    [
+     "男",
+     "「おかえり」に「よくやった」。「ごめん」というのも、ありましたね。旦那さんが買っていかれて、その日の夕方、奥さんが見えた。「許す」と書いた板を、一枚だけください、と。",
+     "有「欢迎回来」，有「干得好」。还有过「对不起」。是一位先生买走的，当天傍晚，他太太来了，说：「请给我一块牌子，只要牌子，写『原谅你』。」",
+     "\"Welcome home.\" \"Well done.\" There was once a \"Sorry\". A husband bought it, and that same evening his wife came in. \"Just one plate, please,\" she said, \"with 'Forgiven' on it.\""
+    ],
+    [
+     "女",
+     "……すてきなご夫婦ですね。",
+     "……真是可爱的一对。",
+     "… What a nice couple."
+    ],
+    [
+     "男",
+     "板に書いてあれば、口で言わずとも済みますから。皆さん、言いにくいことほど、ここへ持っていらっしゃる。",
+     "写在牌子上，就不用嘴上说了嘛。大家越是难开口的话，越往我这儿拿。",
+     "If it's on the plate, you needn't say it aloud. The harder a thing is to say, the more likely people are to bring it here."
+    ],
+    [
+     "女",
+     "書くのを、断られたことは。",
+     "您有没有拒绝过？",
+     "Have you ever refused to write something?"
+    ],
+    [
+     "男",
+     "ありません。ただ、一度だけ、何も書かないでくれと頼まれました。お父さんの誕生日だという{方|かた}に。「書いてもらうと、自分で言わずに終わってしまうから」と。",
+     "没有。不过只有一次，有人请我什么都不要写。那位说是父亲生日：「请您写了，我自己就不会说了。」",
+     "Never. But just once I was asked to write nothing at all. It was for a father's birthday. \"If you write it for me,\" I was told, \"I'll end up never saying it.\""
+    ],
+    [
+     "",
+     "私が黙っていると、主人は新しい板を一枚、台の上に置いた。",
+     "见我沉默不语，店主把一块新的牌子放到了台面上。",
+     "When I said nothing, he laid a fresh plate on the counter."
+    ],
+    [
+     "男",
+     "今日は、取材だけですか。",
+     "今天您只是来采访吗？",
+     "Is it only an interview today?"
+    ],
+    [
+     "女",
+     "……ケーキも、お願いします。今日、父の誕生日なので。",
+     "……也请给我做个蛋糕。今天是我父亲的生日。",
+     "… A cake as well, please. It's my father's birthday today."
+    ],
+    [
+     "男",
+     "それは、おめでとうございます。",
+     "那可要恭喜了。",
+     "Then my best wishes to him."
+    ],
+    [
+     "女",
+     "長く、バスを運転していた人です。取材とは言わないまでも、少し話を聞かせてほしいと頼むんですが、「話すことなんか、何もない」と。",
+     "他开了很多年公交车。我跟他说，不算采访也行，讲点事给我听听吧，可他总说「没什么可说的」。",
+     "He drove a bus for many years. I keep asking him to tell me a few things, even if we don't call it an interview. \"I've got nothing to say,\" he says."
+    ],
+    [
+     "男",
+     "では、板は、どうなさいますか。何も書かずに？",
+     "那牌子怎么办？什么都不写？",
+     "Then what about the plate? Shall I leave it blank?"
+    ],
+    [
+     "女",
+     "いえ。「四月九日、{空|あ}けておいて」と、書いてください。その日が、百人目なんです。",
+     "不。请写：「四月九号，把时间空出来。」那天，正好是第一百个人。",
+     "No. Please write, \"Keep April 9 free.\" That's the day of number one hundred."
+    ],
+    [
+     "男",
+     "承知しました。……お祝いの言葉は、よろしいんですか。",
+     "好的。……祝福的话，不用写吗？",
+     "Certainly. … And no birthday wishes?"
+    ],
+    [
+     "女",
+     "それは、自分で言います。",
+     "那句，我自己说。",
+     "Those I'll say myself."
+    ],
+    [
+     "",
+     "その晩、父は老眼鏡をかけて、板を長いこと眺めていた。それから、ぱきんと二つに割り、大きいほうを私によこした。「……何を聞くんだ」。考え中、と私は答えた。",
+     "那天晚上，父亲戴上老花镜，把那块牌子看了很久。然后啪地掰成两半，把大的那块递给了我。「……你要问什么？」还在想，我回答。",
+     "That evening my father put on his reading glasses and looked at the plate for a long time. Then he snapped it in two and handed me the bigger piece. \"… What are you going to ask?\" Still thinking, I said."
+    ]
+   ],
+   "q": [
+    {
+     "q": "何も書かないでほしいと頼んだ客は、なぜそうしたのか。",
+     "o": [
+      "板に書く言葉が、思いつかなかったから",
+      "お祝いの言葉を、自分の口で伝えたかったから",
+      "父親が、甘いものを好まなかったから",
+      "夫婦げんかを、知られたくなかったから"
+     ],
+     "a": 2,
+     "x": "「書いてもらうと、自分で言わずに終わってしまうから」。",
+     "xe": "「書いてもらうと、自分で言わずに終わってしまうから」."
+    },
+    {
+     "q": "父が最後に「何を聞くんだ」と言ったことから、何がわかるか。",
+     "o": [
+      "取材を受けてもいいと、思い始めている",
+      "板の字が細かくて、読めなかった",
+      "取材は受けないと、もう一度断っている",
+      "百人目が誰なのか、まだ気づいていない"
+     ],
+     "a": 1,
+     "x": "一直说「話すことなんか、何もない」的父亲，看了日期，第一次反问要问什么。",
+     "xe": "He had always said 「話すことなんか、何もない」. Having read the date, he now asks what the questions will be."
+    }
+   ],
+   "v": [
+    [
+     "洋菓子店",
+     "洋菓子店",
+     "ようがしてん",
+     "西点店",
+     "cake shop"
+    ],
+    [
+     "許す",
+     "許す",
+     "ゆるす",
+     "原谅",
+     "to forgive"
+    ],
+    [
+     "口で言わずとも",
+     "口で言う",
+     "くちでいう",
+     "口头说出来",
+     "to say aloud"
+    ],
+    [
+     "空けておいて",
+     "空ける",
+     "あける",
+     "空出（时间）",
+     "to keep (a day) free"
+    ],
+    [
+     "承知しました",
+     "承知する",
+     "しょうちする",
+     "知道了，明白了（谦让）",
+     "to understand, to consent (humble)"
+    ],
+    [
+     "老眼鏡",
+     "老眼鏡",
+     "ろうがんきょう",
+     "老花镜",
+     "reading glasses"
+    ],
+    [
+     "眺めて",
+     "眺める",
+     "ながめる",
+     "端详，凝望",
+     "to gaze at"
+    ],
+    [
+     "よこした",
+     "よこす",
+     "よこす",
+     "递过来，给我",
+     "to hand over (to me)"
+    ]
+   ],
+   "g": [
+    [
+     "〜ずとも",
+     "lesson90#4",
+     "「口で言わずとも済みます」＝嘴上不说也行。",
+     "「口で言わずとも済みます」: you can manage without saying it."
+    ],
+    [
+     "〜ないまでも",
+     "lesson81#6",
+     "「取材とは言わないまでも」＝就算不叫采访，至少也……",
+     "「取材とは言わないまでも」: even if we don't go so far as to call it an interview."
+    ],
+    [
+     "〜にとって",
+     "lesson36#2",
+     "「私にとっては」＝对我来说。",
+     "「私にとっては」: for me."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{菓子職人|かししょくにん}"
+   }
+  }
+ ]
+}

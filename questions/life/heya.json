@@ -1,0 +1,1207 @@
+{
+ "slug": "heya",
+ "ja": "{部屋探|へやさが}し",
+ "zh": "找房子",
+ "en": "Looking for a flat",
+ "nz": "租房广告上的「駅から徒歩5分」按 80 米 1 分钟计算，等红灯和上坡的时间不算在内。",
+ "ne": "In adverts 「駅から徒歩5分」 is worked out at 80 metres a minute. Red lights and hills are not counted.",
+ "pic": "An empty Japanese flat with a wooden floor and one tatami room, big window with a view over roofs and a railway line, a tape measure and a pair of slippers on the floor, afternoon sun",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{広|ひろ}い {部屋|へや}",
+   "tz": "宽敞的房间",
+   "te": "A big room",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の {朝|あさ}、けんさんは {不動産屋|ふどうさんや}の {人|ひと}と {新|あたら}しい {部屋|へや}を {見|み}に {来|き}ました。リンさんも いっしょです。",
+     "星期六早上，阿健跟着房产中介来看新房间，小琳也一起来了。",
+     "On Saturday morning Ken came with an estate agent to look at a new room. Lin came along."
+    ],
+    [
+     "男",
+     "{広|ひろ}いですね！ {今|いま}の {部屋|へや}は とても {狭|せま}いです。",
+     "好宽敞！我现在的房间特别小。",
+     "It's so big! My room now is very small."
+    ],
+    [
+     "女",
+     "{窓|まど}も {大|おお}きくて、{明|あか}るいですね。いくらですか。",
+     "窗户也大，很亮堂。多少钱？",
+     "The window is big too, and it's bright. How much is it?"
+    ],
+    [
+     "男",
+     "{一か月|いっかげつ} {八万円|はちまんえん}です。{今|いま}の {部屋|へや}は {六万円|ろくまんえん}です。",
+     "一个月八万日元。现在的房间是六万。",
+     "Eighty thousand yen a month. My room now is sixty thousand."
+    ],
+    [
+     "女",
+     "{二万円|にまんえん} {高|たか}いですね。",
+     "贵两万呢。",
+     "That's twenty thousand more."
+    ],
+    [
+     "男",
+     "でも、{見|み}て ください。ここから {窓|まど}まで、{歩|ある}く ことが できます！",
+     "可是你看，从这里可以走到窗边！",
+     "But look. I can walk from here to the window!"
+    ],
+    [
+     "女",
+     "{今|いま}の {部屋|へや}では、できませんか。",
+     "现在的房间不行吗？",
+     "Can't you do that in your room?"
+    ],
+    [
+     "男",
+     "できません。{服|ふく}と、{本|ほん}と、ラーメンの {箱|はこ}が ありますから。",
+     "不行。因为有衣服、书和拉面箱子。",
+     "No. There are clothes, books and boxes of ramen."
+    ],
+    [
+     "女",
+     "……けんさん、{今|いま}の {部屋|へや}は {何畳|なんじょう}ですか。",
+     "……阿健，你现在的房间是几叠？",
+     "… Ken, how many mats is your room?"
+    ],
+    [
+     "男",
+     "{六畳|ろくじょう}です。",
+     "六叠。",
+     "Six mats."
+    ],
+    [
+     "女",
+     "すみません、ここは {何畳|なんじょう}ですか。",
+     "请问，这里是几叠？",
+     "Excuse me, how many mats is this one?"
+    ],
+    [
+     "",
+     "{不動産屋|ふどうさんや}の {人|ひと}は {小|ちい}さい {声|こえ}で「{六畳|ろくじょう}です」と {言|い}いました。",
+     "中介小声说：「六叠。」",
+     "\"Six mats,\" said the agent in a small voice."
+    ],
+    [
+     "男",
+     "えっ。",
+     "啊？",
+     "Oh."
+    ],
+    [
+     "女",
+     "{同|おな}じですね。",
+     "一样大呢。",
+     "The same."
+    ],
+    [
+     "",
+     "{三人|さんにん}は {静|しず}かに なりました。",
+     "三个人都不说话了。",
+     "All three were quiet."
+    ],
+    [
+     "男",
+     "……リンさん。{今日|きょう}の {午後|ごご}、{時間|じかん}が ありますか。",
+     "……小琳，你今天下午有空吗？",
+     "… Lin. Do you have time this afternoon?"
+    ],
+    [
+     "女",
+     "はい。そうじですね。{二万円|にまんえん}の そうじです。",
+     "有。是打扫吧，价值两万日元的打扫。",
+     "Yes. Cleaning, right? Twenty thousand yen's worth."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんの {今|いま}の {部屋|へや}は、どうして {狭|せま}いですか。",
+     "o": [
+      "{新|あたら}しい {部屋|へや}より {小|ちい}さいですから",
+      "{物|もの}が たくさん ありますから",
+      "{窓|まど}が とても {小|ちい}さいですから",
+      "{三人|さんにん}で {使|つか}って いますから"
+     ],
+     "a": 2,
+     "x": "两间都是「六畳」，一样大。他的房间里堆着「服と、本と、ラーメンの箱」，所以走不到窗边。",
+     "xe": "Both rooms have 「六畳」, the same size. His is full of 「服と、本と、ラーメンの箱」, so he can't even walk to the window."
+    },
+    {
+     "q": "{二人|ふたり}は {午後|ごご} {何|なに}を しますか。",
+     "o": [
+      "{新|あたら}しい {部屋|へや}へ {荷物|にもつ}を {送|おく}ります",
+      "ほかの {部屋|へや}を {見|み}に {行|い}きます",
+      "けんさんの {部屋|へや}を そうじします",
+      "ラーメンを {食|た}べに {行|い}きます"
+     ],
+     "a": 3,
+     "x": "「そうじですね。二万円のそうじです」：把现在的房间收拾好，每月就省下两万。",
+     "xe": "「そうじですね。二万円のそうじです」: with a tidy room he doesn't need to pay twenty thousand more a month."
+    }
+   ],
+   "v": [
+    [
+     "広い",
+     "広い",
+     "ひろい",
+     "宽敞",
+     "spacious"
+    ],
+    [
+     "狭い",
+     "狭い",
+     "せまい",
+     "狭小",
+     "small, narrow"
+    ],
+    [
+     "明るい",
+     "明るい",
+     "あかるい",
+     "明亮",
+     "bright"
+    ],
+    [
+     "歩く",
+     "歩く",
+     "あるく",
+     "走路",
+     "to walk"
+    ],
+    [
+     "箱",
+     "箱",
+     "はこ",
+     "箱子",
+     "box"
+    ],
+    [
+     "静かに",
+     "静か",
+     "しずか",
+     "安静",
+     "quiet"
+    ],
+    [
+     "時間",
+     "時間",
+     "じかん",
+     "时间",
+     "time"
+    ],
+    [
+     "そうじ",
+     "そうじ",
+     "そうじ",
+     "打扫",
+     "cleaning"
+    ]
+   ],
+   "g": [
+    [
+     "から・まで",
+     "lesson02#6",
+     "「ここから窓まで」＝从这里到窗边。",
+     "「ここから窓まで」: from here to the window."
+    ],
+    [
+     "〜に来る",
+     "lesson17#2",
+     "「部屋を見に来ました」＝来看房间。",
+     "「部屋を見に来ました」: he came to look at a room."
+    ],
+    [
+     "な形容词 + に",
+     "lesson08#4",
+     "「静かになりました」＝变安静了。",
+     "「静かになりました」: they became quiet."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{机|つくえ}の{上|うえ}の{広告|こうこく}",
+   "tz": "桌上的广告",
+   "te": "The Ads on Her Desk",
+   "s": [
+    [
+     "",
+     "お{父|とう}さんは、ドアの{前|まえ}で、{三回|さんかい}、{深|ふか}く{息|いき}をしました。さっき、さくらさんの{机|つくえ}の{上|うえ}に、{部屋|へや}の{広告|こうこく}がたくさんあるのを{見|み}たのです。{一人|ひとり}で{住|す}む、{小|ちい}さい{部屋|へや}ばかりでした。",
+     "爸爸在门前深深地吸了三口气。刚才，他看见小樱的书桌上有好多租房广告，全都是一个人住的小房间。",
+     "Dad stood at the door and took three deep breaths. He had just seen a pile of flat ads on Sakura's desk. They were all small places for one person."
+    ],
+    [
+     "男",
+     "さくら。……{何|なに}か、{嫌|いや}なことがあった？",
+     "小樱……是不是有什么不开心的事？",
+     "Sakura... Is something wrong?"
+    ],
+    [
+     "女",
+     "え？ {別|べつ}にないよ。",
+     "嗯？没有啊。",
+     "Huh? Not really."
+    ],
+    [
+     "男",
+     "ご{飯|はん}が、おいしくない？ だじゃれが、{多|おお}すぎる？",
+     "是饭不好吃？还是谐音笑话太多了？",
+     "Is it the food? Are there too many puns?"
+    ],
+    [
+     "女",
+     "{多|おお}すぎるけど。……どうしたの？",
+     "是太多了……你怎么了？",
+     "There are too many... What's the matter?"
+    ],
+    [
+     "男",
+     "{家|いえ}を{出|で}たいなら、{先|さき}に{言|い}ってほしいんだ。{黙|だま}って{行|い}かないで。",
+     "你要是想搬出去，希望你先跟我说一声。别不声不响地走。",
+     "If you want to leave home, I want you to tell me first. Don't just go."
+    ],
+    [
+     "女",
+     "{何|なん}の{話|はなし}？",
+     "你在说什么？",
+     "What are you talking about?"
+    ],
+    [
+     "男",
+     "これだよ。「{駅|えき}から{五分|ごふん}、{明|あか}るい{部屋|へや}」。",
+     "就是这个。「离车站五分钟，明亮的房间」。",
+     "This. \"Five minutes from the station, bright room.\""
+    ],
+    [
+     "",
+     "さくらさんは、{広告|こうこく}を{見|み}て、{笑|わら}い{出|だ}しました。",
+     "小樱看着广告，笑了起来。",
+     "Sakura looked at the ad and burst out laughing."
+    ],
+    [
+     "女",
+     "{違|ちが}うよ。{私|わたし}、{間取|まど}りを{見|み}るのが{好|す}きなの。",
+     "不是啦。我是喜欢看户型图。",
+     "No, no. I like looking at the floor plans."
+    ],
+    [
+     "男",
+     "まどり？",
+     "「まどり」（户型）？",
+     "Floor plans?"
+    ],
+    [
+     "女",
+     "{部屋|へや}の{形|かたち}の{図|ず}。ほら、この{部屋|へや}は、{台所|だいどころ}より、トイレのほうが{広|ひろ}いの。どんな{人|ひと}が{住|す}むのかなって、{考|かんが}えるの。",
+     "就是房间的平面图。你看，这间的厕所比厨房还大。我就会想，什么样的人会住在这儿呢？",
+     "The drawing of the rooms. Look, in this one the toilet is bigger than the kitchen. I wonder what kind of person would live there."
+    ],
+    [
+     "男",
+     "……それが、{楽|たの}しいのか。",
+     "……这有意思吗？",
+     "...And that's fun?"
+    ],
+    [
+     "女",
+     "うん。だから、{大学|だいがく}で{建築|けんちく}を{勉強|べんきょう}したい。",
+     "嗯。所以，我想在大学学建筑。",
+     "Yes. So I want to study architecture at university."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、ゆっくり{椅子|いす}に{座|すわ}りました。",
+     "爸爸慢慢地坐到了椅子上。",
+     "Slowly, Dad sat down on a chair."
+    ],
+    [
+     "男",
+     "{建築|けんちく}か……。よかった。",
+     "建筑啊……太好了。",
+     "Architecture... Oh, good."
+    ],
+    [
+     "女",
+     "{反対|はんたい}しないの？",
+     "你不反对吗？",
+     "You don't mind?"
+    ],
+    [
+     "男",
+     "しないよ。でも、いつかお{父|とう}さんの{部屋|へや}も{作|つく}って。だじゃれを{言|い}っても、{寒|さむ}くならない{部屋|へや}。",
+     "不反对。不过，以后也给我设计一间吧。要那种讲了冷笑话也不会变冷的房间。",
+     "Of course not. But one day, make a room for me too. One that doesn't go cold when I tell a joke."
+    ],
+    [
+     "女",
+     "それは、{大学|だいがく}でも{習|なら}わないと{思|おも}う。",
+     "这个，我觉得大学里也不教。",
+     "I don't think they teach that, even at university."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、{広告|こうこく}を{見|み}て、{何|なに}を{心配|しんぱい}しましたか。",
+     "o": [
+      "さくらさんが{広告|こうこく}の{仕事|しごと}を{始|はじ}めること",
+      "さくらさんが{家|いえ}を{出|で}ていくこと",
+      "さくらさんが{大学|だいがく}に{行|い}かないこと",
+      "さくらさんがお{金|かね}を{使|つか}いすぎること"
+     ],
+     "a": 2,
+     "x": "「家を出たいなら、先に言ってほしいんだ。黙って行かないで」：他以为小樱要一个人搬出去。",
+     "xe": "「家を出たいなら、先に言ってほしいんだ。黙って行かないで」: he thought she was going to move out."
+    },
+    {
+     "q": "さくらさんは、どうして{部屋|へや}の{広告|こうこく}を{持|も}っていましたか。",
+     "o": [
+      "{一人|ひとり}で{住|す}みたいから",
+      "{駅|えき}に{近|ちか}い{部屋|へや}がほしいから",
+      "お{父|とう}さんの{部屋|へや}を{探|さが}しているから",
+      "{間取|まど}りを{見|み}るのが{楽|たの}しいから"
+     ],
+     "a": 4,
+     "x": "「私、間取りを見るのが好きなの」：她只是爱看平面图，想象住在里面的人。",
+     "xe": "「私、間取りを見るのが好きなの」: she enjoys the plans and imagines who lives there."
+    }
+   ],
+   "v": [
+    [
+     "広告",
+     "広告",
+     "こうこく",
+     "广告",
+     "advertisement"
+    ],
+    [
+     "深く",
+     "深い",
+     "ふかい",
+     "深",
+     "deep"
+    ],
+    [
+     "息",
+     "息",
+     "いき",
+     "气息，呼吸",
+     "breath"
+    ],
+    [
+     "黙って",
+     "黙る",
+     "だまる",
+     "不吭声",
+     "to say nothing"
+    ],
+    [
+     "間取り",
+     "間取り",
+     "まどり",
+     "户型，房间布局",
+     "floor plan, layout"
+    ],
+    [
+     "図",
+     "図",
+     "ず",
+     "图",
+     "drawing, plan"
+    ],
+    [
+     "広い",
+     "広い",
+     "ひろい",
+     "宽敞，大",
+     "spacious, large"
+    ],
+    [
+     "建築",
+     "建築",
+     "けんちく",
+     "建筑",
+     "architecture"
+    ],
+    [
+     "反対しない",
+     "反対する",
+     "はんたいする",
+     "反对",
+     "to be against"
+    ]
+   ],
+   "g": [
+    [
+     "〜てほしい",
+     "lesson30#2",
+     "「先に言ってほしい」＝希望你先告诉我。想让对方做的事。",
+     "「先に言ってほしい」: I want you to tell me first."
+    ],
+    [
+     "〜出す",
+     "lesson31#5",
+     "「笑い出しました」＝突然笑了起来。",
+     "「笑い出しました」: she suddenly began to laugh."
+    ],
+    [
+     "〜のが好き",
+     "lesson17#3",
+     "「間取りを見るのが好き」＝喜欢看户型图。",
+     "「見るのが好き」: I like looking at them."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{音|おと}を{聞|き}きに{来|き}た",
+   "tz": "来听一听声音",
+   "te": "Just to hear the sound",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の{午後|ごご}、{美咲|みさき}さんは、{健太|けんた}さんの{新|あたら}しい{部屋|へや}を{探|さが}すのを{手伝|てつだ}っていた。ところが、{先|さき}に{足|あし}を{止|と}めたのは、{美咲|みさき}さんのほうだった。",
+     "星期六下午，美咲在帮健太找新房子。可是，先停下脚步的却是美咲。",
+     "On Saturday afternoon Misaki was helping Kenta look for a new flat. But it was Misaki who stopped first."
+    ],
+    [
+     "女",
+     "……ここ、{空|あ}いてる。",
+     "……这里，空着呢。",
+     "… This one's empty."
+    ],
+    [
+     "",
+     "{細|ほそ}い{道|みち}の{角|かど}に、{小|ちい}さな{店|みせ}があった。ガラスに「{貸|か}します」と{書|か}いた{紙|かみ}がはってある。{中|なか}を{見|み}ていると、{大家|おおや}さんが{出|で}てきて、{鍵|かぎ}を{開|あ}けてくれた。",
+     "窄巷的拐角有一间小店面，玻璃上贴着一张纸，写着「出租」。两人正往里看，房东走出来，替他们开了门。",
+     "On the corner of a narrow street stood a small shop. A paper on the glass said \"To let\". As they were looking in, the landlord came out and unlocked the door for them."
+    ],
+    [
+     "男",
+     "{狭|せま}いなあ。{前|まえ}は、{時計|とけい}{屋|や}さんだったんだって。",
+     "好小啊。听说以前是家钟表店。",
+     "It's tiny. He says it used to be a clock shop."
+    ],
+    [
+     "女",
+     "だから{壁|かべ}に、{丸|まる}い{跡|あと}がたくさんあるんだね。",
+     "怪不得墙上有好多圆圆的印子。",
+     "So that's why there are all those round marks on the wall."
+    ],
+    [
+     "男",
+     "{一歩|いっぽ}、{二歩|にほ}、{三歩|さんぽ}、{四歩|よんぽ}。もう{終|お}わりだ。テーブルは{三|みっ}つしか{入|はい}らないよ。",
+     "一步，两步，三步，四步。到头了。只放得下三张桌子。",
+     "One step, two, three, four. That's it. You'd only get three tables in."
+    ],
+    [
+     "女",
+     "あと、カウンターに{四人|よにん}。",
+     "再加上吧台坐四个人。",
+     "And four people at the counter."
+    ],
+    [
+     "男",
+     "じゃあ、ここが{僕|ぼく}の{席|せき}ね。",
+     "那，这儿就是我的座位。",
+     "Then this is my seat."
+    ],
+    [
+     "女",
+     "{四|よっ}つしかないのに、{一|ひと}つ{取|と}るの？",
+     "总共才四个，你还要占一个？",
+     "There are only four, and you're taking one?"
+    ],
+    [
+     "男",
+     "{毎日|まいにち}{来|く}るから、{損|そん}はさせないよ。",
+     "我天天来，不会让你亏的。",
+     "I'll come every day, so you won't lose by it."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは{笑|わら}って、かばんから{小|ちい}さな{箱|はこ}を{出|だ}した。{正月|しょうがつ}の{福袋|ふくぶくろ}に{入|はい}っていた、{店|みせ}のドアにつける{鈴|すず}だ。",
+     "美咲笑了，从包里拿出一个小盒子。里面是新年福袋里的铃铛，挂在店门上的那种。",
+     "Misaki laughed and took a small box out of her bag. In it was the shop-door bell from the New Year lucky bag."
+    ],
+    [
+     "男",
+     "それ、いつも{持|も}って{歩|ある}いてるの？",
+     "你一直随身带着它？",
+     "Do you carry that around with you all the time?"
+    ],
+    [
+     "女",
+     "……たまたま。",
+     "……碰巧。",
+     "… It just happened to be in there."
+    ],
+    [
+     "",
+     "{三週間|さんしゅうかん}も、たまたま{入|はい}っていたらしい。{美咲|みさき}さんは、{鈴|すず}をドアの{上|うえ}のほうに{当|あ}てた。",
+     "看来已经「碰巧」在包里待了三个星期。美咲把铃铛举到门的上方。",
+     "It had just happened to be in there for three weeks, it seemed. Misaki held the bell against the top of the door."
+    ],
+    [
+     "女",
+     "{一度|いちど}{外|そと}に{出|で}て、{入|はい}ってきて。",
+     "你先出去，再进来一次。",
+     "Go out, and then come in."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは{外|そと}に{出|で}て、ゆっくりドアを{開|あ}けた。カラン、と{澄|す}んだ{音|おと}がした。{何|なに}もない{部屋|へや}が、{急|きゅう}に{店|みせ}になったような{気|き}がした。",
+     "健太走出去，慢慢推开门。「叮铃」一声，清脆悦耳。空荡荡的房间，好像忽然变成了一家店。",
+     "Kenta went out and slowly opened the door. The bell gave a clear ring. All at once the empty room felt like a shop."
+    ],
+    [
+     "女",
+     "……いらっしゃいませ。",
+     "……欢迎光临。",
+     "… Welcome."
+    ],
+    [
+     "男",
+     "{一人|ひとり}です。",
+     "一位。",
+     "Table for one."
+    ],
+    [
+     "女",
+     "カウンターへどうぞ。",
+     "请坐吧台。",
+     "At the counter, please."
+    ],
+    [
+     "",
+     "{二人|ふたり}はしばらく、{黙|だま}って{立|た}っていた。",
+     "两人默默地站了一会儿。",
+     "For a while they stood there without a word."
+    ],
+    [
+     "男",
+     "……{借|か}りられるかどうか、{大家|おおや}さんに{聞|き}いてみようか。",
+     "……要不要问问房东，能不能租？",
+     "… Shall we ask the landlord if you could rent it?"
+    ],
+    [
+     "女",
+     "ううん。お{金|かね}は、まだ{全然|ぜんぜん}{足|た}りないから。",
+     "不用。钱还差得远呢。",
+     "No. I'm still nowhere near having the money."
+    ],
+    [
+     "男",
+     "そうか。{残念|ざんねん}だな。",
+     "这样啊，真可惜。",
+     "I see. That's a pity."
+    ],
+    [
+     "女",
+     "{残念|ざんねん}じゃないよ。{今日|きょう}は、{音|おと}を{聞|き}きに{来|き}ただけ。",
+     "不可惜。今天只是来听听声音的。",
+     "It isn't. Today I only came to hear the sound."
+    ],
+    [
+     "",
+     "その{日|ひ}、{健太|けんた}さんの{部屋|へや}を{探|さが}すことは、{二人|ふたり}ともすっかり{忘|わす}れていた。",
+     "那天，两个人都把给健太找房子的事忘得一干二净。",
+     "That day they both completely forgot about looking for Kenta's flat."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんは、どうして{健太|けんた}さんに{一度|いちど}{外|そと}へ{出|で}てもらいましたか。",
+     "o": [
+      "{大家|おおや}さんを{呼|よ}んでほしかったから",
+      "{店|みせ}の{広|ひろ}さを{知|し}りたかったから",
+      "ドアが{開|あ}くときの{鈴|すず}の{音|おと}を{聞|き}きたかったから",
+      "{健太|けんた}さんの{部屋|へや}を{探|さが}してほしかったから"
+     ],
+     "a": 3,
+     "x": "「一度外に出て、入ってきて」：客人进门时铃铛怎么响。她说「音を聞きに来ただけ」。",
+     "xe": "「一度外に出て、入ってきて」: to hear the bell as a customer comes in. 「音を聞きに来ただけ」, she says."
+    },
+    {
+     "q": "{美咲|みさき}さんは、どうしてその{店|みせ}を{借|か}りないのですか。",
+     "o": [
+      "お{金|かね}がまだ{足|た}りないから",
+      "{店|みせ}が{狭|せま}すぎると{思|おも}ったから",
+      "{壁|かべ}に{跡|あと}がたくさんあるから",
+      "{大家|おおや}さんに{断|ことわ}られたから"
+     ],
+     "a": 1,
+     "x": "「お金は、まだ全然足りないから」。嫌小的是健太。",
+     "xe": "「お金は、まだ全然足りないから」. It is Kenta who finds it small."
+    }
+   ],
+   "v": [
+    [
+     "空いてる",
+     "空く",
+     "あく",
+     "空着，空出来",
+     "to be vacant"
+    ],
+    [
+     "角",
+     "角",
+     "かど",
+     "拐角",
+     "corner"
+    ],
+    [
+     "大家さん",
+     "大家",
+     "おおや",
+     "房东",
+     "landlord, landlady"
+    ],
+    [
+     "鍵",
+     "鍵",
+     "かぎ",
+     "钥匙，锁",
+     "key, lock"
+    ],
+    [
+     "狭い",
+     "狭い",
+     "せまい",
+     "狭小",
+     "small, cramped"
+    ],
+    [
+     "跡",
+     "跡",
+     "あと",
+     "痕迹",
+     "mark, trace"
+    ],
+    [
+     "損",
+     "損",
+     "そん",
+     "亏，损失",
+     "loss"
+    ],
+    [
+     "たまたま",
+     "たまたま",
+     "たまたま",
+     "碰巧",
+     "by chance"
+    ],
+    [
+     "澄んだ",
+     "澄む",
+     "すむ",
+     "清脆，清澈",
+     "to be clear"
+    ],
+    [
+     "すっかり",
+     "すっかり",
+     "すっかり",
+     "完全",
+     "completely"
+    ]
+   ],
+   "g": [
+    [
+     "〜かどうか",
+     "lesson32#2",
+     "「借りられるかどうか」＝能不能租。",
+     "「借りられるかどうか」: whether it can be rented."
+    ],
+    [
+     "〜しか〜ない",
+     "lesson41#2",
+     "「三つしか入らない」＝只放得下三张。",
+     "「三つしか入らない」: only three will fit."
+    ],
+    [
+     "〜ような気がする",
+     "lesson55#4",
+     "「急に店になったような気がした」＝觉得好像忽然变成了一家店。",
+     "「急に店になったような気がした」: it felt as if it had suddenly become a shop."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "正直すぎる不動産屋",
+   "tz": "太诚实的房产中介",
+   "te": "The estate agent who was too honest",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{不動産屋|ふどうさんや}"
+   },
+   "s": [
+    [
+     "男",
+     "こちらのお部屋、駅から八分です。ただし、走った場合ですが。",
+     "这套房子，离车站八分钟。不过，是跑着去的话。",
+     "This flat is eight minutes from the station. If you run, that is."
+    ],
+    [
+     "",
+     "土曜日の午後。台所の広い部屋を探している陳さんは、不動産屋の案内で、三つの部屋を見て回っていた。",
+     "星期六下午。想找一间厨房宽敞的房子的小陈，在房产中介的带领下看了三处房子。",
+     "Saturday afternoon. Ms. Chen, who was looking for a flat with a bigger kitchen, was being shown three places by an estate agent."
+    ],
+    [
+     "女",
+     "正直ですね。……わあ、日当たりがいい。",
+     "您真诚实。……哇，采光真好。",
+     "You're very honest. … Oh, what a lot of sun."
+    ],
+    [
+     "男",
+     "夏は、外にいるほうが涼しいです。",
+     "夏天，待在外面还凉快些。",
+     "In summer it's cooler outside."
+    ],
+    [
+     "女",
+     "お台所も、広いですし。",
+     "厨房也宽敞。",
+     "And the kitchen's big."
+    ],
+    [
+     "男",
+     "冷蔵庫を置くと、{出口|でぐち}がなくなります。",
+     "放了冰箱，就没有出口了。",
+     "Put a fridge in, and there's no way out."
+    ],
+    [
+     "女",
+     "……あの、いいところも、教えていただけますか。",
+     "……那个，能不能也告诉我一些优点？",
+     "… Um, could you tell me some of the good points too?"
+    ],
+    [
+     "男",
+     "お家賃が安いです。上の階が、太鼓の先生のお宅ですので。",
+     "房租便宜。因为楼上住着一位教太鼓的老师。",
+     "The rent is low. A drumming teacher lives upstairs."
+    ],
+    [
+     "",
+     "二つ目の部屋は、窓を開けると、隣のビルの壁に手が届いた。三つ目は、眺めはすばらしいが、エレベーターのない六階だった。",
+     "第二处房子，一开窗就能摸到隔壁大楼的墙。第三处，景色很美，却是没有电梯的六楼。",
+     "In the second flat you could open the window and touch the wall of the next building. The third had a splendid view, but it was on the sixth floor, with no lift."
+    ],
+    [
+     "女",
+     "そんなに何でもおっしゃって、お客さんが減りませんか。",
+     "您什么都说，客人不会变少吗？",
+     "Don't you lose customers, telling them everything like that?"
+    ],
+    [
+     "男",
+     "減りました。でも、後で恨まれないだけ、ましですから。……ところで、今のお部屋は、どこがお嫌なんですか。",
+     "变少了。不过，至少事后不会被人埋怨，这就算好的了。……话说，您现在的房子，是哪里不满意呢？",
+     "I do. But at least nobody hates me afterwards. … By the way, what is it you don't like about where you live now?"
+    ],
+    [
+     "女",
+     "台所が狭いんです。それだけなんですが。",
+     "厨房太小。也就这一点。",
+     "The kitchen's small. That's the only thing."
+    ],
+    [
+     "男",
+     "それだけ。駅からは？",
+     "就这一点。离车站呢？",
+     "The only thing. How far from the station?"
+    ],
+    [
+     "女",
+     "五分です。歩いて。商店街も近くて、八百屋さんは、品切れでも、頼めば何とかしてくださいます。",
+     "五分钟，走路。商店街也近，蔬菜店老板就算东西卖完了，只要拜托他，总会帮忙想办法。",
+     "Five minutes. On foot. The shopping street's close, and the greengrocer finds you something even when he's sold out."
+    ],
+    [
+     "男",
+     "……大家さんは。",
+     "……房东呢？",
+     "… And the landlord?"
+    ],
+    [
+     "女",
+     "よく、りんごをくださいます。上の{方|かた}は、お顔は存じませんが、とても静かで。冬は、日なたに猫が寝に来るくらい、暖かいんです。",
+     "经常给我苹果。楼上那位，虽然没见过面，但非常安静。冬天很暖和，连猫都会来晒太阳睡觉。",
+     "He often gives me apples. I've never met the person upstairs, but it's very quiet. And in winter it's so warm that cats come to sleep in the sun."
+    ],
+    [
+     "男",
+     "お客様。引っ越しては、いけません。",
+     "这位顾客，您可不能搬家。",
+     "Madam. You must not move."
+    ],
+    [
+     "女",
+     "えっ。",
+     "啊？",
+     "What?"
+    ],
+    [
+     "男",
+     "流しの上に、板を一枚渡してください。それで台所は広くなります。三十年この仕事をしていますが、そんな部屋は、めったに出ません。",
+     "请在水槽上搭一块板子，厨房就宽敞了。我干这行三十年了，那样的房子难得一见。",
+     "Lay a board across the sink. That will make your kitchen bigger. In thirty years I've rarely come across a flat like that."
+    ],
+    [
+     "女",
+     "でも、それでは、お仕事になりませんよね。",
+     "可是，那您不就没生意做了吗？",
+     "But then you don't get any business."
+    ],
+    [
+     "男",
+     "なりません。その代わり、一つだけ、お願いが。そこが{空|あ}くときは、一番に知らせていただけませんか。",
+     "没得做。作为交换，我只有一个请求。那儿要是空出来，能第一个通知我吗？",
+     "I don't. But in return, one favour. If it ever falls vacant, would you let me know before anybody else?"
+    ],
+    [
+     "女",
+     "もちろんです。どなたかに、ご紹介なさるんですね。",
+     "当然。您是要介绍给哪位客人吧？",
+     "Of course. You'll be offering it to a customer."
+    ],
+    [
+     "男",
+     "いえ。私が、住みます。",
+     "不。我自己住。",
+     "No. I'm going to live there."
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんは、なぜ部屋を探していたのか。",
+     "o": [
+      "今の部屋が、駅から遠いから",
+      "上の階の音が、うるさいから",
+      "今の部屋の台所が、狭いから",
+      "大家さんと、うまくいかないから"
+     ],
+     "a": 3,
+     "x": "「台所が狭いんです。それだけなんですが」。敲太鼓的是看的第一处房子的楼上。",
+     "xe": "「台所が狭いんです。それだけなんですが」. The drums are above the first flat they saw, not above hers."
+    },
+    {
+     "q": "不動産屋は、陳さんの今の部屋をどう思ったか。",
+     "o": [
+      "自分が住みたいほど、いい部屋だ",
+      "三十年前なら、いい部屋だった",
+      "台所以外にも、直すところが多い",
+      "お客に紹介するには、家賃が高い"
+     ],
+     "a": 1,
+     "x": "「そんな部屋は、めったに出ません」，最后还说「私が、住みます」。",
+     "xe": "「そんな部屋は、めったに出ません」, and at the end 「私が、住みます」."
+    }
+   ],
+   "v": [
+    [
+     "日当たり",
+     "日当たり",
+     "ひあたり",
+     "采光",
+     "sunlight (in a room)"
+    ],
+    [
+     "家賃",
+     "家賃",
+     "やちん",
+     "房租",
+     "rent"
+    ],
+    [
+     "眺め",
+     "眺め",
+     "ながめ",
+     "景色",
+     "view"
+    ],
+    [
+     "恨まれない",
+     "恨む",
+     "うらむ",
+     "怨恨，埋怨",
+     "bear a grudge against"
+    ],
+    [
+     "品切れ",
+     "品切れ",
+     "しなぎれ",
+     "卖完，缺货",
+     "sold out"
+    ],
+    [
+     "日なた",
+     "日なた",
+     "ひなた",
+     "向阳处",
+     "a sunny spot"
+    ],
+    [
+     "流し",
+     "流し",
+     "ながし",
+     "水槽",
+     "kitchen sink"
+    ],
+    [
+     "空く",
+     "空く",
+     "あく",
+     "空出来",
+     "fall vacant"
+    ]
+   ],
+   "g": [
+    [
+     "めったに〜ない",
+     "lesson53#6",
+     "「めったに出ません」＝难得出现。",
+     "「めったに出ません」: hardly ever comes up."
+    ],
+    [
+     "〜くらい",
+     "lesson40#2",
+     "「猫が寝に来るくらい、暖かい」＝暖和到猫都来睡觉的程度。",
+     "「猫が寝に来るくらい、暖かい」: so warm that cats come to sleep."
+    ],
+    [
+     "〜だけまし",
+     "lesson72#3",
+     "「恨まれないだけ、まし」＝客人虽然少了，但至少不被埋怨，还算好。",
+     "「恨まれないだけ、まし」: at least nobody hates me. Not ideal, but it could be worse."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "十五メートルの引っ越し",
+   "tz": "十五米的搬家",
+   "te": "A move of fifteen metres",
+   "s": [
+    [
+     "",
+     "{曳家|ひきや}という仕事がある。家を壊さず、{丸|まる}ごと持ち上げて、別の場所へ動かすのだ。引っ越しと聞くと荷物の話だと思っていた私は、この職人に会って、考えが改まった。",
+     "有一种工作叫「曳家」：不拆房子，整栋抬起来，移到别处。我一直以为搬家说的是行李，见了这位匠人，想法变了。",
+     "There is a trade called hikiya: without taking a house apart, you lift it whole and move it somewhere else. I had always thought that moving was a matter of luggage. Meeting this craftsman changed my mind."
+    ],
+    [
+     "女",
+     "動かしているあいだ、住んでいる{方|かた}は、どちらに。",
+     "移动的时候，住户在哪儿？",
+     "Where are the residents while it's moving?"
+    ],
+    [
+     "男",
+     "たいてい外で見ていますよ。でも、去年の暮れのお宅では、おばあさんが、どうしても出ないと言い張ってね。八十八ともなると、たいていのことには驚かない。",
+     "一般都在外面看着。不过去年年底那家，老太太死活不肯出来。到了八十八岁，一般的事都吓不着她了。",
+     "Mostly outside, watching. But at one place, late last year, the grandmother flatly refused to leave. When you get to eighty-eight, not much surprises you."
+    ],
+    [
+     "女",
+     "中にいたまま、家ごと。",
+     "人在里面，连房子一起？",
+     "So she stayed in, and went along with it."
+    ],
+    [
+     "男",
+     "十五メートル、裏へ下がる工事でした。こたつでお茶を飲みながら、「いつ動くの」とおっしゃる。もう半分、来ていたんですがね。",
+     "那次是往后退十五米。她坐在被炉里喝着茶，问：「什么时候动呀？」其实已经走了一半了。",
+     "We were taking it fifteen metres back. She sat at the kotatsu with her tea and said, \"When does it start?\" We were halfway there by then."
+    ],
+    [
+     "女",
+     "では、無事に終わったんですね。",
+     "那就是顺利完工了。",
+     "So it all went well."
+    ],
+    [
+     "男",
+     "家と、おばあさんはね。ところが、猫が、朝から散歩に出ていたんです。夕方帰ってきたら、家がない。",
+     "房子和老太太是顺利。可是猫，从早上就出去散步了。傍晚回来一看，家没了。",
+     "For the house and the grandmother, yes. But the cat had been out since morning. It came home in the evening, and there was no house."
+    ],
+    [
+     "女",
+     "十五メートル先に、見えていますよね。",
+     "十五米开外，看得见吧。",
+     "Surely it could see it, fifteen metres off."
+    ],
+    [
+     "男",
+     "見えています。見えているのに、猫は、何もない地面の真ん中に座った。ちょうど、玄関の戸があったところです。で、戸が開くのを待っている。",
+     "看得见。明明看得见，猫却在空空的地面正中坐下了。正好是原来大门的位置。它在等门打开。",
+     "It could. And yet it sat down in the middle of the bare ground. Exactly where the front door used to be. And there it waited for the door to open."
+    ],
+    [
+     "女",
+     "……おうちではなく、場所のほうを。",
+     "……它认的不是房子，是地方。",
+     "… Not the house, then. The place."
+    ],
+    [
+     "男",
+     "親父の代からずっと、「柱も窓も同じですから、住まいは何も変わりません」と、お客さんに言ってきました。それを猫に、違うよ、と言われた気がしましてね。煮干しで釣っても、びくともしない。",
+     "从我爹那辈起，我们就一直跟客户说：「柱子窗户都一样，您的家什么都没变。」这回好像被猫顶了一句：不对哦。拿小鱼干引它，它也纹丝不动。",
+     "Ever since my father's day we've been telling customers, \"Same pillars, same windows. Nothing about your home will change.\" I felt that cat was telling me: wrong. I tried dried sardines. It didn't budge."
+    ],
+    [
+     "女",
+     "それで、どうなさったんですか。",
+     "那后来怎么办？",
+     "What did you do?"
+    ],
+    [
+     "男",
+     "日が暮れたころ、おばあさんが出てきました。家が動いても出てこなかった人が、座布団を抱えて。何もない地面に敷いて、猫の隣に座ってね。で、「さ、上がろうか」と立ち上がったら、とことこ、ついていったんです。",
+     "天黑时，老太太出来了。房子动了都不出来的人，抱着坐垫出来了。她把坐垫铺在空地上，坐到猫旁边。然后站起来说：「来，进屋吧。」猫就一溜小跑跟着去了。",
+     "About nightfall the grandmother came out. She hadn't come out for a moving house, but now she did, with a cushion under her arm. She put it down on the bare ground and sat beside the cat. Then she got up. \"Well, shall we go in?\" And off it trotted after her."
+    ],
+    [
+     "女",
+     "もう、新しい場所には慣れましたか。",
+     "它现在习惯新地方了吗？",
+     "Has it got used to the new place?"
+    ],
+    [
+     "男",
+     "猫なりに、折り合いをつけたようです。出かけるときは、まず元の場所まで行って、ありもしない戸口から出ていくそうですよ。",
+     "好像用猫的方式想通了。听说它每次出门，都先走到原来的地方，再从那扇已经不存在的门出去。",
+     "It seems to have come to terms with it, in a cat's way. When it goes out, I hear, it first walks over to the old spot, and leaves by the door that isn't there."
+    ]
+   ],
+   "q": [
+    {
+     "q": "猫が、何もない地面に座ったのは、なぜか。",
+     "o": [
+      "家が動く音に、驚いてしまったから",
+      "前に玄関があった場所を、家だと思ったから",
+      "煮干しをもらえると、知っていたから",
+      "おばあさんが、そこに座っていたから"
+     ],
+     "a": 2,
+     "x": "坐的地方「ちょうど、玄関の戸があったところ」，它在等门打开。老太太是后来才出来的。",
+     "xe": "It sat 「ちょうど、玄関の戸があったところ」, waiting for the door. The grandmother came out only later."
+    },
+    {
+     "q": "職人が「猫に、違うよ、と言われた気がした」のは、どんなことか。",
+     "o": [
+      "家は、壊さずに動かせるということ",
+      "年を取ると、何事にも驚かないということ",
+      "建物が同じなら、住まいは変わらないということ",
+      "猫は、煮干しを見せれば動くということ"
+     ],
+     "a": 3,
+     "x": "他一直对客户说「柱も窓も同じですから、住まいは何も変わりません」，猫却不认房子，只认地方。",
+     "xe": "He had always told customers 「柱も窓も同じですから、住まいは何も変わりません」; the cat held to the place, not the building."
+    }
+   ],
+   "v": [
+    [
+     "丸ごと",
+     "丸ごと",
+     "まるごと",
+     "整个",
+     "whole, entire"
+    ],
+    [
+     "改まった",
+     "改まる",
+     "あらたまる",
+     "改变，更新",
+     "to change, to be revised"
+    ],
+    [
+     "言い張って",
+     "言い張る",
+     "いいはる",
+     "坚持说，固执己见",
+     "to insist"
+    ],
+    [
+     "煮干し",
+     "煮干し",
+     "にぼし",
+     "小鱼干",
+     "small dried sardines"
+    ],
+    [
+     "びくともしない",
+     "びくともしない",
+     "びくともしない",
+     "纹丝不动",
+     "not to budge"
+    ],
+    [
+     "座布団",
+     "座布団",
+     "ざぶとん",
+     "坐垫",
+     "floor cushion"
+    ],
+    [
+     "とことこ",
+     "とことこ",
+     "とことこ",
+     "小步快走的样子",
+     "trotting along"
+    ],
+    [
+     "折り合いをつけた",
+     "折り合いをつける",
+     "おりあいをつける",
+     "妥协，想通",
+     "to come to terms"
+    ],
+    [
+     "ありもしない",
+     "ありもしない",
+     "ありもしない",
+     "根本不存在的",
+     "non-existent"
+    ]
+   ],
+   "g": [
+    [
+     "〜ともなると",
+     "lesson81#2",
+     "「八十八ともなると」＝到了八十八岁，自然就……",
+     "「八十八ともなると」: once you reach eighty-eight."
+    ],
+    [
+     "〜なりに",
+     "lesson89#5",
+     "「猫なりに」＝以猫的方式。",
+     "「猫なりに」: in its own way, as a cat."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{曳家職人|ひきやしょくにん}"
+   }
+  }
+ ]
+}

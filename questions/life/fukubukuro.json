@@ -1,0 +1,1140 @@
+{
+ "slug": "fukubukuro",
+ "ja": "{福袋|ふくぶくろ}",
+ "zh": "福袋：不知道里面有什么",
+ "en": "Lucky bags: you don't know what's inside",
+ "nz": "新年商店开门的头几天卖「福袋」：装好的一袋商品，里面有什么，常常买回家才知道。",
+ "ne": "In the first days of the year shops sell fukubukuro, bags packed in advance. Often you only find out at home what is inside.",
+ "pic": "Early January in a Japanese shopping street: a table with a row of big red and white paper bags tied with string, a pair of hands holding one bag, winter coats",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{赤|あか}い {靴下|くつした}",
+   "tz": "红袜子",
+   "te": "Red socks",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "リンさんの {部屋|へや}に {大|おお}きい {袋|ふくろ}が {二|ふた}つ あります。{今日|きょう} {二人|ふたり}が {買|か}った {福袋|ふくぶくろ}です。{中|なか}は まだ {見|み}て いません。",
+     "小琳的房间里有两个大袋子，是两人今天买的福袋。里面有什么，还没看。",
+     "There are two big bags in Lin's room. They are the lucky bags the two bought today. They haven't looked inside yet."
+    ],
+    [
+     "男",
+     "リンさんの {袋|ふくろ}は、お{菓子|かし}ですか。",
+     "小琳的袋子里是点心吗？",
+     "Is yours full of sweets?"
+    ],
+    [
+     "女",
+     "きっと お{菓子|かし}です。{袋|ふくろ}に ケーキの {絵|え}が ありますから。{開|あ}けますね。",
+     "肯定是点心，因为袋子上画着蛋糕。我打开啦。",
+     "It must be. There's a picture of a cake on the bag. I'm opening it."
+    ],
+    [
+     "男",
+     "{何|なに}が ありますか。",
+     "有什么？",
+     "What's in it?"
+    ],
+    [
+     "女",
+     "……エプロンです。",
+     "……围裙。",
+     "… An apron."
+    ],
+    [
+     "男",
+     "えっ、ケーキは？",
+     "啊？蛋糕呢？",
+     "What? And the cake?"
+    ],
+    [
+     "女",
+     "ありません。{大|おお}きい スプーンと、{卵|たまご}を {切|き}る {物|もの}が あります。",
+     "没有。有大勺子，还有切鸡蛋的东西。",
+     "No cake. There's a big spoon and a thing for cutting eggs."
+    ],
+    [
+     "男",
+     "リンさん、あの {店|みせ}は {料理|りょうり}の {道具|どうぐ}の {店|みせ}ですよ。",
+     "小琳，那家店是卖厨具的。",
+     "Lin, that shop sells things for the kitchen."
+    ],
+    [
+     "女",
+     "{私|わたし}は もう エプロンを {持|も}って います。けんさん、どうぞ。{今年|ことし}は {料理|りょうり}を しますね。",
+     "我已经有围裙了。阿健，给你。你今年要做菜的吧。",
+     "I already have an apron. Here, Ken. You're going to cook this year, right?"
+    ],
+    [
+     "男",
+     "わあ、ありがとうございます。じゃあ、{次|つぎ}は {私|わたし}の {袋|ふくろ}です。",
+     "哇，谢谢！那接下来看我的袋子。",
+     "Wow, thank you! Now it's my bag's turn."
+    ],
+    [
+     "",
+     "{中|なか}は {靴下|くつした}でした。{十足|じゅっそく} あります。ぜんぶ {赤|あか}です。",
+     "里面是袜子，有十双，全是红的。",
+     "It was socks. Ten pairs, all of them red."
+    ],
+    [
+     "男",
+     "{十足|じゅっそく}も……。ぜんぶ {同|おな}じですね。",
+     "十双……全都一样啊。",
+     "Ten pairs … And all the same."
+    ],
+    [
+     "女",
+     "いいですね。もう {朝|あさ}、{靴下|くつした}を さがさなくても いいですよ。どれを はいても いいですから。",
+     "多好啊。早上再也不用找袜子了，因为穿哪只都行。",
+     "That's great. No more looking for socks in the morning. You can wear any of them."
+    ],
+    [
+     "男",
+     "……リンさん、これは {一番|いちばん} いい {福袋|ふくぶくろ}です。",
+     "……小琳，这是最棒的福袋。",
+     "… Lin, this is the best lucky bag of all."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {中|なか}が お{菓子|かし}だと {思|おも}いましたか。",
+     "o": [
+      "けんさんが そう {言|い}いましたから",
+      "ケーキの {店|みせ}で {買|か}いましたから",
+      "{袋|ふくろ}が とても {大|おお}きいですから",
+      "{袋|ふくろ}に ケーキの {絵|え}が ありましたから"
+     ],
+     "a": 4,
+     "x": "「袋にケーキの絵がありますから」。其实那是卖厨具的店，不是蛋糕店。",
+     "xe": "「袋にケーキの絵がありますから」. The shop really sells kitchen things, not cakes."
+    },
+    {
+     "q": "けんさんの {靴下|くつした}は、どうして「{一番|いちばん} いい」ですか。",
+     "o": [
+      "{赤|あか}が {好|す}きですから",
+      "{朝|あさ}、さがさなくても いいですから",
+      "とても {安|やす}かったですから",
+      "リンさんも {同|おな}じ {靴下|くつした}ですから"
+     ],
+     "a": 2,
+     "x": "十双全一样，「どれをはいてもいいですから」，早上不用再找成对的了。没说他喜欢红色，也没说便宜。",
+     "xe": "All ten pairs are the same, so 「どれをはいてもいいですから」: no more hunting for a matching one. Nobody says that he likes red or that they were cheap."
+    }
+   ],
+   "v": [
+    [
+     "袋",
+     "袋",
+     "ふくろ",
+     "袋子",
+     "bag"
+    ],
+    [
+     "お菓子",
+     "お菓子",
+     "おかし",
+     "点心，零食",
+     "sweets, snacks"
+    ],
+    [
+     "絵",
+     "絵",
+     "え",
+     "画，图",
+     "picture"
+    ],
+    [
+     "開けます",
+     "開ける",
+     "あける",
+     "打开",
+     "to open"
+    ],
+    [
+     "道具",
+     "道具",
+     "どうぐ",
+     "工具，用具",
+     "tool, equipment"
+    ],
+    [
+     "靴下",
+     "靴下",
+     "くつした",
+     "袜子",
+     "socks"
+    ],
+    [
+     "さがさなくて",
+     "さがす",
+     "さがす",
+     "找",
+     "to look for"
+    ],
+    [
+     "はいて",
+     "はく",
+     "はく",
+     "穿（鞋袜、裤子）",
+     "to put on (socks, shoes, trousers)"
+    ]
+   ],
+   "g": [
+    [
+     "〜てもいい",
+     "lesson05#3",
+     "「どれをはいてもいいです」＝穿哪一只都可以。",
+     "「どれをはいてもいいです」: you can wear any of them."
+    ],
+    [
+     "〜がある",
+     "lesson17#1",
+     "「大きい袋が二つあります」＝有两个大袋子。数量放在「あります」前面。",
+     "「大きい袋が二つあります」: there are two big bags. The number stands right before あります."
+    ],
+    [
+     "も（强调）",
+     "lesson02#5",
+     "「十足も」＝竟有十双。数量加「も」，表示觉得多。",
+     "「十足も」: as many as ten pairs. も after a number says it feels like a lot."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{魚|さかな}のセーター",
+   "tz": "鱼毛衣",
+   "te": "The Fish Sweater",
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{二日|ふつか}、{駅前|えきまえ}の{店|みせ}では、もう{初売|はつう}りが{始|はじ}まっていました。お{父|とう}さんは、セーターの{店|みせ}で{福袋|ふくぶくろ}を{買|か}って、うれしそうに{帰|かえ}ってきました。",
+     "一月二日，车站前的店已经开始新年首卖了。爸爸在毛衣店买了福袋，高高兴兴地回来了。",
+     "It was January 2, and the first sales of the year had begun near the station. Sakura's father came home happily with a lucky bag from a sweater shop."
+    ],
+    [
+     "男",
+     "ただいま。さくら、{見|み}て、{福袋|ふくぶくろ}だ。セーターが{一枚|いちまい}{入|はい}っているんだって。",
+     "我回来了。小樱，看，福袋！听说里面有一件毛衣。",
+     "I'm home. Sakura, look, a lucky bag! They say there's a sweater in it."
+    ],
+    [
+     "女",
+     "どんなセーター？",
+     "什么样的毛衣？",
+     "What kind of sweater?"
+    ],
+    [
+     "男",
+     "それは、{開|あ}けないとわからない。",
+     "那得打开才知道。",
+     "You don't know until you open it."
+    ],
+    [
+     "女",
+     "わからないのに、お{金|かね}を{払|はら}ったの？",
+     "都不知道，你就付钱了？",
+     "You don't know, and you paid for it?"
+    ],
+    [
+     "男",
+     "わからないから、{楽|たの}しいんだよ。さあ、{開|あ}けるよ。……おお。",
+     "就是不知道才好玩嘛。好，开了啊……哦！",
+     "That's the fun of it. Right, here goes... Oh."
+    ],
+    [
+     "",
+     "{出|で}てきたのは、オレンジ{色|いろ}のセーターでした。{真|ま}ん{中|なか}に、{大|おお}きい{緑|みどり}の{魚|さかな}がいます。",
+     "里面是一件橙色的毛衣，正中间有一条大大的绿鱼。",
+     "Out came an orange sweater. In the middle was a big green fish."
+    ],
+    [
+     "男",
+     "……{魚|さかな}、だね。",
+     "……是条鱼啊。",
+     "...It's a fish."
+    ],
+    [
+     "",
+     "さくらさんは、{下|した}を{向|む}いて、{何|なに}も{言|い}いません。",
+     "小樱低着头，一声不吭。",
+     "Sakura looked down and said nothing."
+    ],
+    [
+     "男",
+     "そんなに{変|へん}かな。",
+     "有那么怪吗？",
+     "Is it that strange?"
+    ],
+    [
+     "女",
+     "{変|へん}じゃない。{変|へん}じゃないけど……ちょっと{待|ま}ってて。",
+     "不怪。怪倒是不怪……你等一下。",
+     "No. It isn't, but... wait here a moment."
+    ],
+    [
+     "",
+     "さくらさんは、{自分|じぶん}の{部屋|へや}から{同|おな}じ{店|みせ}の{袋|ふくろ}を{持|も}ってきました。{中|なか}には、{同|おな}じ{魚|さかな}がいました。",
+     "小樱从自己房间拿来了同一家店的袋子。里面有一条一模一样的鱼。",
+     "Sakura came back from her room with a bag from the same shop. In it was the same fish."
+    ],
+    [
+     "男",
+     "えっ、さくらも{買|か}ったのか。いつ？",
+     "咦，你也买了？什么时候？",
+     "What, you bought one too? When?"
+    ],
+    [
+     "女",
+     "{今日|きょう}の{朝|あさ}。{三十分|さんじゅっぷん}{並|なら}んだ。",
+     "今天早上。排了三十分钟队。",
+     "This morning. I queued for thirty minutes."
+    ],
+    [
+     "男",
+     "「{福袋|ふくぶくろ}は{絶対|ぜったい}に{買|か}わない」って、{昨日|きのう}{言|い}っていたのに。",
+     "你昨天明明还说「绝对不买福袋」呢。",
+     "But yesterday you said you would never buy a lucky bag."
+    ],
+    [
+     "女",
+     "{通|とお}ったら、みんな{楽|たの}しそうだったから……。いい？ {絶対|ぜったい}に{一緒|いっしょ}に{着|き}ないからね。",
+     "路过的时候，看大家都好开心……听好了，绝对不许一起穿哦。",
+     "I walked past, and everyone looked so happy... Listen. We are never wearing them together."
+    ],
+    [
+     "男",
+     "わかった、わかった。",
+     "知道了，知道了。",
+     "All right, all right."
+    ],
+    [
+     "",
+     "でも、{次|つぎ}の{朝|あさ}はとても{寒|さむ}い{朝|あさ}でした。{台所|だいどころ}で{会|あ}った{二人|ふたり}は、しばらく{何|なに}も{言|い}いませんでした。{魚|さかな}が、{二匹|にひき}いました。",
+     "可是第二天早上特别冷。两人在厨房碰见，好一会儿谁都没说话。鱼，有两条。",
+     "But the next morning was very cold. When they met in the kitchen, neither spoke for a while. There were two fish."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、セーターを{見|み}て、どうして{何|なに}も{言|い}いませんでしたか。",
+     "o": [
+      "お{父|とう}さんがお{金|かね}をたくさん{払|はら}ったから",
+      "オレンジ{色|いろ}が{好|す}きではないから",
+      "お{父|とう}さんと{一緒|いっしょ}に{買|か}いたかったから",
+      "{自分|じぶん}も{同|おな}じセーターを{買|か}っていたから"
+     ],
+     "a": 4,
+     "x": "她从房间里拿出同一家店的袋子，「中には、同じ魚がいました」。她早上已经买了，不好意思说。",
+     "xe": "She brings a bag from the same shop, and 「中には、同じ魚がいました」. She had bought hers that morning and was embarrassed."
+    },
+    {
+     "q": "{次|つぎ}の{朝|あさ}、{二人|ふたり}は{何|なに}をしていましたか。",
+     "o": [
+      "{店|みせ}の{前|まえ}に{並|なら}んでいた",
+      "{魚|さかな}のセーターを{着|き}ていた",
+      "{台所|だいどころ}で{魚|さかな}を{食|た}べていた",
+      "{新|あたら}しい{福袋|ふくぶくろ}を{開|あ}けていた"
+     ],
+     "a": 2,
+     "x": "「魚が、二匹いました」说的是两件毛衣上的鱼：天冷，两个人都穿上了。不是在吃鱼。",
+     "xe": "「魚が、二匹いました」 means the fish on the two sweaters: it was cold and both had put theirs on. Nobody is eating fish."
+    }
+   ],
+   "v": [
+    [
+     "初売り",
+     "初売り",
+     "はつうり",
+     "新年首卖",
+     "first sale of the New Year"
+    ],
+    [
+     "福袋",
+     "福袋",
+     "ふくぶくろ",
+     "福袋（不知道里面装了什么的袋子）",
+     "lucky bag, sold without showing what is in it"
+    ],
+    [
+     "開けない",
+     "開ける",
+     "あける",
+     "打开",
+     "to open"
+    ],
+    [
+     "真ん中",
+     "真ん中",
+     "まんなか",
+     "正中间",
+     "the middle"
+    ],
+    [
+     "変",
+     "変",
+     "へん",
+     "奇怪",
+     "strange"
+    ],
+    [
+     "袋",
+     "袋",
+     "ふくろ",
+     "袋子",
+     "bag"
+    ],
+    [
+     "絶対に",
+     "絶対に",
+     "ぜったいに",
+     "绝对",
+     "absolutely, (not) ever"
+    ],
+    [
+     "通ったら",
+     "通る",
+     "とおる",
+     "经过，路过",
+     "to pass by"
+    ],
+    [
+     "着ない",
+     "着る",
+     "きる",
+     "穿（上衣）",
+     "to wear"
+    ]
+   ],
+   "g": [
+    [
+     "〜のに",
+     "lesson15#4",
+     "「わからないのに、お金を払ったの？」＝明明不知道，却付了钱？带着吃惊。",
+     "「わからないのに、お金を払ったの？」: you paid even though you don't know? With surprise."
+    ],
+    [
+     "〜と同じ",
+     "lesson32#8",
+     "「同じ店の袋」「同じ魚」：「同じ」直接放在名词前，不加「の」「な」。",
+     "「同じ店の袋」, 「同じ魚」: 同じ stands right before the noun, without の or な."
+    ],
+    [
+     "〜と（条件）",
+     "lesson09#1",
+     "「開けないとわからない」＝不打开就不知道。",
+     "「開けないとわからない」: if you don't open it, you won't know."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{底|そこ}に{残|のこ}った{箱|はこ}",
+   "tz": "福袋底的小盒子",
+   "te": "The box at the bottom",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{二日|ふつか}、{美咲|みさき}さんと{健太|けんた}さんは、{台所|だいどころ}{用品|ようひん}の{店|みせ}で{大|おお}きな{福袋|ふくぶくろ}を{一|ひと}つ{買|か}った。お{金|かね}は{半分|はんぶん}ずつ{出|だ}した。{二人|ふたり}は{公園|こうえん}のベンチで、さっそく{開|あ}けてみることにした。",
+     "1 月 2 日，美咲和健太在一家厨房用品店买了一个大福袋，钱一人出一半。两人决定马上在公园的长椅上打开看看。",
+     "On January 2 Misaki and Kenta bought one big lucky bag at a kitchenware shop, each paying half. They decided to open it straight away on a park bench."
+    ],
+    [
+     "女",
+     "{順番|じゅんばん}に{一|ひと}つずつ{出|だ}して、{出|だ}した{人|ひと}がもらう。いい？",
+     "轮流一件一件往外拿，谁拿出来归谁。行吗？",
+     "We take turns, one thing each, and you keep what you take out. OK?"
+    ],
+    [
+     "男",
+     "じゃあ、{僕|ぼく}から。……{重|おも}い！ {鍋|なべ}だ。{六人用|ろくにんよう}だって。",
+     "那我先来。……好重！是锅，说是六人用的。",
+     "Me first. … It's heavy! A pot. \"For six people.\""
+    ],
+    [
+     "女",
+     "{一人|ひとり}{暮|ぐ}らしにぴったりだね。",
+     "正适合一个人住。",
+     "Perfect for someone living alone."
+    ],
+    [
+     "男",
+     "{友達|ともだち}を{五人|ごにん}{呼|よ}べばいいんだよ。はい、{次|つぎ}は{美咲|みさき}。",
+     "叫五个朋友来就行了嘛。好，该美咲了。",
+     "I'll just invite five friends. Right, your turn."
+    ],
+    [
+     "女",
+     "コーヒーカップ。……うん、これはいいカップだ。",
+     "咖啡杯。……嗯，这杯子不错。",
+     "A coffee cup. … Mm, this is a nice one."
+    ],
+    [
+     "男",
+     "いいなあ。{僕|ぼく}は……ふた？ {鍋|なべ}のふたなら、さっき{出|で}たよね。",
+     "真好。我的是……盖子？锅盖刚才不是已经有了吗？",
+     "Lucky you. I've got … a lid? But the pot already had one."
+    ],
+    [
+     "女",
+     "{大|おお}きさが{違|ちが}う。{別|べつ}の{鍋|なべ}のふたじゃない？",
+     "大小不一样，是另一口锅的盖子吧？",
+     "It's a different size. It must belong to another pot."
+    ],
+    [
+     "男",
+     "その{鍋|なべ}は？",
+     "那口锅呢？",
+     "Where's that pot?"
+    ],
+    [
+     "女",
+     "{入|はい}ってないみたい。{今|いま}まで{売|う}れなかった{理由|りゆう}が、わかるような{気|き}がする。",
+     "好像没有。我好像明白它为什么一直卖不掉了。",
+     "Not in here, it seems. I think I can see why nobody bought it."
+    ],
+    [
+     "",
+     "{袋|ふくろ}はだんだん{軽|かる}くなり、{最後|さいご}に、{底|そこ}に{小|ちい}さな{箱|はこ}が{一|ひと}つだけ{残|のこ}った。{健太|けんた}さんの{番|ばん}だった。",
+     "袋子越来越轻，最后袋底只剩一个小盒子。轮到健太了。",
+     "The bag grew lighter and lighter, until only one small box was left at the bottom. It was Kenta's turn."
+    ],
+    [
+     "男",
+     "{鈴|すず}だ。……{何|なに}に{使|つか}うんだろう。",
+     "是个铃铛。……干什么用的呢？",
+     "It's a bell. … What's it for?"
+    ],
+    [
+     "女",
+     "お{店|みせ}のドアにつける{鈴|すず}。お{客|きゃく}さんが{来|き}たら、{鳴|な}るように。",
+     "装在店门上的铃。客人一来，就会响。",
+     "It goes on a shop door, so that it rings when a customer comes in."
+    ],
+    [
+     "男",
+     "うちにつけても、{僕|ぼく}が{帰|かえ}ってきたのを、{僕|ぼく}が{知|し}るだけだな。",
+     "装在我家，也只是我自己知道我回来了。",
+     "If I put it on my door, it'd only tell me that I'd come home."
+    ],
+    [
+     "女",
+     "……そのカップと{換|か}えない？",
+     "……跟那个杯子换，怎么样？",
+     "… Want to swap it for the cup?"
+    ],
+    [
+     "男",
+     "えっ、あんなに{気|き}に{入|い}ってたのに？ {美咲|みさき}の{部屋|へや}だって、{鈴|すず}はいらないだろう。",
+     "啊？你不是那么喜欢那个杯子吗？你的房间也用不着铃铛吧。",
+     "What? But you loved that cup. And you don't need a bell in your flat either."
+    ],
+    [
+     "女",
+     "{部屋|へや}じゃなくて、いつか{自分|じぶん}の{店|みせ}を{持|も}ったときに。",
+     "不是房间，是等哪天有了自己的店。",
+     "Not for my flat. For when I have a shop of my own some day."
+    ],
+    [
+     "男",
+     "{店|みせ}？ {初|はじ}めて{聞|き}いた！ どこに{出|だ}すの？",
+     "店？第一次听你说！开在哪儿？",
+     "A shop? That's the first I've heard of it! Where?"
+    ],
+    [
+     "女",
+     "まだ{何|なに}もない。ドアもない。",
+     "还什么都没有。连门都没有。",
+     "There's nothing yet. Not even a door."
+    ],
+    [
+     "",
+     "{帰|かえ}り{道|みち}、{美咲|みさき}さんが{歩|ある}くたびに、ポケットの{中|なか}で{鈴|すず}が{小|ちい}さく{鳴|な}った。",
+     "回家路上，美咲每走一步，口袋里的铃铛就轻轻响一下。",
+     "On the way home the bell rang softly in Misaki's pocket with every step she took."
+    ],
+    [
+     "男",
+     "あ、お{客|きゃく}さんだ。",
+     "啊，来客人了。",
+     "Oh, a customer."
+    ],
+    [
+     "女",
+     "すみません、まだ{準備中|じゅんびちゅう}です。",
+     "不好意思，还在准备中。",
+     "Sorry, we're not open yet."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんは、どうして{鈴|すず}をほしがったのですか。",
+     "o": [
+      "{自分|じぶん}の{部屋|へや}のドアにつけたいから",
+      "{気|き}に{入|い}ったカップが{壊|こわ}れていたから",
+      "{将来|しょうらい}、{自分|じぶん}の{店|みせ}で{使|つか}いたいから",
+      "{健太|けんた}さんが{帰|かえ}ったことを{知|し}りたいから"
+     ],
+     "a": 3,
+     "x": "「部屋じゃなくて、いつか自分の店を持ったときに」。1 被「部屋じゃなくて」否定了。",
+     "xe": "「部屋じゃなくて、いつか自分の店を持ったときに」. 「部屋じゃなくて」 rules out 1."
+    },
+    {
+     "q": "{美咲|みさき}さんの{店|みせ}について、{正|ただ}しいものはどれですか。",
+     "o": [
+      "もう{場所|ばしょ}が{決|き}まっている",
+      "まだ{何|なに}も{決|き}まっていない",
+      "{健太|けんた}さんと{一緒|いっしょ}に{始|はじ}める",
+      "{鍋|なべ}とカップを{売|う}る{店|みせ}だ"
+     ],
+     "a": 2,
+     "x": "「まだ何もない。ドアもない」。最后的「準備中」是句玩笑。",
+     "xe": "「まだ何もない。ドアもない」. The 「準備中」 at the end is a joke."
+    }
+   ],
+   "v": [
+    [
+     "福袋",
+     "福袋",
+     "ふくぶくろ",
+     "福袋（新年卖的、不知道内容的袋子）",
+     "lucky bag, sold at New Year with unknown contents"
+    ],
+    [
+     "さっそく",
+     "さっそく",
+     "さっそく",
+     "马上，立刻",
+     "straight away"
+    ],
+    [
+     "ぴったり",
+     "ぴったり",
+     "ぴったり",
+     "正合适",
+     "just right, a perfect fit"
+    ],
+    [
+     "ふた",
+     "ふた",
+     "ふた",
+     "盖子",
+     "lid"
+    ],
+    [
+     "売れなかった",
+     "売れる",
+     "うれる",
+     "卖得出去",
+     "to sell, be sold"
+    ],
+    [
+     "底",
+     "底",
+     "そこ",
+     "底部",
+     "bottom"
+    ],
+    [
+     "鈴",
+     "鈴",
+     "すず",
+     "铃铛",
+     "small bell"
+    ],
+    [
+     "鳴る",
+     "鳴る",
+     "なる",
+     "响",
+     "to ring, sound"
+    ],
+    [
+     "準備中",
+     "準備中",
+     "じゅんびちゅう",
+     "（店）准备中，未营业",
+     "not open yet, in preparation"
+    ]
+   ],
+   "g": [
+    [
+     "〜たびに",
+     "lesson50#5",
+     "「歩くたびに」＝每走一步都。",
+     "「歩くたびに」: with every step."
+    ],
+    [
+     "〜ような気がする",
+     "lesson55#4",
+     "「わかるような気がする」＝好像明白了。说得委婉。",
+     "「わかるような気がする」: I think I can see why. A soft way to say it."
+    ],
+    [
+     "〜ばいい",
+     "lesson54#2",
+     "「五人呼べばいい」＝叫五个人来就行了。",
+     "「五人呼べばいい」: all I have to do is invite five."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "福袋の底",
+   "tz": "福袋的底下",
+   "te": "At the bottom of the lucky bag",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店員|てんいん}"
+   },
+   "s": [
+    [
+     "",
+     "一月二日。台所用品の店で福袋を買った陳さんは、家まで待ちきれず、店の隅のベンチで開けてしまった。タオル、木のスプーン。そして底から、見覚えのあるフライパンが出てきた。",
+     "1 月 2 日。小陈在一家厨房用品店买了福袋，等不及回家，就在店角的长椅上打开了。毛巾，木勺。然后从袋底，出来了一口眼熟的平底锅。",
+     "January 2. Ms. Chen bought a lucky bag at a kitchenware shop and, unable to wait until she got home, opened it on a bench in the corner. A towel, a wooden spoon. And from the bottom came a frying pan she had seen before."
+    ],
+    [
+     "女",
+     "すみません。このフライパン、どうして福袋に入っているんでしょうか。",
+     "不好意思，这口平底锅怎么会在福袋里呢？",
+     "Excuse me. How did this frying pan come to be in the lucky bag?"
+    ],
+    [
+     "男",
+     "ああ、それですか。正直に申し上げますと、去年、売れ残りまして。",
+     "啊，那个啊。老实说，是去年没卖掉的。",
+     "Ah, that one. To be honest, it's left over from last year."
+    ],
+    [
+     "女",
+     "売れ残り……。あの、どこがいけなかったんでしょう。",
+     "没卖掉……。请问，是哪里不好呢？",
+     "Left over … What was wrong with it?"
+    ],
+    [
+     "男",
+     "色はきれいなんですが、とにかく重い。片手で持てないフライパンなんて、置物と変わりませんよ。",
+     "颜色是漂亮，可就是重。单手拿不起来的平底锅，跟摆件没什么两样。",
+     "The colour's pretty, but it's so heavy. A frying pan you can't lift with one hand might as well be an ornament."
+    ],
+    [
+     "女",
+     "置物……。",
+     "摆件……",
+     "An ornament …"
+    ],
+    [
+     "男",
+     "ふたのつまみも熱くなるし。作った人は、料理をしないに違いありません。",
+     "锅盖的提钮也会发烫。做它的人肯定不做饭。",
+     "And the knob on the lid gets hot. Whoever made it obviously doesn't cook."
+    ],
+    [
+     "女",
+     "いえ、毎朝お弁当を作っています。",
+     "不，他每天早上都做便当。",
+     "No, he makes his own lunch every morning."
+    ],
+    [
+     "男",
+     "え？",
+     "啊？",
+     "Sorry?"
+    ],
+    [
+     "女",
+     "あ、いえ。そういう{方|かた}ではないかと。ほかにも何かございますか。メモを取らせていただきます。",
+     "啊，不，我是说可能是那样的人。还有别的吗？请让我记下来。",
+     "Oh, I mean, I imagine so. Is there anything else? Do let me take notes."
+    ],
+    [
+     "男",
+     "お客様、普通、文句はお客様のほうがおっしゃるものですが……。",
+     "这位顾客，一般来说，提意见的应该是顾客您啊……",
+     "Madam, it's usually the customer who does the complaining …"
+    ],
+    [
+     "女",
+     "どうぞ、ご遠慮なく。",
+     "请尽管说，别客气。",
+     "Please, don't hold back."
+    ],
+    [
+     "男",
+     "では、もう一つ。冬になると、一人で使える土鍋はないかって、よく聞かれるんです。でも、おもちゃみたいなものしかない。どうして、どこも本気で作らないんですかね。",
+     "那再说一条。一到冬天，常有人问有没有一个人用的砂锅。可是只有玩具似的东西。怎么哪家都不认真做呢？",
+     "One more, then. Every winter people ask me for an earthenware pot for one. But there's nothing that isn't like a toy. Why doesn't anyone make a proper one?"
+    ],
+    [
+     "女",
+     "一人で、本気の、土鍋……。",
+     "一个人用的，认真做的，砂锅……",
+     "For one person … a serious … pot …"
+    ],
+    [
+     "男",
+     "……お客様。もしかして、そのフライパンの会社の{方|かた}ですか。",
+     "……这位顾客，您该不会是那口平底锅的公司的人吧？",
+     "… Madam. You wouldn't happen to be from the company that made that pan?"
+    ],
+    [
+     "女",
+     "申し遅れました。実はこれ、うちの課長が作ったんです。",
+     "忘了自我介绍。其实，这是我们科长做的。",
+     "I should have said. My section chief made it, actually."
+    ],
+    [
+     "",
+     "店員は真っ赤になって、別の品と取り替えると言い出した。陳さんは首を振り、フライパンを大事そうに袋へ戻した。",
+     "店员满脸通红，说要给她换成别的东西。小陈摇摇头，小心地把平底锅放回了袋里。",
+     "The assistant turned scarlet and offered to exchange it for something else. Ms. Chen shook her head and put the pan carefully back in the bag."
+    ],
+    [
+     "女",
+     "ご安心ください。いただいたご意見は、私の胸にしまっておきます。課長には、福袋に入っていたとだけ伝えますから。",
+     "您放心，您的意见我会藏在心里。我只告诉科长，它在福袋里。",
+     "Don't worry. I'll keep what you said to myself. I'll only tell him that it was in a lucky bag."
+    ],
+    [
+     "男",
+     "……お客様、それが一番、傷つくと思います。",
+     "……这位顾客，我觉得那才是最伤人的。",
+     "… Madam, I think that will hurt him most of all."
+    ]
+   ],
+   "q": [
+    {
+     "q": "店員の話を聞いて、陳さんがメモを取ったのは、なぜか。",
+     "o": [
+      "福袋の中身を取り替えてもらいたかったから",
+      "自分の会社の商品についての意見だったから",
+      "店員の態度を課長に知らせようと思ったから",
+      "帰ってから自分で直してみようと思ったから"
+     ],
+     "a": 2,
+     "x": "「うちの課長が作ったんです」：平底锅是她公司的产品，所以想听真话。更换是店员提出的，她摇头拒绝了。",
+     "xe": "「うちの課長が作ったんです」: it is her own firm's pan, so she wants the honest opinion. The exchange was the assistant's idea, and she declined."
+    },
+    {
+     "q": "「それが一番、傷つく」とあるが、「それ」とは何か。",
+     "o": [
+      "重くて置物のようだと言われること",
+      "料理をしない人だと思われること",
+      "福袋に入っていたと知らされること",
+      "土鍋のほうがいいと言われること"
+     ],
+     "a": 3,
+     "x": "前一句是「福袋に入っていたとだけ伝えます」。福袋里装的是「売れ残り」，一听就明白没卖掉。",
+     "xe": "Just before, she says 「福袋に入っていたとだけ伝えます」. The things in the bag are the unsold ones, so he will know at once."
+    }
+   ],
+   "v": [
+    [
+     "隅",
+     "隅",
+     "すみ",
+     "角落",
+     "corner"
+    ],
+    [
+     "見覚えのある",
+     "見覚えがある",
+     "みおぼえがある",
+     "眼熟，见过",
+     "to look familiar"
+    ],
+    [
+     "売れ残り",
+     "売れ残る",
+     "うれのこる",
+     "卖剩下",
+     "be left unsold"
+    ],
+    [
+     "置物",
+     "置物",
+     "おきもの",
+     "摆件",
+     "ornament"
+    ],
+    [
+     "文句",
+     "文句",
+     "もんく",
+     "牢骚，意见",
+     "complaint"
+    ],
+    [
+     "土鍋",
+     "土鍋",
+     "どなべ",
+     "砂锅，陶锅",
+     "earthenware pot"
+    ],
+    [
+     "申し遅れました",
+     "申し遅れる",
+     "もうしおくれる",
+     "（自我介绍）说晚了",
+     "I should have said so earlier (humble)"
+    ],
+    [
+     "傷つく",
+     "傷つく",
+     "きずつく",
+     "受伤，伤心",
+     "be hurt"
+    ]
+   ],
+   "g": [
+    [
+     "〜きれない",
+     "lesson45#1",
+     "「待ちきれず」＝等不及。动作做不到底。",
+     "「待ちきれず」: unable to wait any longer."
+    ],
+    [
+     "〜に違いない",
+     "lesson43#1",
+     "「料理をしないに違いありません」＝肯定不做饭。说话人的断定，这里恰好猜错了。",
+     "「料理をしないに違いありません」: surely doesn't cook. A confident guess, wrong as it happens."
+    ],
+    [
+     "謙譲語（特殊动词）",
+     "lesson28#1",
+     "「正直に申し上げますと」：「申し上げる」是「言う」的谦让语。",
+     "「正直に申し上げますと」: 申し上げる is the humble form of 言う."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "袋の底の{一行|いちぎょう}",
+   "tz": "袋底的一行字",
+   "te": "One line at the bottom of the bag",
+   "s": [
+    [
+     "",
+     "店先といわず階段といわず本が積まれた古本屋に、二日の朝、茶色い紙袋が二十ほど並んだ。福袋である。本が三冊入っているということのほか、中身は何も明かされていない。",
+     "这家旧书店从店门口到楼梯全堆满了书。二号早晨，店里摆出了二十来个牛皮纸袋。是福袋。除了里面有三本书以外，内容一概不透露。",
+     "In a second-hand bookshop where books are piled everywhere, on the stairs and out by the door, some twenty brown paper bags appeared on the morning of the second. Lucky bags. Beyond the fact that each holds three books, nothing is revealed."
+    ],
+    [
+     "女",
+     "売れ残りを詰めた、というわけではないんですか。",
+     "不是把卖剩的书塞进去吗？",
+     "So it isn't just whatever didn't sell?"
+    ],
+    [
+     "男",
+     "よく言われますが、違います。一袋ごとに、まず、人を一人こしらえるんです。",
+     "常有人这么说，不是的。每装一袋，我先造一个人。",
+     "People often say so, but no. For each bag, I first make up a person."
+    ],
+    [
+     "女",
+     "人を、こしらえる。",
+     "造一个人？",
+     "Make up a person."
+    ],
+    [
+     "男",
+     "たとえば「定年の翌朝、いつもの時間に目が覚めてしまった人」。その人に読ませたい三冊を選びます。袋の底には、その{一行|いちぎょう}を書いた紙を貼っておく。",
+     "比如「退休第二天早上，照旧准点醒来的人」。然后选三本想让那个人读的书。袋底贴一张纸，写着这一行字。",
+     "For example, \"someone who woke at the usual hour the morning after retiring\". I choose three books I'd like that person to read. And at the bottom of the bag I paste a slip with that one line on it."
+    ],
+    [
+     "女",
+     "買った{方|かた}は、それを読むわけですね。",
+     "买的人就会看到它。",
+     "And whoever buys it reads that."
+    ],
+    [
+     "男",
+     "読んで、たいていは「自分とは似ても似つかない」と首をかしげる。それでいいんです。自分に合う本なら、ご自分で選べますから。",
+     "看完大多会歪着头说：「跟我一点都不像。」这样就好。适合自己的书，自己就能挑嘛。",
+     "And mostly they tilt their heads: \"Nothing like me at all.\" That's fine. Books that suit you, you can pick for yourself."
+    ],
+    [
+     "女",
+     "ぴったり合ってしまった{方|かた}は、いませんか。",
+     "有没有正好说中的人？",
+     "Has it ever fitted someone exactly?"
+    ],
+    [
+     "男",
+     "一度だけ。「引っ越しの荷造りが終わらない人」という袋を買った{方|かた}が、血相を変えて戻ってきましてね。「うちを見ていたんですか」と。",
+     "只有一次。买了「搬家行李怎么也收拾不完的人」那袋的客人，脸色大变地跑回来：「你是不是偷看我家了？」",
+     "Just once. Someone who had bought \"a person who can't finish packing for a move\" came back white as a sheet: \"Have you been watching my flat?\""
+    ],
+    [
+     "女",
+     "それは、驚いたでしょうね。",
+     "那一定吓了一跳。",
+     "That must have been a shock."
+    ],
+    [
+     "男",
+     "驚いたのは私ですよ。その{方|かた}、荷物を減らそうと、本を十箱も売りに来た帰りだったんです。それを、三冊増やして。",
+     "吓到的是我。那位是为了减行李，来卖了整整十箱书，正要回去。结果反倒多了三本。",
+     "I was the one who was shocked. They had come to sell me ten boxes of books, to have less to move. And went home with three more."
+    ],
+    [
+     "",
+     "話を聞き終え、私も一袋、買い求めた。",
+     "采访结束，我也买了一袋。",
+     "When we had finished, I bought a bag too."
+    ],
+    [
+     "女",
+     "これは、どんな人のための袋なんですか。",
+     "这一袋，是为什么样的人准备的？",
+     "What kind of person is this one for?"
+    ],
+    [
+     "男",
+     "開ける前にわかるようでは、福袋とは言えませんよ。",
+     "没打开就知道，那还叫什么福袋。",
+     "If you knew before opening it, you could hardly call it a lucky bag."
+    ],
+    [
+     "",
+     "帰りの電車で開けると、『犬と暮らす』『北極の歩き方』、そして『{上手|じょうず}な断り方』が出てきた。底の紙には、「頼まれると、いやと言えない人」。似ても似つかない、と首をかしげたところへ、上司から電話が来た。明日、代わりに駅の取材へ行ってくれないかという。私は、はい、と答えていた。",
+     "回程的电车上打开一看，是《与狗同住》《北极漫步指南》，还有《如何巧妙地拒绝》。袋底的纸上写着：「别人一求，就说不出『不』的人。」跟我一点都不像，我正歪着头这么想，上司来电话了，问我明天能不能替人去车站采访。我已经答了一声「好」。",
+     "I opened it on the train home. Out came Living with a Dog, Walking the Arctic and How to Say No Nicely. The slip at the bottom read, \"Someone who can't refuse when asked.\" Nothing like me at all, I was thinking, head tilted, when my boss rang. Could I cover a story at a station tomorrow in someone's place? I heard myself say yes."
+    ]
+   ],
+   "q": [
+    {
+     "q": "店主は、福袋の本をどのように選んでいるか。",
+     "o": [
+      "店で長く売れ残っているものから選ぶ",
+      "買いに来た客に、好みを聞いて選ぶ",
+      "三冊の題名が、互いに似るように選ぶ",
+      "想像した一人の人物に合わせて選ぶ"
+     ],
+     "a": 4,
+     "x": "「まず、人を一人こしらえる」「その人に読ませたい三冊を選びます」。1 是采访者的猜测，被否定了。",
+     "xe": "「まず、人を一人こしらえる」 and then 「その人に読ませたい三冊を選びます」. Option 1 was only her guess, and he denies it."
+    },
+    {
+     "q": "最後の場面から、どんなことがわかるか。",
+     "o": [
+      "福袋の本は、「私」には難しすぎた",
+      "袋の底の言葉は、「私」に当てはまっていた",
+      "「私」は、上司の頼みを上手に断った",
+      "店主が上司に、「私」のことを話していた"
+     ],
+     "a": 2,
+     "x": "刚觉得「似ても似つかない」，就对上司的请求答了「はい」：正是「頼まれると、いやと言えない人」。",
+     "xe": "She thinks it is 「似ても似つかない」, then says 「はい」 at once to her boss: exactly 「頼まれると、いやと言えない人」."
+    }
+   ],
+   "v": [
+    [
+     "積まれた",
+     "積む",
+     "つむ",
+     "堆放",
+     "to pile up"
+    ],
+    [
+     "明かされていない",
+     "明かす",
+     "あかす",
+     "透露，揭开",
+     "to reveal"
+    ],
+    [
+     "売れ残り",
+     "売れ残り",
+     "うれのこり",
+     "卖剩的东西",
+     "unsold goods"
+    ],
+    [
+     "こしらえる",
+     "こしらえる",
+     "こしらえる",
+     "制作，造出",
+     "to make, to make up"
+    ],
+    [
+     "似ても似つかない",
+     "似ても似つかない",
+     "にてもにつかない",
+     "一点都不像",
+     "nothing like"
+    ],
+    [
+     "首をかしげる",
+     "首をかしげる",
+     "くびをかしげる",
+     "歪头（表示不解）",
+     "to tilt one's head in doubt"
+    ],
+    [
+     "荷造り",
+     "荷造り",
+     "にづくり",
+     "打包行李",
+     "packing"
+    ],
+    [
+     "血相を変えて",
+     "血相を変える",
+     "けっそうをかえる",
+     "脸色大变",
+     "to go pale (with anger, alarm)"
+    ],
+    [
+     "買い求めた",
+     "買い求める",
+     "かいもとめる",
+     "购买",
+     "to purchase"
+    ]
+   ],
+   "g": [
+    [
+     "〜といわず〜といわず",
+     "lesson78#2",
+     "「店先といわず階段といわず」＝店门口也好楼梯也好，到处都是。",
+     "「店先といわず階段といわず」: by the door, on the stairs, everywhere."
+    ],
+    [
+     "〜ようでは",
+     "lesson81#5",
+     "「開ける前にわかるようでは、福袋とは言えません」＝要是打开前就知道，就算不上福袋了。",
+     "「開ける前にわかるようでは」: if you could tell beforehand, it would be no lucky bag."
+    ],
+    [
+     "〜ごとに",
+     "lesson52#4",
+     "「一袋ごとに」＝每一袋。",
+     "「一袋ごとに」: for each bag."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{古本屋|ふるほんや}"
+   }
+  }
+ ]
+}

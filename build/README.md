@@ -7,7 +7,7 @@
 - `frame/` — what every page has: head, sidebar, header, buttons, comments, analytics
 - `learn/` — lessons, checklists, level overviews, word pages, grammar audio
 - `practice/` — question banks, practice pages, mock tests, their hubs
-- `read/` — guides, about and policy pages, news, writing
+- `read/` — guides, about and policy pages, 每日日语 (life.js), writing
 - `mine/` — the reader's own pages: word list, progress, review, missed questions, discussion
 - `home.js`, `start.js`, `out/` — the home page; the start of a build; sitemap, feeds, redirects, pictures
 

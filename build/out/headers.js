@@ -38,6 +38,7 @@ function run(site) {
     if (!rules.includes("/anki /anki/ 301")) rules.push("/anki /anki/ 301");   // written later, by build-anki.js
     // A level overview typed (or linked from its comments, whose ids are lower-case) as /n2/.
     for (const l of ["5", "4", "3", "2", "1"]) for (const z of ["", "/zh"]) rules.push(`${z}/n${l} ${z}/N${l}/ 301`, `${z}/n${l}/ ${z}/N${l}/ 301`);
+    for (const l of ["5", "4", "3", "2", "1"]) for (const z of ["", "/zh"]) rules.push(`${z}/n${l}-news-audio ${z}/n${l}-news/ 301`, `${z}/n${l}-news-audio/ ${z}/n${l}-news/ 301`);   // one page since 2026-12-31
     if (rules.length > 2000) throw new Error(`_redirects: ${rules.length} rules, Cloudflare allows 2,000 static ones`);
     fs.writeFileSync(path.join(dist, "_redirects"), rules.join("\n") + "\n", "utf-8");
     // Pages say UTF-8 in the header too: Cloudflare sends a bare "text/html", and

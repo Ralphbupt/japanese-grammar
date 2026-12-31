@@ -53,17 +53,9 @@ const APP = APP_LIVE || !process.env.APP_PAGE ? APP_OUT : { version: "0.1.4", wi
 // 语法 and 单词 have a header of their own: moduleHead().
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.
 const SB_KINDS = [
-  { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
-  { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
+  { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news/", "每日日语", "Daily Japanese"]] },
+  { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "每日日语", "Daily Japanese"]] },
 ];
-// The 新闻 tab of 阅读 and 听力: our podcasts' texts (questions/articles/, import-articles.js), by the band
-// they are written for. N3 and up read the all-Japanese show (news + talk + questions; owner, 2026-12-17).
-// Not 每日新闻: that is the name of a newspaper (毎日新聞).
-// NEWS_RATE: how fast a level's recording is played at what the page calls 1×. As recorded the easy stories run at 241 (N5) and 257 (N4) kana a
-// minute and the all-Japanese show at 412: with these, about 300, 320, 370, 410 and 475
-// (1.25 for N5: the owner's ear, 2026-12-17).
-const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
-const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
 // Our own speaking practice is not open yet (owner, 2026-12-16: "写成开发中"): a card at the top of
 // the page the 口语 row leads to, and the row's `tag`. When it opens: point the row at /speak/, drop both.
 const SPEAK_DEV = true;
@@ -215,8 +207,8 @@ const PAGE_LANGS = [
 
 module.exports = {
   ROOT, SITE_PATH, GROUP_NAMES, WORDS_LIVE, GUIDE_LEVELS, SPEAK_DEV, SB_KINDS, GOOGLE_CLIENT_ID, EMAIL_LOGIN,
-  AFF_ITALKI, ARTICLE_LEVELS, NOTES_SRC, ACCOUNT_API, ACCOUNT_API_STAGING, ACCOUNT_WS, AUDIO_ORIGIN, AB_ORIGIN,
+  AFF_ITALKI, NOTES_SRC, ACCOUNT_API, ACCOUNT_API_STAGING, ACCOUNT_WS, AUDIO_ORIGIN, AB_ORIGIN,
   NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, APP_OLD, SITE, OUT, HOME_FILES, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
-  GRAMMAR_DIRS, PAGE_LANGS, extHint, extCard, NEWS_RATE, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
+  GRAMMAR_DIRS, PAGE_LANGS, extHint, extCard, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
   DAY_TO_LESSON, INDEXNOW_KEY, SITE_HOST, MOVED_PAGES,
 };

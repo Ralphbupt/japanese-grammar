@@ -1,0 +1,1190 @@
+{
+ "slug": "suupaa",
+ "ja": "{半額|はんがく}シール",
+ "zh": "半价标签",
+ "en": "The half-price sticker",
+ "nz": "傍晚以后，超市给当天要卖完的熟食、寿司贴「割引」「半額」标签。几点开始贴，每家店不一样。",
+ "ne": "In the evening supermarkets put discount stickers on sushi and cooked food that must be sold that day. When they start differs from shop to shop.",
+ "pic": "The cooked food corner of a Japanese supermarket in the evening: trays of sushi, tempura and lunch boxes under warm lamps, round plain yellow and red stickers without writing on some of them, a shopping basket in the foreground",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{八時|はちじ}の シール",
+   "tz": "八点的标签",
+   "te": "The eight o'clock sticker",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{夜|よる}の {七時|しちじ}、{外|そと}は とても {寒|さむ}いです。けんさんが スーパーの {入|い}り{口|ぐち}に {立|た}って います。{手|て}に {温|あたた}かい コーヒーが あります。",
+     "晚上七点，外面很冷。阿健站在超市门口，手里拿着热咖啡。",
+     "It is seven in the evening and very cold outside. Ken is standing at the door of the supermarket with a hot coffee in his hand."
+    ],
+    [
+     "女",
+     "けんさん、こんばんは。だれを {待|ま}って いますか。",
+     "阿健，晚上好。你在等谁？",
+     "Good evening, Ken. Who are you waiting for?"
+    ],
+    [
+     "男",
+     "シールを {待|ま}って います。",
+     "我在等标签。",
+     "I'm waiting for a sticker."
+    ],
+    [
+     "女",
+     "シール？",
+     "标签？",
+     "A sticker?"
+    ],
+    [
+     "男",
+     "{八時|はちじ}に、お{弁当|べんとう}に「{半額|はんがく}」の シールが つきます。{六百円|ろっぴゃくえん}の お{弁当|べんとう}が、{三百円|さんびゃくえん}に なりますよ。",
+     "八点会给便当贴上「半价」的标签。六百日元的便当就变成三百日元了。",
+     "At eight they put half-price stickers on the lunch boxes. A six-hundred-yen box becomes three hundred."
+    ],
+    [
+     "女",
+     "いいですね。でも、どうして {外|そと}で {待|ま}って いますか。",
+     "真好。可是为什么在外面等？",
+     "Nice. But why are you waiting outside?"
+    ],
+    [
+     "男",
+     "{中|なか}は いい においですから、すぐ {買|か}いたく なります。",
+     "里面太香了，会忍不住马上想买。",
+     "It smells so good in there. I'd want to buy one right away."
+    ],
+    [
+     "女",
+     "{寒|さむ}くないですか。",
+     "你不冷吗？",
+     "Aren't you cold?"
+    ],
+    [
+     "男",
+     "{寒|さむ}いです。だから、コーヒーを {飲|の}んで います。これは {二杯目|にはいめ}です。",
+     "冷啊。所以在喝咖啡。这是第二杯。",
+     "I am. That's why I'm drinking coffee. This is my second."
+    ],
+    [
+     "女",
+     "{一杯|いっぱい} いくらですか。",
+     "一杯多少钱？",
+     "How much is one?"
+    ],
+    [
+     "男",
+     "{百五十円|ひゃくごじゅうえん}です。",
+     "一百五十日元。",
+     "A hundred and fifty yen."
+    ],
+    [
+     "",
+     "リンさんは {少|すこ}し {考|かんが}えました。",
+     "小琳想了一会儿。",
+     "Lin thought for a moment."
+    ],
+    [
+     "女",
+     "けんさん。コーヒーが {二杯|にはい}で {三百円|さんびゃくえん}、お{弁当|べんとう}も {三百円|さんびゃくえん}ですね。",
+     "阿健，咖啡两杯三百，便当也是三百对吧。",
+     "Ken, two coffees are three hundred yen, and the lunch box is three hundred, too."
+    ],
+    [
+     "男",
+     "はい。ぜんぶで {六百円|ろっぴゃくえん}……。あっ。",
+     "对，一共六百……啊。",
+     "Yes. Six hundred in all … Oh."
+    ],
+    [
+     "女",
+     "お{弁当|べんとう}は {安|やす}く なりませんでしたね。",
+     "便当并没有便宜呢。",
+     "So your dinner isn't any cheaper."
+    ],
+    [
+     "男",
+     "……いいえ。コーヒーが ただに なりました。",
+     "……不，是咖啡变成免费的了。",
+     "… No. But the coffee is free."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは どうして {店|みせ}の {外|そと}で {待|ま}って いますか。",
+     "o": [
+      "{店|みせ}が まだ {開|あ}いて いませんから",
+      "リンさんが {外|そと}に いますから",
+      "{中|なか}は いい においで、すぐ {買|か}いたく なりますから",
+      "コーヒーの {店|みせ}が {外|そと}に ありますから"
+     ],
+     "a": 3,
+     "x": "「中はいいにおいですから、すぐ買いたくなります」：怕忍不住，等不到打折。",
+     "xe": "「中はいいにおいですから、すぐ買いたくなります」: inside he couldn't wait for the lower price."
+    },
+    {
+     "q": "コーヒーと お{弁当|べんとう}は、ぜんぶで いくらですか。",
+     "o": [
+      "{百五十円|ひゃくごじゅうえん}",
+      "{三百円|さんびゃくえん}",
+      "{四百五十円|よんひゃくごじゅうえん}",
+      "{六百円|ろっぴゃくえん}"
+     ],
+     "a": 4,
+     "x": "两杯咖啡三百，半价便当三百：「ぜんぶで六百円」。",
+     "xe": "Two coffees are three hundred, the half-price box is three hundred: 「ぜんぶで六百円」."
+    }
+   ],
+   "v": [
+    [
+     "外",
+     "外",
+     "そと",
+     "外面",
+     "outside"
+    ],
+    [
+     "入り口",
+     "入り口",
+     "いりぐち",
+     "入口，门口",
+     "entrance"
+    ],
+    [
+     "温かい",
+     "温かい",
+     "あたたかい",
+     "温热的",
+     "warm, hot (to the touch)"
+    ],
+    [
+     "お弁当",
+     "お弁当",
+     "おべんとう",
+     "便当，盒饭",
+     "boxed meal"
+    ],
+    [
+     "半額",
+     "半額",
+     "はんがく",
+     "半价",
+     "half price"
+    ],
+    [
+     "におい",
+     "におい",
+     "におい",
+     "气味",
+     "smell"
+    ],
+    [
+     "考えました",
+     "考える",
+     "かんがえる",
+     "想，考虑",
+     "to think"
+    ],
+    [
+     "ただ",
+     "ただ",
+     "ただ",
+     "免费",
+     "free of charge"
+    ]
+   ],
+   "g": [
+    [
+     "に（多功能）",
+     "lesson02#2",
+     "「八時に、お弁当に」：第一个「に」是时间，第二个是贴上去的地方。",
+     "「八時に、お弁当に」: the first に gives the time, the second the place where the sticker goes."
+    ],
+    [
+     "〜くなる / 〜になる",
+     "lesson08#4",
+     "「安くなりませんでした」＝没有变便宜；「ただになりました」＝变成免费了。",
+     "「安くなりませんでした」: it didn't get cheaper; 「ただになりました」: it became free."
+    ],
+    [
+     "い形容词（否定）",
+     "lesson08#1",
+     "「寒くないですか」＝不冷吗？去掉「い」加「くない」。",
+     "「寒くないですか」: aren't you cold? Drop い, add くない."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "「どうぞ」「いえ、どうぞ」",
+   "tz": "「您请」「不，您请」",
+   "te": "\"After You.\" \"No, After You.\"",
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}の{夜|よる}、スーパーの{魚|さかな}{売|う}り{場|ば}に、{半額|はんがく}のぶりが、{一|ひと}つだけ{残|のこ}っていました。お{父|とう}さんは、{今夜|こんや}{初|はじ}めて、「ぶり{大根|だいこん}」を{作|つく}るつもりです。{手|て}を{伸|の}ばすと、{横|よこ}から、もう{一|ひと}つの{手|て}が{出|で}てきました。{小|ちい}さいおばあさんでした。",
+     "星期天晚上，超市的鱼柜台只剩一份半价的鰤鱼。爸爸今晚第一次打算做「ぶり大根」（鰤鱼炖萝卜）。他一伸手，旁边又伸出一只手，是一位小个子老奶奶。",
+     "On Sunday evening there was one half-price piece of yellowtail left at the fish counter. Dad was going to make buri-daikon, yellowtail with radish, for the first time. As he reached out, another hand came from the side. It was a small old lady."
+    ],
+    [
+     "男",
+     "あ、どうぞ。",
+     "啊，您请。",
+     "Oh, please, after you."
+    ],
+    [
+     "",
+     "おばあさんも、「いえ、どうぞ」と{言|い}いました。",
+     "老奶奶也说：「不，您请。」",
+     "\"No, after you,\" said the old lady."
+    ],
+    [
+     "男",
+     "いえいえ、どうぞどうぞ。",
+     "不不不，您请您请。",
+     "No, no, please, please."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、もう{三回|さんかい}{目|め}だよ。",
+     "爸，已经第三次了。",
+     "Dad, that's the third time."
+    ],
+    [
+     "男",
+     "でも、こういうときは、{譲|ゆず}らないと。",
+     "可是这种时候得让一让啊。",
+     "But at times like this you have to let the other person go first."
+    ],
+    [
+     "女",
+     "じゃあ、{譲|ゆず}って{帰|かえ}ろうよ。",
+     "那就让给人家，咱们回家吧。",
+     "Then let her have it and let's go home."
+    ],
+    [
+     "男",
+     "……ぶりがないと、ぶり{大根|だいこん}が{作|つく}れない。",
+     "……没有鰤鱼就做不成「ぶり大根」了。",
+     "… Without yellowtail I can't make buri-daikon."
+    ],
+    [
+     "",
+     "{二人|ふたり}が{譲|ゆず}り{合|あ}っている{間|あいだ}に、{後|うし}ろから、{大|おお}きい{手|て}が{出|で}てきました。ぶりは、{若|わか}い{男|おとこ}の{人|ひと}のかごに{入|はい}って、{行|い}ってしまいました。",
+     "就在两人互相谦让的时候，后面伸过来一只大手。鰤鱼进了一个年轻男人的篮子，走了。",
+     "While the two were being polite, a big hand came from behind. The yellowtail went into a young man's basket and was gone."
+    ],
+    [
+     "男",
+     "あ……。",
+     "啊……",
+     "Oh …"
+    ],
+    [
+     "女",
+     "ほらね。",
+     "你看吧。",
+     "See?"
+    ],
+    [
+     "",
+     "お{父|とう}さんとおばあさんは、{顔|かお}を{見|み}て、{笑|わら}い{出|だ}しました。おばあさんは、「ぶりは、{先|さき}にお{湯|ゆ}をかけるとおいしいですよ」と{教|おし}えてくれました。",
+     "爸爸和老奶奶看着对方，笑了起来。老奶奶告诉他：「鰤鱼先浇一遍热水会更好吃哦。」",
+     "Dad and the old lady looked at each other and burst out laughing. \"Pour hot water over yellowtail first,\" she told him. \"It tastes better.\""
+    ],
+    [
+     "男",
+     "ありがとうございます。……よし、{今日|きょう}はいかにしよう。{半額|はんがく}だし、{三|みっ}つもある。",
+     "谢谢您。……好，今天就吃鱿鱼吧。半价，还有三份呢。",
+     "Thank you very much. … Right, it's squid today. It's half price, and there are three."
+    ],
+    [
+     "女",
+     "{三|みっ}つも？ じゃあ、{明日|あした}のお{弁当|べんとう}は？",
+     "三份？那明天的便当呢？",
+     "Three? Then what's in tomorrow's lunch?"
+    ],
+    [
+     "男",
+     "いか。",
+     "鱿鱼。",
+     "Squid."
+    ],
+    [
+     "女",
+     "……{明後日|あさって}は？",
+     "……后天呢？",
+     "… And the day after?"
+    ],
+    [
+     "男",
+     "いか。",
+     "鱿鱼。",
+     "Squid."
+    ],
+    [
+     "女",
+     "{私|わたし}、さっきの{男|おとこ}の{人|ひと}を{探|さが}してくる！",
+     "我去找刚才那个男的！",
+     "I'm going to find that young man!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "ぶりは、{最後|さいご}にどうなりましたか。",
+     "o": [
+      "おばあさんが{買|か}った",
+      "{若|わか}い{男|おとこ}の{人|ひと}が{買|か}った",
+      "お{父|とう}さんが{買|か}った",
+      "{誰|だれ}も{買|か}わなかった"
+     ],
+     "a": 2,
+     "x": "「若い男の人のかごに入って、行ってしまいました」：爸爸和老奶奶互相谦让，结果两人都没买到。",
+     "xe": "「若い男の人のかごに入って、行ってしまいました」: Dad and the old lady were so polite that neither of them got it."
+    },
+    {
+     "q": "さくらさんは、どうして{男|おとこ}の{人|ひと}を{探|さが}しに{行|い}きましたか。",
+     "o": [
+      "{毎日|まいにち}いかを{食|た}べるのは{嫌|いや}だから",
+      "お{礼|れい}を{言|い}いたいから",
+      "ぶりの{料理|りょうり}を{教|おし}えたいから",
+      "おばあさんに{頼|たの}まれたから"
+     ],
+     "a": 1,
+     "x": "听到明天、后天的便当都是「いか」，她宁可去把鰤鱼要回来。",
+     "xe": "Tomorrow 「いか」, the day after 「いか」: she would rather try to get the yellowtail back."
+    }
+   ],
+   "v": [
+    [
+     "売り場",
+     "売り場",
+     "うりば",
+     "柜台，卖场",
+     "counter, section of a shop"
+    ],
+    [
+     "半額",
+     "半額",
+     "はんがく",
+     "半价",
+     "half price"
+    ],
+    [
+     "残って",
+     "残る",
+     "のこる",
+     "剩下",
+     "to be left"
+    ],
+    [
+     "伸ばす",
+     "伸ばす",
+     "のばす",
+     "伸出",
+     "to stretch out"
+    ],
+    [
+     "譲らない",
+     "譲る",
+     "ゆずる",
+     "让给",
+     "to give way, to let have"
+    ],
+    [
+     "かご",
+     "かご",
+     "かご",
+     "篮子",
+     "basket"
+    ],
+    [
+     "お湯",
+     "お湯",
+     "おゆ",
+     "热水",
+     "hot water"
+    ],
+    [
+     "いか",
+     "いか",
+     "いか",
+     "鱿鱼",
+     "squid"
+    ]
+   ],
+   "g": [
+    [
+     "〜間に",
+     "lesson33#1",
+     "「譲り合っている間に」＝正在互相谦让的时候（别的事发生了）。",
+     "「譲り合っている間に」: while they were being polite (something else happened)."
+    ],
+    [
+     "〜出す",
+     "lesson31#5",
+     "「笑い出しました」＝笑了起来。突然开始。",
+     "「笑い出しました」: they burst out laughing."
+    ],
+    [
+     "〜と（条件）",
+     "lesson09#1",
+     "「ぶりがないと、作れない」＝没有鰤鱼就做不了。",
+     "「ぶりがないと、作れない」: without yellowtail he can't make it."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{絶対|ぜったい}に{走|はし}らないで",
+   "tz": "绝对不要跑",
+   "te": "Whatever you do, don't run",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}の{夜|よる}、スーパーのすし{売|う}り{場|ば}。{健太|けんた}さんがすしをかごに{入|い}れようとすると、{美咲|みさき}さんがその{手|て}を{止|と}めた。",
+     "星期天晚上，超市的寿司柜台。健太正要把寿司放进篮子，美咲拦住了他的手。",
+     "Sunday evening, at the sushi counter in a supermarket. Kenta was about to put a pack in the basket when Misaki stopped his hand."
+    ],
+    [
+     "女",
+     "{待|ま}って。あと{八分|はっぷん}で、{半額|はんがく}になるから。",
+     "等等。再过八分钟就半价了。",
+     "Wait. It'll be half price in eight minutes."
+    ],
+    [
+     "男",
+     "{八分|はっぷん}？ どうしてわかるの？",
+     "八分钟？你怎么知道的？",
+     "Eight minutes? How do you know?"
+    ],
+    [
+     "女",
+     "{日曜日|にちようび}は{七時半|しちじはん}。シールを{持|も}った{店員|てんいん}さんが、あのドアから{出|で}てきて、{右|みぎ}から{順番|じゅんばん}にはっていくの。",
+     "星期天是七点半。店员拿着贴纸，从那扇门出来，从右边开始挨个儿贴。",
+     "On Sundays it's half past seven. A clerk comes out of that door with the stickers and puts them on one by one, starting from the right."
+    ],
+    [
+     "男",
+     "……{詳|くわ}しすぎるよ。{今日|きょう}も{七時半|しちじはん}とは{限|かぎ}らないだろう？",
+     "……你也太清楚了。不过，今天也不一定是七点半吧？",
+     "… You know far too much. But it won't necessarily be half past seven today, will it?"
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}。この{半年|はんとし}、{一分|いっぷん}も{遅|おく}れたことがないから。",
+     "放心。这半年来，一分钟都没晚过。",
+     "Don't worry. They haven't been a minute late in the last six months."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{向|む}かいの{棚|たな}の{前|まえ}で{待|ま}った。すしは、もう{二|ふた}つしか{残|のこ}っていない。{健太|けんた}さんは、{時計|とけい}とすしを{何度|なんど}も{見|み}た。",
+     "两人在对面的货架前等着。寿司只剩两盒了。健太一会儿看钟，一会儿看寿司。",
+     "They waited by the shelves opposite. Only two packs of sushi were left. Kenta kept looking from the clock to the sushi and back."
+    ],
+    [
+     "男",
+     "あっ、{一|ひと}つ{売|う}れた！ もう{買|か}おうよ。",
+     "啊，卖掉一盒了！现在就买吧。",
+     "Oh, one's gone! Let's just buy it now."
+    ],
+    [
+     "女",
+     "{慌|あわ}てることはないよ。{待|ま}っていると{思|おも}われないように、みそ{汁|しる}のことを{考|かんが}えて。",
+     "不用慌。别让人看出你在等，想想味噌汤。",
+     "There's no need to panic. Think about miso soup, so that nobody can tell you're waiting."
+    ],
+    [
+     "男",
+     "みそ{汁|しる}……。",
+     "味噌汤……",
+     "Miso soup …"
+    ],
+    [
+     "女",
+     "シールが{来|き}ても、{絶対|ぜったい}に{走|はし}らないで。{恥|は}ずかしいから。",
+     "贴纸来了也绝对不要跑。太丢人了。",
+     "And when the stickers come, whatever you do, don't run. It's embarrassing."
+    ],
+    [
+     "男",
+     "わかりました、{先生|せんせい}。",
+     "知道了，老师。",
+     "Yes, teacher."
+    ],
+    [
+     "",
+     "{七時半|しちじはん}ちょうどに、ドアが{開|あ}いた。ところが、{今日|きょう}の{店員|てんいん}は、{左|ひだり}からシールをはり{始|はじ}めた。{最後|さいご}のすしは、{一番|いちばん}{左|ひだり}にある。そこへ、{知|し}らない{男|おとこ}の{人|ひと}が{手|て}を{伸|の}ばした。",
+     "七点半整，门开了。可是，今天的店员是从左边开始贴的。最后一盒寿司就在最左边。这时，一个陌生男人伸出了手。",
+     "At exactly half past seven the door opened. But today's clerk began from the left. The last pack of sushi was at the far left, and a man they didn't know was reaching for it."
+    ],
+    [
+     "男",
+     "あ……。",
+     "啊……",
+     "Ah …"
+    ],
+    [
+     "",
+     "{健太|けんた}さんがそう{言|い}うか{言|い}わないかのうちに、{美咲|みさき}さんは、もう{隣|となり}にいなかった。",
+     "健太话音未落，美咲已经不在他身边了。",
+     "The sound had hardly left Kenta's mouth, and Misaki was no longer beside him."
+    ],
+    [
+     "女",
+     "……はい、{半額|はんがく}。",
+     "……给，半价。",
+     "… Here you are. Half price."
+    ],
+    [
+     "男",
+     "{今|いま}、{走|はし}ったよね。",
+     "你刚才跑了吧。",
+     "You ran just now, didn't you?"
+    ],
+    [
+     "女",
+     "{歩|ある}いたよ。{速|はや}く。",
+     "我是走的。走得快。",
+     "I walked. Quickly."
+    ],
+    [
+     "男",
+     "そこまでして、いくら{安|やす}くなるの？",
+     "费这么大劲，能便宜多少？",
+     "All that, and how much do you save?"
+    ],
+    [
+     "女",
+     "{四百円|よんひゃくえん}。{百回|ひゃっかい}で、いつか{開|ひら}く{店|みせ}のいすが、{二|ふた}つ{買|か}える。",
+     "四百日元。一百次，就能给我将来开的店买两把椅子。",
+     "400 yen. A hundred times that, and I can buy two chairs for the shop I'll open one day."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、しばらくシールを{見|み}ていた。それから、かごに{入|い}れてあったアイスを、そっと{元|もと}の{場所|ばしょ}に{戻|もど}した。",
+     "健太盯着贴纸看了一会儿。然后，他把篮子里的冰淇淋轻轻放了回去。",
+     "For a while Kenta looked at the sticker. Then he quietly took the ice cream out of the basket and put it back."
+    ],
+    [
+     "男",
+     "これも、{半額|はんがく}になるまで{待|ま}つよ。",
+     "这个，我也等到半价再买。",
+     "I'll wait for this to be half price too."
+    ],
+    [
+     "女",
+     "アイスは、{半額|はんがく}にならないよ。……{二人|ふたり}で{半分|はんぶん}ずつ{買|か}えば、{半額|はんがく}だけど。",
+     "冰淇淋不会半价的。……不过两个人一人出一半，就是半价了。",
+     "Ice cream never goes half price. … But if we each pay half, it's half price."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんは、どうして{急|いそ}いで{動|うご}いたのですか。",
+     "o": [
+      "{店員|てんいん}が、いつもより{早|はや}く{来|き}たから",
+      "{健太|けんた}さんが、{先|さき}に{走|はし}り{出|だ}したから",
+      "{最後|さいご}のすしが、{売|う}れてしまいそうだったから",
+      "アイスが、もう{半額|はんがく}になっていたから"
+     ],
+     "a": 3,
+     "x": "「最後のすし」就在最左边，而「知らない男の人が手を伸ばした」。店员是「七時半ちょうどに」来的，并没有提早。",
+     "xe": "「知らない男の人が手を伸ばした」, towards 「最後のすし」. The clerk was not early: 「七時半ちょうどに」."
+    },
+    {
+     "q": "{美咲|みさき}さんは、どうして{半額|はんがく}のすしを{買|か}うのですか。",
+     "o": [
+      "{自分|じぶん}の{店|みせ}のために、お{金|かね}をためたいから",
+      "{健太|けんた}さんに、アイスを{買|か}ってあげたいから",
+      "{安|やす}いすしのほうが、おいしいと{思|おも}うから",
+      "{店員|てんいん}に、{毎週|まいしゅう}{頼|たの}まれているから"
+     ],
+     "a": 1,
+     "x": "「百回で、いつか開く店のいすが、二つ買える」：一次省四百日元，是在为自己的店攒钱。",
+     "xe": "「百回で、いつか開く店のいすが、二つ買える」: she is saving, 400 yen at a time, for a shop of her own."
+    }
+   ],
+   "v": [
+    [
+     "売り場",
+     "売り場",
+     "うりば",
+     "柜台，卖场",
+     "counter, sales area"
+    ],
+    [
+     "半額",
+     "半額",
+     "はんがく",
+     "半价",
+     "half price"
+    ],
+    [
+     "順番に",
+     "順番に",
+     "じゅんばんに",
+     "按顺序",
+     "in order, one by one"
+    ],
+    [
+     "詳し",
+     "詳しい",
+     "くわしい",
+     "熟悉，详细",
+     "knowledgeable, detailed"
+    ],
+    [
+     "向かい",
+     "向かい",
+     "むかい",
+     "对面",
+     "opposite side"
+    ],
+    [
+     "棚",
+     "棚",
+     "たな",
+     "架子",
+     "shelf"
+    ],
+    [
+     "慌てる",
+     "慌てる",
+     "あわてる",
+     "慌张",
+     "to panic, be flustered"
+    ],
+    [
+     "伸ばした",
+     "伸ばす",
+     "のばす",
+     "伸出，伸长",
+     "to stretch out"
+    ],
+    [
+     "戻した",
+     "戻す",
+     "もどす",
+     "放回",
+     "to put back"
+    ]
+   ],
+   "g": [
+    [
+     "〜とは限らない",
+     "lesson55#5",
+     "「今日も七時半とは限らない」＝今天不一定也是七点半。",
+     "「今日も七時半とは限らない」: it need not be half past seven today."
+    ],
+    [
+     "〜か〜ないかのうちに",
+     "lesson48#6",
+     "「言うか言わないかのうちに」＝话音刚落、几乎同时。",
+     "「言うか言わないかのうちに」: he had hardly said it when …"
+    ],
+    [
+     "〜ことはない",
+     "lesson31#3",
+     "「慌てることはないよ」＝用不着慌。",
+     "「慌てることはないよ」: there is no need to panic."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "半額の課長",
+   "tz": "半价科长",
+   "te": "The half-price boss",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{課長|かちょう}"
+   },
+   "s": [
+    [
+     "",
+     "日曜日の夜、スーパーの総菜売り場。陳さんは、見慣れた後ろ姿に気がついた。課長だ。ところが、声をかけようとして、息をのんだ。コートの背中の真ん中に、「半額」の赤いシールが、しっかり貼りついている。",
+     "星期天晚上，超市的熟食区。小陈注意到一个熟悉的背影，是科长。可是正要打招呼，她倒吸了一口气。科长大衣的后背正中间，牢牢地贴着一张红色的「半价」贴纸。",
+     "Sunday evening, at the prepared-food counter of a supermarket. Ms. Chen noticed a familiar back. It was her section chief. But just as she was about to speak to him, she caught her breath. Right in the middle of the back of his coat, firmly stuck, was a red label: \"Half price\"."
+    ],
+    [
+     "女",
+     "課長、お買い物でいらっしゃいますか。",
+     "科长，您来买东西吗？",
+     "Good evening, sir. Are you doing your shopping?"
+    ],
+    [
+     "男",
+     "おお、陳さん。声、出るようになったのか。よかった、よかった。",
+     "哦，小陈。嗓子能出声了？太好了，太好了。",
+     "Oh, Ms. Chen. So you've got your voice back. Good, good."
+    ],
+    [
+     "女",
+     "おかげさまで。……あの、大変申し上げにくいのですが、お値段のことで。",
+     "托您的福。……那个，实在不好开口，是关于价格的事。",
+     "Yes, thank you. … Um, this is very hard to say, but it's about the price."
+    ],
+    [
+     "男",
+     "ああ、土鍋の値段か。休みの日まで、熱心だね。",
+     "啊，砂锅的价格吗？休息日还这么用心啊。",
+     "Ah, the price of the pot? Working even on your day off. Very keen."
+    ],
+    [
+     "女",
+     "いえ、土鍋ではなく、課長の、お値段です。",
+     "不，不是砂锅，是科长您的价格。",
+     "No, sir. Not the pot's price. Yours."
+    ],
+    [
+     "男",
+     "……僕の？",
+     "……我的？",
+     "… Mine?"
+    ],
+    [
+     "女",
+     "はい。ただいま、半額になっていらっしゃいます。",
+     "是的。您现在正在半价。",
+     "Yes. You are at present half price, sir."
+    ],
+    [
+     "",
+     "課長は、しばらく黙っていた。それから、深いため息をついた。",
+     "科长沉默了一会儿，然后深深地叹了口气。",
+     "For a while he said nothing. Then he gave a deep sigh."
+    ],
+    [
+     "男",
+     "厳しいなあ。まあ、僕の作ったフライパンは、売れなかったからね。",
+     "真严厉啊。唉，毕竟我做的平底锅没卖出去嘛。",
+     "That's harsh. Well, the frying pan I made didn't sell, after all."
+    ],
+    [
+     "女",
+     "違います！ 評価ではなく、事実を申し上げているんです！",
+     "不是的！我说的不是评价，是事实！",
+     "No, no! It isn't my opinion, sir, it's a fact!"
+    ],
+    [
+     "男",
+     "もっと厳しいじゃないか。",
+     "那不是更严厉了吗？",
+     "That's even harsher."
+    ],
+    [
+     "女",
+     "お背中です！ お背中に、シールが！",
+     "是后背！您后背上有贴纸！",
+     "Your back, sir! There's a label on your back!"
+    ],
+    [
+     "",
+     "陳さんは、シールをはがして見せた。課長は目を丸くした。さっき、混んだ通路で、シールを貼っている店員とぶつかったのだという。",
+     "小陈把贴纸揭下来给科长看。科长瞪圆了眼睛。据说刚才在拥挤的过道里，他和正在贴贴纸的店员撞了一下。",
+     "Ms. Chen peeled off the label and showed him. His eyes grew round. A little earlier, he said, in the crowded aisle, he had bumped into an assistant who was putting labels on."
+    ],
+    [
+     "男",
+     "それにしても、誰か教えてくれてもいいのに。僕は、この店を三周したんだよ。",
+     "话说回来，总该有人告诉我一声吧。我可是在这店里转了三圈啊。",
+     "Even so, somebody might have told me. I've been three times round this shop."
+    ],
+    [
+     "女",
+     "三周も……。",
+     "三圈……",
+     "Three times …"
+    ],
+    [
+     "男",
+     "つまり、半額でも、誰も手を出さなかったわけだ。",
+     "也就是说，就算半价，也没人伸手。",
+     "In other words, even at half price nobody would take me."
+    ],
+    [
+     "女",
+     "とんでもない！ 課長は、値引きの対象外でございます！",
+     "哪里的话！科长您不在打折范围之内！",
+     "Certainly not! You are excluded from all discounts, sir!"
+    ],
+    [
+     "男",
+     "……それ、今度、みんなの前でも言ってくれないかな。で、そのシールは？",
+     "……这话，下次能不能当着大家的面也说一遍？对了，那张贴纸呢？",
+     "… Could you say that again some time, in front of everyone? By the way, where's that label?"
+    ],
+    [
+     "",
+     "陳さんは、自分の手を見た。何もない。頭を下げた拍子に、飛んでいったらしい。少し先を、立派な身なりの紳士が、ゆっくりと歩いていく。その背中に、赤いものが見えた。",
+     "小陈看了看自己的手，什么都没有，看来是鞠躬的时候飞走了。前面不远处，一位衣着讲究的绅士正慢慢走着。他的后背上，有个红色的东西。",
+     "Ms. Chen looked at her hand. There was nothing there. It must have flown off as she bowed. A little way ahead a very well-dressed gentleman was walking slowly along. On his back was something red."
+    ],
+    [
+     "女",
+     "……課長。今度は、課長がおっしゃってください。",
+     "……科长，这次请您去说。",
+     "… Sir. This time, would you please tell him?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんが「半額になっていらっしゃいます」と言ったのは、なぜか。",
+     "o": [
+      "課長の作った商品が、安く売られていたから",
+      "課長の仕事ぶりに、不満を持っていたから",
+      "課長の背中に、割引のシールがついていたから",
+      "課長が、半額の総菜ばかり選んでいたから"
+     ],
+     "a": 3,
+     "x": "大衣后背上贴着「半額」的红色贴纸。她说的是「評価ではなく、事実」，是科长自己误以为在批评他。",
+     "xe": "There is a half-price label on the back of his coat, and what she reports is 「評価ではなく、事実」. It is he who takes it for criticism."
+    },
+    {
+     "q": "最後に陳さんが頼んだのは、どんなことか。",
+     "o": [
+      "紳士に、シールのことを伝えること",
+      "会社で、みんなの前でほめてくれること",
+      "店員に、シールを返しに行くこと",
+      "土鍋の値段を、自分の代わりに決めること"
+     ],
+     "a": 1,
+     "x": "手里的贴纸不见了，绅士的「背中に、赤いものが見えた」。刚才是她开口，所以「今度は、課長が」去告诉对方。当众夸奖是科长对她的请求。",
+     "xe": "The label has gone from her hand, and 「背中に、赤いものが見えた」. She did the telling last time, so 「今度は、課長が」. Praise in front of everyone is what he had asked of her."
+    }
+   ],
+   "v": [
+    [
+     "総菜",
+     "総菜",
+     "そうざい",
+     "熟食，现成菜",
+     "prepared food"
+    ],
+    [
+     "後ろ姿",
+     "後ろ姿",
+     "うしろすがた",
+     "背影",
+     "the sight of someone from behind"
+    ],
+    [
+     "息をのんだ",
+     "息をのむ",
+     "いきをのむ",
+     "倒吸一口气",
+     "catch one's breath"
+    ],
+    [
+     "評価",
+     "評価",
+     "ひょうか",
+     "评价",
+     "assessment, opinion of someone's worth"
+    ],
+    [
+     "はがして",
+     "はがす",
+     "はがす",
+     "揭下，剥下",
+     "peel off"
+    ],
+    [
+     "通路",
+     "通路",
+     "つうろ",
+     "过道",
+     "aisle"
+    ],
+    [
+     "手を出さなかった",
+     "手を出す",
+     "てをだす",
+     "伸手，出手（去拿、去买）",
+     "reach for, go for"
+    ],
+    [
+     "値引き",
+     "値引き",
+     "ねびき",
+     "减价，打折",
+     "discount"
+    ],
+    [
+     "対象外",
+     "対象外",
+     "たいしょうがい",
+     "不在范围之内",
+     "not covered, excluded"
+    ],
+    [
+     "身なり",
+     "身なり",
+     "みなり",
+     "衣着，打扮",
+     "dress, appearance"
+    ]
+   ],
+   "g": [
+    [
+     "それにしても",
+     "lesson73#1",
+     "「それにしても、誰か教えてくれてもいいのに」＝话虽如此，总该有人告诉我吧。先承认前面的情况，再说仍然想不通的地方。",
+     "「それにしても、誰か教えてくれてもいいのに」: even so. Accepts what was said, then adds what still seems wrong."
+    ],
+    [
+     "〜わけだ",
+     "lesson26#1",
+     "「誰も手を出さなかったわけだ」＝也就是说，没人伸手。从事实推出结论。",
+     "「誰も手を出さなかったわけだ」: so in other words. Draws the conclusion from the facts."
+    ],
+    [
+     "〜ていらっしゃる",
+     "lesson27#2",
+     "「半額になっていらっしゃいます」：「いらっしゃる」是「いる」的尊敬语。这么客气地说人「半价」，好笑就在这里。",
+     "「半額になっていらっしゃいます」: いらっしゃる is the honorific of いる. Telling someone so respectfully that he is half price is the joke."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "割引シールの一手",
+   "tz": "折扣贴纸的一着棋",
+   "te": "A move with a discount sticker",
+   "s": [
+    [
+     "",
+     "日曜の夜七時五十分。閉店を前にしたスーパーの鮮魚売り場で、割引シールの束を手に、柱の陰から客の様子をうかがう男性がいる。若いころは、将棋のプロを目指していたという。",
+     "星期天晚上七点五十分。即将打烊的超市鲜鱼柜台旁，一位男士手拿一叠折扣贴纸，躲在柱子后面观察顾客。据说他年轻时立志当职业将棋棋手。",
+     "Ten to eight on a Sunday evening. By the fish counter of a supermarket about to close, a man with a roll of discount stickers watches the customers from behind a pillar. In his youth, I'm told, he meant to become a professional shogi player."
+    ],
+    [
+     "女",
+     "今は、何をなさっているところですか。",
+     "您现在是在做什么？",
+     "What are you doing at the moment?"
+    ],
+    [
+     "男",
+     "形勢を読んでいます。惣菜の前に二人、肉に三人。皆さん、買い物をするふりをして、私の手元を見ている。今ここで貼れば、押し寄せます。",
+     "在判断局势。熟食前两人，肉柜三人。大家装作在购物，其实都盯着我的手。现在一贴，就会涌过来。",
+     "Reading the position. Two in front of the ready meals, three at the meat. They all pretend to be shopping, but they're watching my hands. Stick one on now, and they'd rush in."
+    ],
+    [
+     "女",
+     "それで、どう動くんでしょう。",
+     "那您怎么走下一步？",
+     "So what's your move?"
+    ],
+    [
+     "男",
+     "まず、豆腐に貼ります。そちらへ人が流れたところで、肉。刺身は最後です。将棋は二十六でやめましたが、なに、盤が売り場に替わったまでのことですよ。",
+     "先贴豆腐。等人往那边流动了，再贴肉。生鱼片最后。将棋我二十六岁就放弃了，没什么，不过是棋盘换成了卖场而已。",
+     "First the tofu. When people drift that way, the meat. Sashimi last. I gave up shogi at twenty-six, but there, it's only that the board has turned into a shop floor."
+    ],
+    [
+     "女",
+     "勝ち負けは、どこで決まりますか。",
+     "输赢怎么定呢？",
+     "What counts as winning?"
+    ],
+    [
+     "男",
+     "売れ残りを出さず、押し合いもなく、皆さんに行き渡れば私の勝ち。勝率は悪くありません。ただ、四年間、一度も勝てない相手がいましてね。",
+     "没有剩货，也没人推挤，大家都买得到，就算我赢。胜率还不错。只是有个对手，四年来我一次都没赢过。",
+     "If nothing's left over, nobody shoves, and it goes round, I win. My record's not bad. But there's one opponent I haven't beaten in four years."
+    ],
+    [
+     "女",
+     "どんな{方|かた}ですか。",
+     "是什么样的人？",
+     "Who?"
+    ],
+    [
+     "男",
+     "八十前後の、小柄なご婦人です。刺身には目もくれず、みかんを選んでいる。ところが、私がシールを貼るや否や、いちばんいい一皿が、もうかごの中にあるんです。",
+     "八十上下、个子小小的老太太。她看都不看生鱼片，只顾挑橘子。可我贴纸刚贴上，最好的那盘就已经在她篮子里了。",
+     "A small lady of around eighty. She's choosing mandarins, without so much as a glance at the sashimi. Yet the instant my sticker's on, the best tray is already in her basket."
+    ],
+    [
+     "女",
+     "今日も、いらしているんですか。",
+     "今天也来了吗？",
+     "Is she here tonight?"
+    ],
+    [
+     "男",
+     "それが、七時に来て、もう帰られました。刺身の上等なのを、二つ。定価のままで。",
+     "她七点来，已经走了。买了两盒上等的生鱼片。按原价。",
+     "She came at seven and has already gone. Two trays of the best sashimi. At full price."
+    ],
+    [
+     "女",
+     "定価で。",
+     "原价？",
+     "Full price."
+    ],
+    [
+     "男",
+     "「今夜は、息子が帰ってくるの」と。四年目にして、初めて声をかけられました。戦う前に席を立たれて……正直、こたえましたね。",
+     "她说：「今晚我儿子回来。」四年了，她头一回跟我说话。还没开战对手就离席了……说实话，挺失落的。",
+     "\"My son's coming home tonight,\" she said. In our fourth year, the first words she'd ever spoken to me. My opponent got up before the game began … It hit me, to be honest."
+    ],
+    [
+     "女",
+     "では、今夜は不戦勝ですか。",
+     "那今晚算不战而胜？",
+     "So tonight you win by default?"
+    ],
+    [
+     "男",
+     "いえ、完敗です。帰り際に、もうひと言、こう言われまして。「あなた、その柱、体が半分出てるわよ」。",
+     "不，是完败。她临走又补了一句：「我说你呀，那根柱子，你半个身子都露在外面呢。」",
+     "No, I was crushed. As she left she said one more thing. \"You know, dear, half of you sticks out from behind that pillar.\""
+    ],
+    [
+     "",
+     "八時、閉店を告げる音楽が流れ始めた。男性は柱の陰を出て、堂々と、刺身へ向かっていった。",
+     "八点，打烊的音乐响起。他从柱子后面走出来，堂堂正正地朝生鱼片走去。",
+     "At eight the closing music began. He stepped out from behind the pillar and, head high, made for the sashimi."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が最初に豆腐にシールを貼るのは、なぜか。",
+     "o": [
+      "豆腐が、いちばん売れ残りやすいから",
+      "客の流れを、刺身や肉からそらすため",
+      "豆腐を買いたい客が、待っているから",
+      "老婦人に、先に買ってもらうため"
+     ],
+     "a": 2,
+     "x": "「そちらへ人が流れたところで、肉。刺身は最後です」，先把人引开。",
+     "xe": "「そちらへ人が流れたところで、肉。刺身は最後です」: he draws people away first."
+    },
+    {
+     "q": "男性が今夜を「完敗」と言うのは、なぜか。",
+     "o": [
+      "刺身が、たくさん売れ残ったから",
+      "客が押し寄せて、混乱したから",
+      "隠れていたことも、見抜かれていたから",
+      "老婦人が、割引で刺身を買ったから"
+     ],
+     "a": 3,
+     "x": "她说「体が半分出てるわよ」：躲在柱子后也早被看穿了。而且她今晚是按「定価」买的。",
+     "xe": "「体が半分出てるわよ」: she had seen through his hiding place all along. And tonight she paid 「定価」."
+    }
+   ],
+   "v": [
+    [
+     "束",
+     "束",
+     "たば",
+     "一叠，一束",
+     "bundle"
+    ],
+    [
+     "うかがう",
+     "うかがう",
+     "うかがう",
+     "观察，窥探",
+     "to watch for, to size up"
+    ],
+    [
+     "形勢",
+     "形勢",
+     "けいせい",
+     "局势",
+     "the state of play"
+    ],
+    [
+     "惣菜",
+     "惣菜",
+     "そうざい",
+     "熟食，家常菜",
+     "ready-made dishes"
+    ],
+    [
+     "押し寄せます",
+     "押し寄せる",
+     "おしよせる",
+     "蜂拥而来",
+     "to surge in"
+    ],
+    [
+     "行き渡れば",
+     "行き渡る",
+     "いきわたる",
+     "普及，人人都有",
+     "to go round, to reach everyone"
+    ],
+    [
+     "目もくれず",
+     "目もくれない",
+     "めもくれない",
+     "看都不看",
+     "not to give a glance"
+    ],
+    [
+     "こたえました",
+     "こたえる",
+     "こたえる",
+     "（打击）够受的",
+     "to hit one hard"
+    ],
+    [
+     "不戦勝",
+     "不戦勝",
+     "ふせんしょう",
+     "不战而胜",
+     "a win by default"
+    ],
+    [
+     "完敗",
+     "完敗",
+     "かんぱい",
+     "彻底失败",
+     "total defeat"
+    ]
+   ],
+   "g": [
+    [
+     "〜までのことだ",
+     "lesson85#2",
+     "「替わったまでのことですよ」＝不过是换了而已。",
+     "「替わったまでのことですよ」: it has merely changed, that's all."
+    ],
+    [
+     "〜や否や",
+     "lesson76#2",
+     "「貼るや否や」＝刚一贴上就。",
+     "「貼るや否や」: the instant I stick it on."
+    ],
+    [
+     "〜にして",
+     "lesson79#3",
+     "「四年目にして、初めて」＝到了第四年才第一次。",
+     "「四年目にして、初めて」: only in the fourth year, for the first time."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{店員|てんいん}"
+   }
+  }
+ ]
+}

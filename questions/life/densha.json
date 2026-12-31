@@ -1,0 +1,1103 @@
+{
+ "slug": "densha",
+ "ja": "{電車|でんしゃ}が{来|こ}ない",
+ "zh": "电车晚点",
+ "en": "The train is late",
+ "nz": "电车晚点时，车站会发「遅延証明書」（延误证明），上班上学迟到时可以拿出来。现在网上也能打开。",
+ "ne": "When a train is late the station gives out a 遅延証明書, a slip you can show at work or school. Today you can open it on the web too.",
+ "pic": "A Japanese station platform on a winter morning: a line of people in coats waiting behind the yellow tiles, seen from behind, empty rails, breath in the cold air",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{猫|ねこ}は {大丈夫|だいじょうぶ}ですか",
+   "tz": "猫没事吧？",
+   "te": "Is the cat all right?",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の {朝|あさ}、{駅|えき}に {電車|でんしゃ}が {来|き}ません。リンさんと けんさんは {九時|くじ}から {授業|じゅぎょう}が あります。",
+     "星期五早上，车站里电车迟迟不来。小琳和阿健九点有课。",
+     "Friday morning. No train comes to the station. Lin and Ken have a class at nine."
+    ],
+    [
+     "女",
+     "{今|いま}の {放送|ほうそう}は {何|なん}ですか。",
+     "刚才广播说什么？",
+     "What did they just say?"
+    ],
+    [
+     "男",
+     "「{電車|でんしゃ}の {前|まえ}に {猫|ねこ}が いますから、{少|すこ}し {待|ま}って ください」と {言|い}いました。",
+     "说「电车前面有只猫，请稍等」。",
+     "\"There is a cat in front of the train. Please wait a little.\""
+    ],
+    [
+     "女",
+     "えっ、{猫|ねこ}！ {大|おお}きいですか、{小|ちい}さいですか。",
+     "啊，猫！大的还是小的？",
+     "What, a cat? A big one or a small one?"
+    ],
+    [
+     "男",
+     "わかりません。もう {八時半|はちじはん}です。{授業|じゅぎょう}は {大丈夫|だいじょうぶ}でしょうか。",
+     "不知道。已经八点半了。上课来得及吗？",
+     "I don't know. It's half past eight already. I wonder if we'll be all right for class."
+    ],
+    [
+     "女",
+     "{猫|ねこ}は {大丈夫|だいじょうぶ}でしょうか。",
+     "猫没事吧？",
+     "I wonder if the cat is all right."
+    ],
+    [
+     "",
+     "{五分後|ごふんご}、また {放送|ほうそう}が ありました。「{猫|ねこ}は {今|いま}、{電車|でんしゃ}の {下|した}に います」。",
+     "五分钟后又有广播：「猫现在在电车下面」。",
+     "Five minutes later came another announcement: \"The cat is now under the train.\""
+    ],
+    [
+     "男",
+     "{見|み}て ください。{駅|えき}の {人|ひと}が {魚|さかな}を {持|も}って {走|はし}って います。",
+     "你看，车站的人拿着鱼在跑。",
+     "Look. Someone from the station is running with a fish."
+    ],
+    [
+     "",
+     "もう だれも {時計|とけい}を {見|み}て いません。{駅|えき}の {人|ひと}が {言|い}いました。「{猫|ねこ}が {出|で}ました！ {元気|げんき}です！」",
+     "已经没有人看表了。车站的人说：「猫出来了！很精神！」",
+     "Nobody was looking at the clock any more. Someone from the station said, \"The cat is out! It's fine!\""
+    ],
+    [
+     "",
+     "{九時半|くじはん}、{二人|ふたり}は {大学|だいがく}の {駅|えき}で {紙|かみ}を もらって、{教室|きょうしつ}へ {走|はし}りました。",
+     "九点半，两人在大学那一站领了证明晚点的纸，跑向教室。",
+     "At half past nine, at the station by the university, they got a slip about the delay and ran to the classroom."
+    ],
+    [
+     "男",
+     "{先生|せんせい}、すみません。{猫|ねこ}で {電車|でんしゃ}が {遅|おく}れました。これ、{駅|えき}の {紙|かみ}です。",
+     "老师，对不起。因为猫，电车晚点了。这是车站的纸。",
+     "I'm sorry. The train was late because of a cat. Here is the slip from the station."
+    ],
+    [
+     "",
+     "{先生|せんせい}は {紙|かみ}を {見|み}ませんでした。「それで、{猫|ねこ}は？」と {聞|き}きました。",
+     "老师没有看那张纸，而是问：「那猫呢？」",
+     "The teacher didn't look at the slip, but asked, \"And the cat?\""
+    ],
+    [
+     "女",
+     "{元気|げんき}です。{魚|さかな}も {食|た}べました！",
+     "很精神，还吃了鱼！",
+     "It's fine. It ate the fish, too!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{電車|でんしゃ}は どうして {来|き}ませんでしたか。",
+     "o": [
+      "{雪|ゆき}が たくさん {降|ふ}りましたから",
+      "{電車|でんしゃ}の {前|まえ}に {猫|ねこ}が いましたから",
+      "{駅|えき}の {時計|とけい}が {壊|こわ}れましたから",
+      "{駅|えき}の {人|ひと}が {魚|さかな}を {買|か}いに {行|い}きましたから"
+     ],
+     "a": 2,
+     "x": "「電車の前に猫がいますから、少し待ってください」。鱼是后来拿来引猫出来的。",
+     "xe": "「電車の前に猫がいますから、少し待ってください」. The fish came later, to get the cat out."
+    },
+    {
+     "q": "{先生|せんせい}は {二人|ふたり}に {何|なに}を {聞|き}きましたか。",
+     "o": [
+      "{電車|でんしゃ}の {時間|じかん}",
+      "{二人|ふたり}の {名前|なまえ}",
+      "{試験|しけん}の こと",
+      "{猫|ねこ}の こと"
+     ],
+     "a": 4,
+     "x": "「それで、猫は？」。老师没看那张纸，也更关心猫。",
+     "xe": "「それで、猫は？」. The teacher didn't even look at the slip; the cat came first."
+    }
+   ],
+   "v": [
+    [
+     "授業",
+     "授業",
+     "じゅぎょう",
+     "课",
+     "class, lesson"
+    ],
+    [
+     "放送",
+     "放送",
+     "ほうそう",
+     "广播",
+     "announcement, broadcast"
+    ],
+    [
+     "猫",
+     "猫",
+     "ねこ",
+     "猫",
+     "cat"
+    ],
+    [
+     "下",
+     "下",
+     "した",
+     "下面",
+     "under, below"
+    ],
+    [
+     "時計",
+     "時計",
+     "とけい",
+     "钟表",
+     "clock, watch"
+    ],
+    [
+     "遅れました",
+     "遅れる",
+     "おくれる",
+     "迟到，晚点",
+     "to be late"
+    ],
+    [
+     "大学",
+     "大学",
+     "だいがく",
+     "大学",
+     "university"
+    ]
+   ],
+   "g": [
+    [
+     "〜でしょうか",
+     "lesson13#1",
+     "「大丈夫でしょうか」＝不知道有没有事。带着担心的猜测。",
+     "「大丈夫でしょうか」: I wonder if it's all right."
+    ],
+    [
+     "〜がいる",
+     "lesson17#1",
+     "「猫がいます」＝有猫。人和动物用「いる」。",
+     "「猫がいます」: there is a cat. People and animals take いる."
+    ],
+    [
+     "で（原因）",
+     "lesson02#3",
+     "「猫で電車が遅れました」＝因为猫，电车晚点了。「で」表示原因。",
+     "「猫で電車が遅れました」: the train was late because of a cat. で gives the cause."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{電車|でんしゃ}が{来|く}るまで",
+   "tz": "在电车来之前",
+   "te": "Until the Train Comes",
+   "s": [
+    [
+     "",
+     "「ただいま、{電車|でんしゃ}が{二十分|にじゅっぷん}ほど{遅|おく}れております」。{金曜日|きんようび}の{朝|あさ}、さくらさんは、{駅|えき}のホームで{何度|なんど}も{時計|とけい}を{見|み}ていました。{隣|となり}にも、{時計|とけい}を{見|み}ている{人|ひと}がいました。{担任|たんにん}の{先生|せんせい}でした。",
+     "「目前，电车晚点约二十分钟。」星期五早上，小樱在站台上一遍遍地看表。旁边也有个人在看表，是她的班主任。",
+     "\"Trains are running about twenty minutes late.\" On Friday morning Sakura stood on the platform, looking at the clock again and again. So was the person beside her. It was her teacher."
+    ],
+    [
+     "女",
+     "あっ、{先生|せんせい}。おはようございます。",
+     "啊，老师，早上好。",
+     "Oh! Good morning, sir."
+    ],
+    [
+     "男",
+     "おはよう。",
+     "早。",
+     "Good morning."
+    ],
+    [
+     "女",
+     "{一時間目|いちじかんめ}、{数学|すうがく}のテストですよね。",
+     "第一节课是数学考试吧？",
+     "We have the maths test first thing, don't we?"
+    ],
+    [
+     "男",
+     "うん。でも、{始|はじ}まらないよ。テストの{紙|かみ}は、ここにあるから。",
+     "嗯。不过开始不了，因为卷子在我这儿。",
+     "Yes. But it won't start. The test papers are in here."
+    ],
+    [
+     "",
+     "{先生|せんせい}は、かばんを{軽|かる}くたたきました。さくらさんは、{遅|おく}れている{電車|でんしゃ}が、{少|すこ}し{好|す}きになりました。",
+     "老师轻轻拍了拍包。小樱开始有点喜欢上这趟晚点的电车了。",
+     "He patted his bag. Sakura began to like the late train a little."
+    ],
+    [
+     "男",
+     "ところで、{進路|しんろ}の{紙|かみ}は{今日|きょう}までだよ。{大学|だいがく}で{何|なに}を{勉強|べんきょう}したいか、もう{書|か}いた？",
+     "对了，志愿表今天就要交了。想在大学学什么，写好了吗？",
+     "By the way, the form about your plans is due today. Have you written what you want to study at university?"
+    ],
+    [
+     "女",
+     "あ……それは、まだ{考|かんが}えているところです。",
+     "啊……那个，我还在想。",
+     "Oh... I'm still thinking about it."
+    ],
+    [
+     "男",
+     "そうか。{電車|でんしゃ}が{来|く}るまで、{時間|じかん}はたくさんあるよ。",
+     "这样啊。在电车来之前，时间多得很哦。",
+     "I see. Well, there's plenty of time until the train comes."
+    ],
+    [
+     "",
+     "さくらさんは、しばらく{靴|くつ}を{見|み}ていました。それから、かばんの{奥|おく}から、{小|ちい}さく{折|お}った{紙|かみ}を{出|だ}しました。",
+     "小樱盯着鞋子看了一会儿，然后从包的最里面，拿出一张折得小小的纸。",
+     "For a while Sakura looked at her shoes. Then, from the bottom of her bag, she took out a sheet of paper folded very small."
+    ],
+    [
+     "男",
+     "もう{書|か}いてあるじゃないか。……「{建築|けんちく}」。{家|いえ}を{建|た}てる{勉強|べんきょう}だね。",
+     "这不是已经写好了嘛……「建築」，盖房子的学问啊。",
+     "But you've already filled it in... \"Architecture.\" Learning to build houses."
+    ],
+    [
+     "女",
+     "{父|ちち}には、まだ{言|い}わないでください。{入|はい}れるかどうか、わからないので。",
+     "请先别告诉我爸。还不知道考不考得上呢。",
+     "Please don't tell my father yet. I don't know if I can get in."
+    ],
+    [
+     "男",
+     "わかった。{約束|やくそく}する。……あ、{来|き}たね。",
+     "知道了，我保证……啊，车来了。",
+     "All right. I promise... Ah, here it comes."
+    ],
+    [
+     "",
+     "{学校|がっこう}の{駅|えき}で、{二人|ふたり}は、{遅延証明書|ちえんしょうめいしょ}をもらう{長|なが}い{列|れつ}に{並|なら}びました。",
+     "到了学校那一站，两人排进了领晚点证明的长队。",
+     "At the school's station they joined the long line for a certificate that the train was late."
+    ],
+    [
+     "女",
+     "えっ、{先生|せんせい}も、もらうんですか。",
+     "咦，老师也要领吗？",
+     "Oh, do you need one too?"
+    ],
+    [
+     "男",
+     "もちろん。{校長|こうちょう}{先生|せんせい}は、{厳|きび}しいんだよ。",
+     "当然。校长可严了。",
+     "Of course. The headmaster is very strict."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{数学|すうがく}のテストは、どうして{始|はじ}まりませんか。",
+     "o": [
+      "{先生|せんせい}がテストの{紙|かみ}を{持|も}っているから",
+      "さくらさんがまだ{勉強|べんきょう}していないから",
+      "{校長|こうちょう}{先生|せんせい}が{遅|おく}れているから",
+      "{先生|せんせい}が{紙|かみ}を{忘|わす}れてきたから"
+     ],
+     "a": 1,
+     "x": "「テストの紙は、ここにあるから」：卷子在老师包里，老师自己也被困在站台上。",
+     "xe": "「テストの紙は、ここにあるから」: the papers are in his bag, and he is stuck on the platform too."
+    },
+    {
+     "q": "さくらさんは、{進路|しんろ}の{紙|かみ}をどうしていましたか。",
+     "o": [
+      "まだ{何|なに}も{書|か}いていなかった",
+      "{家|いえ}に{忘|わす}れてきてしまった",
+      "もう{書|か}いて、かばんに{入|い}れていた",
+      "もうお{父|とう}さんに{見|み}せていた"
+     ],
+     "a": 3,
+     "x": "她嘴上说还在想，其实「もう書いてあるじゃないか」，折得小小的藏在包里。爸爸还不知道。",
+     "xe": "She says she is still thinking, but 「もう書いてあるじゃないか」. It was folded small in her bag. Her father doesn't know yet."
+    }
+   ],
+   "v": [
+    [
+     "遅れて",
+     "遅れる",
+     "おくれる",
+     "晚点，迟到",
+     "to be late"
+    ],
+    [
+     "担任",
+     "担任",
+     "たんにん",
+     "班主任",
+     "homeroom teacher"
+    ],
+    [
+     "進路",
+     "進路",
+     "しんろ",
+     "（毕业后的）去向，志愿",
+     "plans after school, path"
+    ],
+    [
+     "大学",
+     "大学",
+     "だいがく",
+     "大学",
+     "university"
+    ],
+    [
+     "折った",
+     "折る",
+     "おる",
+     "折",
+     "to fold"
+    ],
+    [
+     "建築",
+     "建築",
+     "けんちく",
+     "建筑",
+     "architecture"
+    ],
+    [
+     "約束する",
+     "約束する",
+     "やくそくする",
+     "约定，保证",
+     "to promise"
+    ],
+    [
+     "遅延証明書",
+     "遅延証明書",
+     "ちえんしょうめいしょ",
+     "晚点证明",
+     "certificate that the train was late"
+    ],
+    [
+     "厳しい",
+     "厳しい",
+     "きびしい",
+     "严格",
+     "strict"
+    ]
+   ],
+   "g": [
+    [
+     "〜かどうか",
+     "lesson32#2",
+     "「入れるかどうか、わからない」＝不知道考不考得上。",
+     "「入れるかどうか」: whether I can get in or not."
+    ],
+    [
+     "謙譲語・丁重語（おります）",
+     "lesson28#1",
+     "「遅れております」是「遅れています」的郑重说法，广播里常听到。",
+     "「遅れております」 is the formal form of 遅れています, common in announcements."
+    ],
+    [
+     "〜てある",
+     "lesson24#2",
+     "「もう書いてあるじゃないか」＝这不是已经写好了吗。",
+     "「書いてある」: it has been written, and there it is."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{先生|せんせい}"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{社長|しゃちょう}と{四十分|よんじゅっぷん}",
+   "tz": "和社长的四十分钟",
+   "te": "Forty minutes with the president",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{朝|あさ}、{電車|でんしゃ}が{四十分|よんじゅっぷん}も{遅|おく}れた。その{日|ひ}の{夜|よる}、{健太|けんた}さんは{遅延|ちえん}{証明|しょうめい}{書|しょ}を{持|も}ったまま、カフェに{来|き}た。",
+     "星期五早上，电车晚点了四十分钟。当天晚上，健太拿着晚点证明来到咖啡馆。",
+     "On Friday morning the train was forty minutes late. That evening Kenta came to the café with the delay certificate still in his hand."
+    ],
+    [
+     "女",
+     "それ、{会社|かいしゃ}に{出|だ}すものじゃないの？",
+     "那个不是要交给公司的吗？",
+     "Aren't you supposed to hand that in at work?"
+    ],
+    [
+     "男",
+     "{出|だ}さなくてもよかったんだ。{社長|しゃちょう}も、{一緒|いっしょ}に{遅|おく}れたから。",
+     "不用交了。因为社长也一起迟到了。",
+     "I didn't need to. The president was late too, together with me."
+    ],
+    [
+     "女",
+     "{社長|しゃちょう}と{一緒|いっしょ}に？",
+     "和社长一起？",
+     "Together with you?"
+    ],
+    [
+     "男",
+     "ホームで{待|ま}っていて、ふと{横|よこ}を{見|み}たら、{社長|しゃちょう}が{立|た}ってた。{逃|に}げようとしたけど、{人|ひと}が{多|おお}くて{一歩|いっぽ}も{動|うご}けなかった。",
+     "我在站台上等车，无意中往旁边一看，社长就站在那儿。我想逃，可人太多，一步都动不了。",
+     "I was waiting on the platform, and when I glanced to the side, there he was. I tried to get away, but it was so crowded I couldn't move a step."
+    ],
+    [
+     "女",
+     "それは{大変|たいへん}だったね。{何|なに}を{話|はな}したの？",
+     "那可真够受的。你们聊了什么？",
+     "Poor you. What did you talk about?"
+    ],
+    [
+     "男",
+     "こんなときのために、{話|はな}すことのリストを{作|つく}ってあったんだ。{一番|いちばん}が{天気|てんき}で、{二番|にばん}が{犬|いぬ}。",
+     "为了这种时候，我早就准备了一张话题清单。第一是天气，第二是狗。",
+     "I'd made a list of things to say for just such a moment. Number one, the weather. Number two, dogs."
+    ],
+    [
+     "女",
+     "{準備|じゅんび}がいいね。",
+     "准备得真周到。",
+     "Well prepared."
+    ],
+    [
+     "男",
+     "ところが、{社長|しゃちょう}のほうから{先|さき}に{言|い}ったんだよ。「{今日|きょう}は{寒|さむ}いですね」って。",
+     "可是，社长先开口了，说：「今天真冷啊。」",
+     "But then he spoke first. \"It's cold today, isn't it?\""
+    ],
+    [
+     "女",
+     "うん。",
+     "嗯。",
+     "Mm."
+    ],
+    [
+     "男",
+     "そして、{少|すこ}し{考|かんが}えて、「ところで、{犬|いぬ}は{好|す}きですか」。",
+     "然后想了想，又说：「对了，你喜欢狗吗？」",
+     "Then he thought for a moment and said, \"By the way, do you like dogs?\""
+    ],
+    [
+     "女",
+     "……へえ。",
+     "……是吗。",
+     "… Really."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、カップをふき{始|はじ}めた。もう{乾|かわ}いているカップだった。{昨日|きのう}、{名前|なまえ}も{知|し}らない{客|きゃく}にその{話|はなし}をすすめたのは、{美咲|みさき}さんだったのだ。",
+     "美咲开始擦杯子，那杯子其实早就干了。昨天向一位不知姓名的客人推荐这个话题的，正是美咲。",
+     "Misaki began to dry a cup. The cup was dry already. It was she who, the day before, had suggested that very topic to a customer whose name she didn't know."
+    ],
+    [
+     "男",
+     "{話|はなし}だけでなく、{順番|じゅんばん}も、{僕|ぼく}のリストと{同|おな}じなんだ。{社長|しゃちょう}は、{人|ひと}の{心|こころ}が{読|よ}めるのかもしれない。",
+     "不光是话题，连顺序都和我的清单一样。社长说不定会读心术。",
+     "Not just the topics, even the order was the same as on my list. Maybe he can read people's minds."
+    ],
+    [
+     "女",
+     "……そうかもしれないね。それで、{何分|なんぷん}{話|はな}したの？",
+     "……也许吧。那你们聊了多久？",
+     "… Maybe he can. So how long did you talk?"
+    ],
+    [
+     "男",
+     "{電車|でんしゃ}が{来|く}るまで、ずっと{犬|いぬ}の{話|はなし}。{意外|いがい}に{楽|たの}しかったよ。",
+     "一直聊狗，直到电车来。意外地开心。",
+     "About dogs, right up until the train came. It was surprisingly fun."
+    ],
+    [
+     "女",
+     "よかったじゃない。{社長|しゃちょう}さん、どんな{犬|いぬ}を{飼|か}ってるって？",
+     "那不是挺好的吗。社长说他养的是什么狗？",
+     "I'm glad. What kind of dog did he say he has?"
+    ],
+    [
+     "男",
+     "それが、{飼|か}ってないんだって。{僕|ぼく}も{飼|か}ってないし。",
+     "这个嘛，他说没养。我也没养。",
+     "Well, he says he hasn't got one. And neither have I."
+    ],
+    [
+     "女",
+     "……{二人|ふたり}とも、{飼|か}っていないのに、{四十分|よんじゅっぷん}も？",
+     "……两个人都没养狗，居然聊了四十分钟？",
+     "… Neither of you has a dog, and you talked for forty minutes?"
+    ],
+    [
+     "男",
+     "うん。「{続|つづ}きは、また{今度|こんど}」って{言|い}われた。……{美咲|みさき}、{犬|いぬ}って、{何|なに}を{食|た}べるの？",
+     "嗯。他说「下次接着聊」。……美咲，狗都吃什么啊？",
+     "Yes. \"Let's continue next time,\" he said. … Misaki, what do dogs eat?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{社長|しゃちょう}から{逃|に}げられなかったのですか。",
+     "o": [
+      "{社長|しゃちょう}に{先|さき}に{話|はな}しかけられたから",
+      "ホームに{人|ひと}が{多|おお}くて、{動|うご}けなかったから",
+      "{電車|でんしゃ}がすぐに{来|き}てしまったから",
+      "{遅延|ちえん}{証明|しょうめい}{書|しょ}をもらいたかったから"
+     ],
+     "a": 2,
+     "x": "「人が多くて一歩も動けなかった」。社长开口是在那之后。",
+     "xe": "「人が多くて一歩も動けなかった」. The president spoke only after that."
+    },
+    {
+     "q": "{社長|しゃちょう}は、どうして{犬|いぬ}の{話|はなし}をしましたか。",
+     "o": [
+      "{自分|じぶん}の{家|いえ}で、{犬|いぬ}を{飼|か}っているから",
+      "{健太|けんた}さんのリストを{見|み}たから",
+      "{健太|けんた}さんが、{犬|いぬ}を{飼|か}っているから",
+      "{美咲|みさき}さんに、すすめられたから"
+     ],
+     "a": 4,
+     "x": "「昨日、名前も知らない客にその話をすすめたのは、美咲さんだった」，那位客人就是社长。两个人都没养狗。",
+     "xe": "「昨日、名前も知らない客にその話をすすめたのは、美咲さんだった」: that customer was the president. Neither man has a dog."
+    }
+   ],
+   "v": [
+    [
+     "遅延",
+     "遅延",
+     "ちえん",
+     "晚点；「遅延証明書」晚点证明",
+     "delay; 「遅延証明書」 delay certificate"
+    ],
+    [
+     "ふと",
+     "ふと",
+     "ふと",
+     "无意中，忽然",
+     "by chance, casually"
+    ],
+    [
+     "横",
+     "横",
+     "よこ",
+     "旁边",
+     "side"
+    ],
+    [
+     "一歩",
+     "一歩",
+     "いっぽ",
+     "一步",
+     "one step"
+    ],
+    [
+     "先に",
+     "先に",
+     "さきに",
+     "先",
+     "first, ahead"
+    ],
+    [
+     "ところで",
+     "ところで",
+     "ところで",
+     "对了（换话题）",
+     "by the way"
+    ],
+    [
+     "乾いて",
+     "乾く",
+     "かわく",
+     "干，变干",
+     "to get dry"
+    ],
+    [
+     "順番",
+     "順番",
+     "じゅんばん",
+     "顺序",
+     "order"
+    ],
+    [
+     "続き",
+     "続き",
+     "つづき",
+     "后续，接下来的部分",
+     "continuation, the rest"
+    ]
+   ],
+   "g": [
+    [
+     "〜ようとする",
+     "lesson44#1",
+     "「逃げようとしたけど」＝想逃（没逃成）。",
+     "「逃げようとしたけど」: tried to get away (but could not)."
+    ],
+    [
+     "〜だけでなく〜も",
+     "lesson46#2",
+     "「話だけでなく、順番も」＝不只是话题，连顺序也（一样）。",
+     "「話だけでなく、順番も」: not only the topics but the order too."
+    ],
+    [
+     "ところが",
+     "lesson55#6",
+     "「ところが、社長のほうから先に言った」＝没想到，反而是社长先开口。",
+     "「ところが、社長のほうから先に言った」: but, to his surprise, it was the president who spoke first."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "止まった電車の発表会",
+   "tz": "停驶电车上的发表会",
+   "te": "A presentation on a stopped train",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{乗客|じょうきゃく}"
+   },
+   "s": [
+    [
+     "",
+     "「安全確認のため、しばらく停車いたします」。金曜日の朝八時半、電車が駅の手前で止まった。陳さんの顔から、血の気が引いた。待ちに待った発表は、九時半からなのだ。",
+     "「为确认安全，本次列车将临时停车。」星期五早上八点半，电车在快到站的地方停了下来。小陈的脸一下子没了血色。盼了又盼的发表，九点半就要开始。",
+     "\"We shall be stopping for a while for a safety check.\" At half past eight on Friday morning the train came to a halt just short of a station. The blood drained from Ms. Chen's face. The presentation she had waited so long for was at half past nine."
+    ],
+    [
+     "女",
+     "落ち着いて、もう一度……。「本日、ご提案いたしますのは」……ああ、次が出てこない。",
+     "冷静，再来一遍……「今天我要提案的是」……啊，下一句想不起来了。",
+     "Calm down, once more … \"What I should like to propose today is\" … Oh, what comes next?"
+    ],
+    [
+     "男",
+     "発表ですか。",
+     "是要发表吗？",
+     "A presentation?"
+    ],
+    [
+     "女",
+     "あ、すみません。うるさくしてしまって。",
+     "啊，不好意思，吵到您了。",
+     "Oh, I'm sorry. I'm disturbing you."
+    ],
+    [
+     "男",
+     "いえ、どうせ動けませんし。よかったら聞きましょうか。発表なら、毎日三十人分は聞いていますから。",
+     "没事，反正也走不了。要不我来听听？发表的话，我每天要听三十个人的。",
+     "Not at all. We're stuck anyway. Shall I listen, if you like? I hear a good thirty presentations a day."
+    ],
+    [
+     "女",
+     "三十人！ 審査員の{方|かた}ですか。",
+     "三十个人！您是评委吗？",
+     "Thirty! Are you a judge?"
+    ],
+    [
+     "男",
+     "小学校の教師です。今日は研修ですが。どうぞ、前を向いて、大きな声で。",
+     "我是小学老师，不过今天是去进修。来，面向前方，大声说。",
+     "I teach at a primary school, though today I'm off to a training day. Go on. Face the front, nice loud voice."
+    ],
+    [
+     "",
+     "陳さんは覚悟を決め、つり革を握ったまま話し始めた。両手で包める、小さな土鍋の話だ。三分後、周りの乗客は、いつのまにかスマホから顔を上げていた。",
+     "小陈下定决心，握着吊环讲了起来。讲的是能用双手捧住的小砂锅。三分钟后，周围的乘客不知不觉都从手机上抬起了头。",
+     "Ms. Chen made up her mind and began, still holding on to the strap. It was about a small pot you could hold in both hands. Three minutes later the passengers around her had, without noticing it, all looked up from their phones."
+    ],
+    [
+     "男",
+     "はい、とてもよくできました。一つだけ、質問です。",
+     "好，讲得非常好。我只有一个问题。",
+     "Well done, that was very good. I have just one question."
+    ],
+    [
+     "女",
+     "はい、何でもどうぞ。",
+     "好的，请随便问。",
+     "Yes, anything."
+    ],
+    [
+     "男",
+     "それで、いくらなんですか。",
+     "那么，多少钱呢？",
+     "So how much is it?"
+    ],
+    [
+     "女",
+     "……あ。",
+     "……啊。",
+     "… Oh."
+    ],
+    [
+     "男",
+     "値段、一度も出てきませんでしたよ。",
+     "价格，您一次都没提到。",
+     "You never once mentioned the price."
+    ],
+    [
+     "女",
+     "五十回も練習したのに……。聞いていたのは、私だけでしたから。",
+     "我明明练了五十遍……因为听的人只有我自己。",
+     "And I practised it fifty times … But I was the only one listening."
+    ],
+    [
+     "男",
+     "よくあることです。自分がよく知っていることほど、言い忘れるんですよ。",
+     "这是常有的事。越是自己清楚的事，越容易忘了说。",
+     "It happens a lot. The better you know something, the easier it is to forget to say it."
+    ],
+    [
+     "",
+     "そのとき、電車がゆっくり動き出した。会社の駅に着いたのは、九時十五分。改札の横で、駅員が遅延証明書を配っていた。",
+     "这时，电车缓缓开动了。到达公司那一站时是九点十五分。检票口旁边，站务员正在发放晚点证明。",
+     "Just then the train slowly began to move. It was a quarter past nine when it reached the station for her office. Beside the ticket gates, staff were handing out certificates of delay."
+    ],
+    [
+     "男",
+     "もらっておかなくていいんですか。遅れたとき、理由になりますよ。",
+     "您不拿一张吗？迟到了可以当理由。",
+     "Don't you want one? It'll explain things if you're late."
+    ],
+    [
+     "女",
+     "いえ、まだ間に合います。電車が止まってくれたおかげです。先生、ありがとうございました！",
+     "不用，还来得及。多亏电车停了下来。老师，谢谢您！",
+     "No, I can still make it. I'm glad it stopped! Thank you, sir!"
+    ],
+    [
+     "男",
+     "こら、走らない！……あ、失礼、癖で。どうぞ、走ってください！",
+     "喂，不许跑！……啊，抱歉，职业习惯。请，请跑吧！",
+     "Hey, no running! … Oh, sorry, force of habit. Please, do run!"
+    ],
+    [
+     "",
+     "九時二十九分、陳さんは会議室のドアを開けた。資料の一枚目には、まだインクの乾かない、大きな数字が書き足されていた。",
+     "九点二十九分，小陈推开了会议室的门。资料的第一页上，添了一个大大的数字，墨迹还没有干。",
+     "At nine twenty-nine Ms. Chen opened the door of the meeting room. On the first page of her papers a large figure had been added, the ink not yet dry."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男の人が、陳さんの発表について指摘したのは、どんなことか。",
+     "o": [
+      "声が小さくて、聞こえにくいこと",
+      "話が三分では、長すぎること",
+      "商品の値段が、入っていないこと",
+      "練習の回数が、足りないこと"
+     ],
+     "a": 3,
+     "x": "「それで、いくらなんですか」「値段、一度も出てきませんでしたよ」。",
+     "xe": "「それで、いくらなんですか」「値段、一度も出てきませんでしたよ」."
+    },
+    {
+     "q": "陳さんが「電車が止まってくれたおかげ」と言ったのは、なぜか。",
+     "o": [
+      "発表の前に、大事な抜けに気づけたから",
+      "遅刻の理由を、会社に説明できるから",
+      "会議の時間が、遅くなったから",
+      "乗客に、土鍋を買ってもらえたから"
+     ],
+     "a": 1,
+     "x": "电车停下，她才有机会讲给老师听，发现漏了价格。晚点证明她没有拿。",
+     "xe": "Because the train stopped, she could practise on the teacher and learn that the price was missing. She didn't take a certificate."
+    }
+   ],
+   "v": [
+    [
+     "血の気が引いた",
+     "血の気が引く",
+     "ちのけがひく",
+     "脸色发白",
+     "turn pale"
+    ],
+    [
+     "待ちに待った",
+     "待ちに待った",
+     "まちにまった",
+     "盼望已久的",
+     "long-awaited"
+    ],
+    [
+     "提案",
+     "提案",
+     "ていあん",
+     "提案",
+     "propose"
+    ],
+    [
+     "審査員",
+     "審査員",
+     "しんさいん",
+     "评委",
+     "judge"
+    ],
+    [
+     "つり革",
+     "つり革",
+     "つりかわ",
+     "（车上的）吊环",
+     "hanging strap"
+    ],
+    [
+     "遅延証明書",
+     "遅延証明書",
+     "ちえんしょうめいしょ",
+     "晚点证明",
+     "certificate of delay"
+    ],
+    [
+     "改札",
+     "改札",
+     "かいさつ",
+     "检票口",
+     "ticket gate"
+    ],
+    [
+     "書き足されて",
+     "書き足す",
+     "かきたす",
+     "添写",
+     "add in writing"
+    ]
+   ],
+   "g": [
+    [
+     "〜ほど",
+     "lesson40#1",
+     "「自分がよく知っていることほど、言い忘れる」＝越是自己熟悉的事，越容易忘了说。",
+     "「自分がよく知っていることほど、言い忘れる」: the better you know it, the more easily you leave it out."
+    ],
+    [
+     "〜おかげで",
+     "lesson37#1",
+     "「電車が止まってくれたおかげです」＝多亏电车停了。",
+     "「電車が止まってくれたおかげです」: thanks to the train stopping."
+    ],
+    [
+     "〜まま",
+     "lesson49#1",
+     "「つり革を握ったまま」＝一直握着吊环。",
+     "「つり革を握ったまま」: still holding the strap."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "おわび申し上げる声",
+   "tz": "致歉的声音",
+   "te": "The voice that apologises",
+   "s": [
+    [
+     "",
+     "金曜の朝、駅のホームは人で埋まっていた。「電車が遅れておりますことを、深くおわび申し上げます」。天井から流れる、落ち着いた男性の声。その声の{主|ぬし}が、私の隣で、首をすくめている。",
+     "星期五早晨，站台上挤满了人。「列车晚点，谨致以深深的歉意。」天花板上传来沉稳的男声。这声音的主人，就在我旁边缩着脖子。",
+     "Friday morning, and the platform was packed. \"We deeply apologise for the delay to our trains.\" A calm male voice flowed from the ceiling. Its owner was standing next to me, shoulders hunched."
+    ],
+    [
+     "女",
+     "ご自分の声に謝られるのは、どんなお気持ちですか。",
+     "被自己的声音道歉，是什么感觉？",
+     "How does it feel, being apologised to by your own voice?"
+    ],
+    [
+     "男",
+     "お恥ずかしい限りです。録音は十二年前、半日がかりで、{何通|なんとお}りもおわびを読みました。少々の遅れ、大幅な遅れ、運転見合わせ。",
+     "真是惭愧之至。录音是十二年前，花了半天，念了好多种道歉。稍有晚点、严重晚点、暂停运行。",
+     "Mortifying. I recorded it twelve years ago. Half a day of it, reading apologies in every variety: slight delay, serious delay, service suspended."
+    ],
+    [
+     "女",
+     "謝り{方|かた}が、違うんですか。",
+     "道歉方式不一样吗？",
+     "Are they different?"
+    ],
+    [
+     "男",
+     "違いますとも。少しの遅れで深刻に謝ると、何事かと思われる。大幅な遅れで明るいと、腹が立つ。録音の{方|かた}に「もう五分ぶん、申し訳なさそうに」なんて注文されましてね。",
+     "当然不一样。稍微晚点却道歉得很沉重，人家会以为出了大事。严重晚点却语气轻快，又让人火大。录音师还要求我：「再多抱歉五分钟的量。」",
+     "Very much so. Apologise gravely for a small delay, and people wonder what's happened. Sound cheerful about a big one, and they're furious. The recording engineer would say, \"Could you be about five minutes sorrier?\""
+    ],
+    [
+     "女",
+     "では、謝ることにかけては、専門家でいらっしゃる。",
+     "那论道歉，您可是专家了。",
+     "So when it comes to apologising, you're a professional."
+    ],
+    [
+     "男",
+     "と、思っていたんですがね。三年前、妻との待ち合わせに、一時間遅れたんです。電車が止まって。改札を駆け抜けると、妻が腕を組んで立っている。私は言いました。「いや、電車がさ」。",
+     "我原来也这么以为。三年前，和妻子约好见面，我迟到了一个小时，因为电车停了。我冲出检票口，她正抱着胳膊站在那儿。我说：「哎呀，那个电车嘛。」",
+     "So I thought. Three years ago I was an hour late meeting my wife. The trains had stopped. I raced through the gates, and there she stood, arms folded. \"Well,\" I said, \"the train, you see.\""
+    ],
+    [
+     "女",
+     "……ああ。",
+     "……啊。",
+     "… Oh dear."
+    ],
+    [
+     "男",
+     "そこへ、天井から流れたんですよ。「お急ぎのところをご迷惑をおかけし、深くおわび申し上げます」。妻は、上を指さして言いました。「あの人は、ちゃんと謝ってるわよ」。",
+     "就在这时，天花板上传来了：「在您赶时间之际给您添了麻烦，谨致以深深的歉意。」妻子指着上面说：「那个人可是好好道歉了。」",
+     "And just then it came from the ceiling: \"We deeply apologise for the inconvenience when you are in a hurry.\" My wife pointed upwards. \"He knows how to say sorry.\""
+    ],
+    [
+     "女",
+     "それで、謝られたんですか。",
+     "那您道歉了吗？",
+     "And did you apologise?"
+    ],
+    [
+     "男",
+     "謝りましたよ。でも、いざとなると、あの声になってしまうんです。「深く、おわび申し上げます」。改札の駅員さんまで、振り返りました。",
+     "道歉了。可一到关键时刻，就变成那个声音了。「谨致以深深的歉意。」连检票口的站员都回过头来。",
+     "I did. But when it came to it, out it came in that voice. \"We deeply apologise.\" Even the man at the gate turned round."
+    ],
+    [
+     "女",
+     "奥さまは、許してくださいましたか。",
+     "太太原谅您了吗？",
+     "Did she forgive you?"
+    ],
+    [
+     "男",
+     "手を出して、ひと言。「遅延証明書は？」。",
+     "她伸出手，只说了一句：「延误证明呢？」",
+     "She held out her hand. \"And the delay certificate?\""
+    ],
+    [
+     "",
+     "四十分遅れで、電車が入ってきた。天井の声が、また丁重にわびた。隣で、声の{主|ぬし}がつい頭を下げた。前にいた人が、つられて会釈を返した。",
+     "晚点四十分钟后，电车进站了。天花板上的声音又郑重地道了歉。旁边，声音的主人不由得低下了头。站在前面的人，也跟着点头还了礼。",
+     "Forty minutes late, the train pulled in. The voice from the ceiling once more begged our pardon most courteously. Beside me its owner bowed before he knew it, and the person in front, caught off guard, nodded politely back."
+    ]
+   ],
+   "q": [
+    {
+     "q": "妻が「あの人は、ちゃんと謝ってるわよ」と言ったのは、なぜか。",
+     "o": [
+      "放送の声が、夫のものだと知らなかったから",
+      "駅員が、代わりに謝りに来てくれたから",
+      "放送のおわびが、大げさに聞こえたから",
+      "夫が、電車のせいにして謝らなかったから"
+     ],
+     "a": 4,
+     "x": "丈夫只说了句「いや、電車がさ」，没有道歉。而广播里（他自己的声音）却在好好道歉。",
+     "xe": "All he had said was 「いや、電車がさ」, no apology; the voice from the ceiling, his own, did apologise."
+    },
+    {
+     "q": "録音のとき、男性が求められたのはどんなことか。",
+     "o": [
+      "遅れの程度に合わせて、謝り{方|かた}を変えること",
+      "どんな遅れでも、同じ調子で謝ること",
+      "聞く人の腹が立たないよう、明るく謝ること",
+      "五分以内に、すべてのおわびを読み終えること"
+     ],
+     "a": 1,
+     "x": "「もう五分ぶん、申し訳なさそうに」：歉意要和晚点程度相称。轻快的语气反而让人生气。",
+     "xe": "「もう五分ぶん、申し訳なさそうに」: the regret had to fit the delay. A cheerful tone would only annoy."
+    }
+   ],
+   "v": [
+    [
+     "埋まって",
+     "埋まる",
+     "うまる",
+     "挤满",
+     "to be filled"
+    ],
+    [
+     "首をすくめて",
+     "首をすくめる",
+     "くびをすくめる",
+     "缩脖子",
+     "to hunch one's shoulders"
+    ],
+    [
+     "半日がかり",
+     "半日がかり",
+     "はんにちがかり",
+     "花了半天",
+     "taking half a day"
+    ],
+    [
+     "運転見合わせ",
+     "運転見合わせ",
+     "うんてんみあわせ",
+     "暂停运行",
+     "suspension of service"
+    ],
+    [
+     "腹が立つ",
+     "腹が立つ",
+     "はらがたつ",
+     "生气",
+     "to get angry"
+    ],
+    [
+     "待ち合わせ",
+     "待ち合わせ",
+     "まちあわせ",
+     "约好碰面",
+     "meeting by arrangement"
+    ],
+    [
+     "遅延証明書",
+     "遅延証明書",
+     "ちえんしょうめいしょ",
+     "延误证明",
+     "certificate of delay"
+    ],
+    [
+     "丁重に",
+     "丁重",
+     "ていちょう",
+     "郑重，恭敬",
+     "courteous"
+    ],
+    [
+     "つられて",
+     "つられる",
+     "つられる",
+     "被带动，跟着",
+     "to be drawn into doing the same"
+    ]
+   ],
+   "g": [
+    [
+     "〜限りだ",
+     "lesson87#4",
+     "「お恥ずかしい限りです」＝真是惭愧之至。",
+     "「お恥ずかしい限りです」: I'm thoroughly ashamed."
+    ],
+    [
+     "〜にかけては",
+     "lesson71#1",
+     "「謝ることにかけては」＝在道歉这方面。",
+     "「謝ることにかけては」: when it comes to apologising."
+    ],
+    [
+     "〜ところを",
+     "lesson80#3",
+     "「お急ぎのところを」＝在您赶时间的时候（添麻烦了）。固定的客气说法。",
+     "「お急ぎのところを」: when you are in a hurry. A set polite phrase."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{声|こえ}の{主|ぬし}"
+   }
+  }
+ ]
+}

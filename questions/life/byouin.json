@@ -1,0 +1,1145 @@
+{
+ "slug": "byouin",
+ "ja": "{風邪|かぜ}と{病院|びょういん}",
+ "zh": "感冒和看病",
+ "en": "A cold and the doctor",
+ "nz": "第一次去诊所要填「問診票」（问诊表）。看完医生拿到处方，药去附近的药房取。",
+ "ne": "On the first visit you fill in a 問診票, a sheet about your symptoms. The doctor gives you a prescription and you get the medicine at a pharmacy nearby.",
+ "pic": "The waiting room of a small Japanese clinic in winter: a clipboard with a blank sheet, a thermometer and a face mask on a bench, slippers in a row, a potted plant, soft light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "ご{飯|はん}は まだです",
+   "tz": "还没吃「ご飯」",
+   "te": "No \"gohan\" yet",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の {朝|あさ}、リンさんは せきが {出|で}ました。それで、{病院|びょういん}へ {行|い}って、{薬|くすり}を もらいました。{夜|よる}、けんさんが {電話|でんわ}を しました。",
+     "星期五早上，小琳咳嗽，于是去医院拿了药。晚上，阿健打来了电话。",
+     "On Friday morning Lin had a cough, so she went to the clinic and got some medicine. In the evening Ken phoned her."
+    ],
+    [
+     "男",
+     "もしもし、リンさん。{元気|げんき}に なりましたか。",
+     "喂，小琳，好些了吗？",
+     "Hello, Lin. Are you feeling better?"
+    ],
+    [
+     "女",
+     "いいえ、まだです。{薬|くすり}を {飲|の}んで いませんから。",
+     "还没有。因为我没吃药。",
+     "Not yet. I haven't taken the medicine."
+    ],
+    [
+     "男",
+     "えっ、どうしてですか。",
+     "啊？为什么？",
+     "What? Why not?"
+    ],
+    [
+     "女",
+     "{先生|せんせい}が「ご{飯|はん}の あとで {飲|の}んで ください」と {言|い}いました。",
+     "医生说「请在『ご飯』之后吃」。",
+     "The doctor said, \"Take it after gohan.\""
+    ],
+    [
+     "男",
+     "{今日|きょう}は {何|なに}も {食|た}べて いませんか。",
+     "今天什么都没吃吗？",
+     "Haven't you eaten anything today?"
+    ],
+    [
+     "女",
+     "{食|た}べましたよ。{朝|あさ}は パン、{昼|ひる}は うどんです。でも、ご{飯|はん}は まだです。{家|いえ}に お{米|こめ}が ありません。",
+     "吃了啊。早上面包，中午乌冬面。可是还没吃「ご飯」（米饭）。家里没有米。",
+     "I have. Bread in the morning and udon for lunch. But no gohan yet. I don't have any rice at home."
+    ],
+    [
+     "男",
+     "リンさん、パンも「ご{飯|はん}」ですよ。",
+     "小琳，面包也是「ご飯」啊。",
+     "Lin, bread is gohan too."
+    ],
+    [
+     "女",
+     "えっ？ パンは パンです。",
+     "啊？面包就是面包。",
+     "What? Bread is bread."
+    ],
+    [
+     "男",
+     "{朝|あさ}に {食|た}べますから、「{朝|あさ}ご{飯|はん}」です。うどんは「{昼|ひる}ご{飯|はん}」です。",
+     "因为是早上吃的，所以是「朝ご飯」（早饭）。乌冬面是「昼ご飯」（午饭）。",
+     "You eat it in the morning, so it's \"asa-gohan\", breakfast. The udon was \"hiru-gohan\", lunch."
+    ],
+    [
+     "女",
+     "ラーメンも ご{飯|はん}ですか。",
+     "拉面也是「ご飯」吗？",
+     "Is ramen gohan too?"
+    ],
+    [
+     "男",
+     "もちろんです！ {一番|いちばん} いい ご{飯|はん}です。",
+     "当然！是最棒的「ご飯」。",
+     "Of course! It's the best gohan of all."
+    ],
+    [
+     "",
+     "{一時間後|いちじかんご}、けんさんが リンさんの {家|いえ}に {来|き}ました。{手|て}に {小|ちい}さい {鍋|なべ}が あります。{昨日|きのう}の おかゆです。",
+     "一个小时后，阿健来到小琳家，手里拿着一口小锅，里面是昨天的粥。",
+     "An hour later Ken came to Lin's place with a small pot in his hands: the porridge from the day before."
+    ],
+    [
+     "女",
+     "わあ、お{米|こめ}の ご{飯|はん}の {晩|ばん}ご{飯|はん}ですね！",
+     "哇，是大米「ご飯」的「晩ご飯」（晚饭）！",
+     "Oh, a dinner gohan made of real gohan!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {薬|くすり}を {飲|の}みませんでしたか。",
+     "o": [
+      "お{米|こめ}の ご{飯|はん}を まだ {食|た}べて いませんでしたから",
+      "{朝|あさ}から {何|なに}も {食|た}べて いませんでしたから",
+      "{薬|くすり}を {病院|びょういん}に {忘|わす}れましたから",
+      "もう {元気|げんき}に なりましたから"
+     ],
+     "a": 1,
+     "x": "「ご飯はまだです。家にお米がありません」：她以为医生说的「ご飯」是米饭。其实「ご飯のあとで」是「饭后」，面包和乌冬面也算。",
+     "xe": "「ご飯はまだです。家にお米がありません」: she thought that ご飯 meant rice. 「ご飯のあとで」 is \"after a meal\", and bread and udon count."
+    },
+    {
+     "q": "けんさんは {何|なに}を {持|も}って {来|き}ましたか。",
+     "o": [
+      "{薬|くすり}",
+      "パン",
+      "おかゆ",
+      "ラーメン"
+     ],
+     "a": 3,
+     "x": "「昨日のおかゆです」。拉面只是在电话里说到的。",
+     "xe": "「昨日のおかゆです」. Ramen only came up on the phone."
+    }
+   ],
+   "v": [
+    [
+     "せき",
+     "せき",
+     "せき",
+     "咳嗽（「せきが出る」）",
+     "cough (「せきが出る」)"
+    ],
+    [
+     "病院",
+     "病院",
+     "びょういん",
+     "医院，诊所",
+     "hospital, clinic"
+    ],
+    [
+     "薬",
+     "薬",
+     "くすり",
+     "药（吃药是「薬を飲む」）",
+     "medicine (you \"drink\" it: 薬を飲む)"
+    ],
+    [
+     "ご飯",
+     "ご飯",
+     "ごはん",
+     "饭，米饭；一顿饭",
+     "cooked rice; a meal"
+    ],
+    [
+     "お米",
+     "お米",
+     "おこめ",
+     "大米",
+     "rice (uncooked)"
+    ],
+    [
+     "朝ご飯",
+     "朝ご飯",
+     "あさごはん",
+     "早饭",
+     "breakfast"
+    ],
+    [
+     "昼ご飯",
+     "昼ご飯",
+     "ひるごはん",
+     "午饭",
+     "lunch"
+    ],
+    [
+     "鍋",
+     "鍋",
+     "なべ",
+     "锅",
+     "pot"
+    ]
+   ],
+   "g": [
+    [
+     "〜後で",
+     "lesson15#7",
+     "「ご飯のあとで」＝饭后。名词加「の」再接「あとで」。",
+     "「ご飯のあとで」: after a meal. Noun + の + あとで."
+    ],
+    [
+     "〜ている（状态）",
+     "lesson05#1",
+     "「薬を飲んでいません」＝还没吃药。「まだ」加「〜ていません」表示到现在还没做。",
+     "「飲んでいません」: I haven't taken it (yet)."
+    ],
+    [
+     "も",
+     "lesson02#5",
+     "「パンもご飯です」＝面包也是饭。",
+     "「パンもご飯です」: bread is a meal too."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{本当|ほんとう}のことを{書|か}く",
+   "tz": "照实写",
+   "te": "Write the Truth",
+   "s": [
+    [
+     "",
+     "お{父|とう}さんは、{三日前|みっかまえ}からせきが{出|で}ています。「{病院|びょういん}は{嫌|きら}いだ」と{言|い}うお{父|とう}さんを、さくらさんが{近所|きんじょ}の{病院|びょういん}に{連|つ}れていきました。{受付|うけつけ}で、{質問|しつもん}の{紙|かみ}をもらいました。",
+     "爸爸从三天前开始咳嗽。他说「我讨厌医院」，小樱还是把他带到了附近的诊所。前台给了他们一张问诊表。",
+     "Dad had been coughing for three days. \"I hate doctors,\" he said, but Sakura took him to a clinic near home. At the desk they were given a form."
+    ],
+    [
+     "女",
+     "{私|わたし}が{書|か}くから、{答|こた}えて。いつからせきが{出|で}ていますか。",
+     "我来写，你回答。什么时候开始咳嗽的？",
+     "I'll write, you answer. When did the cough start?"
+    ],
+    [
+     "男",
+     "{昨日|きのう}から。",
+     "昨天。",
+     "Yesterday."
+    ],
+    [
+     "女",
+     "{三日前|みっかまえ}でしょう。……お{酒|さけ}は{飲|の}みますか。",
+     "是三天前吧……喝酒吗？",
+     "Three days ago... Do you drink alcohol?"
+    ],
+    [
+     "男",
+     "ときどき。",
+     "偶尔。",
+     "Sometimes."
+    ],
+    [
+     "女",
+     "「{毎日|まいにち}」。",
+     "「每天」。",
+     "\"Every day.\""
+    ],
+    [
+     "男",
+     "ビールは、お{酒|さけ}じゃないよ。",
+     "啤酒又不算酒。",
+     "Beer isn't alcohol."
+    ],
+    [
+     "女",
+     "お{酒|さけ}です。……{運動|うんどう}はしていますか。",
+     "算酒……平时运动吗？",
+     "It is... Do you exercise?"
+    ],
+    [
+     "男",
+     "{毎朝|まいあさ}、{走|はし}っています。",
+     "每天早上跑步。",
+     "I run every morning."
+    ],
+    [
+     "女",
+     "{駅|えき}まででしょう。{電車|でんしゃ}に{遅|おく}れそうだから。",
+     "是跑到车站吧，因为快赶不上电车了。",
+     "To the station. Because you're late for your train."
+    ],
+    [
+     "男",
+     "さくら、もう{少|すこ}しよく{書|か}いてよ。{先生|せんせい}に{怒|おこ}られるから。",
+     "小樱，写好听一点嘛。医生会骂我的。",
+     "Sakura, make me sound a bit better. The doctor will tell me off."
+    ],
+    [
+     "女",
+     "だめ。{本当|ほんとう}のことを{書|か}かないと、いい{薬|くすり}がもらえないよ。",
+     "不行。不照实写，就拿不到对症的药。",
+     "No. If you don't write the truth, you won't get the right medicine."
+    ],
+    [
+     "",
+     "そのとき、さくらさんがくしゃみをしました。{一回|いっかい}、{二回|にかい}、{三回|さんかい}。{受付|うけつけ}の{人|ひと}が{来|き}て、にっこりして、もう{一枚|いちまい}、{紙|かみ}をくれました。",
+     "就在这时，小樱打了喷嚏。一个，两个，三个。前台的人走过来，微微一笑，又递来一张表。",
+     "Just then Sakura sneezed. Once, twice, three times. The receptionist came over, smiled, and gave them another form."
+    ],
+    [
+     "女",
+     "えっ、{私|わたし}は{元気|げんき}です。",
+     "咦，我没病。",
+     "Oh, I'm fine."
+    ],
+    [
+     "男",
+     "さくら、ペンを{貸|か}して。……いつからくしゃみが{出|で}ていますか。",
+     "小樱，笔给我……什么时候开始打喷嚏的？",
+     "Sakura, give me the pen... When did the sneezing start?"
+    ],
+    [
+     "女",
+     "{今|いま}です。",
+     "刚刚。",
+     "Just now."
+    ],
+    [
+     "男",
+     "「{昨日|きのう}の{夜|よる}から」。{隣|となり}の{部屋|へや}まで{聞|き}こえたよ。……{昨日|きのう}は、{何時|なんじ}に{寝|ね}ましたか。",
+     "「昨天晚上开始」。隔壁房间都听见了……昨天几点睡的？",
+     "\"Last night.\" I could hear it in the next room... What time did you go to bed yesterday?"
+    ],
+    [
+     "女",
+     "……{十一時|じゅういちじ}。",
+     "……十一点。",
+     "...Eleven."
+    ],
+    [
+     "男",
+     "「{二時|にじ}」。{電気|でんき}がついていました。",
+     "「两点」。你房间灯亮着呢。",
+     "\"Two.\" The light was on."
+    ],
+    [
+     "女",
+     "お{父|とう}さん！",
+     "爸！",
+     "Dad!"
+    ],
+    [
+     "男",
+     "{本当|ほんとう}のことを{書|か}かないと、いい{薬|くすり}がもらえませんよ。",
+     "不照实写，就拿不到对症的药哦。",
+     "If you don't write the truth, you won't get the right medicine."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、{毎朝|まいあさ}どうして{走|はし}っていますか。",
+     "o": [
+      "{運動|うんどう}が{好|す}きだから",
+      "{電車|でんしゃ}に{遅|おく}れそうだから",
+      "{先生|せんせい}に{言|い}われたから",
+      "お{酒|さけ}を{飲|の}みすぎたから"
+     ],
+     "a": 2,
+     "x": "他说「毎朝、走っています」像是锻炼，其实小樱知道：「駅まででしょう。電車に遅れそうだから」。",
+     "xe": "「毎朝、走っています」 sounds like exercise, but Sakura knows better: 「駅まででしょう。電車に遅れそうだから」."
+    },
+    {
+     "q": "{受付|うけつけ}の{人|ひと}は、どうしてもう{一枚|いちまい}{紙|かみ}をくれましたか。",
+     "o": [
+      "お{父|とう}さんが{間違|まちが}えて{書|か}いたから",
+      "さくらさんがペンを{借|か}りたから",
+      "お{父|とう}さんがうそをついたから",
+      "さくらさんも{病気|びょうき}かもしれないから"
+     ],
+     "a": 4,
+     "x": "小樱连打三个喷嚏之后，前台马上又给了一张，是给小樱填的。",
+     "xe": "It comes right after Sakura sneezes three times. The second form is for her."
+    }
+   ],
+   "v": [
+    [
+     "せき",
+     "せき",
+     "せき",
+     "咳嗽",
+     "cough"
+    ],
+    [
+     "受付",
+     "受付",
+     "うけつけ",
+     "前台，挂号处",
+     "reception desk"
+    ],
+    [
+     "質問",
+     "質問",
+     "しつもん",
+     "问题",
+     "question"
+    ],
+    [
+     "運動",
+     "運動",
+     "うんどう",
+     "运动",
+     "exercise"
+    ],
+    [
+     "遅れそう",
+     "遅れる",
+     "おくれる",
+     "迟到，赶不上",
+     "to be late"
+    ],
+    [
+     "怒られる",
+     "怒る",
+     "おこる",
+     "生气，训斥",
+     "to get angry, to tell off"
+    ],
+    [
+     "くしゃみ",
+     "くしゃみ",
+     "くしゃみ",
+     "喷嚏",
+     "sneeze"
+    ],
+    [
+     "電気",
+     "電気",
+     "でんき",
+     "电灯；电",
+     "light; electricity"
+    ]
+   ],
+   "g": [
+    [
+     "〜と（条件）",
+     "lesson09#1",
+     "「書かないと、もらえない」＝不写就拿不到。",
+     "「書かないと、もらえない」: if you don't write it, you can't get it."
+    ],
+    [
+     "〜そうだ（样态）",
+     "lesson13#3",
+     "「電車に遅れそうだから」＝因为眼看要赶不上电车。动词「ます形＋そう」。",
+     "「遅れそう」: about to be late. ます-stem + そう."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "とても{重|おも}い{風邪|かぜ}",
+   "tz": "非常严重的感冒",
+   "te": "A very bad cold",
+   "who": {
+    "女": "{医者|いしゃ}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{朝|あさ}。{健太|けんた}さんは{病院|びょういん}の{受付|うけつけ}で{紙|かみ}をもらい、「たぶん、とても{重|おも}い{風邪|かぜ}です」と{書|か}いた。しばらくすると、{名前|なまえ}を{呼|よ}ばれた。",
+     "星期五早上。健太在医院前台领了一张表，写上：「大概是非常严重的感冒。」过了一会儿，叫到他了。",
+     "Friday morning. At the clinic desk Kenta was given a form, and wrote on it, \"Probably a very bad cold.\" After a while his name was called."
+    ],
+    [
+     "女",
+     "{今日|きょう}はどうされましたか。",
+     "今天哪里不舒服？",
+     "What seems to be the trouble today?"
+    ],
+    [
+     "男",
+     "{夜中|よなか}から{気持|きも}ちが{悪|わる}くて、{体|からだ}も{重|おも}いんです。{悪|わる}い{風邪|かぜ}に{違|ちが}いありません。",
+     "从半夜起就恶心，身体也沉。肯定是重感冒。",
+     "I've felt sick since the middle of the night, and my body's heavy. It must be a nasty cold."
+    ],
+    [
+     "女",
+     "{熱|ねつ}はありませんね。のども{赤|あか}くない。せきは{出|で}ますか。",
+     "没有发烧，嗓子也不红。咳嗽吗？",
+     "You don't have a temperature. Your throat isn't red. Are you coughing?"
+    ],
+    [
+     "男",
+     "{出|で}そうな{気|き}がします。",
+     "感觉快要咳了。",
+     "I feel as if I might."
+    ],
+    [
+     "女",
+     "{出|で}てはいないんですね。{昨日|きのう}の{夜|よる}は、{何|なに}を{食|た}べましたか。",
+     "就是没咳。昨晚吃了什么？",
+     "So you're not. What did you eat last night?"
+    ],
+    [
+     "男",
+     "{七草|ななくさ}がゆです。{正月|しょうがつ}に{食|た}べすぎたので、{胃|い}を{休|やす}ませようと{思|おも}って。",
+     "七草粥。过年吃多了，想让胃休息一下。",
+     "Seven-herb porridge. I ate too much over New Year, so I wanted to give my stomach a rest."
+    ],
+    [
+     "女",
+     "それはいいですね。どのくらい{食|た}べましたか。",
+     "那很好。吃了多少？",
+     "Very sensible. How much did you have?"
+    ],
+    [
+     "男",
+     "{五杯|ごはい}です。",
+     "五碗。",
+     "Five bowls."
+    ],
+    [
+     "",
+     "{医者|いしゃ}は、{書|か}いていた{手|て}を{止|と}めた。",
+     "医生停下了正在写字的手。",
+     "The doctor stopped writing."
+    ],
+    [
+     "女",
+     "……{五杯|ごはい}。",
+     "……五碗。",
+     "… Five."
+    ],
+    [
+     "男",
+     "{体|からだ}にいいものは、{食|た}べれば{食|た}べるほどいいと{思|おも}ったんです。",
+     "我以为对身体好的东西，吃得越多越好。",
+     "I thought that with healthy food, the more you eat, the better."
+    ],
+    [
+     "女",
+     "{胃|い}は、{少|すこ}しも{休|やす}めなかったでしょうね。{風邪|かぜ}ではなくて、{食|た}べすぎです。",
+     "您的胃大概一点都没休息到。不是感冒，是吃多了。",
+     "I don't suppose your stomach got any rest at all. It's not a cold. You ate too much."
+    ],
+    [
+     "男",
+     "よかった……。あの、{今日|きょう}は{会社|かいしゃ}を{休|やす}みたいので、{診断|しんだん}{書|しょ}を{書|か}いていただけますか。",
+     "太好了……。那个，我今天想请假，能给我开张诊断书吗？",
+     "Thank goodness … Um, I'd like to take the day off work. Could you write me a medical certificate?"
+    ],
+    [
+     "女",
+     "いいですよ。{病名|びょうめい}は「おかゆの{食|た}べすぎ」になりますが。",
+     "可以。不过病名是「喝粥过量」。",
+     "Certainly. It will say \"too much porridge\"."
+    ],
+    [
+     "男",
+     "……それを、{会社|かいしゃ}に{出|だ}すんですよね。",
+     "……那个是要交给公司的，对吧。",
+     "… And I'd have to hand that in at the office."
+    ],
+    [
+     "女",
+     "ええ。{会社|かいしゃ}の{方|かた}が{読|よ}みますね。",
+     "对，公司的人会看。",
+     "Yes. People there will read it."
+    ],
+    [
+     "男",
+     "{先生|せんせい}、なんだか、{急|きゅう}に{元気|げんき}になってきました。{働|はたら}けそうです。",
+     "医生，我好像突然有精神了，能上班了。",
+     "Doctor, I'm suddenly feeling much better. I think I can work."
+    ],
+    [
+     "女",
+     "それはよかった。では、お{昼|ひる}は{軽|かる}いものにしてくださいね。",
+     "那太好了。那午饭请吃清淡点。",
+     "I'm glad to hear it. Do have something light for lunch, though."
+    ],
+    [
+     "男",
+     "{軽|かる}いものというと、{何|なに}がいいですか。",
+     "清淡的，比如吃什么好呢？",
+     "Something light? What would you suggest?"
+    ],
+    [
+     "女",
+     "そうですね、おかゆを……いえ、うどんにしましょう。{一杯|いっぱい}だけですよ。",
+     "这个嘛，喝点粥……不，还是吃乌冬面吧。只能吃一碗哦。",
+     "Let's see, some porridge … no, make it udon. One bowl. Only one."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{気持|きも}ちが{悪|わる}くなったのですか。",
+     "o": [
+      "{昨日|きのう}の{夜|よる}から{熱|ねつ}があったから",
+      "おかゆを{食|た}べすぎたから",
+      "うどんを{五杯|ごはい}{食|た}べたから",
+      "{胃|い}を{休|やす}ませすぎたから"
+     ],
+     "a": 2,
+     "x": "「風邪ではなくて、食べすぎです」，昨晚喝了五碗粥。乌冬面是医生建议的午饭。",
+     "xe": "「風邪ではなくて、食べすぎです」: five bowls of porridge last night. The udon is for today's lunch."
+    },
+    {
+     "q": "{健太|けんた}さんは、どうして{診断|しんだん}{書|しょ}をもらうのをやめたのですか。",
+     "o": [
+      "{本当|ほんとう}に{元気|げんき}になったから",
+      "{書|か}いてもらうのに{時間|じかん}がかかるから",
+      "{風邪|かぜ}だと{書|か}いてもらえるから",
+      "{病名|びょうめい}を{会社|かいしゃ}の{人|ひと}に{見|み}られたくないから"
+     ],
+     "a": 4,
+     "x": "听说病名是「おかゆの食べすぎ」，而且「会社の方が読みますね」，他才「急に元気に」。",
+     "xe": "He hears that it will say 「おかゆの食べすぎ」 and that 「会社の方が読みますね」; only then does he 「急に元気に」."
+    }
+   ],
+   "v": [
+    [
+     "受付",
+     "受付",
+     "うけつけ",
+     "前台，挂号处",
+     "reception desk"
+    ],
+    [
+     "夜中",
+     "夜中",
+     "よなか",
+     "半夜",
+     "the middle of the night"
+    ],
+    [
+     "のど",
+     "のど",
+     "のど",
+     "嗓子，喉咙",
+     "throat"
+    ],
+    [
+     "胃",
+     "胃",
+     "い",
+     "胃",
+     "stomach"
+    ],
+    [
+     "休ませよう",
+     "休ませる",
+     "やすませる",
+     "让……休息",
+     "to give a rest"
+    ],
+    [
+     "食べすぎ",
+     "食べすぎ",
+     "たべすぎ",
+     "吃得过多",
+     "overeating"
+    ],
+    [
+     "診断書",
+     "診断書",
+     "しんだんしょ",
+     "诊断书",
+     "medical certificate"
+    ],
+    [
+     "病名",
+     "病名",
+     "びょうめい",
+     "病名",
+     "name of the illness"
+    ]
+   ],
+   "g": [
+    [
+     "〜に違いない",
+     "lesson43#1",
+     "「悪い風邪に違いありません」＝肯定是重感冒（其实猜错了）。",
+     "「悪い風邪に違いありません」: it must be a bad cold (he is wrong)."
+    ],
+    [
+     "〜ば〜ほど",
+     "lesson40#3",
+     "「食べれば食べるほどいい」＝吃得越多越好。",
+     "「食べれば食べるほどいい」: the more you eat, the better."
+    ],
+    [
+     "少しも〜ない / ちっとも〜ない",
+     "lesson53#7",
+     "「少しも休めなかった」＝一点都没能休息。",
+     "「少しも休めなかった」: got no rest at all."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "ささやく薬局",
+   "tz": "窃窃私语的药房",
+   "te": "The whispering pharmacy",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{薬剤師|やくざいし}"
+   },
+   "s": [
+    [
+     "",
+     "金曜日の夕方、陳さんは病院を出て、隣の薬局に入った。風邪は峠を越えたが、朝から声だけがまったく出ない。",
+     "星期五傍晚，小陈走出医院，进了隔壁的药房。感冒最厉害的时候已经过去，可从早上起，就是发不出声音。",
+     "On Friday evening Ms. Chen left the clinic and went into the pharmacy next door. The worst of her cold was over, but since the morning she had had no voice at all."
+    ],
+    [
+     "女",
+     "すみません。これを、お願いします。",
+     "不好意思，麻烦配一下这个。",
+     "Excuse me. Could you fill this, please?"
+    ],
+    [
+     "男",
+     "はい、お預かりします。お熱は、もう下がりましたか。",
+     "好的，处方我收下了。烧已经退了吗？",
+     "Certainly. Has the fever gone down?"
+    ],
+    [
+     "女",
+     "はい。ただ、声だけが戻らなくて。",
+     "退了。只是声音还没恢复。",
+     "Yes. It's only my voice that hasn't come back."
+    ],
+    [
+     "男",
+     "それはおつらいですね。こちらのお薬は、一日三回、食後にお飲みください。",
+     "那真是难受。这个药一天三次，请在饭后服用。",
+     "That must be hard. Take this one three times a day, after meals."
+    ],
+    [
+     "女",
+     "はい。……あの、どうして先生まで、小さい声でお話しになるんですか。",
+     "好的。……请问，为什么您说话也这么小声？",
+     "Yes. … Um, why are you speaking so quietly too?"
+    ],
+    [
+     "男",
+     "あ。すみません、つい。",
+     "啊，不好意思，不知不觉就……",
+     "Oh. Sorry, I couldn't help it."
+    ],
+    [
+     "",
+     "気がつくと、薬局じゅうが静まり返っていた。待っているおばあさんは孫の耳元でささやき、受付の人まで、電話の口元を手で隠している。",
+     "回过神来，整个药房都鸦雀无声。等候的老奶奶在孙子耳边低语，连前台的人都用手捂着电话。",
+     "They noticed that the whole pharmacy had gone quiet. An old lady in the waiting area was whispering in her grandchild's ear, and even the receptionist was covering the phone with one hand."
+    ],
+    [
+     "女",
+     "なんだか、みんなで秘密の相談をしているみたいですね。",
+     "总觉得大家像在密谋什么似的。",
+     "It's as if we were all discussing a secret."
+    ],
+    [
+     "男",
+     "十五年ここにいますが、こんなに静かな夕方は初めてです。",
+     "我在这儿十五年了，这么安静的傍晚还是头一回。",
+     "I've been here fifteen years and never known an evening so quiet."
+    ],
+    [
+     "女",
+     "来週の金曜日、大事な発表があるんです。それまでに、治るでしょうか。",
+     "下周五我有个重要的发表。在那之前能好吗？",
+     "I have an important presentation next Friday. Will it be better by then?"
+    ],
+    [
+     "男",
+     "声を休ませれば、大丈夫でしょう。今日、会社ではどうなさいましたか。",
+     "让嗓子休息的话，应该没问题。今天在公司您是怎么办的？",
+     "If you rest your voice, it should be. What did you do at work today?"
+    ],
+    [
+     "女",
+     "ご心配なく。一日じゅう、このささやき声で通しました。電話も、全部。",
+     "您放心，我一整天都是用这种气声说话的，电话也全是。",
+     "Don't worry. I got through the whole day in this whisper. Every phone call too."
+    ],
+    [
+     "男",
+     "それは、いけません！",
+     "那可不行！",
+     "You mustn't do that!"
+    ],
+    [
+     "",
+     "薬局じゅうの人が、びくっとして二人を見た。",
+     "整个药房的人都吓了一跳，看向他们俩。",
+     "Everyone in the pharmacy jumped and stared at them."
+    ],
+    [
+     "男",
+     "ささやき声は、喉に優しいようで、かえって負担になることがあるんです。",
+     "气声说话看似对嗓子好，其实反而可能加重负担。",
+     "Whispering seems gentle on the throat, but it can actually strain it."
+    ],
+    [
+     "女",
+     "でも、先生。もう五分も、私とひそひそ話していらっしゃいますよね。",
+     "可是，您跟我窃窃私语已经有五分钟了吧。",
+     "But you've been whispering with me for five minutes."
+    ],
+    [
+     "男",
+     "……面目ありません。つられたばかりに、一番大事な注意を忘れておりました。どうぞ、続きは紙に。",
+     "……真是没脸见人。就因为被您带着走，忘了最重要的提醒。接下来请写在纸上吧。",
+     "… I'm ashamed. All because I got carried along, I forgot the most important advice. Please, write the rest down."
+    ],
+    [
+     "",
+     "陳さんはうなずき、差し出された紙にさらさらと書いた。薬剤師は眼鏡をかけ直し、声に出して読んだ。",
+     "小陈点点头，在递过来的纸上刷刷写了几笔。药剂师重新戴好眼镜，念了出来。",
+     "Ms. Chen nodded and wrote quickly on the paper he held out. The pharmacist straightened his glasses and read it aloud."
+    ],
+    [
+     "男",
+     "「それを、もっと早くおっしゃってください」。……まったく、おっしゃるとおりです。",
+     "「这话您该早点说呀。」……您说得完全对。",
+     "\"You might have said so sooner.\" … You're absolutely right."
+    ]
+   ],
+   "q": [
+    {
+     "q": "薬剤師が小さい声で話していたのは、なぜか。",
+     "o": [
+      "ほかの人に薬の話を聞かれないようにするため",
+      "自分も風邪で声が出なかったため",
+      "陳さんの話し方に、自然につられたため",
+      "待っている子供が眠っていたため"
+     ],
+     "a": 3,
+     "x": "他被问到时说「すみません、つい」，后来又说「つられたばかりに」：是不知不觉被她带着变小声的。",
+     "xe": "「すみません、つい」 and later 「つられたばかりに」: he simply fell in with her way of speaking."
+    },
+    {
+     "q": "薬剤師は、何を言い忘れていたと謝ったのか。",
+     "o": [
+      "ささやき声が喉の負担になりうること",
+      "薬を食後に飲まなければならないこと",
+      "来週の発表には間に合わないこと",
+      "薬局では電話をしてはいけないこと"
+     ],
+     "a": 1,
+     "x": "「一番大事な注意」指的是「ささやき声は……かえって負担になることがある」。饭后服药一开始就说过了。",
+     "xe": "「一番大事な注意」 is that whispering 「かえって負担になることがある」. He had already told her to take the medicine after meals."
+    }
+   ],
+   "v": [
+    [
+     "峠を越えた",
+     "峠を越える",
+     "とうげをこえる",
+     "度过最难的阶段",
+     "get past the worst"
+    ],
+    [
+     "静まり返って",
+     "静まり返る",
+     "しずまりかえる",
+     "鸦雀无声",
+     "fall completely silent"
+    ],
+    [
+     "耳元",
+     "耳元",
+     "みみもと",
+     "耳边",
+     "close to one's ear"
+    ],
+    [
+     "通しました",
+     "通す",
+     "とおす",
+     "（从头到尾）坚持",
+     "keep to (to the end)"
+    ],
+    [
+     "かえって",
+     "かえって",
+     "かえって",
+     "反而",
+     "on the contrary"
+    ],
+    [
+     "負担",
+     "負担",
+     "ふたん",
+     "负担",
+     "burden, strain"
+    ],
+    [
+     "面目ありません",
+     "面目ない",
+     "めんぼくない",
+     "没脸见人，惭愧",
+     "be ashamed of oneself"
+    ],
+    [
+     "うなずき",
+     "うなずく",
+     "うなずく",
+     "点头",
+     "nod"
+    ]
+   ],
+   "g": [
+    [
+     "〜ばかりに",
+     "lesson60#6",
+     "「つられたばかりに」＝就因为被带着走，才造成了坏结果。",
+     "「つられたばかりに」: just because I got carried along, with a bad result."
+    ],
+    [
+     "〜ことがある",
+     "lesson57#5",
+     "「負担になることがある」＝有时会成为负担。",
+     "「負担になることがある」: it can sometimes be a strain."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "「特になし」の四文字",
+   "tz": "「没什么」三个字",
+   "te": "\"Nothing in particular\"",
+   "s": [
+    [
+     "",
+     "症状、熱、薬のアレルギー。町の小さな診療所の問診票には、そのあとに、よそでは見かけない欄が一つある。「そのほか、言っておきたいこと」。",
+     "症状、体温、药物过敏。镇上一家小诊所的问诊单上，这些之后还有一栏，在别处没见过：「其他想说的话」。",
+     "Symptoms, temperature, allergies. On the form at a small neighbourhood clinic there follows a line I have never seen elsewhere: \"Anything else you'd like to say.\""
+    ],
+    [
+     "女",
+     "この欄は、先生が。",
+     "这一栏，是您加的？",
+     "Was this line your idea?"
+    ],
+    [
+     "男",
+     "ええ。診察室では、皆さん遠慮なさるでしょう。帰り際、ドアに手をかけてから、「実は」とおっしゃる。あの「実は」を、先に伺っておこうと思いまして。",
+     "是的。在诊室里大家总有顾虑吧。临走时手都搭到门上了，才说「其实……」。我想把那个「其实」提前问出来。",
+     "Yes. People hold back in the consulting room. Then, with a hand already on the door, they say, \"Actually …\" I wanted to hear that \"actually\" first."
+    ],
+    [
+     "女",
+     "どんなことが書かれますか。",
+     "大家都写些什么？",
+     "What do they write?"
+    ],
+    [
+     "男",
+     "「注射は左がいい」。「待合室の時計が五分進んでいます」。病気とは関係のないことばかりです。中でも頑固なのが、元は大工だったというご老人で、九年間、判で押したように「特になし」。",
+     "「打针请打左边。」「候诊室的钟快了五分钟。」净是和病无关的事。其中最固执的，是一位当过木匠的老人，九年来千篇一律，都写「没什么」。",
+     "\"Left arm for injections, please.\" \"The waiting-room clock is five minutes fast.\" Nothing to do with illness, most of it. The most stubborn is an old man who used to be a carpenter. For nine years, without fail: \"Nothing in particular.\""
+    ],
+    [
+     "女",
+     "それでは、欄を作った意味が。",
+     "那这一栏不就白设了？",
+     "Then the line is hardly doing its job."
+    ],
+    [
+     "男",
+     "ないと、私も思っていました。ところが去年の冬、かぜで見えたとき、その「特になし」が、右下へずるずると下がっていたんです。定規で引いたような字を書く人なのに。",
+     "我原来也觉得是白设。可去年冬天他感冒来看病，那句「没什么」歪歪斜斜地往右下方滑了下去。他平时的字，可是像用尺子画出来的。",
+     "So I thought, too. But last winter he came in with a cold, and that \"Nothing in particular\" was sliding away down to the right. And this is a man who writes as if he'd used a ruler."
+    ],
+    [
+     "女",
+     "ご本人は、何と。",
+     "他本人怎么说？",
+     "What did he say about it?"
+    ],
+    [
+     "男",
+     "「眼鏡を忘れただけだ」と言い張るんです。ですが、目を閉じて両腕を前に上げてもらうと、右だけが、すうっと下がってくる。すぐに救急車を呼びました。脳の血管が詰まっていたんです。",
+     "他一口咬定「只是忘了戴眼镜」。可我让他闭上眼睛，两臂向前平举，只有右边慢慢地往下掉。我马上叫了救护车。是脑血管堵了。",
+     "\"I've left my glasses at home, that's all,\" he insisted. But when I had him close his eyes and hold both arms out in front, the right one alone came slowly sinking down. I called an ambulance at once. A blood vessel in his brain was blocked."
+    ],
+    [
+     "女",
+     "……「特になし」どころでは、なかったんですね。",
+     "……那可绝不是「没什么」啊。",
+     "… So it was anything but nothing."
+    ],
+    [
+     "男",
+     "ええ。あの四文字なくしては、ただのかぜだと思って、帰していたでしょう。それからは、書かれた中身もさることながら、まず、字を見るようになりました。",
+     "是啊。要是没有那几个字，我大概就当成普通感冒让他回去了。从那以后，写的内容固然要看，但我首先看的是字。",
+     "Quite. Without those few words I'd have taken it for a mere cold and sent him home. Ever since, what people write matters, of course, but the first thing I look at is the handwriting."
+    ],
+    [
+     "女",
+     "その{方|かた}は、今は。",
+     "那位现在怎么样了？",
+     "And how is he now?"
+    ],
+    [
+     "男",
+     "ひと月あまりで、歩いて戻ってこられました。しかも、最後の欄に、初めて違うことを書いてくださった。居ずまいを正して読みましたよ。「先生の字のほうが、よほど心配だ」。",
+     "一个多月后，他自己走着回来了。而且在最后一栏，头一回写了别的话。我端正坐姿，拜读了一下：「医生，您的字才更叫人担心。」",
+     "A little over a month later he came back, on his own two feet. And on the last line, for the first time, he had written something else. I sat up straight to read it. \"Doctor, it's your handwriting that worries me.\""
+    ],
+    [
+     "",
+     "礼を言って立ち上がった拍子に、咳が一つ出た。先生は黙って、問診票を一枚、机の上で滑らせてよこした。最後の欄に、私は「特になし」と書いた。先生はそれを手に取り、長いこと眺めている。",
+     "我道谢起身时，咳了一声。医生没说话，把一张问诊单从桌上推了过来。在最后一栏，我写了「没什么」。医生拿起来，看了很久。",
+     "As I thanked him and got up, I coughed, once. Without a word the doctor slid a form across the desk to me. On the last line I wrote, \"Nothing in particular.\" He picked it up and looked at it for a long time."
+    ],
+    [
+     "女",
+     "……あの、何か。",
+     "……那个，有什么问题吗？",
+     "… Er, is something wrong?"
+    ],
+    [
+     "男",
+     "「特」の字が、寝不足です。",
+     "这个「没」字，睡眠不足。",
+     "Your \"N\" isn't getting enough sleep."
+    ]
+   ],
+   "q": [
+    {
+     "q": "先生がこの欄を作ったのは、なぜか。",
+     "o": [
+      "患者の字に、変化がないか確かめるため",
+      "患者が言い出しにくいことを、先に聞くため",
+      "待合室の不便なところを、教えてもらうため",
+      "患者に、注射の希望を書いてもらうため"
+     ],
+     "a": 2,
+     "x": "病人临走才说「実は」：「あの『実は』を、先に伺っておこうと思いまして」。看字是那件事「それから」才有的习惯。",
+     "xe": "Patients say 「実は」 only when leaving: 「あの『実は』を、先に伺っておこうと思いまして」. Looking at the handwriting came later: 「それからは」."
+    },
+    {
+     "q": "先生が老人の異変に気づいたきっかけは、何か。",
+     "o": [
+      "いつもと同じ言葉の字が、曲がっていたこと",
+      "最後の欄に、いつもと違う言葉があったこと",
+      "眼鏡を忘れたので、字が書けなかったこと",
+      "かぜの症状が、いつもより重かったこと"
+     ],
+     "a": 1,
+     "x": "写的还是「特になし」，但字「右下へずるずると下がっていた」。写别的话，是病好回来以后的事。",
+     "xe": "The words were the usual 「特になし」, but they were 「右下へずるずると下がっていた」. He wrote something different only after he had recovered."
+    }
+   ],
+   "v": [
+    [
+     "問診票",
+     "問診票",
+     "もんしんひょう",
+     "问诊单",
+     "medical questionnaire"
+    ],
+    [
+     "帰り際",
+     "帰り際",
+     "かえりぎわ",
+     "临走时",
+     "just as one is leaving"
+    ],
+    [
+     "頑固",
+     "頑固",
+     "がんこ",
+     "固执",
+     "stubborn"
+    ],
+    [
+     "判で押したように",
+     "判で押したよう",
+     "はんでおしたよう",
+     "千篇一律，一成不变",
+     "always exactly the same, like clockwork"
+    ],
+    [
+     "定規",
+     "定規",
+     "じょうぎ",
+     "尺子",
+     "ruler"
+    ],
+    [
+     "言い張る",
+     "言い張る",
+     "いいはる",
+     "坚持说，一口咬定",
+     "to insist"
+    ],
+    [
+     "居ずまいを正して",
+     "居ずまいを正す",
+     "いずまいをただす",
+     "端正坐姿",
+     "to sit up straight"
+    ],
+    [
+     "よほど",
+     "よほど",
+     "よほど",
+     "……得多，更加",
+     "much more, by far"
+    ],
+    [
+     "拍子に",
+     "拍子に",
+     "ひょうしに",
+     "……的一刹那，顺势",
+     "just as, with the motion of"
+    ],
+    [
+     "寝不足",
+     "寝不足",
+     "ねぶそく",
+     "睡眠不足",
+     "lack of sleep"
+    ]
+   ],
+   "g": [
+    [
+     "〜なくして（は）",
+     "lesson81#1",
+     "「あの四文字なくしては」＝要是没有那几个字，就（发现不了）。",
+     "「あの四文字なくしては」: without those four characters (he would have missed it)."
+    ],
+    [
+     "〜もさることながら",
+     "lesson77#5",
+     "「書かれた中身もさることながら、まず、字を見る」＝内容固然重要，但更先看字。",
+     "「書かれた中身もさることながら」: the content matters, of course, but the handwriting even more."
+    ],
+    [
+     "〜どころではない",
+     "lesson59#5",
+     "「『特になし』どころでは、なかった」＝根本不是「没什么」的程度。",
+     "「『特になし』どころでは、なかった」: it was far from being nothing."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{医師|いし}"
+   }
+  }
+ ]
+}

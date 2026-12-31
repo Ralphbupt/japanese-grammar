@@ -1,0 +1,1142 @@
+{
+ "slug": "bousai",
+ "ja": "もしもの{準備|じゅんび}",
+ "zh": "以防万一：防灾准备",
+ "en": "Being prepared",
+ "nz": "日本家庭常备一个「防災リュック」：水、食物、手电筒、充电宝。吃的有期限，每年要打开看一看。",
+ "ne": "Many homes keep a 防災リュック, a rucksack with water, food, a torch and a power bank. Food has a date, so open it once a year.",
+ "pic": "An open rucksack on a wooden floor with bottles of water, tins, a torch, a small radio, a blanket and thick socks laid out neatly around it, a cat sniffing at a tin",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{電気|でんき}を {使|つか}わない {練習|れんしゅう}",
+   "tz": "不用电的练习",
+   "te": "An evening without electricity",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の {夜|よる} {七時|しちじ}、けんさんの {部屋|へや}は とても {暗|くら}いです。{電気|でんき}も こたつも、ぜんぶ {消|け}しました。{二人|ふたり}は {小|ちい}さい ライトを {持|も}って います。",
+     "星期二晚上七点，阿健的房间里很暗。灯和被炉全都关了，两人拿着小手电筒。",
+     "It is seven on Tuesday evening, and Ken's room is very dark. The lights and the kotatsu are all off. The two are holding small torches."
+    ],
+    [
+     "男",
+     "これは {何|なん}の {練習|れんしゅう}ですか。",
+     "这是什么练习？",
+     "What are we practising?"
+    ],
+    [
+     "女",
+     "{防災|ぼうさい}の {練習|れんしゅう}です。{八時|はちじ}まで {電気|でんき}を {使|つか}いません。",
+     "防灾练习。到八点为止都不用电。",
+     "Getting ready for an emergency. No electricity until eight."
+    ],
+    [
+     "男",
+     "こたつだけ、つけても いいですか。",
+     "只开被炉，可以吗？",
+     "May I turn on just the kotatsu?"
+    ],
+    [
+     "女",
+     "だめです。……{私|わたし}の リュックに {水|みず}と、パンと、{魚|さかな}の {缶詰|かんづめ}が ありますよ。",
+     "不行。……我背包里有水、面包和鱼罐头哦。",
+     "No. … But I have water, bread and a tin of fish in my rucksack."
+    ],
+    [
+     "男",
+     "すごいですね。……あれ？ これは {猫|ねこ}の {缶詰|かんづめ}です。",
+     "真厉害。……咦？这是猫罐头。",
+     "Well done. … Huh? Lin, this is cat food."
+    ],
+    [
+     "女",
+     "えっ。……パンを {食|た}べましょう。",
+     "啊。……我们吃面包吧。",
+     "Oh. … Let's have the bread."
+    ],
+    [
+     "",
+     "{二人|ふたり}は パンを {食|た}べました。{八時|はちじ}です。",
+     "两人吃了面包。八点到了。",
+     "They ate the bread. Then it was eight o'clock."
+    ],
+    [
+     "女",
+     "{終|お}わりました！ {電気|でんき}を つけて ください。",
+     "结束了！请开灯吧。",
+     "We did it! Turn on the light, please."
+    ],
+    [
+     "男",
+     "はい。……あれ？ つきません。",
+     "好。……咦？不亮。",
+     "OK. … Huh? It won't come on."
+    ],
+    [
+     "",
+     "けんさんは {窓|まど}を {開|あ}けました。{外|そと}も {暗|くら}いです。{町|まち}に {電気|でんき}が ありません。",
+     "阿健打开窗户。外面也是黑的，整条街都没有灯光。",
+     "Ken opened the window. It was dark outside, too. There was not a light in the whole town."
+    ],
+    [
+     "男",
+     "リンさん、{町|まち}の {電気|でんき}も {消|け}しましたか。",
+     "小琳，你把街上的灯也关了？",
+     "Lin, did you turn off the town, too?"
+    ],
+    [
+     "女",
+     "いいえ！ これは {練習|れんしゅう}じゃないですよ！",
+     "没有！这可不是练习！",
+     "No! This isn't practice!"
+    ],
+    [
+     "男",
+     "{大丈夫|だいじょうぶ}です。{練習|れんしゅう}しましたから。……パンは まだ ありますか。",
+     "没关系，我们已经练习过了。……面包还有吗？",
+     "We'll be fine. We've had our practice. … Is there any bread left?"
+    ],
+    [
+     "女",
+     "……{猫|ねこ}の {缶詰|かんづめ}だけです。",
+     "……只有猫罐头了。",
+     "… Only the cat food."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{七時|しちじ}に、{部屋|へや}は どうして {暗|くら}いですか。",
+     "o": [
+      "{電気|でんき}が つきませんから",
+      "けんさんが {寝|ね}て いますから",
+      "ライトが ありませんから",
+      "{二人|ふたり}が {電気|でんき}を {消|け}しましたから"
+     ],
+     "a": 4,
+     "x": "「ぜんぶ消しました」「八時まで電気を使いません」：是为了练习自己关的。灯打不开是八点以后的事。",
+     "xe": "「ぜんぶ消しました」「八時まで電気を使いません」: they turned everything off themselves, for practice. The light that won't come on is after eight."
+    },
+    {
+     "q": "{八時|はちじ}に、{町|まち}は どうでしたか。",
+     "o": [
+      "{電気|でんき}が ありませんでした",
+      "パンが ありませんでした",
+      "みんな {練習|れんしゅう}を して いました",
+      "とても {明|あか}るかったです"
+     ],
+     "a": 1,
+     "x": "「外も暗いです。町に電気がありません」：真的停电了。练习的只有他们两个人。",
+     "xe": "「外も暗いです。町に電気がありません」: a real power cut. Only the two of them had been practising."
+    }
+   ],
+   "v": [
+    [
+     "暗い",
+     "暗い",
+     "くらい",
+     "暗，黑",
+     "dark"
+    ],
+    [
+     "消しました",
+     "消す",
+     "けす",
+     "关掉",
+     "to turn off"
+    ],
+    [
+     "防災",
+     "防災",
+     "ぼうさい",
+     "防灾",
+     "getting ready for disasters"
+    ],
+    [
+     "つけて",
+     "つける",
+     "つける",
+     "打开（灯、电器）",
+     "to turn on"
+    ],
+    [
+     "つきません",
+     "つく",
+     "つく",
+     "（灯）亮",
+     "to come on (of a light)"
+    ],
+    [
+     "缶詰",
+     "缶詰",
+     "かんづめ",
+     "罐头",
+     "tinned food"
+    ],
+    [
+     "猫",
+     "猫",
+     "ねこ",
+     "猫",
+     "cat"
+    ],
+    [
+     "窓",
+     "窓",
+     "まど",
+     "窗户",
+     "window"
+    ],
+    [
+     "町",
+     "町",
+     "まち",
+     "城镇，街区",
+     "town"
+    ]
+   ],
+   "g": [
+    [
+     "〜てもいい",
+     "lesson05#3",
+     "「つけてもいいですか」＝可以打开吗？请求许可。",
+     "「つけてもいいですか」: may I turn it on? Asks for permission."
+    ],
+    [
+     "まで",
+     "lesson02#6",
+     "「八時まで電気を使いません」＝到八点为止不用电。",
+     "「八時まで電気を使いません」: we don't use electricity until eight."
+    ],
+    [
+     "〜ではありません（じゃないです）",
+     "lesson01#1",
+     "「練習じゃないです」＝不是练习。口语里「では」常说成「じゃ」。",
+     "「練習じゃないです」: it isn't practice. In speech では becomes じゃ."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "いつもの{公園|こうえん}",
+   "tz": "老地方的公园",
+   "te": "The Usual Park",
+   "s": [
+    [
+     "",
+     "{地震|じしん}のときは、{電話|でんわ}が{使|つか}えないかもしれません。その{場合|ばあい}は、どこで{会|あ}うか。{火曜日|かようび}の{夜|よる}、さくらさんとお{父|とう}さんは、スマホを{家|いえ}に{置|お}いて、{練習|れんしゅう}をすることにしました。",
+     "地震的时候，电话也许打不通。那种情况下，在哪里碰头呢？星期二晚上，小樱和爸爸决定把手机放在家里，演习一次。",
+     "In an earthquake the phones might not work. In that case, where do we meet? On Tuesday evening Sakura and her father decided to have a drill, with their phones left at home."
+    ],
+    [
+     "男",
+     "{場所|ばしょ}は、いつもの{公園|こうえん}。{時間|じかん}は、{七時|しちじ}だ。",
+     "地点是老地方的公园，时间七点。",
+     "The place is the usual park. The time is seven."
+    ],
+    [
+     "女",
+     "わかった。",
+     "知道了。",
+     "Got it."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{別々|べつべつ}に{家|いえ}を{出|で}ました。さくらさんは、すべり{台|だい}の{公園|こうえん}で{待|ま}ちました。{七時十分|しちじじゅっぷん}。{七時半|しちじはん}。お{父|とう}さんは、{来|き}ません。",
+     "两人分头出了门。小樱在有滑梯的公园里等着。七点十分。七点半。爸爸没有来。",
+     "They left the house separately. Sakura waited in the park with the slide. Ten past seven. Half past seven. Her father didn't come."
+    ],
+    [
+     "女",
+     "もしかして……お{父|とう}さんの「いつもの{公園|こうえん}」は、{池|いけ}のほう？",
+     "难道……爸爸说的「老地方的公园」，是有池塘的那个？",
+     "Wait... Does Dad's \"usual park\" mean the one with the pond?"
+    ],
+    [
+     "",
+     "さくらさんは、{池|いけ}の{公園|こうえん}まで{走|はし}りました。{誰|だれ}もいません。おなかがすいて、コンビニへ{行|い}くと、{前|まえ}でお{父|とう}さんが{肉|にく}まんを{食|た}べていました。",
+     "小樱跑到了有池塘的公园，可是一个人也没有。她肚子饿了，走到便利店，看见爸爸正在门口吃肉包子。",
+     "Sakura ran to the park with the pond. Nobody was there. Hungry, she went to the convenience store, and there, outside, was her father, eating a steamed bun."
+    ],
+    [
+     "女",
+     "お{父|とう}さん！ どこにいたの？",
+     "爸！你去哪儿了？",
+     "Dad! Where were you?"
+    ],
+    [
+     "男",
+     "{池|いけ}の{公園|こうえん}だよ。でも、さくらはすべり{台|だい}のほうかもしれないと{思|おも}って、{走|はし}っていったんだ。",
+     "在有池塘的公园啊。不过我想，你说不定在有滑梯的那边，就跑过去了。",
+     "At the park with the pond. But then I thought you might be at the one with the slide, so I ran there."
+    ],
+    [
+     "女",
+     "えっ。{私|わたし}は、{池|いけ}のほうに{走|はし}ったのに。",
+     "啊？我可是往池塘那边跑了。",
+     "What? But I ran to the pond."
+    ],
+    [
+     "男",
+     "お{互|たが}いのことをよく{知|し}っているのに、{会|あ}えないんだなあ。",
+     "咱们明明这么了解对方，却碰不上啊。",
+     "We know each other so well, and still we can't meet."
+    ],
+    [
+     "女",
+     "{知|し}っているから、{会|あ}えなかったんだよ。",
+     "就是因为了解，才没碰上的。",
+     "We couldn't meet because we know each other."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{袋|ふくろ}からもう{一|ひと}つ、{温|あたた}かい{肉|にく}まんを{出|だ}しました。",
+     "爸爸从袋子里又拿出一个热乎乎的肉包子。",
+     "Dad took another hot bun out of the bag."
+    ],
+    [
+     "女",
+     "……{私|わたし}の{分|ぶん}？ {来|く}るかどうか、わからないのに？",
+     "……我的？你又不知道我会不会来。",
+     "...For me? But you didn't know if I would come."
+    ],
+    [
+     "男",
+     "おなかがすいたら、{来|く}るだろう？ よし、{次|つぎ}からは、いつものコンビニで{会|あ}おう。",
+     "肚子饿了，你就会来吧？好，下次就在老地方的便利店见。",
+     "When you're hungry, you come here, don't you? Right, next time let's meet at the usual convenience store."
+    ],
+    [
+     "女",
+     "お{父|とう}さん。「いつもの」は、もう{禁止|きんし}。",
+     "爸。「老地方」这个词，从此禁用。",
+     "Dad. No more \"usual\". That word is banned."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんが{池|いけ}の{公園|こうえん}に{着|つ}いたとき、お{父|とう}さんはどうしていませんでしたか。",
+     "o": [
+      "{時間|じかん}を{忘|わす}れて、{家|いえ}にいたから",
+      "{寒|さむ}くて、{先|さき}に{家|いえ}に{帰|かえ}ったから",
+      "すべり{台|だい}の{公園|こうえん}に{走|はし}っていったから",
+      "{初|はじ}めからコンビニで{待|ま}っていたから"
+     ],
+     "a": 3,
+     "x": "爸爸本来在有池塘的公园，但「すべり台のほうかもしれないと思って、走っていった」。两个人都去找对方，正好错过了。",
+     "xe": "He had been at the pond, but 「すべり台のほうかもしれないと思って、走っていった」. Each went to look for the other, and so they missed each other."
+    },
+    {
+     "q": "さくらさんは、どうして「いつもの」を{禁止|きんし}しましたか。",
+     "o": [
+      "{二人|ふたり}の{考|かんが}える{場所|ばしょ}が{違|ちが}うことがあるから",
+      "コンビニで{会|あ}うのが{恥|は}ずかしいから",
+      "お{父|とう}さんが{毎日|まいにち}{肉|にく}まんを{食|た}べるから",
+      "{公園|こうえん}へ{行|い}くのが{嫌|いや}になったから"
+     ],
+     "a": 1,
+     "x": "同样是「いつもの公園」，爸爸想的是池塘那边，小樱想的是滑梯那边，所以这个词靠不住。",
+     "xe": "「いつもの公園」 meant the pond to him and the slide to her, so the word can't be trusted."
+    }
+   ],
+   "v": [
+    [
+     "地震",
+     "地震",
+     "じしん",
+     "地震",
+     "earthquake"
+    ],
+    [
+     "練習",
+     "練習",
+     "れんしゅう",
+     "练习，演习",
+     "practice"
+    ],
+    [
+     "別々に",
+     "別々",
+     "べつべつ",
+     "分别，各自",
+     "separately"
+    ],
+    [
+     "すべり台",
+     "すべり台",
+     "すべりだい",
+     "滑梯",
+     "slide (in a playground)"
+    ],
+    [
+     "池",
+     "池",
+     "いけ",
+     "池塘",
+     "pond"
+    ],
+    [
+     "もしかして",
+     "もしかして",
+     "もしかして",
+     "难道，该不会",
+     "could it be that..."
+    ],
+    [
+     "お互い",
+     "お互い",
+     "おたがい",
+     "彼此",
+     "each other"
+    ],
+    [
+     "分",
+     "分",
+     "ぶん",
+     "份",
+     "portion, share"
+    ],
+    [
+     "禁止",
+     "禁止",
+     "きんし",
+     "禁止",
+     "ban, not allowed"
+    ]
+   ],
+   "g": [
+    [
+     "〜場合は",
+     "lesson33#4",
+     "「その場合は、どこで会うか」＝那种情况下，在哪里见面。",
+     "「その場合は」: in that case."
+    ],
+    [
+     "〜かもしれない",
+     "lesson13#2",
+     "「すべり台のほうかもしれない」＝说不定在滑梯那边。",
+     "「すべり台のほうかもしれない」: she might be at the one with the slide."
+    ],
+    [
+     "〜かどうか",
+     "lesson32#2",
+     "「来るかどうか、わからない」＝不知道会不会来。",
+     "「来るかどうか」: whether I would come or not."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{完璧|かんぺき}な{防災|ぼうさい}リュック",
+   "tz": "完美的防灾背包",
+   "te": "The perfect emergency bag",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}、{健太|けんた}さんの{会社|かいしゃ}で{防災|ぼうさい}{訓練|くんれん}があった。「{僕|ぼく}のリュックは{完璧|かんぺき}だよ」と{言|い}うので、その{夜|よる}、{美咲|みさき}さんは、{健太|けんた}さんの{部屋|へや}で{中|なか}を{見|み}せてもらうことにした。",
+     "星期二，健太的公司举行了防灾演练。健太说「我的防灾背包很完美」，于是当天晚上，美咲到他家看看里面都有什么。",
+     "On Tuesday there was an emergency drill at Kenta's office. \"My own bag is perfect,\" he said, so that evening at his flat Misaki asked to see what was in it."
+    ],
+    [
+     "男",
+     "どうぞ。いつ{何|なに}があっても{大丈夫|だいじょうぶ}だよ。",
+     "请看。什么时候发生什么都不怕。",
+     "Go ahead. I'm ready for anything, any time."
+    ],
+    [
+     "女",
+     "まず、{水|みず}。……{空|から}のペットボトルが{一本|いっぽん}。",
+     "首先，水。……一个空塑料瓶。",
+     "First, water. … One empty bottle."
+    ],
+    [
+     "男",
+     "{夏|なつ}、{暑|あつ}い{日|ひ}に{飲|の}んじゃったんだ。",
+     "夏天太热，那天给喝掉了。",
+     "I drank it on a hot day last summer."
+    ],
+    [
+     "女",
+     "{食|た}べ{物|もの}は？ {缶詰|かんづめ}の{袋|ふくろ}があるけど、{中身|なかみ}がないよ。",
+     "吃的呢？有个装罐头的袋子，里面是空的。",
+     "And food? There's a bag for tins, but nothing in it."
+    ],
+    [
+     "男",
+     "それは{秋|あき}。{給料|きゅうりょう}{日|び}の{前|まえ}で、{本当|ほんとう}に{困|こま}ってたから。",
+     "那是秋天。发工资之前，实在没办法了。",
+     "That was in autumn. It was just before payday and I was really stuck."
+    ],
+    [
+     "女",
+     "……まあ、{確|たし}かに{非常時|ひじょうじ}だね。",
+     "……嗯，那确实算是紧急情况。",
+     "… Well, I suppose that was an emergency."
+    ],
+    [
+     "男",
+     "そうだろう？",
+     "对吧？",
+     "It was, wasn't it?"
+    ],
+    [
+     "女",
+     "ライトは、つかないけど。",
+     "手电筒不亮啊。",
+     "The torch doesn't work."
+    ],
+    [
+     "男",
+     "{電池|でんち}は、テレビのリモコンに{入|い}れた。",
+     "电池装到电视遥控器里了。",
+     "I put the batteries in the TV remote."
+    ],
+    [
+     "女",
+     "{漫画|まんが}が{三冊|さんさつ}。",
+     "漫画三本。",
+     "Three comic books."
+    ],
+    [
+     "男",
+     "それは{大事|だいじ}だよ。{暗|くら}い{気持|きも}ちにならないように。",
+     "那个很重要，免得心情低落。",
+     "Those are important. They keep your spirits up."
+    ],
+    [
+     "女",
+     "……うん、それだけは、いいと{思|おも}う。",
+     "……嗯，只有这个，我觉得不错。",
+     "… Yes. That's the one thing I approve of."
+    ],
+    [
+     "",
+     "{最後|さいご}に、リュックの{底|そこ}から{封筒|ふうとう}が{一枚|いちまい}{出|で}てきた。「スマホが{使|つか}えないとき」と{書|か}いてある。",
+     "最后，背包底部掉出一个信封，上面写着「手机不能用的时候」。",
+     "Last of all an envelope came out from the bottom of the bag. On it was written, \"If I can't use my phone\"."
+    ],
+    [
+     "男",
+     "{電話|でんわ}{番号|ばんごう}のリストだよ。{番号|ばんごう}なんて、だれのも{覚|おぼ}えてないからね。",
+     "是电话号码清单。因为谁的号码我都不记得。",
+     "It's a list of phone numbers. I don't know anybody's by heart."
+    ],
+    [
+     "女",
+     "これは、えらい。「{一|いち}、{実家|じっか}。{二|に}、{美咲|みさき}」。……{私|わたし}、{二番|にばん}なんだ。",
+     "这个值得表扬。「一、老家。二、美咲。」……我是第二个啊。",
+     "Now this is good. \"One: my parents. Two: Misaki.\" … I'm number two."
+    ],
+    [
+     "男",
+     "でも、{実家|じっか}は{遠|とお}いからね。{最初|さいしょ}にかけるのは、{美咲|みさき}だよ。",
+     "不过老家太远了。我最先打的，会是你。",
+     "But my parents live far away. The first person I'd call is you."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、しばらくその{紙|かみ}を{見|み}ていた。",
+     "美咲盯着那张纸看了一会儿。",
+     "Misaki looked at the paper for some time."
+    ],
+    [
+     "女",
+     "……ねえ、{健太|けんた}。",
+     "……喂，健太。",
+     "… Kenta?"
+    ],
+    [
+     "男",
+     "な、{何|なに}？",
+     "什、什么？",
+     "Y-yes?"
+    ],
+    [
+     "女",
+     "{私|わたし}の{番号|ばんごう}、{最後|さいご}の{数字|すうじ}が{違|ちが}う。",
+     "我的号码，最后一位写错了。",
+     "The last digit of my number is wrong."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リュックの{食|た}べ{物|もの}は、どうしてなくなっていましたか。",
+     "o": [
+      "{夏|なつ}の{暑|あつ}さで、{悪|わる}くなったから",
+      "{健太|けんた}さんが、{秋|あき}に{食|た}べたから",
+      "{会社|かいしゃ}の{訓練|くんれん}で、{使|つか}ったから",
+      "テレビを{見|み}ながら、{美咲|みさき}さんが{食|た}べたから"
+     ],
+     "a": 2,
+     "x": "「それは秋。給料日の前で、本当に困ってたから」。夏天喝掉的是水。",
+     "xe": "「それは秋。給料日の前で、本当に困ってたから」. What went in summer was the water."
+    },
+    {
+     "q": "{健太|けんた}さんは、{何|なに}かあったとき、{最初|さいしょ}にだれに{電話|でんわ}するつもりですか。",
+     "o": [
+      "{実家|じっか}の{母|はは}",
+      "{会社|かいしゃ}の{人|ひと}",
+      "{美咲|みさき}さん",
+      "だれにもしない"
+     ],
+     "a": 3,
+     "x": "「最初にかけるのは、美咲だよ」。清单上第一位是老家，可他说「実家は遠いから」。",
+     "xe": "「最初にかけるのは、美咲だよ」. His parents are first on the list, but 「実家は遠いから」."
+    }
+   ],
+   "v": [
+    [
+     "防災",
+     "防災",
+     "ぼうさい",
+     "防灾",
+     "disaster preparedness"
+    ],
+    [
+     "訓練",
+     "訓練",
+     "くんれん",
+     "演练，训练",
+     "drill, training"
+    ],
+    [
+     "空の",
+     "空",
+     "から",
+     "空的",
+     "empty"
+    ],
+    [
+     "缶詰",
+     "缶詰",
+     "かんづめ",
+     "罐头",
+     "tinned food"
+    ],
+    [
+     "非常時",
+     "非常時",
+     "ひじょうじ",
+     "紧急时刻",
+     "emergency"
+    ],
+    [
+     "電池",
+     "電池",
+     "でんち",
+     "电池",
+     "battery"
+    ],
+    [
+     "封筒",
+     "封筒",
+     "ふうとう",
+     "信封",
+     "envelope"
+    ],
+    [
+     "覚えて",
+     "覚える",
+     "おぼえる",
+     "记住",
+     "to remember, learn by heart"
+    ],
+    [
+     "数字",
+     "数字",
+     "すうじ",
+     "数字",
+     "figure, digit"
+    ]
+   ],
+   "g": [
+    [
+     "〜など / 〜なんか / 〜なんて",
+     "lesson47#6",
+     "「番号なんて」＝号码这种东西。带着「不值一提」的语气。",
+     "「番号なんて」: things like numbers. It makes light of them."
+    ],
+    [
+     "〜てもらう",
+     "lesson20#3",
+     "「見せてもらう」＝请他给我看。",
+     "「見せてもらう」: have him show it to her."
+    ],
+    [
+     "〜ても",
+     "lesson30#1",
+     "「何があっても」＝不管发生什么。",
+     "「何があっても」: whatever happens."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "礼儀正しいけが人",
+   "tz": "彬彬有礼的伤员",
+   "te": "The polite casualty",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{総務|そうむ}の{人|ひと}"
+   },
+   "s": [
+    [
+     "",
+     "会社の避難訓練で、陳さんに割り当てられたのは、「足をけがして動けない人」の役だった。廊下に座り、助けに来た総務の男の人に、陳さんは静かに声をかけた。",
+     "在公司的避难演习中，分给小陈的角色是「脚受伤动不了的人」。她坐在走廊里，对前来救援的总务部男同事轻声说道：",
+     "In the evacuation drill at work, Ms. Chen had been given the part of \"person with an injured leg, unable to move\". Sitting in the corridor, she spoke quietly to the man from General Affairs who came to rescue her."
+    ],
+    [
+     "女",
+     "恐れ入ります。お手すきでしたら、お助けいただけますでしょうか。",
+     "不好意思，您方便的话，能请您救救我吗？",
+     "Excuse me. If you have a moment to spare, might I trouble you to rescue me?"
+    ],
+    [
+     "男",
+     "……陳さん。もう少し、痛そうにお願いします。",
+     "……小陈，麻烦你再痛苦一点。",
+     "… Ms. Chen. A little more pain, please."
+    ],
+    [
+     "女",
+     "はい。では……「足が、大変、痛うございます」。",
+     "好的。那……「我的脚，疼痛万分」。",
+     "Yes. Then … \"My leg is causing me considerable pain.\""
+    ],
+    [
+     "男",
+     "本物のけが人が、そんなに礼儀正しいわけがないでしょう。「痛い、助けて」で結構です。",
+     "真正的伤员哪会这么有礼貌啊。说「好疼，救命」就行了。",
+     "A real casualty would never be so polite. \"It hurts! Help!\" will do."
+    ],
+    [
+     "女",
+     "でも、助けていただく立場で、そのような言い方は。",
+     "可是，明明是求人救我，这种说法不太……",
+     "But when I'm the one being helped, to speak like that …"
+    ],
+    [
+     "男",
+     "非常時に、敬語は要りません。短く、大きく。これが基本です。",
+     "紧急时刻不需要敬语。简短，大声。这是基本。",
+     "In an emergency you don't need keigo. Short and loud. That's the rule."
+    ],
+    [
+     "女",
+     "「痛い！ 助けて！ ……ください」。",
+     "「好疼！救命！……拜托了。」",
+     "\"It hurts! Help! … Please.\""
+    ],
+    [
+     "男",
+     "まあ、いいでしょう。では、私が背負って、階段を下ります。",
+     "嗯，行吧。那我背你下楼梯。",
+     "Well, all right. Now I'll carry you down the stairs on my back."
+    ],
+    [
+     "女",
+     "重いですよ。昨日も試食会で、三杯いただいてしまいましたし。",
+     "我很重的。昨天试吃会上我还吃了三碗。",
+     "I'm heavy. And yesterday at the tasting I had three bowls."
+    ],
+    [
+     "男",
+     "ご心配なく。毎年やっていますから。せーの……うっ。",
+     "不用担心，我每年都做。一、二……呃！",
+     "Don't worry. I do this every year. One, two … ugh!"
+    ],
+    [
+     "",
+     "総務の人は、腰をかがめたまま、ぴたりと動かなくなった。",
+     "总务部的同事弯着腰，一下子不动了。",
+     "Bent over, the man from General Affairs stopped dead."
+    ],
+    [
+     "女",
+     "まあ、お上手ですね。本当に痛そうです。",
+     "哇，您演得真好，看着真的很疼。",
+     "Oh, you're very good. You really look as if it hurt."
+    ],
+    [
+     "男",
+     "陳さん……これは、訓練では、ございません。",
+     "小陈……这个，并不是演习。",
+     "Ms. Chen … this, I regret to say, is not a drill."
+    ],
+    [
+     "女",
+     "え？",
+     "啊？",
+     "What?"
+    ],
+    [
+     "男",
+     "恐れ入りますが……どなたか、お呼びいただけますでしょうか……。",
+     "不好意思……能请您帮我叫个人来吗……",
+     "I'm sorry to trouble you … but might I ask you … to call someone …"
+    ],
+    [
+     "女",
+     "それでは誰にも聞こえません！ 短く、大きく！",
+     "这样谁也听不见！简短，大声！",
+     "Nobody will hear you like that! Short and loud!"
+    ],
+    [
+     "男",
+     "痛い！ 助けて！",
+     "好疼！救命！",
+     "It hurts! Help!"
+    ],
+    [
+     "",
+     "真に迫った声に、フロアじゅうの人が駆けつけた。陳さんは担架を広げ、てきぱきと指示を出し、けが人は無事に外へ運び出された。",
+     "听到这逼真的叫声，整层楼的人都赶来了。小陈展开担架，干脆利落地发出指示，伤员平安地被抬到了外面。",
+     "At this most convincing cry everyone on the floor came running. Ms. Chen unfolded the stretcher and gave brisk orders, and the casualty was carried safely outside."
+    ],
+    [
+     "",
+     "訓練の最後に、消防署の人が感想を述べた。「けが人の演技が、実に見事でした。ただ、名簿では、女性のはずですが」。",
+     "演习最后，消防署的人发表了感想：「伤员的表演实在精彩。不过，名单上写的应该是女性。」",
+     "At the end an officer from the fire station gave his impressions. \"The casualty's acting was truly splendid. According to the list, though, it should have been a woman.\""
+    ],
+    [
+     "女",
+     "途中で、担当者が替わりました。",
+     "中途换了负责人。",
+     "There was a change of personnel partway through."
+    ]
+   ],
+   "q": [
+    {
+     "q": "総務の人は、陳さんの演技のどこがよくないと言ったか。",
+     "o": [
+      "助けを求めるのが、早すぎるところ",
+      "けがの場所が、名簿と違うところ",
+      "自分で歩いて、逃げようとするところ",
+      "けが人にしては、礼儀正しすぎるところ"
+     ],
+     "a": 4,
+     "x": "「そんなに礼儀正しいわけがないでしょう」「敬語は要りません。短く、大きく」。",
+     "xe": "「そんなに礼儀正しいわけがないでしょう」, and then 「敬語は要りません」."
+    },
+    {
+     "q": "「担当者が替わりました」とは、どういうことか。",
+     "o": [
+      "陳さんが、総務の仕事をすることになった",
+      "総務の人が、本当に腰を痛めてしまった",
+      "消防署の人が、けが人の役をした",
+      "課の別の人が、陳さんを背負った"
+     ],
+     "a": 2,
+     "x": "「これは、訓練では、ございません」：他想背人时真的闪了腰，于是「伤员」从小陈变成了他。",
+     "xe": "「これは、訓練では、ございません」: he really hurt his back lifting her, so the casualty is now him."
+    }
+   ],
+   "v": [
+    [
+     "避難訓練",
+     "避難訓練",
+     "ひなんくんれん",
+     "避难演习",
+     "evacuation drill"
+    ],
+    [
+     "割り当てられた",
+     "割り当てる",
+     "わりあてる",
+     "分配",
+     "assign"
+    ],
+    [
+     "お手すき",
+     "手すき",
+     "てすき",
+     "有空，手头闲",
+     "free, not busy"
+    ],
+    [
+     "非常時",
+     "非常時",
+     "ひじょうじ",
+     "紧急时刻",
+     "emergency"
+    ],
+    [
+     "背負って",
+     "背負う",
+     "せおう",
+     "背（人、东西）",
+     "carry on one's back"
+    ],
+    [
+     "かがめた",
+     "かがめる",
+     "かがめる",
+     "弯（腰）",
+     "bend"
+    ],
+    [
+     "担架",
+     "担架",
+     "たんか",
+     "担架",
+     "stretcher"
+    ],
+    [
+     "真に迫った",
+     "真に迫る",
+     "しんにせまる",
+     "逼真",
+     "be true to life"
+    ],
+    [
+     "演技",
+     "演技",
+     "えんぎ",
+     "表演，演技",
+     "acting"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけがない",
+     "lesson64#3",
+     "「そんなに礼儀正しいわけがない」＝不可能那么有礼貌。",
+     "「そんなに礼儀正しいわけがない」: there's no way they would be so polite."
+    ],
+    [
+     "お〜いただく",
+     "lesson28#5",
+     "「お助けいただけますでしょうか」＝能请您救我吗。极客气的请求，用在这里反而好笑。",
+     "「お助けいただけますでしょうか」: an extremely polite request, which is why it's funny here."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "逃げたライオン",
+   "tz": "逃跑的狮子",
+   "te": "The lion that got away",
+   "s": [
+    [
+     "",
+     "開園前の動物園に、サイレンが響いた。大きな地震で柵が壊れ、ライオンが逃げた、という想定の訓練である。三十分後、逃げたライオンは、{着|き}ぐるみの頭を外して、ベンチで汗をぬぐっていた。中身は、飼育係の男性だ。",
+     "还没开园的动物园里响起了警报。这是一场演练，设想大地震震坏了围栏，狮子跑了出来。三十分钟后，逃跑的狮子摘下玩偶服的脑袋，坐在长椅上擦汗。里面是一位男饲养员。",
+     "A siren sounded through the zoo before opening time. It was a drill: a big earthquake had broken the fence and a lion had escaped. Thirty minutes later the runaway lion had taken off the head of his costume and sat wiping away the sweat on a bench. Inside was one of the keepers."
+    ],
+    [
+     "女",
+     "お疲れさまでした。この役は、長いんですか。",
+     "辛苦了。这个角色您演很久了吗？",
+     "Well done. Have you had this part long?"
+    ],
+    [
+     "男",
+     "六年目です。最初の年は、のこのこ出ていって、三分で捕まりました。園長に叱られましたよ。「ライオンたるもの、そんなに協力的ではいけない」と。",
+     "第六年了。头一年我大摇大摆地走出去，三分钟就被抓住了。园长训我：「身为狮子，不能那么配合。」",
+     "My sixth year. The first time I just ambled out and was caught in three minutes. The director told me off. \"A lion worthy of the name should not be so cooperative.\""
+    ],
+    [
+     "女",
+     "それで、翌年は。",
+     "那第二年呢？",
+     "And the next year?"
+    ],
+    [
+     "男",
+     "売店の裏に、二時間隠れました。今度は、開園に間に合わなくなって、また叱られた。加減が難しいんです。",
+     "我在小卖店后面藏了两个小时。这回害得动物园没能按时开门，又挨了训。分寸很难拿捏。",
+     "I hid behind the shop for two hours. That time the zoo couldn't open on schedule, and I was told off again. It's hard to get it right."
+    ],
+    [
+     "女",
+     "今年は、どんな作戦だったんですか。",
+     "今年是什么战术？",
+     "What was the plan this year?"
+    ],
+    [
+     "男",
+     "動かない、です。本物を長く見てきた先輩に言われたんですよ。「知らない場所に出たら、あいつだって怖い。隅で固まるさ」と。それで、手洗い場の陰に、じっとしゃがんでいた。",
+     "不动。一位照看真狮子多年的前辈跟我说：「到了陌生的地方，那家伙也会害怕，会缩在角落里不动。」所以我就一直蹲在洗手处的背阴里。",
+     "Not moving. An older keeper, who's watched the real one for years, told me, \"Out in a strange place he'd be scared, too. He'd freeze in some corner.\" So I crouched behind the washbasins and kept still."
+    ],
+    [
+     "女",
+     "見つかったときは、どうでしたか。",
+     "被发现的时候怎么样？",
+     "What was it like when they found you?"
+    ],
+    [
+     "男",
+     "今年入った子でした。盾を持つ手が、がたがた震えている。中身が私だと、知っているのにですよ。で、気がついたら、私も震えていた。二人で、しばらく動けませんでした。",
+     "是今年新来的孩子。拿盾牌的手抖个不停。明明知道里面是我。等我回过神来，我也在抖。我们俩好一会儿都动弹不得。",
+     "It was someone who joined this year. The hands on the shield were shaking like anything, even though everyone knows it's only me in here. And then I noticed I was shaking, too. For a while neither of us could move."
+    ],
+    [
+     "女",
+     "……それは、いい訓練でしたね。",
+     "……那真是一次很好的演练。",
+     "… That sounds like a good drill."
+    ],
+    [
+     "男",
+     "ええ。最後は麻酔が効いたことにして、担架で運ばれます。そのとき、必ず、本物の前を通るんです。ガラス越しに。",
+     "是啊。最后当作麻醉起效，用担架抬走。那时候一定会经过真狮子面前，隔着玻璃。",
+     "Yes. At the end the tranquilliser is supposed to have worked, and I'm carried off on a stretcher. And that always takes me past the real one. Behind his glass."
+    ],
+    [
+     "女",
+     "本物は、どんな反応を。",
+     "真狮子什么反应？",
+     "How does he react?"
+    ],
+    [
+     "男",
+     "あくびです。五年続けて、あくび。私ごときの芝居では、相手にもされません。ところが今年は、違ったんですよ。すっくと立ち上がって、ガラスのすぐそばまで来て、私をじっと見つめて。",
+     "打哈欠。连续五年都是打哈欠。我这点演技，它根本不放在眼里。可是今年不一样。它霍地站起来，走到玻璃跟前，目不转睛地盯着我。",
+     "He yawns. Five years running, a yawn. The likes of me on stage aren't worth his notice. But this year was different. He got straight to his feet, came right up to the glass and gazed at me."
+    ],
+    [
+     "女",
+     "ついに、認められたんですね。",
+     "您终于得到认可了。",
+     "So he's finally accepted you."
+    ],
+    [
+     "男",
+     "……いえ。訓練のせいで、朝飯がまだだったんです。",
+     "……不是。因为演练，它还没吃上早饭。",
+     "… No. Because of the drill, he hadn't had his breakfast yet."
+    ]
+   ],
+   "q": [
+    {
+     "q": "今年、男性が隅で動かなかったのは、なぜか。",
+     "o": [
+      "早く捕まって、汗をふきたかったから",
+      "本物も、怖くて動けないだろうと聞いたから",
+      "園長に、もっと協力的になれと言われたから",
+      "{着|き}ぐるみが重くて、走れなかったから"
+     ],
+     "a": 2,
+     "x": "前辈说「知らない場所に出たら、あいつだって怖い。隅で固まるさ」。园长说的正相反：不能太配合。",
+     "xe": "An older keeper had said 「知らない場所に出たら、あいつだって怖い。隅で固まるさ」. The director had said the opposite: don't be so cooperative."
+    },
+    {
+     "q": "本物のライオンが男性を見つめたのは、なぜだと、男性は考えているか。",
+     "o": [
+      "男性の芝居が、本物らしかったから",
+      "震えている男性を、心配したから",
+      "地震の揺れに、驚いていたから",
+      "朝ご飯がまだで、空腹だったから"
+     ],
+     "a": 4,
+     "x": "「訓練のせいで、朝飯がまだだったんです」。「認められた」只是采访者的想象。",
+     "xe": "「訓練のせいで、朝飯がまだだったんです」. 「認められた」 was only the reporter's idea."
+    }
+   ],
+   "v": [
+    [
+     "想定",
+     "想定",
+     "そうてい",
+     "设想，假定",
+     "assumption, scenario"
+    ],
+    [
+     "着ぐるみ",
+     "着ぐるみ",
+     "きぐるみ",
+     "玩偶服",
+     "full-body costume"
+    ],
+    [
+     "ぬぐって",
+     "ぬぐう",
+     "ぬぐう",
+     "擦，擦拭",
+     "to wipe away"
+    ],
+    [
+     "のこのこ",
+     "のこのこ",
+     "のこのこ",
+     "大大咧咧、毫无戒备地（走出来）",
+     "nonchalantly, without a thought"
+    ],
+    [
+     "しゃがんで",
+     "しゃがむ",
+     "しゃがむ",
+     "蹲",
+     "to crouch"
+    ],
+    [
+     "盾",
+     "盾",
+     "たて",
+     "盾牌",
+     "shield"
+    ],
+    [
+     "担架",
+     "担架",
+     "たんか",
+     "担架",
+     "stretcher"
+    ],
+    [
+     "相手にもされません",
+     "相手にされない",
+     "あいてにされない",
+     "不被放在眼里",
+     "to be ignored, not taken seriously"
+    ],
+    [
+     "すっくと",
+     "すっくと",
+     "すっくと",
+     "霍地（站起）",
+     "(to rise) straight up"
+    ]
+   ],
+   "g": [
+    [
+     "〜たるもの",
+     "lesson91#3",
+     "「ライオンたるもの」＝身为狮子就应该…… 用在狮子身上，显得好笑。",
+     "「ライオンたるもの」: as befits a lion. Grand wording, used here for fun."
+    ],
+    [
+     "〜ごとき",
+     "lesson90#3",
+     "「私ごときの芝居」＝像我这种程度的演技，自谦。",
+     "「私ごときの芝居」: acting by the likes of me. Humble."
+    ],
+    [
+     "〜だって",
+     "lesson79#8",
+     "「あいつだって怖い」＝就连那家伙也会怕。",
+     "「あいつだって怖い」: even he would be scared."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{飼育係|しいくがかり}"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1097 @@
+{
+ "slug": "oomisoka",
+ "ja": "{大晦日|おおみそか}",
+ "zh": "大晦日：日本的跨年夜",
+ "en": "New Year's Eve in Japan",
+ "pic": "New Year's Eve in a small Japanese home, two bowls of steaming noodles on a kotatsu table, mandarin oranges, a cat, snow outside",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "うどんと ラーメン",
+   "tz": "乌冬面和拉面",
+   "te": "Udon and ramen",
+   "s": [
+    [
+     "",
+     "{今日|きょう}は 12{月|がつ}31{日|にち}です。{日本|にほん}では、この {日|ひ}の {夜|よる}に そばを {食|た}べます。リンさんは スーパーへ {行|い}きました。{友|とも}だちの けんさんと いっしょに {食|た}べますから。",
+     "今天是 12 月 31 日。在日本，这天晚上要吃荞麦面。小琳去了超市，因为她要和朋友阿健一起吃。",
+     "It is December 31. In Japan people eat soba on this night. Lin has gone to the supermarket, because she is going to eat with her friend Ken."
+    ],
+    [
+     "男",
+     "もしもし、リンさん。そばは {買|か}いましたか。",
+     "喂，小琳。荞麦面买了吗？",
+     "Hello, Lin. Did you buy the soba?"
+    ],
+    [
+     "女",
+     "すみません。そばは もう ありませんでした。",
+     "不好意思，荞麦面已经没有了。",
+     "Sorry. The soba was already gone."
+    ],
+    [
+     "男",
+     "えっ、{一|ひと}つも？",
+     "啊？一份都没有？",
+     "What, not even one?"
+    ],
+    [
+     "女",
+     "はい。でも、うどんは たくさん ありました。うどんでも いいですか。",
+     "嗯。不过乌冬面有很多。乌冬面也行吗？",
+     "No. But there was a lot of udon. Is udon all right?"
+    ],
+    [
+     "男",
+     "いいですよ。{私|わたし}は {毎年|まいとし} ラーメンです。",
+     "行啊。我每年都吃拉面。",
+     "Sure. I have ramen every year."
+    ],
+    [
+     "女",
+     "えっ、そばは {食|た}べませんか。",
+     "咦，你不吃荞麦面吗？",
+     "Oh, you don't eat soba?"
+    ],
+    [
+     "男",
+     "はい。そばは あまり {好|す}きじゃないです。",
+     "嗯，我不太喜欢荞麦面。",
+     "No. I don't like soba very much."
+    ],
+    [
+     "女",
+     "じゃあ、どうして {今日|きょう}は そばですか。",
+     "那今天为什么要吃荞麦面呢？",
+     "Then why soba today?"
+    ],
+    [
+     "男",
+     "リンさんが「{食|た}べたい」と {言|い}いましたから。",
+     "因为你说「想吃」啊。",
+     "Because you said you wanted to."
+    ],
+    [
+     "",
+     "リンさんは {笑|わら}いました。そして、うどんと ラーメンを {買|か}いました。",
+     "小琳笑了。然后，她买了乌冬面和拉面。",
+     "Lin laughed. Then she bought udon and ramen."
+    ],
+    [
+     "女",
+     "{今|いま}から {行|い}きますね。{部屋|へや}は きれいですか。",
+     "我现在过去啦。房间干净吗？",
+     "I'm coming over now. Is your place clean?"
+    ],
+    [
+     "男",
+     "……あと {一時間|いちじかん} {待|ま}って ください。",
+     "……请再等一个小时。",
+     "… Please wait one more hour."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは スーパーで {何|なに}を {買|か}いましたか。",
+     "o": [
+      "そばと うどん",
+      "うどんと ラーメン",
+      "そばと ラーメン",
+      "うどんだけ"
+     ],
+     "a": 2,
+     "x": "荞麦面卖完了。她先说买乌冬面，听阿健说每年吃拉面，又买了拉面：「うどんとラーメンを買いました」。",
+     "xe": "The soba was sold out. She offered udon and, hearing that Ken always has ramen, got both: 「うどんとラーメンを買いました」."
+    },
+    {
+     "q": "けんさんは どうして「{待|ま}って ください」と {言|い}いましたか。",
+     "o": [
+      "まだ {仕事|しごと}が ありますから",
+      "そばを {買|か}いに {行|い}きますから",
+      "もう {食|た}べましたから",
+      "{部屋|へや}が きれいじゃないですから"
+     ],
+     "a": 4,
+     "x": "被问「部屋はきれいですか」，他顿了一下才说再等一个小时：房间还没收拾。",
+     "xe": "Asked 「部屋はきれいですか」, he pauses and asks for an hour: the place isn't tidy yet."
+    }
+   ],
+   "v": [
+    [
+     "夜",
+     "夜",
+     "よる",
+     "晚上",
+     "night, evening"
+    ],
+    [
+     "友だち",
+     "友だち",
+     "ともだち",
+     "朋友",
+     "friend"
+    ],
+    [
+     "もう",
+     "もう",
+     "もう",
+     "已经",
+     "already"
+    ],
+    [
+     "たくさん",
+     "たくさん",
+     "たくさん",
+     "很多",
+     "a lot"
+    ],
+    [
+     "毎年",
+     "毎年",
+     "まいとし",
+     "每年",
+     "every year"
+    ],
+    [
+     "笑いました",
+     "笑う",
+     "わらう",
+     "笑",
+     "to laugh"
+    ],
+    [
+     "部屋",
+     "部屋",
+     "へや",
+     "房间",
+     "room"
+    ],
+    [
+     "待って",
+     "待つ",
+     "まつ",
+     "等",
+     "wait"
+    ]
+   ],
+   "g": [
+    [
+     "〜てもいい / でもいい",
+     "lesson05#3",
+     "「うどんでもいいですか」＝乌冬面也可以吗？名词后面用「でもいい」。",
+     "「うどんでもいいですか」: is udon all right? After a noun it is でもいい."
+    ],
+    [
+     "〜てください",
+     "lesson05#2",
+     "「待ってください」＝请等一下。",
+     "「待ってください」: please wait."
+    ]
+   ],
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   }
+  },
+  {
+   "lv": "N4",
+   "t": "おばあちゃんの{年賀状|ねんがじょう}",
+   "tz": "奶奶的贺年卡",
+   "te": "Grandma's New Year card",
+   "s": [
+    [
+     "",
+     "{大晦日|おおみそか}の{午後|ごご}、さくらさんはお{父|とう}さんと、おばあちゃんの{家|いえ}の{大|おお}そうじをしていました。そして、{台所|だいどころ}の{引|ひ}き{出|だ}しの{奥|おく}で、{古|ふる}い{年賀状|ねんがじょう}を{見|み}つけました。",
+     "12 月 31 日的下午，小樱和爸爸在奶奶家大扫除。她在厨房抽屉的最里面，发现了一张旧贺年卡。",
+     "On the afternoon of New Year's Eve, Sakura and her father were cleaning Grandma's house. At the back of a kitchen drawer she found an old New Year card."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、ちょっと{来|き}て。これ、おばあちゃんの{字|じ}じゃない？",
+     "爸，来一下。这不是奶奶的字吗？",
+     "Dad, come here a second. Isn't this Grandma's writing?"
+    ],
+    [
+     "男",
+     "ほんとうだ。さくらに{書|か}いたものだね。{切手|きって}もはってある。",
+     "真的。是写给你的呢，邮票也贴好了。",
+     "So it is. She wrote it to you. There's even a stamp on it."
+    ],
+    [
+     "女",
+     "でも、{私|わたし}、もらってないよ。",
+     "可是我没收到过啊。",
+     "But I never got it."
+    ],
+    [
+     "男",
+     "{出|だ}すのを{忘|わす}れちゃったんだろう。よく{忘|わす}れる{人|ひと}だったから。",
+     "大概是忘了寄吧。她以前就老忘事。",
+     "She must have forgotten to post it. She was always forgetting things."
+    ],
+    [
+     "女",
+     "{読|よ}んでもいいかな。",
+     "我可以看吗？",
+     "Is it OK if I read it?"
+    ],
+    [
+     "男",
+     "もちろん。さくらの{年賀状|ねんがじょう}だよ。",
+     "当然，这是你的贺年卡。",
+     "Of course. It's your card."
+    ],
+    [
+     "女",
+     "「さくらちゃん、{今年|ことし}もよく{食|た}べて、よく{寝|ね}なさい」。……それだけ？",
+     "「小樱，今年也要好好吃，好好睡。」……就这些？",
+     "\"Dear Sakura, eat well and sleep well this year too.\" … That's all?"
+    ],
+    [
+     "男",
+     "おばあちゃんらしいね。{電話|でんわ}でも、いつも{同|おな}じことを{言|い}っていたよ。",
+     "真像你奶奶。她打电话也总说同样的话。",
+     "That's just like her. She always said the same thing on the phone."
+    ],
+    [
+     "",
+     "おばあちゃんは、{三年前|さんねんまえ}に{亡|な}くなりました。さくらさんは、しばらく{何|なに}も{言|い}いませんでした。",
+     "奶奶三年前去世了。小樱好一会儿没说话。",
+     "Her grandmother had died three years before. For a while Sakura said nothing."
+    ],
+    [
+     "男",
+     "どうする？ {引|ひ}き{出|だ}しに{戻|もど}しておこうか。",
+     "怎么办？要不放回抽屉里？",
+     "What shall we do? Put it back in the drawer?"
+    ],
+    [
+     "女",
+     "ううん。うちの{冷蔵庫|れいぞうこ}にはる。{毎日|まいにち}{見|み}えるから。",
+     "不，贴在我们家冰箱上。这样每天都能看见。",
+     "No. I'll put it on our fridge, where I can see it every day."
+    ],
+    [
+     "男",
+     "いいね。……あ、{晩|ばん}ご{飯|はん}はどうする？",
+     "好啊。……对了，晚饭怎么说？",
+     "Good idea. … Oh, what about dinner?"
+    ],
+    [
+     "女",
+     "{食|た}べる。{今日|きょう}はたくさん{食|た}べて、{早|はや}く{寝|ね}る。",
+     "吃。今天多吃点，早点睡。",
+     "I'm eating. Today I'll eat a lot and go to bed early."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{笑|わら}いました。{年賀状|ねんがじょう}は、{何年|なんねん}も{遅|おく}れて、やっと{届|とど}いたのです。",
+     "两人都笑了。这张贺年卡迟了好几年，终于送到了。",
+     "They both laughed. Years late, the card had finally arrived."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{年賀状|ねんがじょう}は、どうして{引|ひ}き{出|だ}しの{中|なか}にありましたか。",
+     "o": [
+      "さくらさんが{大切|たいせつ}にしていたから",
+      "おばあちゃんが{出|だ}さなかったから",
+      "{切手|きって}がはってなかったから",
+      "お{父|とう}さんが{戻|もど}したから"
+     ],
+     "a": 2,
+     "x": "「出すのを忘れちゃったんだろう」：写好了，邮票也贴了，却忘了寄。小樱是这次才第一次看到。",
+     "xe": "「出すのを忘れちゃったんだろう」: written and stamped, but never posted. Sakura sees it now for the first time."
+    },
+    {
+     "q": "さくらさんは、どうして「{早|はや}く{寝|ね}る」と{言|い}いましたか。",
+     "o": [
+      "おばあちゃんの{言葉|ことば}のとおりにしたいから",
+      "{大|おお}そうじで{疲|つか}れたから",
+      "{明日|あした}{早|はや}く{出|で}かけるから",
+      "お{父|とう}さんに{言|い}われたから"
+     ],
+     "a": 1,
+     "x": "贺年卡上写着「よく食べて、よく寝なさい」，她正是照奶奶的话说「たくさん食べて、早く寝る」。对话里没提到累或早起。",
+     "xe": "The card says 「よく食べて、よく寝なさい」, and she answers with 「たくさん食べて、早く寝る」. Nobody mentions being tired or getting up early."
+    }
+   ],
+   "v": [
+    [
+     "引き出し",
+     "引き出し",
+     "ひきだし",
+     "抽屉",
+     "drawer"
+    ],
+    [
+     "奥",
+     "奥",
+     "おく",
+     "最里面，深处",
+     "the back, the inside"
+    ],
+    [
+     "年賀状",
+     "年賀状",
+     "ねんがじょう",
+     "贺年卡",
+     "New Year card"
+    ],
+    [
+     "切手",
+     "切手",
+     "きって",
+     "邮票",
+     "stamp"
+    ],
+    [
+     "亡くなりました",
+     "亡くなる",
+     "なくなる",
+     "去世",
+     "to die, to pass away"
+    ],
+    [
+     "戻して",
+     "戻す",
+     "もどす",
+     "放回",
+     "put back"
+    ],
+    [
+     "冷蔵庫",
+     "冷蔵庫",
+     "れいぞうこ",
+     "冰箱",
+     "fridge"
+    ],
+    [
+     "遅れて",
+     "遅れる",
+     "おくれる",
+     "迟，晚到",
+     "be late"
+    ],
+    [
+     "届いた",
+     "届く",
+     "とどく",
+     "送到",
+     "to arrive, to be delivered"
+    ]
+   ],
+   "g": [
+    [
+     "〜てある",
+     "lesson24#2",
+     "「切手もはってある」＝邮票也贴好了。有人贴了，留下的状态。",
+     "「はってある」: someone put a stamp on it, and it is still there."
+    ],
+    [
+     "〜てしまう（〜ちゃう）",
+     "lesson23#3",
+     "「忘れちゃった」是「忘れてしまった」的口语，带着遗憾。",
+     "「忘れちゃった」 is spoken for 忘れてしまった, with a touch of regret."
+    ],
+    [
+     "〜なさい",
+     "lesson32#4",
+     "「よく寝なさい」＝要好好睡。长辈对孩子说的话。",
+     "「よく寝なさい」: sleep well. What an elder tells a child."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{百八回|ひゃくはっかい}の{鐘|かね}",
+   "tz": "一百零八下钟声",
+   "te": "108 rings of the bell",
+   "s": [
+    [
+     "",
+     "{大晦日|おおみそか}の{夜|よる}、{美咲|みさき}さんと{健太|けんた}さんは、{近所|きんじょ}のお{寺|てら}の{前|まえ}に{並|なら}んでいた。このお{寺|てら}では、{年|とし}が{変|か}わるころ、{並|なら}べば{誰|だれ}でも{鐘|かね}をつかせてもらえる。",
+     "12 月 31 日的晚上，美咲和健太在附近的寺庙前排队。这座寺庙在新旧年交替时，只要排队，谁都可以敲钟。",
+     "On New Year's Eve, Misaki and Kenta were queueing at a temple near home. Around midnight, anyone who queues there may ring the bell."
+    ],
+    [
+     "男",
+     "{寒|さむ}い！ あと{何人|なんにん}ぐらい？",
+     "好冷！前面还有几个人？",
+     "It's freezing! How many people to go?"
+    ],
+    [
+     "女",
+     "{三十人|さんじゅうにん}ぐらいかな。{鐘|かね}は{全部|ぜんぶ}で{百八回|ひゃくはっかい}だから、{私|わたし}たちもちゃんとつけるよ。",
+     "三十个左右吧。钟一共敲一百零八下，我们肯定敲得上。",
+     "Thirty or so. It rings 108 times, so we'll get our turn."
+    ],
+    [
+     "男",
+     "どうして{百八回|ひゃくはっかい}なの？",
+     "为什么是一百零八下？",
+     "Why 108?"
+    ],
+    [
+     "女",
+     "{人|ひと}の{煩悩|ぼんのう}、つまり{悩|なや}みの{数|かず}だって{言|い}われてる。{一回|いっかい}つくと、{一|ひと}つ{消|き}えるんだって。",
+     "据说是人的「煩悩」，也就是烦恼的数目。敲一下，就少一个。",
+     "They say it's the number of human desires and worries. Each ring makes one disappear."
+    ],
+    [
+     "男",
+     "{足|た}りるかな。{僕|ぼく}の{悩|なや}み、{百九個|ひゃくきゅうこ}ありそうなんだけど。",
+     "够吗？我的烦恼好像有一百零九个。",
+     "Is that enough? I think I have 109."
+    ],
+    [
+     "女",
+     "そんなに？ たとえば？",
+     "那么多？比如呢？",
+     "That many? Like what?"
+    ],
+    [
+     "男",
+     "{会社|かいしゃ}の{大事|だいじ}なメールを、{社長|しゃちょう}に{送|おく}るつもりで、{母|はは}に{送|おく}っちゃったこととか。",
+     "比如，公司一封重要的邮件，本来要发给社长，结果发给了我妈。",
+     "Like the time I meant to send an important work e-mail to the company president and sent it to my mother."
+    ],
+    [
+     "女",
+     "えっ、それでどうなったの？",
+     "啊？后来呢？",
+     "Oh no. What happened?"
+    ],
+    [
+     "男",
+     "「よくわからないけど、{頑張|がんば}ってるね。ちゃんと{食|た}べてる？」って{返事|へんじ}が{来|き}た。",
+     "她回我：「看不太懂，不过你很努力呢。有好好吃饭吗？」",
+     "She wrote back, \"I don't really understand this, but you're working hard. Are you eating properly?\""
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、{寒|さむ}さを{忘|わす}れて{笑|わら}った。{前|まえ}に{並|なら}んでいる{人|ひと}たちの{肩|かた}も、{少|すこ}し{揺|ゆ}れていた。",
+     "美咲笑得忘了寒冷。前面排队的人，肩膀也在微微抖动。",
+     "Misaki laughed so much she forgot the cold. The shoulders of the people in front were shaking a little too."
+    ],
+    [
+     "女",
+     "それ、{忘|わす}れなくてもいいんじゃない？ {来年|らいねん}も{絶対|ぜったい}に{笑|わら}えるよ。",
+     "这个不用忘掉吧？明年说起来也肯定好笑。",
+     "Do you need to forget that one? It'll still be funny next year."
+    ],
+    [
+     "男",
+     "あのときは、{本当|ほんとう}に{消|き}えてしまいたかったけどね。",
+     "当时我可是真想消失。",
+     "At the time I really wanted to disappear."
+    ],
+    [
+     "女",
+     "じゃあ、それだけ{残|のこ}しておいて、あとは{鐘|かね}にお{願|ねが}いしよう。",
+     "那就只留下这一个，其余的拜托给钟吧。",
+     "Then let's keep just that one and leave the rest to the bell."
+    ],
+    [
+     "",
+     "やがて、{二人|ふたり}の{番|ばん}が{来|き}た。{健太|けんた}さんが{力|ちから}いっぱいつくと、{大|おお}きな{音|おと}が{暗|くら}い{空|そら}にゆっくり{広|ひろ}がっていった。",
+     "终于轮到了他们。健太使劲一敲，洪亮的声音在黑暗的夜空里慢慢散开。",
+     "At last their turn came. Kenta rang it with all his strength, and the great sound spread slowly into the dark sky."
+    ],
+    [
+     "男",
+     "……あ、{母|はは}からメッセージだ。「あけましておめでとう。{社長|しゃちょう}さんによろしくね」だって。",
+     "……啊，我妈发消息了：「新年快乐。替我向社长问好。」",
+     "… Oh, a message from my mother. \"Happy New Year. Give my regards to the president.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どんな{失敗|しっぱい}をしたと{言|い}っていますか。",
+     "o": [
+      "{母|はは}への{返事|へんじ}を{忘|わす}れた",
+      "{社長|しゃちょう}の{前|まえ}で{笑|わら}ってしまった",
+      "{会社|かいしゃ}のメールを{母|はは}に{送|おく}ってしまった",
+      "{大事|だいじ}なメールを{消|け}してしまった"
+     ],
+     "a": 3,
+     "x": "「社長に送るつもりで、母に送っちゃった」：收件人弄错了。「消えてしまいたかった」是说自己当时想消失，不是删了邮件。",
+     "xe": "「社長に送るつもりで、母に送っちゃった」: it went to the wrong person. 「消えてしまいたかった」 is how he felt, not what happened to the mail."
+    },
+    {
+     "q": "{美咲|みさき}さんは、その{失敗|しっぱい}をどうすればいいと{言|い}いましたか。",
+     "o": [
+      "{笑|わら}い{話|ばなし}として{残|のこ}しておけばいい",
+      "{鐘|かね}をついて{早|はや}く{忘|わす}れればいい",
+      "{社長|しゃちょう}に{話|はな}して{謝|あやま}ればいい",
+      "{母|はは}に{説明|せつめい}すればいい"
+     ],
+     "a": 1,
+     "x": "「忘れなくてもいいんじゃない？ 来年も絶対に笑えるよ」「それだけ残しておいて」。交给钟的是其余的烦恼。",
+     "xe": "「忘れなくてもいいんじゃない？」「それだけ残しておいて」. It is the other worries that go to the bell."
+    }
+   ],
+   "v": [
+    [
+     "近所",
+     "近所",
+     "きんじょ",
+     "附近，邻近",
+     "neighbourhood"
+    ],
+    [
+     "鐘",
+     "鐘",
+     "かね",
+     "（寺庙的）钟",
+     "(temple) bell"
+    ],
+    [
+     "煩悩",
+     "煩悩",
+     "ぼんのう",
+     "（佛教说的）欲望和烦恼",
+     "worldly desires (Buddhist)"
+    ],
+    [
+     "悩み",
+     "悩み",
+     "なやみ",
+     "烦恼",
+     "worry, trouble"
+    ],
+    [
+     "足りる",
+     "足りる",
+     "たりる",
+     "足够",
+     "to be enough"
+    ],
+    [
+     "返事",
+     "返事",
+     "へんじ",
+     "回信，答复",
+     "reply"
+    ],
+    [
+     "肩",
+     "肩",
+     "かた",
+     "肩膀",
+     "shoulder"
+    ],
+    [
+     "揺れて",
+     "揺れる",
+     "ゆれる",
+     "摇晃，抖动",
+     "shake"
+    ],
+    [
+     "残して",
+     "残す",
+     "のこす",
+     "留下",
+     "leave, keep"
+    ],
+    [
+     "力いっぱい",
+     "力いっぱい",
+     "ちからいっぱい",
+     "用尽全力",
+     "with all one's strength"
+    ],
+    [
+     "広がって",
+     "広がる",
+     "ひろがる",
+     "扩散开",
+     "spread"
+    ]
+   ],
+   "g": [
+    [
+     "〜（さ）せてもらう",
+     "lesson18#2",
+     "「つかせてもらえる」＝可以让我敲。得到允许做某事。",
+     "「つかせてもらえる」: be allowed to ring it."
+    ],
+    [
+     "〜ておく",
+     "lesson24#1",
+     "「それだけ残しておいて」＝先把它留着，以后用得上。",
+     "「残しておいて」: keep it, for later."
+    ],
+    [
+     "〜なくてもいい",
+     "lesson06#3",
+     "「忘れなくてもいいんじゃない？」＝不用忘掉吧？委婉地劝说。",
+     "「忘れなくてもいいんじゃない？」: surely you don't have to forget it."
+    ]
+   ],
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   }
+  },
+  {
+   "lv": "N2",
+   "t": "そば屋の大晦日",
+   "tz": "荞麦面店的跨年夜",
+   "te": "New Year's Eve at a soba shop",
+   "s": [
+    [
+     "",
+     "{十二月|じゅうにがつ}{三十一日|さんじゅういちにち}の{朝|あさ}{十時|じゅうじ}。商店街のそば屋の前には、もう長い行列ができている。順番が来た若い女の人が、忙しそうな主人に声をかけた。",
+     "12 月 31 日早上十点，商店街的荞麦面店门前已经排起了长队。轮到一位年轻女子时，她和忙碌的老板搭了话。",
+     "Ten in the morning on December 31. A long queue has already formed in front of the soba shop. A young woman, her turn come, speaks to the busy owner."
+    ],
+    [
+     "女",
+     "すごい行列ですね。まだ十時なのに。",
+     "队好长啊，才十点呢。",
+     "What a queue, and it's only ten."
+    ],
+    [
+     "男",
+     "今日は一年で一番忙しい日ですからね。普段の十倍は打ちますよ。",
+     "今天是一年里最忙的一天，要做平时十倍的面。",
+     "It's the busiest day of the year. We make ten times the usual amount."
+    ],
+    [
+     "女",
+     "じゃあ、ご主人はいつ年越しそばを召し上がるんですか。",
+     "那您自己什么时候吃跨年荞麦面呢？",
+     "So when do you have your own New Year's Eve soba?"
+    ],
+    [
+     "男",
+     "それがね、毎年食べ損ねるんです。店を閉めるころには、一本も残っていなくて。",
+     "说来好笑，每年都没吃上。等关店时，一根都不剩。",
+     "Well, I miss out every year. By closing time there isn't a single noodle left."
+    ],
+    [
+     "女",
+     "そば屋さんなのに？",
+     "您可是开荞麦面店的呀。",
+     "But you run a soba shop!"
+    ],
+    [
+     "男",
+     "ええ。だから、帰ってからカップ麺です。もう二十年になりますかね。",
+     "是啊，所以回家吃杯面。算来有二十年了吧。",
+     "I know. So it's cup noodles at home. Twenty years of that by now."
+    ],
+    [
+     "女",
+     "一人前、先に取っておけばいいじゃないですか。",
+     "先留出一人份不就好了吗？",
+     "Couldn't you put one portion aside first?"
+    ],
+    [
+     "男",
+     "最初の年に、そうしたんですよ。でも、閉店間際に、小さい女の子を連れたお母さんが走ってきましてね。断るわけにもいかなくて。",
+     "第一年我就是那么做的。可是快关店时，一位妈妈带着小女孩跑了过来，我总不能拒绝。",
+     "I did, the first year. But just before closing, a mother came running with a little girl. I couldn't very well say no."
+    ],
+    [
+     "女",
+     "それで、ご自分の分を。",
+     "于是就把自己那份给了。",
+     "So you gave them yours."
+    ],
+    [
+     "男",
+     "ええ。あの子の「間に合った！」っていう顔を見たら、カップ麺で十分だと思いましてね。",
+     "是的。看到那孩子一脸「赶上了！」的样子，我就觉得吃杯面足够了。",
+     "Yes. When I saw that child's \"We made it!\" face, cup noodles seemed good enough for me."
+    ],
+    [
+     "",
+     "女の人は少し黙ってから、「二人前ください」と言った。ところが、代金を払うと、包みを一つだけ取り、もう一つを主人の前に戻した。",
+     "女子沉默了一会儿，说：「请给我两人份。」可付了钱后，她只拿走一包，把另一包放回了老板面前。",
+     "She was silent for a moment, then said, \"Two portions, please.\" But when she had paid, she took only one packet and set the other back in front of him."
+    ],
+    [
+     "女",
+     "これは、ご主人の分です。",
+     "这份是您的。",
+     "This one is yours."
+    ],
+    [
+     "男",
+     "いやいや、いただけませんよ。",
+     "不不，这我不能收。",
+     "No, no, I can't take that."
+    ],
+    [
+     "女",
+     "二十年前のお返しです。あのそばほどおいしいそばはなかったって、母が今でもよく話すんです。",
+     "这是还二十年前的情。我妈到现在还常说，再没有比那碗更好吃的荞麦面了。",
+     "It's in return for twenty years ago. My mother still says no soba ever tasted as good as that."
+    ],
+    [
+     "男",
+     "……じゃあ、あのときの。",
+     "……这么说，你就是当时的……",
+     "… Then you're the one who …"
+    ],
+    [
+     "女",
+     "はい。今年は、ご主人が間に合いましたね。",
+     "是的。今年，轮到您赶上了。",
+     "Yes. This year it's you who made it in time."
+    ],
+    [
+     "",
+     "その夜、店の明かりが消えたあと、主人は二十年目にして初めて、自分の打ったそばで年を越した。",
+     "那天夜里，店里的灯熄了以后，老板在第二十年第一次吃着自己做的荞麦面过了年。",
+     "That night, after the lights went out, in his twentieth year, the owner saw the old year out with his own soba for the first time."
+    ]
+   ],
+   "q": [
+    {
+     "q": "女の人が二人前買ったのは、なぜか。",
+     "o": [
+      "母と二人で食べるため",
+      "主人に一つ渡すため",
+      "行列に並び直したくなかったため",
+      "一人前では足りないと思ったため"
+     ],
+     "a": 2,
+     "x": "「これは、ご主人の分です」：一份自己带走，另一份送给老板，作为二十年前的回礼。",
+     "xe": "「これは、ご主人の分です」: one is hers, the other is for the owner, in return for twenty years ago."
+    },
+    {
+     "q": "「あのときの」のあとに続く言葉として、最も合うものはどれか。",
+     "o": [
+      "お母さんですか",
+      "カップ麺ですか",
+      "女の子ですか",
+      "お客さんの行列ですか"
+     ],
+     "a": 3,
+     "x": "她说「母が今でもよく話す」，所以她是当年被妈妈带来的小女孩，不是那位妈妈。",
+     "xe": "She says 「母が今でもよく話す」, so she is the little girl of that day, not the mother."
+    }
+   ],
+   "v": [
+    [
+     "行列",
+     "行列",
+     "ぎょうれつ",
+     "排的队",
+     "queue"
+    ],
+    [
+     "普段",
+     "普段",
+     "ふだん",
+     "平时",
+     "usually"
+    ],
+    [
+     "召し上がる",
+     "召し上がる",
+     "めしあがる",
+     "吃（尊敬语）",
+     "eat (honorific)"
+    ],
+    [
+     "食べ損ねる",
+     "食べ損ねる",
+     "たべそこねる",
+     "没吃上",
+     "miss the chance to eat"
+    ],
+    [
+     "一人前",
+     "一人前",
+     "いちにんまえ",
+     "一人份",
+     "one portion"
+    ],
+    [
+     "閉店間際",
+     "閉店間際",
+     "へいてんまぎわ",
+     "快关店的时候",
+     "just before closing"
+    ],
+    [
+     "黙って",
+     "黙る",
+     "だまる",
+     "沉默",
+     "fall silent"
+    ],
+    [
+     "代金",
+     "代金",
+     "だいきん",
+     "货款",
+     "payment, price"
+    ],
+    [
+     "お返し",
+     "お返し",
+     "おかえし",
+     "回礼，还情",
+     "something in return"
+    ],
+    [
+     "年を越した",
+     "年を越す",
+     "としをこす",
+     "过年，跨年",
+     "to see the new year in"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけにはいかない",
+     "lesson56#1",
+     "「断るわけにもいかなくて」＝情理上不能拒绝。",
+     "「断るわけにもいかなくて」: I couldn't very well refuse."
+    ],
+    [
+     "〜にして（初めて）",
+     "lesson79#3",
+     "「二十年目にして初めて」＝到了第二十年才第一次。这是 N1 的语法，先认识就行。",
+     "「二十年目にして初めて」: only in the twentieth year. An N1 pattern; just recognise it."
+    ],
+    [
+     "尊敬語（特殊动词）",
+     "lesson27#2",
+     "「召し上がる」是「食べる」的尊敬语，用来说老板的动作。",
+     "「召し上がる」 is the honorific of 食べる."
+    ]
+   ],
+   "who": {
+    "女": "{客|きゃく}",
+    "男": "{店主|てんしゅ}"
+   }
+  },
+  {
+   "lv": "N1",
+   "t": "夕方の除夜の鐘",
+   "tz": "傍晚敲响的除夕钟",
+   "te": "A midnight bell at dusk",
+   "s": [
+    [
+     "",
+     "大晦日の昼過ぎ、ラジオの収録で、ある寺を訪ねた。昨年から、除夜の鐘を夕方につくことにしたという。長年の習わしを改めるに至った経緯を、住職に聞いた。",
+     "12 月 31 日午后，为了录广播，我走访了一座寺庙。据说从去年起，这里把除夕的钟改在傍晚敲。我向住持请教了改变多年惯例的来龙去脉。",
+     "Early in the afternoon of New Year's Eve I visited a temple for a radio recording. Since last year, I was told, it has rung its New Year's Eve bell in the early evening. I asked the head priest how a custom of many years had come to be changed."
+    ],
+    [
+     "女",
+     "除夜の鐘といえば、真夜中のものという印象がありますが。",
+     "说到除夕钟，印象里都是半夜敲的。",
+     "One thinks of the New Year's Eve bell as something for midnight."
+    ],
+    [
+     "男",
+     "ええ。きっかけは、近くに越してこられた{方|かた}からの一通の手紙でした。",
+     "是的。起因是搬到附近的一位居民写来的一封信。",
+     "Yes. It began with a letter from someone who had moved in nearby."
+    ],
+    [
+     "女",
+     "やはり、音がうるさいという苦情ですか。",
+     "果然是投诉声音吵吗？",
+     "A complaint about the noise, I suppose?"
+    ],
+    [
+     "男",
+     "私も最初はそう思って、正直、身構えて封を開けたんです。ところが、違いました。「小さい子が二人いて、夜中には伺えない。一度でいいから、つかせてやりたかった」と。",
+     "我起初也这么想，说实话是绷着神经拆开的。可是不是。信上说：「家里有两个小孩，半夜去不了。哪怕一次也好，真想让他们敲一敲。」",
+     "I thought so too at first and, frankly, opened it with my guard up. But no. It said, \"We have two small children and can't come at midnight. I wish they could have rung it, just once.\""
+    ],
+    [
+     "女",
+     "それは意外ですね。",
+     "这倒是意外。",
+     "That's a surprise."
+    ],
+    [
+     "男",
+     "恥ずかしくなりましてね。伝統を守っているつもりで、来られない{方|かた}のことを考えもしなかった。それで、夕方の部を設けたわけです。",
+     "我很惭愧。自以为在守护传统，却从没想过来不了的人。于是就设了傍晚这一场。",
+     "I was ashamed. I believed I was guarding a tradition and had never even thought of those who couldn't come. So we set up an evening session."
+    ],
+    [
+     "女",
+     "反対の声はありませんでしたか。",
+     "没有人反对吗？",
+     "Did nobody object?"
+    ],
+    [
+     "男",
+     "ありましたとも。「夕方についたら、もはや除夜の鐘とは呼べない」と、長年お付き合いのある{方|かた}にずいぶん叱られました。ところが当日、いちばん乗りで並んでいらしたのが、その{方|かた}だったんです。お孫さんの手を引いて。",
+     "当然有。一位多年的老相识狠狠说了我一顿：「傍晚敲，就不能再叫除夕钟了。」可到了当天，第一个来排队的正是那位，还牵着孙辈的手。",
+     "Indeed they did. Someone I had known for years gave me quite a scolding: \"Ring it at dusk and you can no longer call it the New Year's Eve bell.\" But on the day, the very first in the queue was that same person, leading a grandchild by the hand."
+    ],
+    [
+     "女",
+     "それは、嬉しいですね。では、夜中の鐘はもうおやめになったんですか。",
+     "那真让人高兴。那么，半夜的钟已经不敲了吗？",
+     "How lovely. Then has the midnight bell stopped?"
+    ],
+    [
+     "男",
+     "いえ、最後の一打だけは、年が明けてから、私が一人でつきます。残りの百七は、夕方、皆さんの手で。",
+     "不，只有最后一下，过了零点由我一个人敲。其余一百零七下，傍晚由大家来敲。",
+     "No. The last stroke alone I ring by myself after midnight. The other 107 are rung in the evening by everyone."
+    ],
+    [
+     "女",
+     "形は変わっても、受け継がれていくんですね。",
+     "形式变了，却还在传下去呢。",
+     "The form changes, but it is still being handed on."
+    ],
+    [
+     "男",
+     "ええ。昔のまま残すことばかりが、守ることではない。あの手紙に、そう教わりました。",
+     "是的。守护，并不只是原样保留。是那封信教会了我。",
+     "Yes. Keeping something isn't only leaving it as it was. That letter taught me so."
+    ],
+    [
+     "",
+     "収録を終えて外に出ると、日はまだ高いというのに、{鐘楼|しょうろう}の下にはもう小さな列ができていた。先頭の子が、かじかんだ手に息を吹きかけながら、綱をじっと見上げている。",
+     "录完出来，太阳还高，钟楼下却已经排起了小小的队伍。排在最前面的孩子一边往冻僵的手上呵气，一边目不转睛地仰望着钟绳。",
+     "When I came out after the recording, the sun was still high, yet a small queue had already formed under the bell tower. The child at the front, blowing on numb fingers, was gazing steadily up at the rope."
+    ]
+   ],
+   "q": [
+    {
+     "q": "鐘を夕方につくことにしたのは、なぜですか。",
+     "o": [
+      "夜中の音に苦情が来たから",
+      "夜中には来られない家族がいると知ったから",
+      "住職が一人でつくのは大変だから",
+      "参加する人が年々減っていたから"
+     ],
+     "a": 2,
+     "x": "信的内容是「小さい子が二人いて、夜中には伺えない」。1 是采访者和住持一开始的猜测，被否定了。",
+     "xe": "The letter said 「小さい子が二人いて、夜中には伺えない」. Option 1 is only what both had guessed."
+    },
+    {
+     "q": "反対していた人について、この話からわかることは何ですか。",
+     "o": [
+      "最後まで夕方の鐘を認めなかった",
+      "夜中の鐘を自分でつきに来た",
+      "住職に苦情の手紙を書いた",
+      "孫を連れて、誰よりも早く並んだ"
+     ],
+     "a": 4,
+     "x": "「いちばん乗りで並んでいらしたのが、その方だったんです。お孫さんの手を引いて」。写信的是搬来的居民，和反对的人不是同一位。",
+     "xe": "「いちばん乗りで並んでいらしたのが、その方だったんです。お孫さんの手を引いて」. The letter came from the new neighbour, a different person."
+    }
+   ],
+   "v": [
+    [
+     "習わし",
+     "習わし",
+     "ならわし",
+     "惯例，习俗",
+     "custom"
+    ],
+    [
+     "経緯",
+     "経緯",
+     "けいい",
+     "来龙去脉，经过",
+     "how something came about"
+    ],
+    [
+     "苦情",
+     "苦情",
+     "くじょう",
+     "投诉，意见",
+     "complaint"
+    ],
+    [
+     "身構えて",
+     "身構える",
+     "みがまえる",
+     "绷紧神经，做好防备",
+     "with one's guard up"
+    ],
+    [
+     "伺えない",
+     "伺う",
+     "うかがう",
+     "去，拜访（「行く」的谦让语）",
+     "to visit, to come (humble)"
+    ],
+    [
+     "設けた",
+     "設ける",
+     "もうける",
+     "设立",
+     "set up"
+    ],
+    [
+     "いちばん乗り",
+     "いちばん乗り",
+     "いちばんのり",
+     "第一个到",
+     "the first to arrive"
+    ],
+    [
+     "年が明けて",
+     "年が明ける",
+     "としがあける",
+     "新年到来",
+     "the new year begins"
+    ],
+    [
+     "かじかんだ",
+     "かじかむ",
+     "かじかむ",
+     "冻僵",
+     "to go numb with cold"
+    ],
+    [
+     "綱",
+     "綱",
+     "つな",
+     "粗绳",
+     "rope"
+    ]
+   ],
+   "g": [
+    [
+     "〜に至る",
+     "lesson76#7",
+     "「改めるに至った経緯」＝最终决定改变的经过。用于说明走到某个结果。",
+     "「改めるに至った経緯」: how it came to be changed."
+    ],
+    [
+     "〜わけだ",
+     "lesson26#1",
+     "「夕方の部を設けたわけです」＝就是这样才设了傍晚那一场。说明来龙去脉后的结论。",
+     "「設けたわけです」: and that is why we set it up."
+    ],
+    [
+     "尊敬語〜（ら）れる",
+     "lesson27#4",
+     "「越してこられた方」＝搬来的那位。「来られる」在这里是尊敬说法，不是「能来」。",
+     "「越してこられた方」: the person who moved here. Respectful, not \"able to come\"."
+    ]
+   ],
+   "who": {
+    "女": "{聞|き}き{手|て}",
+    "男": "{住職|じゅうしょく}"
+   }
+  }
+ ],
+ "nz": "12 月 31 日晚上，日本人习惯吃荞麦面，叫「年越しそば」。面又细又长，图个长寿平安。",
+ "ne": "On the night of December 31 people in Japan eat soba, called toshikoshi soba. The noodles are long and thin, a wish for a long life."
+}

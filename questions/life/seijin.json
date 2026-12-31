@@ -1,0 +1,1099 @@
+{
+ "slug": "seijin",
+ "ja": "{成人|せいじん}の{日|ひ}",
+ "zh": "成人日",
+ "en": "Coming-of-Age Day",
+ "nz": "1 月第二个星期一是「成人の日」。法律上 18 岁成年，不过很多地方的庆典仍然请这一学年（4 月到次年 3 月）满 20 岁的人参加。",
+ "ne": "The second Monday of January is Coming-of-Age Day. The legal age is 18, but in many places the ceremony is still for those who turn 20 in that school year, April to March.",
+ "pic": "A winter street with a few young women in colourful long-sleeved kimono with white fur collars seen from behind, walking beside a friend in a dark suit, bare plum trees, bright cold sky",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{父|ちち}の スーツ",
+   "tz": "爸爸的西装",
+   "te": "Father's suit",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{十一日|じゅういちにち}は {成人|せいじん}の{日|ひ}、{新|あたら}しい {大人|おとな}の お{祝|いわ}いです。けんさんは {両親|りょうしん}の {家|いえ}に います。{朝|あさ}、リンさんに ビデオ{電話|でんわ}を しました。",
+     "1 月 11 日是成人节，庆祝年轻人长大成人。阿健在父母家，早上给小琳打了视频电话。",
+     "January 11 is Coming of Age Day, a celebration for new adults. Ken is at his parents' house. In the morning he made a video call to Lin."
+    ],
+    [
+     "女",
+     "おめでとうございます！ いい スーツですね。",
+     "恭喜！西装真不错。",
+     "Congratulations! That's a nice suit."
+    ],
+    [
+     "男",
+     "{父|ちち}の スーツです。{三十年|さんじゅうねん} {前|まえ}の {成人|せいじん}の{日|ひ}に、{父|ちち}も これを {着|き}ました。",
+     "是我爸的西装。三十年前的成人节，他也穿了这一身。",
+     "It's my father's. He wore it too, on his own Coming of Age Day thirty years ago."
+    ],
+    [
+     "女",
+     "{少|すこ}し {大|おお}きいですね。",
+     "有点大呢。",
+     "It's a little big."
+    ],
+    [
+     "男",
+     "はい。……あれ、ポケットに {何|なに}か あります。",
+     "是啊。……咦，口袋里有东西。",
+     "Yes. … Huh, there's something in the pocket."
+    ],
+    [
+     "女",
+     "{何|なん}ですか。",
+     "是什么？",
+     "What is it?"
+    ],
+    [
+     "男",
+     "ラーメン{屋|や}の {古|ふる}い カードです。「{九回|きゅうかい} {食|た}べて、{十回目|じゅっかいめ}は ただ」。",
+     "是拉面店的旧卡片。「吃九次，第十次免费」。",
+     "An old card from a ramen shop. \"Nine bowls, and the tenth is free.\""
+    ],
+    [
+     "女",
+     "お{父|とう}さんも ラーメンが {好|す}きですね。",
+     "原来你爸爸也喜欢拉面。",
+     "So your father likes ramen, too."
+    ],
+    [
+     "男",
+     "{星|ほし}が {九|ここの}つ あります。{次|つぎ}は ただです！",
+     "有九颗星。下一次就免费！",
+     "There are nine stars. The next one is free!"
+    ],
+    [
+     "女",
+     "お{店|みせ}は まだ ありますか。",
+     "那家店还在吗？",
+     "Is the shop still there?"
+    ],
+    [
+     "",
+     "けんさんは {後|うし}ろの お{父|とう}さんに カードを {見|み}せました。お{父|とう}さんは {長|なが}い {時間|じかん} {見|み}て いました。",
+     "阿健把卡片给身后的爸爸看。爸爸看了很久。",
+     "Ken showed the card to his father behind him. His father looked at it for a long time."
+    ],
+    [
+     "男",
+     "まだ あります。{父|ちち}は この カードを ずっと さがして いました。{母|はは}と {九回|きゅうかい} {行|い}きましたから。",
+     "还在。我爸一直在找这张卡，因为那九次是和我妈一起去的。",
+     "It is. He's been looking for this card all these years. He went there nine times with my mother."
+    ],
+    [
+     "女",
+     "{今日|きょう}、お{父|とう}さんたちと {三人|さんにん}で どうですか。",
+     "今天和爸爸妈妈三个人一起去，怎么样？",
+     "How about today, you and your parents, the three of you?"
+    ],
+    [
+     "男",
+     "{一|ひと}つは ただです。あとの {二|ふた}つは、{私|わたし}が {払|はら}います。",
+     "一碗免费。另外两碗我来付。",
+     "One bowl is free. I'll pay for the other two."
+    ]
+   ],
+   "q": [
+    {
+     "q": "カードは だれのですか。",
+     "o": [
+      "リンさんの",
+      "けんさんの",
+      "お{父|とう}さんの",
+      "ラーメン{屋|や}の {人|ひと}の"
+     ],
+     "a": 3,
+     "x": "卡片在爸爸三十年前穿的西装口袋里，「父はこのカードをずっとさがしていました」。",
+     "xe": "It was in the pocket of the suit his father wore thirty years ago, and 「父はこのカードをずっとさがしていました」."
+    },
+    {
+     "q": "けんさんが お{金|かね}を {払|はら}う ラーメンは、いくつですか。",
+     "o": [
+      "{一|ひと}つ",
+      "{二|ふた}つ",
+      "{三|みっ}つ",
+      "{九|ここの}つ"
+     ],
+     "a": 2,
+     "x": "三个人吃三碗，一碗免费：「あとの二つは、私が払います」。九是卡上的星星。",
+     "xe": "Three people, three bowls, one of them free: 「あとの二つは、私が払います」. Nine is the number of stars."
+    }
+   ],
+   "v": [
+    [
+     "大人",
+     "大人",
+     "おとな",
+     "大人",
+     "adult"
+    ],
+    [
+     "お祝い",
+     "お祝い",
+     "おいわい",
+     "庆祝，祝贺",
+     "celebration"
+    ],
+    [
+     "着ました",
+     "着る",
+     "きる",
+     "穿（上衣、全身的衣服）",
+     "to wear, to put on"
+    ],
+    [
+     "古い",
+     "古い",
+     "ふるい",
+     "旧的",
+     "old (of things)"
+    ],
+    [
+     "見せました",
+     "見せる",
+     "みせる",
+     "给人看",
+     "to show"
+    ],
+    [
+     "ずっと",
+     "ずっと",
+     "ずっと",
+     "一直",
+     "all the time"
+    ],
+    [
+     "払います",
+     "払う",
+     "はらう",
+     "付钱",
+     "to pay"
+    ],
+    [
+     "新しい",
+     "新しい",
+     "あたらしい",
+     "新的",
+     "new"
+    ]
+   ],
+   "g": [
+    [
+     "の",
+     "lesson02#4",
+     "「父のスーツ」＝爸爸的西装。「の」连接两个名词。",
+     "「父のスーツ」: my father's suit. の links two nouns."
+    ],
+    [
+     "に（对象）",
+     "lesson02#2",
+     "「お父さんに見せました」＝给爸爸看了。「に」表示动作的对象。",
+     "「お父さんに見せました」: showed it to his father. に marks the person it is directed to."
+    ],
+    [
+     "疑问词 + か",
+     "lesson16#1",
+     "「ポケットに何かあります」＝口袋里有什么东西。",
+     "「ポケットに何かあります」: there is something in the pocket."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{写真|しゃしん}は{一枚|いちまい}だけ",
+   "tz": "照片只拍一张",
+   "te": "Just One Photo",
+   "s": [
+    [
+     "",
+     "{成人|せいじん}の{日|ひ}の{朝|あさ}、さくらさんがパジャマで{新聞|しんぶん}を{取|と}りに{出|で}ると、{隣|となり}の{山本|やまもと}さんが、カメラを{持|も}って{立|た}っていました。{娘|むすめ}のゆいさんが、もうすぐ{振袖|ふりそで}を{着|き}て{帰|かえ}ってくるのです。",
+     "成人之日的早上，小樱穿着睡衣出门拿报纸，看见邻居山本先生拿着相机站在那里。他的女儿由衣马上就要穿着振袖和服回来了。",
+     "On the morning of Coming of Age Day Sakura went out in her pyjamas to get the paper. Mr. Yamamoto from next door was standing there with a camera. His daughter Yui would soon be back in her long-sleeved kimono."
+    ],
+    [
+     "男",
+     "あ、さくらちゃん。そこに{立|た}ってくれない？",
+     "啊，小樱，你在那儿站一下好吗？",
+     "Ah, Sakura. Could you stand over there for a moment?"
+    ],
+    [
+     "女",
+     "{私|わたし}ですか。{新聞|しんぶん}を{取|と}りに{来|き}ただけなんですけど。",
+     "我？我只是来拿报纸的。",
+     "Me? I only came out for the paper."
+    ],
+    [
+     "男",
+     "{練習|れんしゅう}させてほしいんだ。{娘|むすめ}に「{写真|しゃしん}は{一枚|いちまい}だけ」と{言|い}われてね。{失敗|しっぱい}できないんだよ。はい、チーズ。",
+     "让我练练手。女儿跟我说「照片只拍一张」，不能失败啊。来，茄子。",
+     "Let me practise on you. My daughter said, \"Just one photo.\" I can't get it wrong. Say cheese."
+    ],
+    [
+     "女",
+     "{山本|やまもと}さん、{指|ゆび}が{写|うつ}ってます。",
+     "山本先生，手指拍进去了。",
+     "Mr. Yamamoto, your finger's in it."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{何度|なんど}も{練習|れんしゅう}しました。{二十枚|にじゅうまい}{目|め}は、とてもきれいに{撮|と}れました。すると、{車|くるま}が{止|と}まって、{赤|あか}い{振袖|ふりそで}のゆいさんが{降|お}りてきました。",
+     "两人练习了一遍又一遍。第二十张拍得非常漂亮。就在这时，一辆车停下，身穿红色振袖的由衣走了下来。",
+     "They practised again and again. The twentieth photo was very good. Just then a car stopped, and Yui got out in a red kimono."
+    ],
+    [
+     "女",
+     "わあ、きれい！ {今|いま}ですよ。",
+     "哇，好漂亮！就是现在！",
+     "Oh, she's beautiful! Now!"
+    ],
+    [
+     "男",
+     "……{急|きゅう}に、{見|み}えなくなった。カメラがおかしい。",
+     "……突然看不见了。相机出毛病了。",
+     "...I can't see anymore. Something's wrong with the camera."
+    ],
+    [
+     "女",
+     "カメラじゃなくて、{目|め}です。{涙|なみだ}を{拭|ふ}いてください。",
+     "不是相机，是您的眼睛。请擦擦眼泪。",
+     "It isn't the camera. It's your eyes. Please wipe your tears."
+    ],
+    [
+     "男",
+     "だめだ。さくらちゃん、{代|か}わりに{撮|と}って。",
+     "不行了。小樱，你替我拍吧。",
+     "I can't. Sakura, take it for me."
+    ],
+    [
+     "",
+     "さくらさんは、カメラを{受|う}け{取|と}って、{一枚|いちまい}だけ{撮|と}りました。",
+     "小樱接过相机，只拍了一张。",
+     "Sakura took the camera and pressed the button, just once."
+    ],
+    [
+     "女",
+     "{撮|と}れました。でも、{山本|やまもと}さんも{入|はい}っちゃいました。すごい{顔|かお}で{泣|な}いてます。",
+     "拍好了。不过，山本先生您也拍进去了，哭得一塌糊涂。",
+     "Got it. But you're in it too. You're crying your eyes out."
+    ],
+    [
+     "男",
+     "ああ、{一枚|いちまい}だけなのに。{娘|むすめ}に{怒|おこ}られるなあ。",
+     "唉，只有一张啊。女儿要生气了。",
+     "Oh no, and there was only one. She'll be cross with me."
+    ],
+    [
+     "",
+     "{次|つぎ}の{日|ひ}、{山本|やまもと}さんの{家|いえ}の{玄関|げんかん}に、その{写真|しゃしん}が{飾|かざ}ってありました。{大|おお}きくしてほしいと{言|い}ったのは、ゆいさんだそうです。",
+     "第二天，那张照片摆在了山本家的门口。听说，是由衣说要放大的。",
+     "The next day the photo was hanging in the Yamamotos' hall. It was Yui, they say, who asked for it to be made big."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{山本|やまもと}さんは、どうして{練習|れんしゅう}をしましたか。",
+     "o": [
+      "さくらさんに{頼|たの}まれたから",
+      "{写真|しゃしん}を{失敗|しっぱい}したくなかったから",
+      "{新|あたら}しいカメラを{買|か}ったから",
+      "{娘|むすめ}に{下手|へた}だと{言|い}われたから"
+     ],
+     "a": 2,
+     "x": "「娘に『写真は一枚だけ』と言われてね。失敗できないんだよ」。没说女儿嫌他拍得不好。",
+     "xe": "「娘に『写真は一枚だけ』と言われてね。失敗できないんだよ」. Nobody said that he takes bad photos."
+    },
+    {
+     "q": "ゆいさんは、その{写真|しゃしん}をどう{思|おも}いましたか。",
+     "o": [
+      "お{父|とう}さんが{入|はい}っていて、{嫌|いや}だと{思|おも}った",
+      "{指|ゆび}が{写|うつ}っていて、{残念|ざんねん}だと{思|おも}った",
+      "もう{一枚|いちまい}{撮|と}りたいと{思|おも}った",
+      "{気|き}に{入|い}って、{飾|かざ}りたいと{思|おも}った"
+     ],
+     "a": 4,
+     "x": "「大きくしてほしいと言ったのは、ゆいさんだ」：女儿不但没生气，还要放大。「怒られるなあ」只是山本先生的担心。",
+     "xe": "「大きくしてほしいと言ったのは、ゆいさんだ」: she wanted it bigger. 「怒られるなあ」 was only her father's worry."
+    }
+   ],
+   "v": [
+    [
+     "振袖",
+     "振袖",
+     "ふりそで",
+     "振袖（未婚女性在正式场合穿的长袖和服）",
+     "long-sleeved kimono for young women"
+    ],
+    [
+     "失敗",
+     "失敗",
+     "しっぱい",
+     "失败，搞砸",
+     "failure, mistake"
+    ],
+    [
+     "指",
+     "指",
+     "ゆび",
+     "手指",
+     "finger"
+    ],
+    [
+     "写ってます",
+     "写る",
+     "うつる",
+     "被拍进（照片）",
+     "to be in a photo"
+    ],
+    [
+     "降りて",
+     "降りる",
+     "おりる",
+     "下（车）",
+     "to get out of, to get off"
+    ],
+    [
+     "涙",
+     "涙",
+     "なみだ",
+     "眼泪",
+     "tears"
+    ],
+    [
+     "代わりに",
+     "代わりに",
+     "かわりに",
+     "代替，替",
+     "instead, in someone's place"
+    ],
+    [
+     "受け取って",
+     "受け取る",
+     "うけとる",
+     "接过，收下",
+     "to take, to receive"
+    ],
+    [
+     "飾って",
+     "飾る",
+     "かざる",
+     "装饰，摆放",
+     "to display, to decorate"
+    ]
+   ],
+   "g": [
+    [
+     "〜てある",
+     "lesson24#2",
+     "「写真が飾ってありました」＝照片摆在那里。有人特意摆的，看到的是结果。",
+     "「飾ってありました」: the photo was on display. Somebody put it there on purpose."
+    ],
+    [
+     "〜（さ）せてほしい・使役＋授受",
+     "lesson18#2",
+     "「練習させてほしい」＝请让我练习。请求对方允许自己做。",
+     "「練習させてほしい」: I'd like you to let me practise."
+    ],
+    [
+     "〜そうだ（传闻）",
+     "lesson13#4",
+     "「ゆいさんだそうです」＝听说是由衣。",
+     "「ゆいさんだそうです」: I hear it was Yui."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{山本|やまもと}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{知|し}らない{人|ひと}の{成人|せいじん}{式|しき}",
+   "tz": "陌生人的成人式",
+   "te": "Somebody else's ceremony",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{成人|せいじん}の{日|ひ}の{夕方|ゆうがた}、カフェは{振袖|ふりそで}やスーツの{若|わか}い{人|ひと}たちでいっぱいだった。カウンターの{席|せき}で、{健太|けんた}さんが{懐|なつ}かしそうに{眺|なが}めている。",
+     "成人日的傍晚，咖啡馆里坐满了穿着振袖和西装的年轻人。健太坐在吧台前，怀念地看着他们。",
+     "On the evening of Coming-of-Age Day the café was full of young people in kimono and suits. At the counter Kenta was watching them with a faraway look."
+    ],
+    [
+     "女",
+     "{健太|けんた}の{成人|せいじん}{式|しき}は、どうだったの？",
+     "你的成人式怎么样？",
+     "What was your ceremony like?"
+    ],
+    [
+     "男",
+     "{最高|さいこう}だったよ。ただ、{会場|かいじょう}を{間違|まちが}えたんだ。",
+     "棒极了。只是我走错会场了。",
+     "It was the best. Only, I went to the wrong place."
+    ],
+    [
+     "女",
+     "……{間違|まちが}えた？",
+     "……走错了？",
+     "… The wrong place?"
+    ],
+    [
+     "男",
+     "{隣|となり}の{市|し}の{成人|せいじん}{式|しき}に{出|で}ちゃったんだよ。{最後|さいご}まで{気|き}がつかなかった。",
+     "我参加了隔壁市的成人式，直到最后都没发现。",
+     "I went to the ceremony of the next town. I didn't notice until it was over."
+    ],
+    [
+     "女",
+     "{知|し}っている{人|ひと}が、{一人|ひとり}もいないのに？",
+     "一个认识的人都没有，你都没发现？",
+     "Without a single person you knew?"
+    ],
+    [
+     "男",
+     "{大人|おとな}になると、みんな、{顔|かお}が{変|か}わるんだなあと{思|おも}って。",
+     "我还想呢，原来长大以后大家的脸都会变啊。",
+     "I thought, so this is how much faces change when people grow up."
+    ],
+    [
+     "女",
+     "……なるほど。",
+     "……原来如此。",
+     "… I see."
+    ],
+    [
+     "男",
+     "{昔|むかし}の{先生|せんせい}のビデオも{流|なが}れてね。{知|し}らない{先生|せんせい}だったけど、{感動|かんどう}して{泣|な}いちゃった。",
+     "还放了以前老师的录像。虽然是不认识的老师，我还是感动得哭了。",
+     "They showed a video from an old teacher, too. I didn't know him, but I was so moved that I cried."
+    ],
+    [
+     "",
+     "{健太|けんた}さんはスマホの{写真|しゃしん}を{見|み}せた。{振袖|ふりそで}の{女|おんな}の{人|ひと}が{十人|じゅうにん}。その{真|ま}ん{中|なか}で、{健太|けんた}さんが、だれよりもうれしそうに{笑|わら}っている。",
+     "健太给她看手机里的照片。十个穿振袖的女生，正中间的健太笑得比谁都开心。",
+     "Kenta showed her a photo on his phone: ten women in kimono, and in the middle Kenta, smiling more happily than any of them."
+    ],
+    [
+     "女",
+     "これ、{全員|ぜんいん}……。",
+     "这些人，全都……",
+     "And these are all …"
+    ],
+    [
+     "男",
+     "{知|し}らない{人|ひと}。「{一緒|いっしょ}に{撮|と}ろう」って{言|い}われたんだ。{帰|かえ}りに{駅|えき}の{名前|なまえ}を{見|み}て、やっと{変|へん}だと{思|おも}った。",
+     "不认识。她们说「一起拍吧」。回去的时候看到车站的名字，我才觉得不对劲。",
+     "Strangers. They said, \"Come and be in the picture.\" It was only when I saw the name of the station on my way home that I thought something was odd."
+    ],
+    [
+     "",
+     "そのとき、{妹|いもうと}のお{祝|いわ}いで{来|き}ていた{女|おんな}の{人|ひと}が、{隣|となり}のテーブルから{立|た}ち{上|あ}がった。{手|て}に{持|も}ったスマホには、{同|おな}じ{写真|しゃしん}が{写|うつ}っていた。「この{人|ひと}！ {集|あつ}まるたびに、だれなんだろうって、みんなで{話|はな}しているんです。もう{四年|よねん}も！」",
+     "这时，隔壁桌一位来给妹妹庆祝的女士站了起来。她手里的手机上，是同一张照片。「就是这个人！每次聚会我们都在说，这到底是谁啊。都四年了！」",
+     "At that moment a woman who had come to celebrate with her younger sister stood up at the next table. On the phone in her hand was the same photo. \"That's him! Every time we meet we ask each other who he is. For four years now!\""
+    ],
+    [
+     "男",
+     "……は、はじめまして。{健太|けんた}です。",
+     "……初、初次见面，我是健太。",
+     "… H-how do you do. I'm Kenta."
+    ],
+    [
+     "女",
+     "よかったね、{健太|けんた}。",
+     "太好了，健太。",
+     "Good for you, Kenta."
+    ],
+    [
+     "男",
+     "え？",
+     "啊？",
+     "What?"
+    ],
+    [
+     "女",
+     "{次|つぎ}からは、{呼|よ}んでもらえるよ。",
+     "下次聚会，人家就会叫上你了。",
+     "From now on they'll be able to invite you."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、いつ{会場|かいじょう}を{間違|まちが}えたことに{気|き}がつきましたか。",
+     "o": [
+      "{帰|かえ}りに{駅|えき}の{名前|なまえ}を{見|み}たとき",
+      "{会場|かいじょう}の{入|い}り{口|ぐち}に{着|つ}いたとき",
+      "{先生|せんせい}のビデオを{見|み}たとき",
+      "{写真|しゃしん}を{一緒|いっしょ}に{撮|と}ったとき"
+     ],
+     "a": 1,
+     "x": "「帰りに駅の名前を見て、やっと変だと思った」。看录像时他还感动得哭了。",
+     "xe": "「帰りに駅の名前を見て、やっと変だと思った」. The video only made him cry."
+    },
+    {
+     "q": "{隣|となり}のテーブルの{女|おんな}の{人|ひと}は、どうして{立|た}ち{上|あ}がりましたか。",
+     "o": [
+      "{健太|けんた}さんと{同|おな}じ{学校|がっこう}だったから",
+      "{健太|けんた}さんに{写真|しゃしん}を{頼|たの}みたかったから",
+      "ずっとだれなのか{気|き}になっていた{人|ひと}がいたから",
+      "{妹|いもうと}が{健太|けんた}さんを{知|し}っていたから"
+     ],
+     "a": 3,
+     "x": "她手机里有同一张照片，四年来「だれなんだろうって、みんなで話している」。",
+     "xe": "She has the same photo, and for four years they have wondered: 「だれなんだろうって、みんなで話している」."
+    }
+   ],
+   "v": [
+    [
+     "成人式",
+     "成人式",
+     "せいじんしき",
+     "成人典礼",
+     "coming-of-age ceremony"
+    ],
+    [
+     "振袖",
+     "振袖",
+     "ふりそで",
+     "长袖和服（未婚女性的礼服）",
+     "long-sleeved kimono"
+    ],
+    [
+     "懐かしそうに",
+     "懐かしい",
+     "なつかしい",
+     "怀念的",
+     "nostalgic, dear from the past"
+    ],
+    [
+     "会場",
+     "会場",
+     "かいじょう",
+     "会场",
+     "venue"
+    ],
+    [
+     "最高",
+     "最高",
+     "さいこう",
+     "最棒",
+     "the best"
+    ],
+    [
+     "気がつかなかった",
+     "気がつく",
+     "きがつく",
+     "注意到，发觉",
+     "to notice"
+    ],
+    [
+     "感動して",
+     "感動する",
+     "かんどうする",
+     "感动",
+     "to be moved"
+    ],
+    [
+     "真ん中",
+     "真ん中",
+     "まんなか",
+     "正中间",
+     "middle"
+    ],
+    [
+     "写っていた",
+     "写る",
+     "うつる",
+     "拍在（照片里）",
+     "to be in a picture"
+    ],
+    [
+     "お祝い",
+     "お祝い",
+     "おいわい",
+     "庆祝",
+     "celebration"
+    ]
+   ],
+   "g": [
+    [
+     "〜たびに",
+     "lesson50#5",
+     "「集まるたびに」＝每次聚会都……。",
+     "「集まるたびに」: every time we meet."
+    ],
+    [
+     "〜のに",
+     "lesson15#4",
+     "「一人もいないのに？」＝明明一个认识的人都没有（怎么会没发现）？",
+     "「一人もいないのに？」: even though there was nobody you knew?"
+    ],
+    [
+     "〜てもらう",
+     "lesson20#3",
+     "「呼んでもらえる」＝人家会邀请你。「てもらう」的可能形。",
+     "「呼んでもらえる」: you can get invited. The potential of 〜てもらう."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "自動販売機の陰で",
+   "tz": "自动售货机后面",
+   "te": "Behind the vending machine",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{父親|ちちおや}"
+   },
+   "s": [
+    [
+     "",
+     "成人の日の昼、市民ホールの前は、色とりどりの振袖であふれていた。そこを通りかかった陳さんを、自動販売機の陰から、誰かが小声で呼び止めた。",
+     "成人节的中午，市民会馆门前满是五颜六色的长袖和服。小陈正好路过，有人从自动售货机后面小声叫住了她。",
+     "At noon on Coming of Age Day the space in front of the public hall was overflowing with bright long-sleeved kimono. As Ms. Chen passed by, someone called to her in a low voice from behind a vending machine."
+    ],
+    [
+     "男",
+     "すみません。入り口の前の、緑の振袖の子、見えますか。",
+     "不好意思，入口前面那个穿绿色和服的孩子，您看得见吗？",
+     "Excuse me. Can you see the girl in the green kimono, in front of the entrance?"
+    ],
+    [
+     "女",
+     "ええ。お知り合いですか。",
+     "看得见。您认识她？",
+     "Yes. Do you know her?"
+    ],
+    [
+     "男",
+     "娘です。申し訳ありませんが、これを渡していただけませんか。運動靴です。慣れない草履で、足が痛いに決まっているんですよ。",
+     "是我女儿。不好意思，能请您把这个交给她吗？是运动鞋。穿不惯草履，脚肯定疼。",
+     "She's my daughter. I'm sorry to ask, but could you give her this? It's a pair of trainers. She's not used to sandals like that. Her feet are bound to be hurting."
+    ],
+    [
+     "女",
+     "ご自分でお渡しになっては？",
+     "您自己给她不好吗？",
+     "Why not give them to her yourself?"
+    ],
+    [
+     "男",
+     "それが、「恥ずかしいから絶対に来ないで」と言われておりまして。",
+     "可她跟我说：「太丢人了，绝对别来。」",
+     "The thing is, she told me, \"It's embarrassing. Don't you dare come.\""
+    ],
+    [
+     "女",
+     "でも、いらしていますよね。",
+     "可是，您这不是来了吗？",
+     "But you have come."
+    ],
+    [
+     "男",
+     "来ておりません。私はここで、飲み物を選んでいるだけです。……もう四十分ほど。",
+     "我没来。我只是在这儿挑饮料。……已经四十分钟左右了。",
+     "I have not. I'm only choosing a drink. … For the last forty minutes or so."
+    ],
+    [
+     "",
+     "陳さんは笑いをこらえて紙袋を受け取り、人込みの中へ入っていった。緑の振袖の人と何か話し、まもなく一人で戻ってきた。",
+     "小陈忍着笑接过纸袋，走进了人群。她和穿绿色和服的人说了几句，不久就独自回来了。",
+     "Trying not to laugh, Ms. Chen took the paper bag and went into the crowd. She spoke with the young woman in green, and soon came back alone."
+    ],
+    [
+     "男",
+     "どうでしたか。履きましたか。怪しまれませんでしたか。",
+     "怎么样？穿上了吗？没被怀疑吧？",
+     "Well? Did she put them on? Did she suspect anything?"
+    ],
+    [
+     "女",
+     "すぐに履き替えて、「生き返りました」とおっしゃっていました。どなたからかと聞かれたので、通りがかりの{方|かた}です、と。",
+     "她马上换上了，说「活过来了」。她问是谁给的，我说是一位过路人。",
+     "She changed into them at once and said, \"I've come back to life.\" When she asked who they were from, I said a passer-by."
+    ],
+    [
+     "男",
+     "完璧です。いやあ、よかった。うちは父一人、娘一人でしてね。私はどうも、いつも{一足|ひとあし}遅いんですが、今日は間に合いました。",
+     "太完美了。哎呀，太好了。我家就父女两个人。我总是慢一拍，今天总算赶上了。",
+     "Perfect. Oh, good. It's just the two of us at home, you see, and I'm always one step behind. But today I was in time."
+    ],
+    [
+     "女",
+     "それから、ご伝言を一つ、お預かりしています。",
+     "另外，她托我带句话。",
+     "And she gave me a message for you."
+    ],
+    [
+     "男",
+     "伝言？ 誰に？",
+     "带话？给谁？",
+     "A message? For whom?"
+    ],
+    [
+     "女",
+     "「お父さん、帽子がずっと見えてるよ。寒いから、早くこっちに来て。写真、撮ろう」とのことです。",
+     "「爸，你的帽子一直露在外面呢。外面冷，快过来吧，我们拍张照。」她是这么说的。",
+     "\"Dad, I've been able to see your hat the whole time. It's cold, so hurry up and come over here. Let's take a picture.\""
+    ],
+    [
+     "",
+     "男の人は帽子を取り、しばらく黙っていた。それから、四十分迷っていたとは思えない速さで、温かいお茶を二本買った。",
+     "男人摘下帽子，沉默了好一会儿。然后，以完全不像犹豫了四十分钟的速度，买了两瓶热茶。",
+     "The man took off his hat and was silent for a while. Then, with a speed you would not have expected of someone who had hesitated for forty minutes, he bought two bottles of hot tea."
+    ],
+    [
+     "男",
+     "あの、私、変じゃないですか。こんな格好で。",
+     "那个，我不奇怪吧？穿成这样。",
+     "Er, do I look all right? Dressed like this?"
+    ],
+    [
+     "女",
+     "大丈夫です。……あ。靴が、左右、違うようですが。",
+     "没问题。……啊，您的鞋好像左右不一样。",
+     "You look fine. … Oh. Your shoes don't seem to match."
+    ],
+    [
+     "男",
+     "……慌てて追いかけてきたもので。",
+     "……我是急急忙忙追出来的。",
+     "… I came after her in rather a hurry."
+    ],
+    [
+     "女",
+     "お二人とも、足元は写さないことにいたしましょう。",
+     "你们两位的脚，咱们就都不拍进去吧。",
+     "Shall we leave both your feet out of the picture?"
+    ],
+    [
+     "",
+     "頼まれて、陳さんがスマホを構えた。それでも、振袖の下の運動靴と左右違う革靴は、どちらも、ちゃんと写っていた。",
+     "小陈应他们的请求举起了手机。尽管如此，和服下的运动鞋和左右不同的皮鞋，还是都清清楚楚地拍了进去。",
+     "They asked Ms. Chen to take it, and she held up the phone. Even so, the trainers under the kimono and the two odd leather shoes were both there in the picture."
+    ]
+   ],
+   "q": [
+    {
+     "q": "父親が自分で靴を渡さなかったのは、なぜか。",
+     "o": [
+      "左右違う靴を履いていて、恥ずかしかったから",
+      "飲み物を選ぶのに、時間がかかっていたから",
+      "娘に、来ないように言われていたから",
+      "娘がどこにいるか、わからなかったから"
+     ],
+     "a": 3,
+     "x": "女儿对他说过「絶対に来ないで」。鞋子左右不同是最后才发现的。",
+     "xe": "「絶対に来ないで」, his daughter had told him. He only learns about his odd shoes at the end."
+    },
+    {
+     "q": "娘について、この話からわかることは何か。",
+     "o": [
+      "父親がいることに、とっくに気づいていた",
+      "父親が来たことを、まだ怒っている",
+      "靴をくれたのは陳さんだと思っている",
+      "運動靴を履くのを嫌がった"
+     ],
+     "a": 1,
+     "x": "「お父さん、帽子がずっと見えてるよ」：她早就看见了。鞋她「すぐに履き替えて」。",
+     "xe": "「お父さん、帽子がずっと見えてるよ」: she had seen him all along. And she changed into the trainers at once, 「すぐに履き替えて」."
+    }
+   ],
+   "v": [
+    [
+     "色とりどり",
+     "色とりどり",
+     "いろとりどり",
+     "五颜六色",
+     "of many colours"
+    ],
+    [
+     "振袖",
+     "振袖",
+     "ふりそで",
+     "长袖和服（未婚女性的礼服）",
+     "long-sleeved formal kimono"
+    ],
+    [
+     "通りかかった",
+     "通りかかる",
+     "とおりかかる",
+     "路过",
+     "happen to pass by"
+    ],
+    [
+     "草履",
+     "草履",
+     "ぞうり",
+     "（配和服穿的）草履",
+     "sandals worn with a kimono"
+    ],
+    [
+     "一足遅い",
+     "一足遅い",
+     "ひとあしおそい",
+     "慢一步",
+     "one step too late"
+    ],
+    [
+     "伝言",
+     "伝言",
+     "でんごん",
+     "口信，留言",
+     "message"
+    ],
+    [
+     "左右",
+     "左右",
+     "さゆう",
+     "左右",
+     "left and right"
+    ],
+    [
+     "構えた",
+     "構える",
+     "かまえる",
+     "端起，摆好架势",
+     "hold ready"
+    ]
+   ],
+   "g": [
+    [
+     "〜に決まっている",
+     "lesson43#2",
+     "「足が痛いに決まっている」＝脚肯定疼。主观上的断定。",
+     "「足が痛いに決まっている」: her feet are bound to hurt. A strong personal certainty."
+    ],
+    [
+     "尊敬語（特殊动词）",
+     "lesson27#2",
+     "「いらしていますよね」「おっしゃっていました」：「来る」「言う」的尊敬说法。",
+     "「いらしていますよね」「おっしゃっていました」: the honorific forms of 来る and 言う."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "{二十歳|はたち}一同",
+   "tz": "全体二十岁青年",
+   "te": "All of us twenty-year-olds",
+   "s": [
+    [
+     "",
+     "成人の日の午後、沖合の小さな島に電話をかけた。今年、島で{二十歳|はたち}を迎えたのは、たった一人。その祝いの式を終えたばかりの青年が、にぎやかな宴会の隅で、受話器を取ってくれた。",
+     "成人节的下午，我给近海的一座小岛打了电话。今年岛上满二十岁的，只有一个人。刚参加完庆祝仪式的这位青年，在热闹的宴席一角接起了电话。",
+     "On the afternoon of Coming of Age Day I telephoned a small island off the coast. Only one person there turned twenty this year. The young man, fresh from the ceremony in his honour, picked up in a corner of a noisy party."
+    ],
+    [
+     "女",
+     "おめでとうございます。式は、いかがでしたか。",
+     "恭喜你。仪式怎么样？",
+     "Congratulations. How was the ceremony?"
+    ],
+    [
+     "男",
+     "正直、前の晩まで、逃げようかと思ってました。でも、主役が来ないと中止でしょう。腹をくくって公民館に行ったら、広い会場の真ん中に、椅子が一脚。",
+     "说实话，直到前一晚我还想逃呢。可主角不来，仪式就得取消吧。我硬着头皮去了公民馆，偌大的会场正中央，摆着一把椅子。",
+     "Honestly, right up to the night before I was thinking of running away. But without the star it's cancelled, isn't it? I steeled myself and went to the community hall, and in the middle of that big room was one chair."
+    ],
+    [
+     "女",
+     "お客さんは。",
+     "来宾呢？",
+     "And the guests?"
+    ],
+    [
+     "男",
+     "島の人、ほぼ全員です。六十人が、島ぐるみで{一張羅|いっちょうら}。漁師のおじさんまで背広で、誰だかわかりませんでした。",
+     "岛上的人几乎全到了。六十个人，全岛出动，都穿上了最体面的衣服。连打鱼的大叔都穿了西装，我都没认出来。",
+     "Nearly everyone on the island. All sixty of them in their Sunday best. Even the fishermen wore suits. I couldn't tell who was who."
+    ],
+    [
+     "女",
+     "それは、緊張しますね。",
+     "那可真紧张。",
+     "That would make anyone nervous."
+    ],
+    [
+     "男",
+     "しかも、進行が本格的なんですよ。「{二十歳|はたち}、起立」。立つのは僕だけ。「着席」。座るのも僕だけ。「続いて、{二十歳|はたち}代表の挨拶」。代表も何も。",
+     "而且流程还特别正规。「二十岁青年，起立。」站起来的只有我。「坐下。」坐下的也只有我。「接下来，二十岁代表致辞。」还什么代表不代表的。",
+     "And they did the whole thing by the book. \"Twenty-year-olds, rise.\" Only I stand. \"Be seated.\" Only I sit. \"And now, a word from their representative.\" Representative of what?"
+    ],
+    [
+     "女",
+     "ほかに、いませんからね。",
+     "毕竟没有别人了。",
+     "There being no one else."
+    ],
+    [
+     "男",
+     "用意された原稿が、「私たち{二十歳|はたち}一同は」で始まるんです。そのまま読んだら、後ろでじいちゃんが吹き出して、あとはもう、会場じゅうが。",
+     "给我准备的稿子，开头是「我们全体二十岁青年」。我照着一念，后面爷爷噗地笑了出来，接着全场都笑翻了。",
+     "The speech they'd prepared began, \"All of us twenty-year-olds …\" I read it out as it was, my grandpa snorted behind me, and then the whole hall went."
+    ],
+    [
+     "女",
+     "お祝いの言葉も、あったんですか。",
+     "也有人致贺词吗？",
+     "Were there congratulations, too?"
+    ],
+    [
+     "男",
+     "村長が四{十分|じゅっぷん}です。僕が三歳で海に落ちた話に始まって、二十年分、全部。隠れようにも、隣がいないんですよ。大きな町の式なら、下を向いていればいいのに。",
+     "村长讲了四十分钟。从我三岁掉进海里讲起，二十年的事全抖出来了。想躲吧，旁边又没有人。要是大城市的典礼，低着头就行了。",
+     "The mayor, for forty minutes. Starting with how I fell in the sea at three, and on through all twenty years. I'd have hidden, but there was nobody next to me to hide behind. In a big town you could just look at the floor."
+    ],
+    [
+     "",
+     "電話の向こうで、誰かが歌い出し、手拍子が起こった。青年は少し声を張り上げた。",
+     "电话那头有人唱起歌来，响起了拍手声。青年稍稍提高了嗓门。",
+     "At the other end somebody burst into song and clapping began. He raised his voice a little."
+    ],
+    [
+     "女",
+     "来年は、どなたが。",
+     "明年轮到谁？",
+     "Who's next year?"
+    ],
+    [
+     "男",
+     "来年はゼロ、再来年もゼロ。次は四年後で、隣の家の高校生が一人です。さっき、その子に頼まれました。「私のときも、隣に座ってて」って。",
+     "明年没有，后年也没有。下一个是四年后，隔壁家的一个高中生。刚才她还求我呢：「轮到我的时候，你也坐我旁边。」",
+     "Nobody next year, nobody the year after. The next is in four years, a girl at high school, next door. She just asked me: \"When it's my turn, sit next to me.\""
+    ],
+    [
+     "女",
+     "四年後だと、二十四歳ですよね。",
+     "四年后，你就二十四岁了吧。",
+     "You'll be twenty-four by then."
+    ],
+    [
+     "男",
+     "僕もそう言ったんです。そうしたら、「二人いれば、嘘じゃなくなるでしょ。一同って」。……なので、四年後にもう一回、{二十歳|はたち}をやります。",
+     "我也这么说。结果她说：「有两个人的话，『全体』就不算骗人了嘛。」……所以四年后，我要再当一回二十岁。",
+     "That's what I said. And she goes, \"If there are two of us, it won't be a lie any more. 'All of us.'\" … So in four years, I'm doing twenty all over again."
+    ]
+   ],
+   "q": [
+    {
+     "q": "青年が式から逃げなかったのは、なぜか。",
+     "o": [
+      "村長に、代表の挨拶を頼まれていたから",
+      "島の人に、家まで迎えに来られたから",
+      "自分が行かないと、式が成り立たないから",
+      "大きな町の式には、もう間に合わなかったから"
+     ],
+     "a": 3,
+     "x": "「主役が来ないと中止でしょう」。二十岁的只有他一个人。",
+     "xe": "「主役が来ないと中止でしょう」: he was the only one turning twenty."
+    },
+    {
+     "q": "隣の家の高校生は、なぜ青年に隣に座ってほしいのか。",
+     "o": [
+      "一人では、挨拶の原稿が読めないから",
+      "二人なら、「一同」という言葉が本当になるから",
+      "四年後には、式がなくなりそうだから",
+      "青年の昔の失敗を、みんなに話したいから"
+     ],
+     "a": 2,
+     "x": "「二人いれば、嘘じゃなくなるでしょ。一同って」。",
+     "xe": "「二人いれば、嘘じゃなくなるでしょ。一同って」: with two, 一同 (\"all of us\") would be true."
+    }
+   ],
+   "v": [
+    [
+     "沖合",
+     "沖合",
+     "おきあい",
+     "近海，海面上",
+     "offshore"
+    ],
+    [
+     "腹をくくって",
+     "腹をくくる",
+     "はらをくくる",
+     "横下心，做好准备",
+     "to steel oneself"
+    ],
+    [
+     "一張羅",
+     "一張羅",
+     "いっちょうら",
+     "唯一一件好衣服，最体面的衣服",
+     "one's best clothes"
+    ],
+    [
+     "背広",
+     "背広",
+     "せびろ",
+     "西装",
+     "a suit"
+    ],
+    [
+     "起立",
+     "起立",
+     "きりつ",
+     "起立",
+     "standing up; \"rise!\""
+    ],
+    [
+     "一同",
+     "一同",
+     "いちどう",
+     "全体，大家",
+     "all (of a group)"
+    ],
+    [
+     "吹き出して",
+     "吹き出す",
+     "ふきだす",
+     "噗地笑出来",
+     "to burst out laughing"
+    ],
+    [
+     "手拍子",
+     "手拍子",
+     "てびょうし",
+     "打拍子",
+     "clapping in time"
+    ],
+    [
+     "張り上げた",
+     "張り上げる",
+     "はりあげる",
+     "提高（嗓门）",
+     "to raise (one's voice)"
+    ]
+   ],
+   "g": [
+    [
+     "〜ぐるみ",
+     "lesson88#3",
+     "「島ぐるみ」＝全岛一起。",
+     "「島ぐるみ」: the whole island together."
+    ],
+    [
+     "〜（よ）うにも〜ない",
+     "lesson90#1",
+     "「隠れようにも、隣がいない」＝想躲也没人可躲。",
+     "「隠れようにも、隣がいない」: even if I want to hide, there's no one beside me."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{島|しま}の{青年|せいねん}"
+   }
+  }
+ ]
+}

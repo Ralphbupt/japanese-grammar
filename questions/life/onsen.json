@@ -1,0 +1,1176 @@
+{
+ "slug": "onsen",
+ "ja": "{温泉|おんせん}と{銭湯|せんとう}",
+ "zh": "温泉和澡堂",
+ "en": "Hot springs and bath houses",
+ "nz": "进池子以前先把身体洗干净，毛巾不放进水里。",
+ "ne": "Wash before you get into the bath, and keep your towel out of the water.",
+ "pic": "An outdoor hot spring bath with rocks and steam on a winter evening, snow on a pine branch, a small folded towel and a wooden bucket on the edge, a paper lantern, nobody in it",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{右|みぎ}は {男|おとこ}、{左|ひだり}は {女|おんな}？",
+   "tz": "右边是男，左边是女？",
+   "te": "Men on the right?",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の {夜|よる}、{二人|ふたり}は {銭湯|せんとう}に {来|き}ました。{入|い}り{口|ぐち}が {二|ふた}つ あります。",
+     "星期五晚上，小琳和阿健来到澡堂。入口有两个。",
+     "On Friday evening Lin and Ken have come to a bath house. There are two entrances."
+    ],
+    [
+     "男",
+     "{私|わたし}は {毎週|まいしゅう} {来|き}ますから、{何|なん}でも {聞|き}いて ください。",
+     "我每个星期都来，有什么尽管问。",
+     "I come every week, so ask me anything."
+    ],
+    [
+     "女",
+     "はい、{先生|せんせい}。はじめに {何|なに}を しますか。",
+     "好的，老师。先要做什么？",
+     "Yes, teacher. What do I do first?"
+    ],
+    [
+     "男",
+     "お{湯|ゆ}に {入|はい}る {前|まえ}に、{体|からだ}を {洗|あら}います。タオルは お{湯|ゆ}に {入|い}れません。",
+     "进热水之前先洗身体。毛巾不放进水里。",
+     "Before you get into the water you wash. And you don't put your towel in."
+    ],
+    [
+     "女",
+     "わかりました。けんさんは どちらですか。",
+     "明白了。你走哪边？",
+     "I see. Which side is yours?"
+    ],
+    [
+     "男",
+     "{男|おとこ}は {右|みぎ}です。いつも {右|みぎ}です。じゃあ、{一時間後|いちじかんご}に！",
+     "男的在右边。一直都是右边。那一个小时后见！",
+     "Men are on the right. Always on the right. See you in an hour!"
+    ],
+    [
+     "女",
+     "けんさん、{待|ま}って ください！ その {字|じ}は「{女|おんな}」ですよ！",
+     "阿健，等等！那个字是「女」啊！",
+     "Ken, wait! That sign says \"women\"!"
+    ],
+    [
+     "男",
+     "えっ？ ……{本当|ほんとう}ですね。{先週|せんしゅう}は「{男|おとこ}」でしたよ。",
+     "啊？……真的。上星期还是「男」呢。",
+     "What? … You're right. Last week it said \"men\"."
+    ],
+    [
+     "",
+     "ドアの {横|よこ}に {紙|かみ}が ありました。「{男|おとこ}の お{風呂|ふろ}と {女|おんな}の お{風呂|ふろ}は {毎週|まいしゅう} かわります」",
+     "门旁边有一张纸：「男浴室和女浴室每周对调」。",
+     "Next to the door was a notice: \"The men's and women's baths change places every week.\""
+    ],
+    [
+     "女",
+     "{漢字|かんじ}の {勉強|べんきょう}は {大切|たいせつ}ですね、{先生|せんせい}。",
+     "学汉字很重要啊，老师。",
+     "It's important to study kanji, isn't it, teacher?"
+    ],
+    [
+     "",
+     "{一時間後|いちじかんご}、{二人|ふたり}は {冷|つめ}たい {牛乳|ぎゅうにゅう}を {飲|の}みました。",
+     "一个小时后，两人喝了冰牛奶。",
+     "An hour later they drank cold milk."
+    ],
+    [
+     "男",
+     "いい お{湯|ゆ}でしたね。{出口|でぐち}は {右|みぎ}です。いつも {右|みぎ}です。",
+     "洗得真舒服。出口在右边。一直都是右边。",
+     "That was a good bath. The way out is on the right. Always on the right."
+    ],
+    [
+     "",
+     "けんさんは {右|みぎ}の ドアを {開|あ}けました。{中|なか}には そうじの {道具|どうぐ}が ありました。",
+     "阿健打开了右边的门。里面放着打扫用具。",
+     "Ken opened the door on the right. It was full of cleaning things."
+    ],
+    [
+     "女",
+     "……{先生|せんせい}。はじめに {字|じ}を {読|よ}んで ください。",
+     "……老师，请先看字。",
+     "… Teacher, please read the sign first."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは どうして {入|い}り{口|ぐち}を まちがえましたか。",
+     "o": [
+      "{漢字|かんじ}を {読|よ}むことが できませんから",
+      "お{風呂|ふろ}の {場所|ばしょ}が {先週|せんしゅう}と ちがいましたから",
+      "リンさんが {右|みぎ}と {言|い}いましたから",
+      "この {銭湯|せんとう}は {初|はじ}めてでしたから"
+     ],
+     "a": 2,
+     "x": "「毎週かわります」：上星期右边还是男浴室。他照习惯走，没看字。他每个星期都来，不是第一次。",
+     "xe": "「毎週かわります」: last week the right side was the men's. He went by habit without reading. He comes every week, so it isn't his first time."
+    },
+    {
+     "q": "{最後|さいご}に、けんさんは {何|なん}の ドアを {開|あ}けましたか。",
+     "o": [
+      "{出口|でぐち}の ドア",
+      "{女|おんな}の お{風呂|ふろ}の ドア",
+      "{男|おとこ}の お{風呂|ふろ}の ドア",
+      "そうじの {道具|どうぐ}が ある {部屋|へや}の ドア"
+     ],
+     "a": 4,
+     "x": "「中にはそうじの道具がありました」。他以为是出口，又没看字。",
+     "xe": "「中にはそうじの道具がありました」. He thought it was the way out, and again he hadn't read the sign."
+    }
+   ],
+   "v": [
+    [
+     "銭湯",
+     "銭湯",
+     "せんとう",
+     "公共澡堂",
+     "public bath house"
+    ],
+    [
+     "入り口",
+     "入り口",
+     "いりぐち",
+     "入口",
+     "entrance"
+    ],
+    [
+     "体",
+     "体",
+     "からだ",
+     "身体",
+     "body"
+    ],
+    [
+     "洗います",
+     "洗う",
+     "あらう",
+     "洗",
+     "to wash"
+    ],
+    [
+     "かわります",
+     "かわる",
+     "かわる",
+     "变，更换",
+     "to change"
+    ],
+    [
+     "牛乳",
+     "牛乳",
+     "ぎゅうにゅう",
+     "牛奶",
+     "milk"
+    ],
+    [
+     "出口",
+     "出口",
+     "でぐち",
+     "出口",
+     "exit"
+    ],
+    [
+     "道具",
+     "道具",
+     "どうぐ",
+     "工具，用具",
+     "tool, equipment"
+    ]
+   ],
+   "g": [
+    [
+     "〜前に",
+     "lesson15#7",
+     "「お湯に入る前に、体を洗います」＝进水之前先洗身体。前面用动词原形。",
+     "「お湯に入る前に」: before you get in. The verb stays in its dictionary form."
+    ],
+    [
+     "疑问词 + でも",
+     "lesson16#1",
+     "「何でも聞いてください」＝什么都可以问。",
+     "「何でも聞いてください」: ask me anything."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "お{父|とう}さん{温泉|おんせん}",
+   "tz": "爸爸温泉",
+   "te": "Dad's Hot Spring",
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{夜|よる}、さくらさんは、{机|つくえ}の{前|まえ}で{大|おお}きいため{息|いき}をつきました。",
+     "星期五晚上，小樱在书桌前深深地叹了口气。",
+     "On Friday night Sakura sat at her desk and gave a big sigh."
+    ],
+    [
+     "女",
+     "あーあ。{温泉|おんせん}に{行|い}きたいなあ。",
+     "唉，好想去泡温泉啊。",
+     "Oh, I wish I could go to a hot spring."
+    ],
+    [
+     "男",
+     "……{少々|しょうしょう}お{待|ま}ちください。",
+     "……请稍等。",
+     "… One moment, please."
+    ],
+    [
+     "",
+     "{十分後|じゅっぷんご}、お{父|とう}さんは、{旅館|りょかん}の{人|ひと}のように、タオルを{持|も}って{立|た}っていました。お{風呂|ふろ}のドアに、「お{父|とう}さん{温泉|おんせん}」と{書|か}いた{紙|かみ}がはってあります。",
+     "十分钟后，爸爸像旅馆的人一样拿着毛巾站在那里。浴室门上贴着一张纸，写着「爸爸温泉」。",
+     "Ten minutes later Dad stood there with a towel, like a man at an inn. On the bathroom door was a sign: \"Dad's Hot Spring\"."
+    ],
+    [
+     "男",
+     "さくら{様|さま}、お{待|ま}ちしておりました。",
+     "小樱小姐，恭候多时了。",
+     "Miss Sakura, we have been expecting you."
+    ],
+    [
+     "女",
+     "やめてよ、{恥|は}ずかしい。{絶対|ぜったい}に{入|はい}らない。",
+     "别闹，丢死人了。我绝对不泡。",
+     "Stop it, it's embarrassing. I'm not going in."
+    ],
+    [
+     "男",
+     "{今日|きょう}は、{有名|ゆうめい}な{山|やま}の{温泉|おんせん}のお{湯|ゆ}でございます。スーパーで{買|か}ってまいりました。",
+     "今天是有名的山间温泉的水，从超市买来的。",
+     "Today's water is from a famous spring in the mountains. I bought it at the supermarket."
+    ],
+    [
+     "女",
+     "……{何時|なんじ}まで{入|はい}れますか。",
+     "……可以泡到几点？",
+     "… Until what time may I stay in?"
+    ],
+    [
+     "男",
+     "{何時|なんじ}まででも。ただ、{先|さき}に{体|からだ}を{洗|あら}って、タオルはお{湯|ゆ}に{入|い}れないようにお{願|ねが}いいたします。",
+     "几点都行。不过请先洗身体，毛巾也请不要放进水里。",
+     "As long as you like. But please wash first, and keep your towel out of the water."
+    ],
+    [
+     "",
+     "{一時間後|いちじかんご}、さくらさんは、{赤|あか}い{顔|かお}で{出|で}てきました。テーブルに、アイスクリームと{紙|かみ}が{置|お}いてありました。",
+     "一个小时后，小樱红着脸出来了。桌上放着冰淇淋和一张纸。",
+     "An hour later Sakura came out with a red face. On the table were an ice cream and a sheet of paper."
+    ],
+    [
+     "男",
+     "いかがでしたか。お{湯|ゆ}は、{五|いつ}つの{星|ほし}の{中|なか}で、いくつですか。",
+     "您觉得怎么样？泡澡水，五颗星里给几颗？",
+     "How was it? How many stars out of five for the water?"
+    ],
+    [
+     "女",
+     "{五|いつ}つ。",
+     "五颗。",
+     "Five."
+    ],
+    [
+     "男",
+     "アイスクリームは？",
+     "冰淇淋呢？",
+     "And the ice cream?"
+    ],
+    [
+     "女",
+     "{五|いつ}つ。",
+     "五颗。",
+     "Five."
+    ],
+    [
+     "男",
+     "では、{旅館|りょかん}の{人|ひと}のだじゃれは……。",
+     "那么，旅馆人员的冷笑话呢……",
+     "Then the innkeeper's puns …"
+    ],
+    [
+     "女",
+     "{一|ひと}つ。まだ{聞|き}いてないけど。",
+     "一颗。虽然我还没听。",
+     "One. I haven't heard any yet, though."
+    ],
+    [
+     "男",
+     "……{最後|さいご}に、「また{来|き}たいですか」。",
+     "……最后一题：「您还想再来吗？」",
+     "… And last: \"Would you like to come again?\""
+    ],
+    [
+     "",
+     "さくらさんは、{小|ちい}さい{字|じ}で、「はい。{明日|あした}」と{書|か}きました。",
+     "小樱用小字写道：「想。明天。」",
+     "In small letters Sakura wrote, \"Yes. Tomorrow.\""
+    ],
+    [
+     "男",
+     "あ、{明日|あした}は、お{休|やす}みなんですが。",
+     "啊，明天休息。",
+     "Oh. We're closed tomorrow."
+    ],
+    [
+     "女",
+     "じゃあ、お{湯|ゆ}は{四|よっ}つです。",
+     "那泡澡水就给四颗。",
+     "Then it's four for the water."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どこでお{風呂|ふろ}に{入|はい}りましたか。",
+     "o": [
+      "{山|やま}の{旅館|りょかん}",
+      "{近所|きんじょ}の{銭湯|せんとう}",
+      "{自分|じぶん}の{家|いえ}",
+      "{有名|ゆうめい}な{温泉|おんせん}"
+     ],
+     "a": 3,
+     "x": "水是「スーパーで買ってまいりました」，也就是超市卖的入浴剂，门上的「お父さん温泉」就是家里的浴室。",
+     "xe": "The \"spring\" came from the supermarket: 「スーパーで買ってまいりました」. \"Dad's Hot Spring\" is the bathroom at home."
+    },
+    {
+     "q": "さくらさんは、どうしてお{湯|ゆ}の{星|ほし}を{四|よっ}つにしましたか。",
+     "o": [
+      "お{湯|ゆ}が{熱|あつ}すぎたから",
+      "お{父|とう}さんのだじゃれを{聞|き}いたから",
+      "アイスクリームが{小|ちい}さかったから",
+      "{次|つぎ}の{日|ひ}は{入|はい}れないと{言|い}われたから"
+     ],
+     "a": 4,
+     "x": "她想「明日」再来，爸爸却说「明日は、お休みなんですが」。笑话她还没听就给了一颗。",
+     "xe": "She wanted to come back 「明日」, but 「明日は、お休みなんですが」. The puns got one star before she had heard any."
+    }
+   ],
+   "v": [
+    [
+     "温泉",
+     "温泉",
+     "おんせん",
+     "温泉",
+     "hot spring"
+    ],
+    [
+     "ため息",
+     "ため息",
+     "ためいき",
+     "叹气",
+     "sigh"
+    ],
+    [
+     "旅館",
+     "旅館",
+     "りょかん",
+     "日式旅馆",
+     "Japanese inn"
+    ],
+    [
+     "恥ずかしい",
+     "恥ずかしい",
+     "はずかしい",
+     "难为情",
+     "embarrassing"
+    ],
+    [
+     "絶対に",
+     "絶対に",
+     "ぜったいに",
+     "绝对",
+     "absolutely, never (with ない)"
+    ],
+    [
+     "お湯",
+     "お湯",
+     "おゆ",
+     "热水",
+     "hot water"
+    ],
+    [
+     "置いて",
+     "置く",
+     "おく",
+     "放，摆",
+     "to put, to place"
+    ],
+    [
+     "星",
+     "星",
+     "ほし",
+     "星星",
+     "star"
+    ]
+   ],
+   "g": [
+    [
+     "お〜する（謙譲語）",
+     "lesson28#2",
+     "「お待ちしておりました」＝一直在恭候您。「待つ」的自谦说法。",
+     "「お待ちしておりました」: we have been waiting for you. The humble form of 待つ."
+    ],
+    [
+     "〜ように頼む",
+     "lesson21#4",
+     "「お湯に入れないようにお願いいたします」＝请不要放进热水里。礼貌地拜托对方（不）做某事。",
+     "「入れないようにお願いいたします」: please don't put it in. A polite request."
+    ],
+    [
+     "〜のように",
+     "lesson32#3",
+     "「旅館の人のように」＝像旅馆的人那样。",
+     "「旅館の人のように」: like a man at an inn."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{壁|かべ}の{向|む}こうのシャンプー",
+   "tz": "墙那边的洗发水",
+   "te": "Shampoo over the wall",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{夜|よる}、{健太|けんた}さんの{部屋|へや}のおふろが{壊|こわ}れた。そこで{二人|ふたり}は、{近所|きんじょ}の{古|ふる}い{銭湯|せんとう}へ{行|い}った。{男湯|おとこゆ}と{女湯|おんなゆ}の{間|あいだ}の{壁|かべ}は、{天井|てんじょう}まで{届|とど}いていないので、{声|こえ}がよく{聞|き}こえる。",
+     "星期五晚上，健太家的浴室坏了。于是两人去了附近一家老澡堂。男浴池和女浴池之间的墙没有砌到天花板，声音听得清清楚楚。",
+     "On Friday evening the bath in Kenta's flat broke down, so the two of them went to an old public bath nearby. The wall between the men's side and the women's side did not reach the ceiling, and voices carried."
+    ],
+    [
+     "男",
+     "{美咲|みさき}、いる？",
+     "美咲，在吗？",
+     "Misaki, are you there?"
+    ],
+    [
+     "女",
+     "いるけど、そんなに{大|おお}きな{声|こえ}を{出|だ}さないで。",
+     "在，别那么大声。",
+     "Yes, but don't shout like that."
+    ],
+    [
+     "男",
+     "シャンプーを{忘|わす}れた。{貸|か}してくれない？",
+     "我忘带洗发水了，借我用用？",
+     "I forgot my shampoo. Can I borrow yours?"
+    ],
+    [
+     "女",
+     "どうやって{渡|わた}すの？",
+     "怎么给你？",
+     "How am I supposed to hand it to you?"
+    ],
+    [
+     "男",
+     "{壁|かべ}の{上|うえ}から{投|な}げて！",
+     "从墙上面扔过来！",
+     "Throw it over the wall!"
+    ],
+    [
+     "女",
+     "ほかの{人|ひと}に{当|あ}たったら、{危|あぶ}ないよ。",
+     "砸到别人多危险。",
+     "It might hit somebody."
+    ],
+    [
+     "男",
+     "{大丈夫|だいじょうぶ}。みんな、よけてくれたから。",
+     "没事，大家都让开了。",
+     "It's fine. Everyone's moved out of the way."
+    ],
+    [
+     "",
+     "{女湯|おんなゆ}の{客|きゃく}たちも、にこにこしながら{場所|ばしょ}を{空|あ}けてくれた。{美咲|みさき}さんは、{投|な}げるしかなかった。",
+     "女浴池的客人们也笑眯眯地让出了地方。美咲只好扔了。",
+     "On the women's side, too, people smiled and made room. Misaki had no choice but to throw."
+    ],
+    [
+     "男",
+     "ありがとう！ ……あれ、これはリンスだよ。",
+     "谢谢！……咦，这是护发素啊。",
+     "Thanks! … Hey, this is conditioner."
+    ],
+    [
+     "女",
+     "……{今|いま}、そっちで{何人|なんにん}{笑|わら}った？",
+     "……刚才你那边有几个人笑了？",
+     "… How many people laughed over there just now?"
+    ],
+    [
+     "男",
+     "{七人|しちにん}。",
+     "七个。",
+     "Seven."
+    ],
+    [
+     "女",
+     "もう{一回|いっかい}、{投|な}げるよ。",
+     "我再扔一次。",
+     "Here comes another."
+    ],
+    [
+     "",
+     "{今度|こんど}は、{男湯|おとこゆ}から{拍手|はくしゅ}が{聞|き}こえてきた。",
+     "这一次，男浴池那边传来了掌声。",
+     "This time there was applause from the men's side."
+    ],
+    [
+     "男",
+     "ねえ、{何時|なんじ}に{出|で}る？",
+     "喂，几点出去？",
+     "Hey, what time are we leaving?"
+    ],
+    [
+     "女",
+     "{七時|しちじ}{四十分|よんじゅっぷん}。{待|ま}たせないでね。{外|そと}は{寒|さむ}いんだから。",
+     "七点四十。别让我等，外面很冷。",
+     "Seven forty. Don't keep me waiting. It's cold outside."
+    ],
+    [
+     "",
+     "しばらくして、{健太|けんた}さんがお{湯|ゆ}の{中|なか}で{眠|ねむ}くなってきたころ、{隣|となり}のおじいさんが{言|い}った。「お{兄|にい}さん、あと{五分|ごふん}だよ。{彼女|かのじょ}を{待|ま}たせちゃいけない」",
+     "过了一会儿，健太在热水里泡得昏昏欲睡时，旁边的老爷爷说：「小伙子，还有五分钟哦。可不能让女朋友等。」",
+     "After a while, when Kenta was growing sleepy in the hot water, the old man next to him said, \"Five minutes to go, young man. You mustn't keep your girlfriend waiting.\""
+    ],
+    [
+     "男",
+     "えっ、いえ、{友達|ともだち}です！",
+     "啊，不，是朋友！",
+     "What? No, we're just friends!"
+    ],
+    [
+     "女",
+     "{違|ちが}います、{友達|ともだち}です。",
+     "不是的，是朋友。",
+     "No, no, just friends."
+    ],
+    [
+     "",
+     "{壁|かべ}の{両側|りょうがわ}から、{同時|どうじ}に{声|こえ}が{出|で}た。{銭湯|せんとう}の{中|なか}が{一瞬|いっしゅん}{静|しず}かになり、それから、みんなが{一度|いちど}に{笑|わら}い{出|だ}した。",
+     "墙的两边同时响起了声音。澡堂里一瞬间安静下来，然后所有人一起笑了。",
+     "The two voices had come from both sides of the wall at once. For a second the whole bathhouse was quiet; then everybody burst out laughing."
+    ],
+    [
+     "",
+     "{七時|しちじ}{四十分|よんじゅっぷん}ちょうどに、{二人|ふたり}は{外|そと}に{出|で}た。{二人|ふたり}とも、{顔|かお}が{赤|あか}かった。",
+     "七点四十分整，两人走了出来。两个人的脸都红红的。",
+     "At seven forty exactly they came out. Both of them were red in the face."
+    ],
+    [
+     "男",
+     "……お{湯|ゆ}が、{熱|あつ}かったね。",
+     "……水，挺烫的呢。",
+     "… The water was hot, wasn't it?"
+    ],
+    [
+     "女",
+     "うん、{熱|あつ}かった。……シャンプーは？",
+     "嗯，挺烫的。……洗发水呢？",
+     "Yes, very hot. … Where's my shampoo?"
+    ],
+    [
+     "男",
+     "あ、{中|なか}に{忘|わす}れた。",
+     "啊，忘在里面了。",
+     "Oh. I left it inside."
+    ],
+    [
+     "女",
+     "……{明日|あした}でいい。{今|いま}は、{絶対|ぜったい}に{戻|もど}らないで。",
+     "……明天再说。现在绝对不许回去。",
+     "… Tomorrow will do. Don't you dare go back in there now."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんは、どうして{二回|にかい}{投|な}げましたか。",
+     "o": [
+      "{一回|いっかい}{目|め}は、{壁|かべ}に{当|あ}たって{戻|もど}ってきたから",
+      "{一回|いっかい}{目|め}は、シャンプーではない{物|もの}を{投|な}げたから",
+      "{健太|けんた}さんが、リンスも{貸|か}してと{言|い}ったから",
+      "{男湯|おとこゆ}の{客|きゃく}に、もう{一度|いちど}と{頼|たの}まれたから"
+     ],
+     "a": 2,
+     "x": "「これはリンスだよ」：第一次扔错了，所以又扔了一次洗发水。",
+     "xe": "「これはリンスだよ」: the first thing over was the wrong bottle."
+    },
+    {
+     "q": "{銭湯|せんとう}の{人|ひと}たちは、どうして{一度|いちど}に{笑|わら}いましたか。",
+     "o": [
+      "{健太|けんた}さんが、お{湯|ゆ}の{中|なか}で{眠|ねむ}っていたから",
+      "おじいさんが、{時間|じかん}を{間違|まちが}えたから",
+      "シャンプーが、だれかに{当|あ}たったから",
+      "{二人|ふたり}が、{同時|どうじ}に「{友達|ともだち}です」と{言|い}ったから"
+     ],
+     "a": 4,
+     "x": "「壁の両側から、同時に声が出た」：否认得这么整齐，反而好笑。",
+     "xe": "「壁の両側から、同時に声が出た」: they denied it in perfect time with each other."
+    }
+   ],
+   "v": [
+    [
+     "銭湯",
+     "銭湯",
+     "せんとう",
+     "公共澡堂",
+     "public bathhouse"
+    ],
+    [
+     "壁",
+     "壁",
+     "かべ",
+     "墙",
+     "wall"
+    ],
+    [
+     "天井",
+     "天井",
+     "てんじょう",
+     "天花板",
+     "ceiling"
+    ],
+    [
+     "投げて",
+     "投げる",
+     "なげる",
+     "扔",
+     "to throw"
+    ],
+    [
+     "よけて",
+     "よける",
+     "よける",
+     "躲开，避开",
+     "to get out of the way"
+    ],
+    [
+     "リンス",
+     "リンス",
+     "りんす",
+     "护发素",
+     "conditioner"
+    ],
+    [
+     "拍手",
+     "拍手",
+     "はくしゅ",
+     "鼓掌",
+     "applause"
+    ],
+    [
+     "お湯",
+     "お湯",
+     "おゆ",
+     "热水",
+     "hot water"
+    ],
+    [
+     "同時に",
+     "同時に",
+     "どうじに",
+     "同时",
+     "at the same time"
+    ]
+   ],
+   "g": [
+    [
+     "〜しかない",
+     "lesson56#2",
+     "「投げるしかなかった」＝只好扔了。",
+     "「投げるしかなかった」: she had no choice but to throw."
+    ],
+    [
+     "〜ていく / 〜てくる",
+     "lesson30#3",
+     "「眠くなってきた」＝渐渐困了起来。",
+     "「眠くなってきた」: was getting sleepy."
+    ],
+    [
+     "使役形（让/叫某人做……）",
+     "lesson18#1",
+     "「待たせないで」＝别让我等。",
+     "「待たせないで」: don't make me wait."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "壁の向こうの声",
+   "tz": "墙那边的声音",
+   "te": "The voice beyond the wall",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{職人|しょくにん}"
+   },
+   "s": [
+    [
+     "",
+     "その日の打ち合わせは、うまくいかなかった。「ふたを、もう少し軽くできませんか」と陳さんが頼んだとたん、土鍋の職人は「無理だ」と答え、あとは黙り込んでしまったのだ。",
+     "那天的商谈不顺利。小陈刚一问「盖子能不能再轻一点」，做砂锅的匠人就答了句「不行」，之后便一言不发了。",
+     "The meeting that day had not gone well. The moment Ms. Chen asked, \"Could the lid be a little lighter?\", the potter answered, \"Impossible\", and after that said nothing more."
+    ],
+    [
+     "",
+     "夜、陳さんは、町の温泉に一人でつかっていた。すると、壁の向こうの男湯から、機嫌のいい鼻歌が聞こえてきた。どこかで聞いた声だ。",
+     "晚上，小陈独自泡在镇上的温泉里。这时，墙那边的男浴池传来了心情不错的哼歌声。这声音好像在哪儿听过。",
+     "That night she was alone, soaking in the hot spring of the town. From the men's side, beyond the wall, came somebody's cheerful humming. She had heard that voice before."
+    ],
+    [
+     "女",
+     "あの……もしかして、窯元の？",
+     "那个……莫非您是窑厂的？",
+     "Um … Is that you, from the pottery?"
+    ],
+    [
+     "男",
+     "おお、あんたか。どうだ、いい湯だろう！",
+     "哦，是你啊。怎么样，水不错吧！",
+     "Oh, it's you! Well? Fine water, isn't it?"
+    ],
+    [
+     "女",
+     "はい。……昼間とは、ずいぶんご様子が違いますね。",
+     "是的。……您跟白天很不一样啊。",
+     "Yes. … You're quite different from this afternoon."
+    ],
+    [
+     "男",
+     "人の顔を見ると、言葉が出なくなるんだよ。壁さえあれば、いくらでもしゃべれる。",
+     "我一看到人的脸就说不出话来。只要有堵墙，多少话都能说。",
+     "When I see a face, the words won't come. Give me a wall and I can talk all night."
+    ],
+    [
+     "女",
+     "では、今のうちに伺います。ふたは、どうして軽くできないんでしょうか。",
+     "那我趁现在请教一下。盖子为什么不能做轻呢？",
+     "Then I'll ask while I can. Why can't the lid be lighter?"
+    ],
+    [
+     "男",
+     "軽いふたは、湯気に負けて動く。湯気が逃げれば、米がまずくなる。",
+     "盖子轻了，会被蒸汽顶动。蒸汽跑了，米饭就不好吃了。",
+     "A light lid gives way to the steam. Let the steam out, and the rice is spoiled."
+    ],
+    [
+     "女",
+     "でも、疲れて帰った夜に、重いふたを開けるのは、つらいんです。",
+     "可是，累了一天回到家的夜晚，打开沉重的盖子很吃力。",
+     "But when you come home tired at night, a heavy lid is hard work."
+    ],
+    [
+     "男",
+     "……うーん。",
+     "……嗯。",
+     "… Hmm."
+    ],
+    [
+     "",
+     "しばらく、湯の流れる音だけが続いた。",
+     "好一会儿，只听得见水流的声音。",
+     "For a while there was only the sound of running water."
+    ],
+    [
+     "女",
+     "あの、大丈夫ですか。のぼせていらっしゃいませんか。",
+     "那个，您没事吧？没泡晕吧？",
+     "Are you all right? You haven't overheated?"
+    ],
+    [
+     "男",
+     "考えてるんだ。……つまみを、高くしたらどうだ。指が三本、下に入るように。重さは変わらんが、軽く持てる。",
+     "我在想呢。……把提钮做高怎么样？让三根手指能伸到下面。重量不变，但拿起来轻松。",
+     "I'm thinking. … How about making the knob higher? So three fingers go underneath. It weighs the same, but it lifts easily."
+    ],
+    [
+     "女",
+     "それです！ ありがとうございます！",
+     "就是它！谢谢您！",
+     "That's it! Thank you!"
+    ],
+    [
+     "男",
+     "声がでかい。……まあ、風呂での話は、風呂に置いてくることにしてるがな。",
+     "声音太大了。……不过，澡堂里说的话，我向来是留在澡堂里的。",
+     "Not so loud. … Mind you, what I say in the bath I make a point of leaving in the bath."
+    ],
+    [
+     "女",
+     "困ります！ ああ、書くものが、何もない！",
+     "那可不行！啊，什么能写的东西都没有！",
+     "You can't do that! Oh, and I've nothing to write with!"
+    ],
+    [
+     "",
+     "翌朝、陳さんは誰よりも早く窯元へ行った。職人は、昨日と同じ顔で、同じ椅子に、黙って座っていた。",
+     "第二天早上，小陈比谁都早地去了窑厂。匠人带着和昨天一样的表情，坐在同一把椅子上，一声不吭。",
+     "Next morning Ms. Chen was at the pottery before anyone else. The potter sat in the same chair with the same face as the day before, saying nothing."
+    ],
+    [
+     "女",
+     "おはようございます。あの、ふたのことですが……覚えて、いらっしゃいますよね？",
+     "早上好。那个，关于盖子的事……您还记得吧？",
+     "Good morning. About the lid … You do remember, don't you?"
+    ],
+    [
+     "",
+     "返事はなかった。ただ、職人は湯飲みを置き、陳さんの目の前に、黙って指を三本、立ててみせた。",
+     "没有回答。只是，匠人放下茶杯，默默地在小陈眼前竖起了三根手指。",
+     "There was no answer. But he put down his teacup and, in silence, held up three fingers in front of her eyes."
+    ]
+   ],
+   "q": [
+    {
+     "q": "職人が、昼間あまり話さなかったのは、なぜか。",
+     "o": [
+      "陳さんの頼み方が、失礼だったから",
+      "ふたの話を、忘れていたから",
+      "早く温泉に行きたかったから",
+      "人の顔を見ると、話せなくなるから"
+     ],
+     "a": 4,
+     "x": "他自己说：「人の顔を見ると、言葉が出なくなるんだよ」。隔着墙就没问题。",
+     "xe": "In his own words: 「人の顔を見ると、言葉が出なくなるんだよ」. With a wall between them he can talk."
+    },
+    {
+     "q": "最後に職人が指を三本立てたのは、どういう意味か。",
+     "o": [
+      "風呂で話したことを、覚えている",
+      "ふたを、三つ作るつもりだ",
+      "あと三日、待ってほしい",
+      "その話は、三回目だ"
+     ],
+     "a": 1,
+     "x": "三根手指就是「指が三本、下に入るように」的提钮。他没有把话「風呂に置いて」，都记着呢。",
+     "xe": "The three fingers are the ones that go under the knob, 「指が三本、下に入るように」. He hasn't left it in the bath after all."
+    }
+   ],
+   "v": [
+    [
+     "打ち合わせ",
+     "打ち合わせ",
+     "うちあわせ",
+     "商谈，碰头会",
+     "(working) meeting"
+    ],
+    [
+     "黙り込んで",
+     "黙り込む",
+     "だまりこむ",
+     "一言不发",
+     "fall silent"
+    ],
+    [
+     "つかって",
+     "つかる",
+     "つかる",
+     "泡，浸",
+     "soak"
+    ],
+    [
+     "機嫌",
+     "機嫌",
+     "きげん",
+     "心情",
+     "mood"
+    ],
+    [
+     "鼻歌",
+     "鼻歌",
+     "はなうた",
+     "哼的歌",
+     "humming"
+    ],
+    [
+     "のぼせて",
+     "のぼせる",
+     "のぼせる",
+     "泡澡泡晕，上火",
+     "get dizzy from a hot bath"
+    ],
+    [
+     "つまみ",
+     "つまみ",
+     "つまみ",
+     "（盖子的）提钮",
+     "knob"
+    ],
+    [
+     "湯飲み",
+     "湯飲み",
+     "ゆのみ",
+     "茶杯",
+     "teacup"
+    ]
+   ],
+   "g": [
+    [
+     "〜たとたん（に）",
+     "lesson48#1",
+     "「頼んだとたん、……と答え」＝刚一提出请求，对方就回答了。",
+     "「頼んだとたん」: the moment she asked."
+    ],
+    [
+     "〜うちに",
+     "lesson48#3",
+     "「今のうちに伺います」＝趁现在请教。",
+     "「今のうちに伺います」: I'll ask while I have the chance."
+    ],
+    [
+     "〜込む",
+     "lesson54#5",
+     "「黙り込んで」＝陷入沉默，一直不开口。",
+     "「黙り込んで」: sink into silence."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "{釜場|かまば}の二番",
+   "tz": "锅炉房的第二段",
+   "te": "Verse two from the boiler room",
+   "s": [
+    [
+     "",
+     "銭湯の裏手に、湯を沸かす{釜場|かまば}がある。金曜の夜、{煤|すす}まみれの顔で{薪|まき}をくべる男性は、火のほうをほとんど見ない。壁の向こうの音に、じっと耳を澄ませている。",
+     "公共澡堂的后面，有间烧水的锅炉房。星期五晚上，一位满脸煤灰的男士正往里添柴，却几乎不看火，只是凝神听着墙那边的声音。",
+     "Behind the public bath is the room where the water is heated. On Friday night a man, his face black with soot, was feeding wood to the fire. He hardly looked at the flames. He was listening intently to the sounds beyond the wall."
+    ],
+    [
+     "女",
+     "音で、何がわかるんですか。",
+     "从声音能听出什么？",
+     "What can you tell from the sound?"
+    ],
+    [
+     "男",
+     "湯加減ですよ。桶の音がせわしいときは、ぬるい。しんとしたら、熱すぎる。みんな、我慢して固まっているんです。",
+     "水温啊。桶声急促，就是水温吞了。一片寂静，就是太烫了，大家都忍着一动不动呢。",
+     "The temperature. When the tubs are clattering, it's lukewarm. When it goes quiet, it's too hot. They're all sitting there stiff, putting up with it."
+    ],
+    [
+     "女",
+     "なるほど。声も、聞こえますか。",
+     "原来如此。人声也听得见吗？",
+     "I see. Do you hear voices, too?"
+    ],
+    [
+     "男",
+     "天井がつながっているので、筒抜けです。去年の春から、金曜の八時になると、男湯で歌う{方|かた}がいましてね。古い、港の歌。いい声なんですが、一番しか歌わない。",
+     "天花板是连着的，听得一清二楚。从去年春天起，每到星期五八点，男浴池就有人唱歌。一首老歌，唱港口的。嗓子很好，可只唱第一段。",
+     "The ceiling's open all the way across, so I hear everything. Since last spring, at eight on Fridays, somebody's been singing in the men's bath. An old song about a harbour. A fine voice, but only ever the first verse."
+    ],
+    [
+     "女",
+     "続きが、気になりますね。",
+     "让人惦记后面。",
+     "One wants to hear the rest."
+    ],
+    [
+     "男",
+     "{薪|まき}をくべる手を、止めさせずにはおかない声なんですよ。それが、いいところで、ぷつっと。三か月辛抱して、ある晩とうとう、ここから二番を歌ってしまった。",
+     "那嗓子，由不得你不停下添柴的手。偏偏唱到妙处，戛然而止。我忍了三个月，有天晚上终于忍不住，从这儿把第二段唱了出去。",
+     "It's a voice that makes you stop with the wood in your hands. And then, at the best part, snap. I held out for three months. And one night I went and sang the second verse, from in here."
+    ],
+    [
+     "女",
+     "……{釜場|かまば}から。",
+     "……从锅炉房？",
+     "… From the boiler room."
+    ],
+    [
+     "男",
+     "向こうは、水を打ったように静かになりました。しまった、と思ったら、女湯のほうから、三番が聞こえてきたんです。年配の{方|かた}の、細い、澄んだ声で。",
+     "那边顿时鸦雀无声。我心想坏了，谁知从女浴池那边，传来了第三段。是位上了年纪的，声音又细又清亮。",
+     "The other side went dead silent. Now I've done it, I thought. And then, from the women's bath, came verse three. An elderly voice, thin and clear."
+    ],
+    [
+     "女",
+     "まあ。",
+     "哎呀。",
+     "Goodness."
+    ],
+    [
+     "男",
+     "終わると、両方の湯から拍手です。それからは毎週。順番を決めたわけでも、合図をするわけでもありません。",
+     "唱完，两边浴池都响起了掌声。从那以后每周都这样。没有排过顺序，也没有什么暗号。",
+     "When it was over, applause from both baths. It's been every week since. We never fixed an order, and there's no signal."
+    ],
+    [
+     "女",
+     "お三人で、会われたことは。",
+     "你们三位见过面吗？",
+     "Have the three of you ever met?"
+    ],
+    [
+     "男",
+     "顔も名前も知りません。歌が三番までしかないので、そこでおしまいです。",
+     "长相、名字都不知道。歌只有三段，唱完就散了。",
+     "I don't know their faces or their names. The song has only three verses, so that's where it ends."
+    ],
+    [
+     "",
+     "八時になった。壁の向こうで、よく響く声が港を歌い始める。男性は、聞き惚れながら{薪|まき}をくべ、二番を引き継いだ。ところが、歌い終えても、三番が始まらない。",
+     "八点到了。墙那边，一个洪亮的声音唱起了港口。他听得入迷，一边添着柴，一边接唱了第二段。可是唱完了，第三段却迟迟没有响起。",
+     "Eight o'clock. Beyond the wall a ringing voice began to sing of the harbour. Listening, entranced, he fed the fire, and then took up the second verse. But when he had finished, the third did not begin."
+    ],
+    [
+     "男",
+     "……来ないな。今日の二番は、まずかったかな。",
+     "……没来啊。是我今天的第二段唱得不好吗？",
+     "… Nothing. Was my verse as bad as that tonight?"
+    ],
+    [
+     "女",
+     "あの。桶の音も、しませんが。",
+     "那个，桶声也听不见了。",
+     "Um. I can't hear the tubs, either."
+    ],
+    [
+     "男",
+     "……しまった。",
+     "……坏了。",
+     "… Oh no."
+    ],
+    [
+     "",
+     "男性は{薪|まき}を放り出し、大急ぎで水の栓をひねった。一分、二分。やがて、かたん、と桶が鳴り、あちこちで湯の音が戻ってきた。それから細い声が、何事もなかったように、三番を歌い始めた。",
+     "他扔下木柴，赶紧拧开了冷水阀。一分钟，两分钟。终于，咔嗒一声，桶响了，四处又传来了水声。然后，那细细的嗓音若无其事地唱起了第三段。",
+     "He threw down the wood and made a dash for the cold tap. One minute. Two. At last a tub went clack, and here and there the splashing returned. Then, as if nothing had happened, the thin voice began the third verse."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が二番を歌ったのは、なぜか。",
+     "o": [
+      "客に、湯加減を知らせようとしたから",
+      "女湯の客に、歌ってほしいと頼まれたから",
+      "自分の声のほうが、いいと思ったから",
+      "一番だけで終わるのが、もどかしかったから"
+     ],
+     "a": 4,
+     "x": "「いいところで、ぷつっと。三か月辛抱して」，终于忍不住接了下去。",
+     "xe": "「いいところで、ぷつっと」: it always broke off at the best part, and after three months he could bear it no longer."
+    },
+    {
+     "q": "三番がなかなか始まらなかったのは、なぜだと考えられるか。",
+     "o": [
+      "男性の歌が下手で、客があきれていたから",
+      "湯が熱すぎて、客がじっと我慢していたから",
+      "三番を歌う人が、この日は来ていなかったから",
+      "一番の人が、続けて二番も歌っていたから"
+     ],
+     "a": 2,
+     "x": "男士说过「しんとしたら、熱すぎる」。桶声也停了，他才拧开冷水。水温降下来后，第三段就响起了。「まずかったかな」只是他的误会。",
+     "xe": "He had said 「しんとしたら、熱すぎる」. The tubs were silent too, so he ran for the cold tap, and once it had cooled the third verse came. 「まずかったかな」 was only his mistaken guess."
+    }
+   ],
+   "v": [
+    [
+     "裏手",
+     "裏手",
+     "うらて",
+     "后面，背后",
+     "the back (of a building)"
+    ],
+    [
+     "薪",
+     "薪",
+     "まき",
+     "木柴",
+     "firewood"
+    ],
+    [
+     "くべる",
+     "くべる",
+     "くべる",
+     "添（柴）",
+     "to put (wood) on the fire"
+    ],
+    [
+     "湯加減",
+     "湯加減",
+     "ゆかげん",
+     "洗澡水的温度",
+     "the temperature of the bath"
+    ],
+    [
+     "桶",
+     "桶",
+     "おけ",
+     "桶，盆",
+     "tub, pail"
+    ],
+    [
+     "筒抜け",
+     "筒抜け",
+     "つつぬけ",
+     "听得一清二楚，毫无遮拦",
+     "(of sound) carrying straight through"
+    ],
+    [
+     "辛抱して",
+     "辛抱する",
+     "しんぼうする",
+     "忍耐",
+     "to put up with, to be patient"
+    ],
+    [
+     "水を打ったように",
+     "水を打ったよう",
+     "みずをうったよう",
+     "鸦雀无声",
+     "(so quiet) you could hear a pin drop"
+    ],
+    [
+     "引き継いだ",
+     "引き継ぐ",
+     "ひきつぐ",
+     "接过，接续",
+     "to take over"
+    ],
+    [
+     "栓",
+     "栓",
+     "せん",
+     "阀门，龙头",
+     "tap, plug"
+    ]
+   ],
+   "g": [
+    [
+     "〜まみれ",
+     "lesson88#2",
+     "「煤まみれの顔」＝满是煤灰的脸。",
+     "「煤まみれの顔」: a face covered in soot."
+    ],
+    [
+     "〜ずにはおかない",
+     "lesson84#3",
+     "「手を、止めさせずにはおかない声」＝让人不由得停下手的声音。",
+     "「止めさせずにはおかない声」: a voice that cannot fail to make you stop."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{釜焚|かまた}き"
+   }
+  }
+ ]
+}

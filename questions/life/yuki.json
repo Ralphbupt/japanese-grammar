@@ -1,0 +1,1158 @@
+{
+ "slug": "yuki",
+ "ja": "{雪|ゆき}の{日|ひ}",
+ "zh": "下雪天",
+ "en": "A snowy day",
+ "nz": "东京一年下不了几场雪。稍微积一点，电车就容易晚点，路也滑，走路要小步。",
+ "ne": "It seldom snows in Tokyo. Even a little snow makes trains late and pavements slippery, so people walk with small steps.",
+ "pic": "A quiet city street in Japan under fresh snow in the evening, a small snowman on a garden wall, footprints, a street lamp with falling flakes, umbrellas in the distance",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{冷凍庫|れいとうこ}の お{客|きゃく}さん",
+   "tz": "冷冻室里的客人",
+   "te": "A guest in the freezer",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の {朝|あさ}、{町|まち}は {白|しろ}く なりました。リンさんは {小|ちい}さい {雪|ゆき}だるまを {作|つく}って、けんさんの {部屋|へや}へ {来|き}ました。",
+     "星期三早上，城里一片雪白。小琳堆了个小小的雪人，来到阿健的房间。",
+     "On Wednesday morning the town had turned white. Lin made a small snowman and came to Ken's place."
+    ],
+    [
+     "女",
+     "けんさん、{見|み}て ください。{初|はじ}めて {作|つく}りました！",
+     "阿健你看，我第一次堆的！",
+     "Ken, look. It's my first one!"
+    ],
+    [
+     "男",
+     "かわいいですね。でも、{部屋|へや}は {暖|あたた}かいですよ。すぐ {水|みず}に なります。",
+     "真可爱。不过房间里很暖和，马上就会化成水的。",
+     "It's cute. But it's warm in here. It'll soon turn to water."
+    ],
+    [
+     "女",
+     "だから、{冷凍庫|れいとうこ}を {貸|か}して ください。{私|わたし}の {冷凍庫|れいとうこ}は とても {小|ちい}さいです。",
+     "所以借你的冷冻室用用。我那个太小了。",
+     "So please lend me your freezer. Mine is very small."
+    ],
+    [
+     "男",
+     "いいですよ。……あ、いっぱいです。",
+     "行啊。……啊，满了。",
+     "Sure. … Oh, it's full."
+    ],
+    [
+     "女",
+     "{何|なに}が ありますか。",
+     "里面有什么？",
+     "What's in there?"
+    ],
+    [
+     "男",
+     "{母|はは}の {魚|さかな}と、アイスクリームが {三|みっ}つです。",
+     "我妈给的鱼，还有三个冰淇淋。",
+     "My mother's fish and three ice creams."
+    ],
+    [
+     "女",
+     "お{母|かあ}さんの {魚|さかな}は {大切|たいせつ}ですね。",
+     "妈妈的鱼很重要。",
+     "Your mother's fish is important."
+    ],
+    [
+     "男",
+     "……アイスクリームを {食|た}べましょうか。",
+     "……那就吃冰淇淋吧？",
+     "… Shall we eat the ice cream?"
+    ],
+    [
+     "",
+     "{外|そと}は {雪|ゆき}です。リンさんは {一|ひと}つ、けんさんは {二|ふた}つ {食|た}べました。",
+     "外面下着雪。小琳吃了一个，阿健吃了两个。",
+     "It was snowing outside. Lin ate one, and Ken ate two."
+    ],
+    [
+     "男",
+     "さ、{寒|さむ}いです……。",
+     "好、好冷……",
+     "I-I'm cold …"
+    ],
+    [
+     "女",
+     "けんさん、ありがとうございます。{雪|ゆき}だるまも「ありがとう」と {言|い}って います。",
+     "阿健，谢谢你。雪人也在说「谢谢」呢。",
+     "Thank you, Ken. The snowman says thank you, too."
+    ],
+    [
+     "男",
+     "いつまで {冷凍庫|れいとうこ}に いますか。{夏|なつ}までですか。",
+     "它要在冷冻室住到什么时候？夏天吗？",
+     "How long is it staying in my freezer? Until summer?"
+    ],
+    [
+     "女",
+     "いいえ。けんさんの {誕生日|たんじょうび}までです。",
+     "不，到你生日那天。",
+     "No. Until your birthday."
+    ],
+    [
+     "男",
+     "えっ、どうしてですか。",
+     "咦，为什么？",
+     "What? Why?"
+    ],
+    [
+     "女",
+     "{秘密|ひみつ}です。",
+     "这是秘密。",
+     "It's a secret."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{二人|ふたり}は どうして アイスクリームを {食|た}べましたか。",
+     "o": [
+      "{冷凍庫|れいとうこ}が いっぱいでしたから",
+      "{部屋|へや}が とても {暑|あつ}かったですから",
+      "けんさんの {誕生日|たんじょうび}でしたから",
+      "{雪|ゆき}の {日|ひ}の {習慣|しゅうかん}ですから"
+     ],
+     "a": 1,
+     "x": "冷冻室「いっぱいです」，得腾出地方放雪人；妈妈的鱼很重要，只好吃冰淇淋。",
+     "xe": "The freezer is 「いっぱいです」 and the snowman needs room. The fish is important, so the ice cream has to go."
+    },
+    {
+     "q": "{雪|ゆき}だるまは いつまで {冷凍庫|れいとうこ}に いますか。",
+     "o": [
+      "{明日|あした}の {朝|あさ}まで",
+      "{夏|なつ}まで",
+      "けんさんの {誕生日|たんじょうび}まで",
+      "リンさんの {誕生日|たんじょうび}まで"
+     ],
+     "a": 3,
+     "x": "「けんさんの誕生日までです」。夏天是阿健猜的。",
+     "xe": "「けんさんの誕生日までです」. Summer was Ken's guess."
+    }
+   ],
+   "v": [
+    [
+     "町",
+     "町",
+     "まち",
+     "城镇，街区",
+     "town"
+    ],
+    [
+     "雪",
+     "雪",
+     "ゆき",
+     "雪",
+     "snow"
+    ],
+    [
+     "暖かい",
+     "暖かい",
+     "あたたかい",
+     "暖和",
+     "warm"
+    ],
+    [
+     "貸して",
+     "貸す",
+     "かす",
+     "借给",
+     "to lend"
+    ],
+    [
+     "魚",
+     "魚",
+     "さかな",
+     "鱼",
+     "fish"
+    ],
+    [
+     "夏",
+     "夏",
+     "なつ",
+     "夏天",
+     "summer"
+    ],
+    [
+     "誕生日",
+     "誕生日",
+     "たんじょうび",
+     "生日",
+     "birthday"
+    ],
+    [
+     "秘密",
+     "秘密",
+     "ひみつ",
+     "秘密",
+     "secret"
+    ]
+   ],
+   "g": [
+    [
+     "〜くなる / 〜になる",
+     "lesson08#4",
+     "「白くなりました」「水になります」：い形容词用「く」，名词用「に」。",
+     "「白くなりました」「水になります」: く with an い-adjective, に with a noun."
+    ],
+    [
+     "まで",
+     "lesson02#6",
+     "「誕生日までです」＝到生日为止。",
+     "「誕生日までです」: until your birthday."
+    ],
+    [
+     "〜ましょうか",
+     "lesson12#5",
+     "「食べましょうか」＝吃了吧？提出建议并问对方。",
+     "「食べましょうか」: shall we eat it?"
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "ペンギンの{朝|あさ}",
+   "tz": "企鹅之晨",
+   "te": "Penguin Morning",
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の{朝|あさ}、{町|まち}は{真|ま}っ{白|しろ}でした。{雪|ゆき}は、もう{氷|こおり}になっています。{家|いえ}を{出|で}て{三歩|さんぽ}で、お{父|とう}さんが{転|ころ}びました。",
+     "星期三早上，街上一片雪白。雪已经结成了冰。刚出家门三步，爸爸就摔倒了。",
+     "On Wednesday morning the town was white. The snow had already turned to ice. Three steps from the door, Dad fell over."
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}？",
+     "没事吧？",
+     "Are you all right?"
+    ],
+    [
+     "男",
+     "うん。……お{父|とう}さん、{今年|ことし}はよく「すべる」なあ。だじゃれも、{足|あし}も。",
+     "嗯……我今年老是「すべる」（冷场，打滑）啊。笑话冷场，脚也打滑。",
+     "Yes... I keep slipping up this year. First my jokes, now my feet."
+    ],
+    [
+     "女",
+     "{次|つぎ}は、{助|たす}けないよ。",
+     "下次我可不扶你了。",
+     "Next time I'm not helping you."
+    ],
+    [
+     "男",
+     "そんなこと{言|い}わないで、{歩|ある}き{方|かた}を{教|おし}えてよ。",
+     "别这么说，教教我怎么走嘛。",
+     "Don't say that. Show me how to walk."
+    ],
+    [
+     "女",
+     "ペンギンみたいに{歩|ある}くの。{足|あし}を{小|ちい}さく{出|だ}して、ゆっくり。",
+     "像企鹅那样走。步子小一点，慢慢来。",
+     "Walk like a penguin. Small steps, slowly."
+    ],
+    [
+     "男",
+     "こう？",
+     "这样？",
+     "Like this?"
+    ],
+    [
+     "女",
+     "そう。{手|て}も、{少|すこ}し{横|よこ}に{開|ひら}いて。",
+     "对。手也稍微往两边张开。",
+     "Yes. And your arms out a little."
+    ],
+    [
+     "男",
+     "{恥|は}ずかしいなあ。{会社|かいしゃ}の{人|ひと}に{見|み}られたら、どうしよう。",
+     "好丢人啊。被公司的人看见可怎么办。",
+     "This is embarrassing. What if someone from work sees me?"
+    ],
+    [
+     "女",
+     "{転|ころ}ぶほうが、{恥|は}ずかしいよ。",
+     "摔跤才更丢人呢。",
+     "Falling over is more embarrassing."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{並|なら}んで、ペンギンのように{歩|ある}きました。とても{遅|おそ}いですが、もう{転|ころ}びません。",
+     "两人并排，像企鹅一样走着。虽然很慢，但再也没摔。",
+     "Side by side they walked like penguins. It was very slow, but nobody fell."
+    ],
+    [
+     "男",
+     "さくら、これ、{意外|いがい}に{楽|たの}しいな。",
+     "小樱，这还挺好玩的。",
+     "Sakura, this is more fun than I expected."
+    ],
+    [
+     "女",
+     "{話|はな}すと{転|ころ}ぶよ。",
+     "说话会摔的。",
+     "If you talk, you'll fall."
+    ],
+    [
+     "男",
+     "はい。……あと{少|すこ}しで{駅|えき}だ。……ん？ さくら、{後|うし}ろを{見|み}て。",
+     "是……马上就到车站了……嗯？小樱，你看后面。",
+     "Yes, ma'am... We're nearly at the station... Hm? Sakura, look behind you."
+    ],
+    [
+     "女",
+     "{何|なに}？ ……えっ。",
+     "什么？……咦！",
+     "What? ...Oh!"
+    ],
+    [
+     "",
+     "{二人|ふたり}の{後|うし}ろに、{長|なが}い{列|れつ}ができていました。{高校生|こうこうせい}も、スーツの{人|ひと}も、{犬|いぬ}を{連|つ}れたおばあさんも、みんな{手|て}を{横|よこ}に{開|ひら}いて、{小|ちい}さく、ゆっくり{歩|ある}いていました。",
+     "两人身后排起了一条长队。高中生、穿西装的人、牵着狗的老奶奶，全都张着双手，迈着小步，慢慢地走着。",
+     "Behind them was a long line of people. A student, a man in a suit, an old lady with her dog: all with their arms out, taking small, slow steps."
+    ],
+    [
+     "男",
+     "……さくら。{五番目|ごばんめ}のペンギン、うちの{部長|ぶちょう}だ。",
+     "……小樱。第五只企鹅，是我们部长。",
+     "...Sakura. The fifth penguin is my boss."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どうしてペンギンのように{歩|ある}きましたか。",
+     "o": [
+      "お{父|とう}さんを{笑|わら}わせたかったから",
+      "{学校|がっこう}に{行|い}きたくなかったから",
+      "{氷|こおり}の{上|うえ}で{転|ころ}ばないようにしたかったから",
+      "{後|うし}ろの{人|ひと}に{見|み}せたかったから"
+     ],
+     "a": 3,
+     "x": "雪结成了冰，爸爸摔了一跤，她教的是「歩き方」。照做之后「もう転びません」。",
+     "xe": "The snow had turned to ice and Dad had fallen. She teaches him a 「歩き方」, and after that 「もう転びません」."
+    },
+    {
+     "q": "{二人|ふたり}の{後|うし}ろの{人|ひと}たちは、{何|なに}をしていましたか。",
+     "o": [
+      "{二人|ふたり}を{見|み}て、{笑|わら}っていた",
+      "{二人|ふたり}と{同|おな}じ{歩|ある}き{方|かた}で{歩|ある}いていた",
+      "{転|ころ}んだ{人|ひと}を{助|たす}けていた",
+      "{電車|でんしゃ}を{待|ま}って{並|なら}んでいた"
+     ],
+     "a": 2,
+     "x": "「みんな手を横に開いて、小さく、ゆっくり歩いていました」：都学着他们走，连部长也是。",
+     "xe": "「みんな手を横に開いて、小さく、ゆっくり歩いていました」: everyone was copying them, even the boss."
+    }
+   ],
+   "v": [
+    [
+     "真っ白",
+     "真っ白",
+     "まっしろ",
+     "雪白",
+     "pure white"
+    ],
+    [
+     "氷",
+     "氷",
+     "こおり",
+     "冰",
+     "ice"
+    ],
+    [
+     "転びました",
+     "転ぶ",
+     "ころぶ",
+     "摔倒",
+     "to fall over"
+    ],
+    [
+     "すべる",
+     "すべる",
+     "すべる",
+     "打滑；（笑话）冷场",
+     "to slip; (of a joke) to fall flat"
+    ],
+    [
+     "助けない",
+     "助ける",
+     "たすける",
+     "帮助",
+     "to help"
+    ],
+    [
+     "横",
+     "横",
+     "よこ",
+     "旁边，横向",
+     "side, sideways"
+    ],
+    [
+     "意外に",
+     "意外",
+     "いがい",
+     "意外",
+     "unexpected"
+    ],
+    [
+     "列",
+     "列",
+     "れつ",
+     "队伍",
+     "line"
+    ],
+    [
+     "連れた",
+     "連れる",
+     "つれる",
+     "带着（人、动物）",
+     "to take along"
+    ]
+   ],
+   "g": [
+    [
+     "〜方（かた）",
+     "lesson31#4",
+     "「歩き方」＝走路的方法。动词「ます形」＋「方」。",
+     "「歩き方」: the way to walk. ます-stem + 方."
+    ],
+    [
+     "〜みたいだ",
+     "lesson14#2",
+     "「ペンギンみたいに歩く」＝像企鹅那样走。「ペンギンのように」更书面。",
+     "「ペンギンみたいに」: like a penguin. 「ペンギンのように」 is a little more formal."
+    ],
+    [
+     "〜と（条件）",
+     "lesson09#1",
+     "「話すと転ぶよ」＝一说话就会摔倒。",
+     "「話すと転ぶよ」: if you talk, you'll fall."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{雪|ゆき}の{日|ひ}のお{客|きゃく}さん",
+   "tz": "雪天的客人",
+   "te": "Customers on a snowy day",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}は、{朝|あさ}から{雪|ゆき}だった。{夕方|ゆうがた}には{電車|でんしゃ}も{止|と}まり、カフェに{客|きゃく}は{一人|ひとり}もいなくなった。{美咲|みさき}さんが{店|みせ}を{閉|し}めようとしたとき、ドアが{開|あ}いた。",
+     "星期三从早上就下雪。到了傍晚，电车也停了，咖啡馆里一个客人都没有了。美咲正要关门，门开了。",
+     "On Wednesday it had been snowing since morning. By evening the trains had stopped and the café was empty. Misaki was about to close when the door opened."
+    ],
+    [
+     "男",
+     "……まだ、やってる？",
+     "……还营业吗？",
+     "… Are you still open?"
+    ],
+    [
+     "女",
+     "{雪|ゆき}だるまかと{思|おも}った。どうしたの？",
+     "我还以为是雪人呢。怎么了？",
+     "I thought you were a snowman. What happened?"
+    ],
+    [
+     "男",
+     "{電車|でんしゃ}が{止|と}まったから、{会社|かいしゃ}から{歩|ある}いてきたんだ。{一時間半|いちじかんはん}。",
+     "电车停了，我从公司走过来的，走了一个半小时。",
+     "The trains stopped, so I walked from the office. An hour and a half."
+    ],
+    [
+     "女",
+     "お{疲|つか}れさま。でも、{今|いま}、{閉|し}めようとしてたところ。",
+     "辛苦了。不过，我正要关门呢。",
+     "Well done. But I was just about to close."
+    ],
+    [
+     "男",
+     "えっ、それは{困|こま}るよ！",
+     "啊？那可不行！",
+     "What? You can't do that!"
+    ],
+    [
+     "女",
+     "コーヒー{一杯|いっぱい}くらいなら、いれてあげるけど。",
+     "要是就一杯咖啡，我给你泡。",
+     "I can make you a cup of coffee, if that's all."
+    ],
+    [
+     "男",
+     "そうじゃなくて……。{途中|とちゅう}の{駅|えき}にも、バス{停|てい}にも、{困|こま}っている{人|ひと}がたくさんいたんだ。",
+     "不是那个意思……。路上的车站、公交站，有好多回不了家的人。",
+     "It's not that … At the stations and bus stops on the way there were so many people stuck."
+    ],
+    [
+     "女",
+     "うん。それで？",
+     "嗯。然后呢？",
+     "Yes. And?"
+    ],
+    [
+     "男",
+     "それで、{言|い}っちゃったんだよ。「この{先|さき}のカフェが{開|あ}いてますよ。{暖|あたた}かいですよ」って。",
+     "然后，我就说了：「前面有家咖啡馆开着，里面很暖和。」",
+     "And so I told them. \"There's a café open down the road. It's nice and warm.\""
+    ],
+    [
+     "女",
+     "……{何人|なんにん}に？",
+     "……对几个人说的？",
+     "… How many people?"
+    ],
+    [
+     "男",
+     "{数|かぞ}えてないけど……{会|あ}った{人|ひと}、{全員|ぜんいん}に。",
+     "没数过……碰见的人，全都说了。",
+     "I didn't count … Everyone I met."
+    ],
+    [
+     "",
+     "そのとき、ドアが{開|あ}いて、{雪|ゆき}をかぶった{人|ひと}が{入|はい}ってきた。{一人|ひとり}、また{一人|ひとり}。{十分|じゅっぷん}もたたないうちに、{席|せき}は{全部|ぜんぶ}{埋|う}まった。",
+     "就在这时，门开了，一个满身是雪的人走了进来。一个，又一个。不到十分钟，座位全满了。",
+     "Just then the door opened and in came someone covered in snow. Then another, and another. In less than ten minutes every seat was taken."
+    ],
+    [
+     "女",
+     "{健太|けんた}、{手|て}を{洗|あら}って。エプロンはそこ。",
+     "健太，去洗手。围裙在那儿。",
+     "Kenta, wash your hands. The apron's over there."
+    ],
+    [
+     "男",
+     "えっ、{僕|ぼく}も？",
+     "啊？我也要？",
+     "What, me too?"
+    ],
+    [
+     "女",
+     "{自分|じぶん}で{呼|よ}んだお{客|きゃく}さんでしょう。",
+     "不是你自己叫来的客人吗？",
+     "You're the one who invited them."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{休|やす}む{暇|ひま}もなく{働|はたら}いた。{知|し}らない{人|ひと}{同士|どうし}が{同|おな}じテーブルで{笑|わら}い、ぬれた{手袋|てぶくろ}がヒーターの{前|まえ}に{並|なら}んだ。{最後|さいご}の{客|きゃく}が{帰|かえ}ったのは、{十時|じゅうじ}{過|す}ぎだった。",
+     "两人忙得没空休息。素不相识的人同坐一桌说说笑笑，湿手套在暖炉前排成一排。最后一位客人走的时候，已经过了十点。",
+     "They worked without a moment's rest. Strangers sat laughing at the same table, and wet gloves stood in a row before the heater. It was after ten when the last customer left."
+    ],
+    [
+     "男",
+     "{疲|つか}れた……。ごめん、カップを{二|ふた}つ{割|わ}っちゃった。",
+     "累死了……。对不起，我打碎了两个杯子。",
+     "I'm worn out … Sorry, I broke two cups."
+    ],
+    [
+     "女",
+     "{見|み}てた。でも{今日|きょう}は、{今月|こんげつ}で{一番|いちばん}{売|う}れたよ。こんな{雪|ゆき}の{日|ひ}に。",
+     "我看见了。不过今天是这个月卖得最好的一天，在这么大的雪天。",
+     "I saw. But today was our best day this month. In all this snow."
+    ],
+    [
+     "男",
+     "{美咲|みさき}が{自分|じぶん}の{店|みせ}を{持|も}ったら、{雪|ゆき}の{日|ひ}はどうする？",
+     "等你有了自己的店，下雪天怎么办？",
+     "When you have your own shop, what will you do on snowy days?"
+    ],
+    [
+     "女",
+     "{開|あ}ける。{宣伝|せんでん}してくれる{人|ひと}がいればね。",
+     "开门。只要有人帮我宣传。",
+     "Open. As long as there's someone to spread the word."
+    ]
+   ],
+   "q": [
+    {
+     "q": "どうして、カフェに{急|きゅう}に{客|きゃく}が{増|ふ}えましたか。",
+     "o": [
+      "{電車|でんしゃ}が、また{動|うご}き{始|はじ}めたから",
+      "{健太|けんた}さんが、{途中|とちゅう}で{会|あ}った{人|ひと}に{教|おし}えたから",
+      "{美咲|みさき}さんが、{駅|えき}で{宣伝|せんでん}したから",
+      "ほかの{店|みせ}が、{全部|ぜんぶ}{閉|し}まっていたから"
+     ],
+     "a": 2,
+     "x": "「会った人、全員に」：健太一路上告诉大家咖啡馆开着、很暖和。",
+     "xe": "「会った人、全員に」: all along the way Kenta had told people that the café was open and warm."
+    },
+    {
+     "q": "{健太|けんた}さんが{来|き}たとき、{美咲|みさき}さんは{何|なに}をしようとしていましたか。",
+     "o": [
+      "{手袋|てぶくろ}を{乾|かわ}かそうとしていた",
+      "コーヒーをいれようとしていた",
+      "{店|みせ}を{閉|し}めようとしていた",
+      "{雪|ゆき}だるまを{作|つく}ろうとしていた"
+     ],
+     "a": 3,
+     "x": "「今、閉めようとしてたところ」。雪人是说健太满身是雪。",
+     "xe": "「今、閉めようとしてたところ」. The snowman is what Kenta looked like."
+    }
+   ],
+   "v": [
+    [
+     "雪だるま",
+     "雪だるま",
+     "ゆきだるま",
+     "雪人",
+     "snowman"
+    ],
+    [
+     "途中",
+     "途中",
+     "とちゅう",
+     "途中，路上",
+     "on the way"
+    ],
+    [
+     "数えて",
+     "数える",
+     "かぞえる",
+     "数，计数",
+     "to count"
+    ],
+    [
+     "全員",
+     "全員",
+     "ぜんいん",
+     "全体，所有人",
+     "everyone"
+    ],
+    [
+     "埋まった",
+     "埋まる",
+     "うまる",
+     "坐满，填满",
+     "to fill up"
+    ],
+    [
+     "暇",
+     "暇",
+     "ひま",
+     "空闲",
+     "free time"
+    ],
+    [
+     "ぬれた",
+     "ぬれる",
+     "ぬれる",
+     "淋湿",
+     "to get wet"
+    ],
+    [
+     "割っちゃった",
+     "割る",
+     "わる",
+     "打碎",
+     "to break"
+    ],
+    [
+     "宣伝",
+     "宣伝",
+     "せんでん",
+     "宣传",
+     "advertising, publicity"
+    ]
+   ],
+   "g": [
+    [
+     "〜ところだ",
+     "lesson23#2",
+     "「閉めようとしてたところ」＝正要关门的时候。",
+     "「閉めようとしてたところ」: I was just about to close."
+    ],
+    [
+     "〜くらい / 〜ぐらい",
+     "lesson40#2",
+     "「コーヒー一杯くらいなら」＝如果只是一杯咖啡这种程度。",
+     "「コーヒー一杯くらいなら」: if it's no more than a cup of coffee."
+    ],
+    [
+     "〜うちに",
+     "lesson48#3",
+     "「十分もたたないうちに」＝还不到十分钟就。",
+     "「十分もたたないうちに」: before ten minutes had passed."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "お先にどうぞ",
+   "tz": "您先请",
+   "te": "After you",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{課長|かちょう}"
+   },
+   "s": [
+    [
+     "",
+     "水曜日の午後三時、雪が本格的に積もり始めた。「電車が止まる前に帰るように」という社内放送が流れたが、陳さんの課では、誰一人、席を立とうとしない。",
+     "星期三下午三点，雪开始越积越厚。公司广播说「请在电车停运前回家」，可小陈的科里，没有一个人起身。",
+     "Three o'clock on Wednesday afternoon, and the snow had begun to settle in earnest. An announcement told all staff to go home before the trains stopped, but in Ms. Chen's section not one person made a move to get up."
+    ],
+    [
+     "男",
+     "陳さん。みんな、どうして帰らないんだ。",
+     "小陈，大家怎么都不回去？",
+     "Ms. Chen. Why isn't anybody going home?"
+    ],
+    [
+     "女",
+     "課長より先に帰るわけにはいかない、とのことです。",
+     "说是不能比科长先走。",
+     "They say they can't very well leave before you do, sir."
+    ],
+    [
+     "男",
+     "困ったな。僕は、全員を見送ってからでないと帰れないんだよ。責任者だからね。",
+     "这可麻烦了。我得送走所有人才能回去，我是负责人嘛。",
+     "That's awkward. I can't leave until I've seen everybody off. I'm responsible."
+    ],
+    [
+     "女",
+     "では、春まで、どなたも帰れませんね。",
+     "那么，到春天谁也回不了家了。",
+     "Then nobody will get home until spring."
+    ],
+    [
+     "男",
+     "そうだ、陳さんが最初に帰ってくれ。一人立てば、あとは続くだろう。",
+     "对了，小陈你先走吧。有一个人站起来，后面的就会跟上。",
+     "I know. You go first. Once one person stands up, the rest will follow."
+    ],
+    [
+     "女",
+     "私がですか……。では、皆さん、お先に失礼いたします！",
+     "我吗……。那，各位，我先失陪了！",
+     "Me? … Well then. Everyone, I'm leaving before you!"
+    ],
+    [
+     "",
+     "陳さんがコートを着ると、隣の人が立ち、その隣も立ち、五分もしないうちに部屋は{空|から}になった。課長は満足して、一人、窓の雪を眺めた。ところが、三十分後。",
+     "小陈一穿上大衣，旁边的人就站了起来，再旁边的也站了起来，不到五分钟，办公室就空了。科长很满意，独自望着窗外的雪。然而，三十分钟后。",
+     "When Ms. Chen put on her coat, the next person stood up, and the next, and in less than five minutes the room was empty. Well satisfied, the section chief gazed alone at the snow in the window. Thirty minutes later, however …"
+    ],
+    [
+     "女",
+     "……ただいま、戻りました。",
+     "……我回来了。",
+     "… I'm back."
+    ],
+    [
+     "男",
+     "どうした。忘れ物か。",
+     "怎么了？忘东西了？",
+     "What's the matter? Did you forget something?"
+    ],
+    [
+     "女",
+     "電車が止まりました。私の、目の前で。",
+     "电车停运了，就在我眼前。",
+     "The trains have stopped. Right in front of my eyes."
+    ],
+    [
+     "男",
+     "じゃあ、ほかのみんなは？",
+     "那其他人呢？",
+     "What about the others?"
+    ],
+    [
+     "女",
+     "後ろに、おります。",
+     "都在后面。",
+     "They're behind me."
+    ],
+    [
+     "",
+     "廊下には、頭に雪をのせた社員たちが、出ていったときと同じ順番で並んでいた。",
+     "走廊里，头顶着雪的员工们，按照出去时的顺序排着队。",
+     "In the corridor stood the whole staff, snow on their heads, lined up in the same order in which they had left."
+    ],
+    [
+     "男",
+     "……もっと早く、誰かが席を立っていればなあ。",
+     "……要是有人早点起身就好了。",
+     "… If only somebody had got up sooner."
+    ],
+    [
+     "女",
+     "課長が一番にお帰りになっていれば、とは、申しません。",
+     "「要是科长您第一个走就好了」，这话我是不会说的。",
+     "I am not saying \"if only you had gone first, sir\"."
+    ],
+    [
+     "男",
+     "言ってるじゃないか。……よし、わかった。僕の引き出しを開けてくれ。カップ麺が十二個ある。",
+     "你这不是说了吗？……好，我知道了。打开我的抽屉，里面有十二个杯面。",
+     "You've just said it. … All right. Open my drawer. There are twelve cup noodles in it."
+    ],
+    [
+     "女",
+     "十二個も！",
+     "有十二个！",
+     "Twelve!"
+    ],
+    [
+     "",
+     "三分後、部屋じゅうに湯気が上がった。みんな、箸を持っている。だが、誰一人、食べようとしない。全員の目が、課長に集まっていた。",
+     "三分钟后，满屋子热气腾腾。大家都拿着筷子，却没有一个人动口。所有人的目光都集中在科长身上。",
+     "Three minutes later steam was rising all over the room. Everyone had chopsticks in hand. But not one of them began to eat. All eyes were on the section chief."
+    ],
+    [
+     "女",
+     "課長。……麺が、伸びます。",
+     "科长。……面要坨了。",
+     "Sir. … The noodles are going soft."
+    ],
+    [
+     "男",
+     "あ。……お先に、いただきます！",
+     "啊。……我先开动了！",
+     "Oh. … I'm starting before you!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "最初に、誰も帰ろうとしなかったのは、なぜか。",
+     "o": [
+      "電車が、もう止まっていたから",
+      "仕事が、まだ終わっていなかったから",
+      "社内放送が、聞こえなかったから",
+      "課長と部下が、互いに待っていたから"
+     ],
+     "a": 4,
+     "x": "下属说不能「課長より先に帰る」，科长说要「全員を見送ってから」，互相等着对方。",
+     "xe": "The staff won't go before him, 「課長より先に帰るわけにはいかない」, and he won't go before them, 「全員を見送ってからでないと帰れない」."
+    },
+    {
+     "q": "最後に課長が大声で「いただきます」と言ったのは、なぜか。",
+     "o": [
+      "自分が先に食べないと、誰も食べないと気づいたから",
+      "カップ麺が、足りなくなりそうだったから",
+      "陳さんに、先に食べられそうになったから",
+      "とても腹がすいていて、待ちきれなかったから"
+     ],
+     "a": 1,
+     "x": "「全員の目が、課長に集まっていた」。和下班时一样，大家在等他先动。所以这次他「お先に」。",
+     "xe": "「全員の目が、課長に集まっていた」. It is the same as going home: they are waiting for him, so this time he goes first."
+    }
+   ],
+   "v": [
+    [
+     "本格的に",
+     "本格的",
+     "ほんかくてき",
+     "正式的，真正的",
+     "in earnest, full-scale"
+    ],
+    [
+     "積もり",
+     "積もる",
+     "つもる",
+     "堆积",
+     "pile up, settle"
+    ],
+    [
+     "見送って",
+     "見送る",
+     "みおくる",
+     "送行，目送",
+     "see off"
+    ],
+    [
+     "満足",
+     "満足",
+     "まんぞく",
+     "满意",
+     "satisfaction"
+    ],
+    [
+     "引き出し",
+     "引き出し",
+     "ひきだし",
+     "抽屉",
+     "drawer"
+    ],
+    [
+     "湯気",
+     "湯気",
+     "ゆげ",
+     "热气",
+     "steam"
+    ],
+    [
+     "伸びます",
+     "伸びる",
+     "のびる",
+     "（面条）坨了；伸长",
+     "go soft (of noodles); stretch"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけにはいかない",
+     "lesson56#1",
+     "「課長より先に帰るわけにはいかない」＝情理上不能比科长先走。",
+     "「課長より先に帰るわけにはいかない」: we can't very well leave before the boss."
+    ],
+    [
+     "〜てからでないと",
+     "lesson68#4",
+     "「全員を見送ってからでないと帰れない」＝不先送走所有人就不能走。",
+     "「全員を見送ってからでないと帰れない」: I can't leave until I've seen everyone off."
+    ],
+    [
+     "〜（よ）うとしない",
+     "lesson44#1",
+     "「席を立とうとしない」＝没有要起身的意思。",
+     "「席を立とうとしない」: make no move to get up."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "雪を降らせる人",
+   "tz": "让雪落下的人",
+   "te": "The man who makes it snow",
+   "s": [
+    [
+     "",
+     "朝から、街に雪が降りしきっていた。芝居の舞台に雪を降らせて四十年という職人は、稽古場の窓を開け放ち、空に意見せんばかりの顔で、しばらく外をにらんでいた。",
+     "从早晨起，城里就下着纷纷大雪。一位为舞台降雪四十年的匠人，敞开排练场的窗户，摆出一副要训斥老天的神情，朝外瞪了好一会儿。",
+     "Snow had been falling thickly on the city since morning. A craftsman who has made it snow on stage for forty years threw open the window of the rehearsal room and glared out for a while, looking for all the world as if he meant to give the sky a talking-to."
+    ],
+    [
+     "男",
+     "下手だなあ。",
+     "下得真差劲。",
+     "Clumsy."
+    ],
+    [
+     "女",
+     "……雪が、ですか。",
+     "……您是说，雪？",
+     "… The snow, you mean?"
+    ],
+    [
+     "男",
+     "{間|ま}が悪い。何でもないところでどっと来て、肝心なときに、ぱらぱらだ。見せ場というものを、わかっちゃいない。",
+     "节奏不对。没事的时候哗地来一阵，关键时候却稀稀拉拉。根本不懂什么叫高潮。",
+     "No timing. It pours down when nothing's happening, and at the vital moment, just a sprinkle. It hasn't a clue about a big scene."
+    ],
+    [
+     "女",
+     "舞台の雪は、どう降るんでしょう。",
+     "舞台上的雪是怎么下的？",
+     "How does it fall on stage?"
+    ],
+    [
+     "男",
+     "役者が黙ったところへ、ひとひら。別れを言い出すと、ふたひら。背を向けて歩き出したら、そこで一気に。雪が降るんじゃない。気持ちが降るんです。もっとも、うちのは紙ですがね。",
+     "演员一沉默，落一片。说到分别，落两片。等他转身走开，再一下子倾泻而下。落下的不是雪，是心情。当然，我这儿的是纸。",
+     "The actor falls silent: one flake. He speaks of parting: two. He turns his back and walks away: now, all at once. It isn't snow that falls, it's feeling. Mind you, ours is paper."
+    ],
+    [
+     "女",
+     "それを、天井の上から。",
+     "从天棚上撒下来。",
+     "And you do it from up above."
+    ],
+    [
+     "男",
+     "籠に入れて、綱で揺するんです。加減を覚えるのに十年かかります。若いころ、いちばんの見せ場で、籠ごと落としました。",
+     "装在笼子里，用绳子晃。掌握分寸要花十年。年轻时，我在最关键的一幕，把整个笼子掉下去了。",
+     "It's in a basket, and you shake it with a rope. Ten years to learn the touch. When I was young, at the climax of the play, I dropped the whole basket."
+    ],
+    [
+     "女",
+     "……どこに。",
+     "……掉哪儿了？",
+     "… Where?"
+    ],
+    [
+     "男",
+     "主役の、頭に。親方に言われましたよ。「おまえは、もう降るな」。",
+     "主角头上。师傅对我说：「你小子，别再下了。」",
+     "On the leading man's head. \"You,\" said my master, \"are never to fall again.\""
+    ],
+    [
+     "女",
+     "それでも、お辞めにならなかった。",
+     "即便这样，您也没有不干。",
+     "And still you didn't quit."
+    ],
+    [
+     "男",
+     "悔しくてね。その晩、舞台に残って、落とした紙を、一枚残らず拾いました。這いつくばって見て、初めて気づいたんです。一枚ごとに、落ちる場所が違うんだと。",
+     "不甘心啊。那天晚上我留在舞台上，把掉下去的纸一片不剩地捡了起来。趴在地上看，才头一回发现：每一片落的地方都不一样。",
+     "It rankled. That night I stayed behind on the stage and picked up the paper, every last piece. Down there on my hands and knees I noticed it for the first time: each one lands in a place of its own."
+    ],
+    [
+     "女",
+     "音は、どうなさるんですか。雪には、音がありませんが。",
+     "声音怎么办呢？雪是没有声音的。",
+     "What do you do for sound? Snow doesn't make any."
+    ],
+    [
+     "男",
+     "太鼓です。先を布でくるんだ{撥|ばち}で、{大太鼓|おおだいこ}を、とん、とん、と、ごく低く打つ。無音のままだと、客は、ただ音がないと思うだけだ。あの音があってこそ、静けさが聞こえてくるんです。",
+     "用鼓。用裹了布的鼓槌，把大鼓咚、咚地敲得极低。要是真的无声，观众只会觉得没有声音。有了那鼓声，才听得见寂静。",
+     "A drum. With a stick wrapped in cloth you strike a big drum, ton, ton, very low. If there's no sound at all, the audience only thinks there's no sound. It's thanks to that drum that they can hear the silence."
+    ],
+    [
+     "",
+     "話を終え、いつものように、窓の外へ録音機を向けた。車の音も絶えている。と、傍らで職人が、自分の膝を指の腹で打ち始めた。とん、とん、とん。それに合わせるかのように、大きなひとひらが、窓辺をゆっくりと横切っていった。",
+     "谈话结束，我像往常一样把录音机朝向窗外。连车声都听不见了。这时，旁边的匠人用指肚轻轻敲起了自己的膝盖。咚、咚、咚。仿佛应和着似的，一片大大的雪花，缓缓从窗边飘过。",
+     "When we had finished I held my recorder out to the window, as I always do. Even the traffic had died away. Then beside me the craftsman began to tap on his knee with the tips of his fingers. Ton, ton, ton. And as if in time with it, one large flake drifted slowly past the window."
+    ],
+    [
+     "男",
+     "……今のは、うまい。",
+     "……刚才这片，漂亮。",
+     "… That one was good."
+    ]
+   ],
+   "q": [
+    {
+     "q": "職人が、窓の外の雪を「下手だ」と言ったのは、なぜか。",
+     "o": [
+      "量が少なくて、街が白くならないから",
+      "風が強くて、窓の中まで入ってくるから",
+      "紙の雪に比べて、すぐに溶けてしまうから",
+      "場面の山に合わせて、降ってくれないから"
+     ],
+     "a": 4,
+     "x": "「何でもないところでどっと来て、肝心なときに、ぱらぱらだ。見せ場というものを、わかっちゃいない」。",
+     "xe": "「何でもないところでどっと来て、肝心なときに、ぱらぱらだ」: it has no sense of a 「見せ場」."
+    },
+    {
+     "q": "雪の場面で太鼓を打つのは、何のためか。",
+     "o": [
+      "静けさを、客に感じさせるため",
+      "雪が降り出す合図を、役者に送るため",
+      "紙の落ちる音を、隠すため",
+      "客の目を、天井からそらすため"
+     ],
+     "a": 1,
+     "x": "「あの音があってこそ、静けさが聞こえてくるんです」。",
+     "xe": "「あの音があってこそ、静けさが聞こえてくるんです」."
+    }
+   ],
+   "v": [
+    [
+     "降りしきって",
+     "降りしきる",
+     "ふりしきる",
+     "（雪、雨）下个不停",
+     "to fall thickly"
+    ],
+    [
+     "意見せん",
+     "意見する",
+     "いけんする",
+     "训诫，劝诫",
+     "to admonish"
+    ],
+    [
+     "間が悪い",
+     "間が悪い",
+     "まがわるい",
+     "时机不对",
+     "badly timed"
+    ],
+    [
+     "肝心な",
+     "肝心",
+     "かんじん",
+     "关键的",
+     "vital, crucial"
+    ],
+    [
+     "見せ場",
+     "見せ場",
+     "みせば",
+     "高潮，最精彩的一幕",
+     "highlight scene"
+    ],
+    [
+     "ひとひら",
+     "ひとひら",
+     "ひとひら",
+     "一片（雪、花瓣）",
+     "one flake, one petal"
+    ],
+    [
+     "加減",
+     "加減",
+     "かげん",
+     "分寸",
+     "the right degree, touch"
+    ],
+    [
+     "親方",
+     "親方",
+     "おやかた",
+     "师傅",
+     "master (of a craft)"
+    ],
+    [
+     "撥",
+     "撥",
+     "ばち",
+     "鼓槌",
+     "drumstick"
+    ],
+    [
+     "横切って",
+     "横切る",
+     "よこぎる",
+     "横穿，掠过",
+     "to cross"
+    ]
+   ],
+   "g": [
+    [
+     "〜んばかり",
+     "lesson90#5",
+     "「意見せんばかりの顔」＝简直要训人似的表情。",
+     "「意見せんばかりの顔」: a face as if about to give a lecture. する becomes せん."
+    ],
+    [
+     "〜てこそ",
+     "lesson81#8",
+     "「あの音があってこそ」＝正因为有那声音，才……",
+     "「あの音があってこそ」: only because of that sound."
+    ],
+    [
+     "〜かのように",
+     "lesson52#5",
+     "「合わせるかのように」＝仿佛应和着似的。",
+     "「合わせるかのように」: as if in time with it."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{雪|ゆき}の{職人|しょくにん}"
+   }
+  }
+ ]
+}

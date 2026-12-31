@@ -1,0 +1,1119 @@
+{
+ "slug": "shigotohajime",
+ "ja": "{仕事始|しごとはじ}め",
+ "zh": "开工第一天",
+ "en": "First day back at work",
+ "nz": "新年第一次见面，说「あけましておめでとうございます。今年もよろしくお願いします」。上班第一天要说很多遍。",
+ "ne": "At the first meeting in the new year people say 「あけましておめでとうございます。今年もよろしくお願いします」, many times over on the first working day.",
+ "pic": "A quiet Japanese office on the first morning of the year: a desk with a stack of paper, a small pine and bamboo New Year decoration, a steaming cup of tea, low sun through the blinds",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{大|おお}きい あいさつ",
+   "tz": "响亮的问候",
+   "te": "A loud greeting",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "「{今年|ことし}も よろしく お{願|ねが}いします！」けんさんは {大|おお}きい {声|こえ}で {言|い}いました。でも、{前|まえ}に {人|ひと}は いません。{本屋|ほんや}の ドアだけです。",
+     "「今年也请多关照！」阿健大声说。可是他面前没有人，只有书店的门。",
+     "\"I look forward to working with you this year, too!\" said Ken loudly. But there was nobody in front of him, only the door of a bookshop."
+    ],
+    [
+     "女",
+     "けんさん、おはようございます。{何|なに}を して いますか。",
+     "阿健，早上好。你在干什么？",
+     "Good morning, Ken. What are you doing?"
+    ],
+    [
+     "男",
+     "{練習|れんしゅう}です。{今日|きょう}から アルバイトですから、{店長|てんちょう}に いい あいさつを したいです。",
+     "在练习。今天开始打工，我想好好跟店长打个招呼。",
+     "Practising. I start work again today, and I want to greet the manager nicely."
+    ],
+    [
+     "女",
+     "じゃあ、{私|わたし}が {店長|てんちょう}です。どうぞ。",
+     "那我来当店长。请。",
+     "Then I'll be the manager. Go ahead."
+    ],
+    [
+     "男",
+     "{店長|てんちょう}、{今年|ことし}も よろしく お{願|ねが}いします。",
+     "店长，今年也请多关照。",
+     "Sir, I look forward to working with you this year, too."
+    ],
+    [
+     "女",
+     "{声|こえ}が {小|ちい}さいですよ！",
+     "声音太小了！",
+     "Your voice is too small!"
+    ],
+    [
+     "男",
+     "{今年|ことし}も よろしく お{願|ねが}いします！",
+     "今年也请多关照！",
+     "I look forward to working with you this year, too!"
+    ],
+    [
+     "女",
+     "いいですね。{店|みせ}は {何時|なんじ}からですか。",
+     "很好。店几点开门？",
+     "Good. What time does the shop open?"
+    ],
+    [
+     "男",
+     "{九時|くじ}からです。でも、もう {九時|くじ}{十分|じゅっぷん}です。{店長|てんちょう}は まだ {来|き}ません。",
+     "九点。可是已经九点十分了，店长还没来。",
+     "At nine. But it's already ten past nine, and the manager isn't here yet."
+    ],
+    [
+     "女",
+     "けんさん、この {紙|かみ}を {読|よ}みましたか。「お{休|やす}みは {四日|よっか}まで」。",
+     "阿健，这张纸你看了吗？「休息到四号」。",
+     "Ken, did you read this paper? \"Closed until the fourth.\""
+    ],
+    [
+     "男",
+     "{四日|よっか}……。{今日|きょう}です。",
+     "四号……就是今天。",
+     "The fourth … That's today."
+    ],
+    [
+     "",
+     "{二階|にかい}の {窓|まど}が {開|あ}きました。パジャマの {店長|てんちょう}が「けんさん、よろしく。また {明日|あした}」と {言|い}いました。",
+     "二楼的窗户开了。穿着睡衣的店长说：「阿健，请多关照。明天见。」",
+     "A window opened upstairs. The manager, in pyjamas, said, \"Nice to have you, Ken. See you tomorrow.\""
+    ],
+    [
+     "男",
+     "……{店長|てんちょう}は いつから {聞|き}いて いましたか。",
+     "……店长从什么时候开始听的？",
+     "… How long was he listening?"
+    ],
+    [
+     "女",
+     "きっと {最初|さいしょ}からですよ。いい {声|こえ}でしたから。",
+     "肯定从头听到尾。因为你声音很响亮嘛。",
+     "From the very start, I'm sure. Your voice was so good."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{店長|てんちょう}は どうして {店|みせ}に いませんでしたか。",
+     "o": [
+      "{電車|でんしゃ}が {来|き}ませんから",
+      "{店|みせ}は {今日|きょう} {休|やす}みですから",
+      "まだ {九時|くじ}じゃないですから",
+      "けんさんと {練習|れんしゅう}しましたから"
+     ],
+     "a": 2,
+     "x": "「お休みは四日まで」，而今天就是四号。九点已经过了；陪他练习的是小琳。",
+     "xe": "「お休みは四日まで」, and today is the fourth. It is already past nine, and it was Lin who practised with him."
+    },
+    {
+     "q": "けんさんの {練習|れんしゅう}を だれが {聞|き}いて いましたか。",
+     "o": [
+      "リンさんだけ",
+      "{店長|てんちょう}だけ",
+      "リンさんと {店長|てんちょう}",
+      "だれも {聞|き}いて いませんでした"
+     ],
+     "a": 3,
+     "x": "小琳在旁边扮店长；真正的店长也在二楼，「きっと最初からですよ」。",
+     "xe": "Lin was there playing the manager, and the real one was upstairs: 「きっと最初からですよ」."
+    }
+   ],
+   "v": [
+    [
+     "声",
+     "声",
+     "こえ",
+     "（人的）声音",
+     "voice"
+    ],
+    [
+     "本屋",
+     "本屋",
+     "ほんや",
+     "书店",
+     "bookshop"
+    ],
+    [
+     "練習",
+     "練習",
+     "れんしゅう",
+     "练习",
+     "practice"
+    ],
+    [
+     "店長",
+     "店長",
+     "てんちょう",
+     "店长",
+     "shop manager"
+    ],
+    [
+     "あいさつ",
+     "あいさつ",
+     "あいさつ",
+     "问候，打招呼",
+     "greeting"
+    ],
+    [
+     "紙",
+     "紙",
+     "かみ",
+     "纸",
+     "paper"
+    ],
+    [
+     "窓",
+     "窓",
+     "まど",
+     "窗户",
+     "window"
+    ],
+    [
+     "最初",
+     "最初",
+     "さいしょ",
+     "最初，一开始",
+     "the beginning"
+    ]
+   ],
+   "g": [
+    [
+     "〜ている（进行）",
+     "lesson05#1",
+     "「何をしていますか」＝在做什么？正在进行的动作。",
+     "「何をしていますか」: what are you doing? An action going on now."
+    ],
+    [
+     "から・まで",
+     "lesson02#6",
+     "「九時からです」「四日まで」：从九点开始，到四号为止。",
+     "「九時からです」「四日まで」: from nine o'clock; until the fourth."
+    ],
+    [
+     "〜だけ",
+     "lesson17#6",
+     "「本屋のドアだけです」＝只有书店的门。",
+     "「本屋のドアだけです」: only the door of a bookshop."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "まじめなあいさつ",
+   "tz": "一本正经的问候",
+   "te": "A Serious Greeting",
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{四日|よっか}は、お{父|とう}さんの{会社|かいしゃ}の{最初|さいしょ}の{日|ひ}です。{朝|あさ}、お{父|とう}さんは{鏡|かがみ}の{前|まえ}であいさつの{練習|れんしゅう}をしていました。",
+     "一月四日是爸爸公司新年上班的第一天。早上，爸爸在镜子前练习问候。",
+     "January 4 was the first working day at Dad's company. In the morning he was practising his greeting in front of the mirror."
+    ],
+    [
+     "男",
+     "「{今年|ことし}は{羊|ひつじ}の{年|とし}ですから、{仕事|しごと}も、ひつじょうに{頑張|がんば}ります」。どう？",
+     "「今年是羊年，所以工作也要『羊』常努力！」怎么样？",
+     "\"It's the Year of the Sheep, so let's not be sheepish about work!\" What do you think?"
+    ],
+    [
+     "女",
+     "「ひつじ」と「{非常|ひじょう}に」？ お{父|とう}さん、それ、{会社|かいしゃ}で{言|い}うの？",
+     "「ひつじ」和「非常に」的谐音？爸，你要在公司说这个？",
+     "A sheep joke? Dad, are you going to say that at work?"
+    ],
+    [
+     "男",
+     "だじゃれは{毎年|まいとし}{言|い}っているよ。みんな、{笑|わら}ってくれる。",
+     "谐音笑话我每年都说。大家都会笑的。",
+     "I make a pun every year. Everybody laughs."
+    ],
+    [
+     "女",
+     "{笑|わら}ってくれるんじゃなくて、{困|こま}ってるの。{今年|ことし}は、{普通|ふつう}に「よろしくお{願|ねが}いします」だけにして。",
+     "那不是在笑，是为难。今年就普普通通说句「请多关照」。",
+     "They're not laughing, they're embarrassed. This year, just say a normal \"I look forward to working with you.\""
+    ],
+    [
+     "男",
+     "……わかった。{言|い}わないようにするよ。",
+     "……知道了。我尽量不说。",
+     "...All right. I'll try not to."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{少|すこ}しさびしそうに{出|で}かけました。さくらさんは、{学校|がっこう}の{用意|ようい}をしながら、ちょっと{心配|しんぱい}になりました。{夕方|ゆうがた}、お{父|とう}さんが{帰|かえ}ってきました。",
+     "爸爸有点落寞地出门了。小樱一边准备上学的东西，一边有点担心。傍晚，爸爸回来了。",
+     "He went out looking a little lonely. Sakura got her school things ready and began to worry. In the evening he came home."
+    ],
+    [
+     "女",
+     "お{帰|かえ}り。どうだった？",
+     "回来啦。怎么样？",
+     "Welcome back. How was it?"
+    ],
+    [
+     "男",
+     "まじめにあいさつしたよ。そうしたら、{部長|ぶちょう}に「{具合|ぐあい}が{悪|わる}いの？」と{聞|き}かれた。",
+     "我一本正经地问候了。结果部长问我：「你不舒服吗？」",
+     "I gave a serious greeting. And my boss asked, \"Are you feeling ill?\""
+    ],
+    [
+     "女",
+     "えっ。",
+     "啊？",
+     "What?"
+    ],
+    [
+     "男",
+     "{隣|となり}の{席|せき}の{人|ひと}は、{薬|くすり}をくれた。お{昼|ひる}には、{三人|さんにん}に「{何|なん}でも{相談|そうだん}してください」と{言|い}われた。",
+     "邻座的同事给了我药。中午还有三个人跟我说：「有什么事尽管跟我说。」",
+     "The person next to me gave me some medicine. At lunch three people said, \"You can talk to me about anything.\""
+    ],
+    [
+     "女",
+     "……それで、どうしたの？",
+     "……那你怎么办？",
+     "...So what did you do?"
+    ],
+    [
+     "男",
+     "{帰|かえ}る{前|まえ}に、{羊|ひつじ}のだじゃれを{言|い}った。みんな、「ああ、よかった」って。",
+     "下班前，我说了那个羊的谐音笑话。大家都说：「啊，太好了。」",
+     "Before I left, I told them the sheep pun. They all said, \"Oh, thank goodness.\""
+    ],
+    [
+     "女",
+     "{笑|わら}ってくれた？",
+     "大家笑了吗？",
+     "Did they laugh?"
+    ],
+    [
+     "男",
+     "ううん、{誰|だれ}も。でも、とても{安心|あんしん}していたよ。",
+     "没有，谁都没笑。不过都特别放心。",
+     "No, nobody. But they were very relieved."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{会社|かいしゃ}の{人|ひと}は、どうしてお{父|とう}さんを{心配|しんぱい}しましたか。",
+     "o": [
+      "お{父|とう}さんが{薬|くすり}を{飲|の}んでいたから",
+      "お{父|とう}さんがだじゃれを{言|い}わなかったから",
+      "お{父|とう}さんが{困|こま}った{顔|かお}をしていたから",
+      "お{父|とう}さんが{羊|ひつじ}の{話|はなし}をしたから"
+     ],
+     "a": 2,
+     "x": "每年都说笑话的人，今年「まじめにあいさつした」，于是部长问「具合が悪いの？」。药是同事后来给的。",
+     "xe": "He makes a pun every year, but this time 「まじめにあいさつした」, so his boss asks 「具合が悪いの？」. The medicine came afterwards."
+    },
+    {
+     "q": "お{父|とう}さんがだじゃれを{言|い}ったとき、みんなはどうしましたか。",
+     "o": [
+      "{大|おお}きい{声|こえ}で{笑|わら}った",
+      "{薬|くすり}を{出|だ}してくれた",
+      "{困|こま}って、{何|なに}も{言|い}わなかった",
+      "{笑|わら}わなかったが、{安心|あんしん}した"
+     ],
+     "a": 4,
+     "x": "「ううん、誰も。でも、とても安心していたよ」：没有人笑，但都放心了。",
+     "xe": "「ううん、誰も。でも、とても安心していたよ」: nobody laughed, but they were relieved."
+    }
+   ],
+   "v": [
+    [
+     "鏡",
+     "鏡",
+     "かがみ",
+     "镜子",
+     "mirror"
+    ],
+    [
+     "羊",
+     "羊",
+     "ひつじ",
+     "羊",
+     "sheep"
+    ],
+    [
+     "非常に",
+     "非常に",
+     "ひじょうに",
+     "非常",
+     "extremely"
+    ],
+    [
+     "だじゃれ",
+     "だじゃれ",
+     "だじゃれ",
+     "谐音笑话，冷笑话",
+     "pun"
+    ],
+    [
+     "普通に",
+     "普通",
+     "ふつう",
+     "普通，一般",
+     "normal, usual"
+    ],
+    [
+     "具合が悪い",
+     "具合が悪い",
+     "ぐあいがわるい",
+     "身体不舒服",
+     "to feel unwell"
+    ],
+    [
+     "相談して",
+     "相談する",
+     "そうだんする",
+     "商量，找人谈",
+     "to talk something over, to ask for advice"
+    ],
+    [
+     "安心して",
+     "安心する",
+     "あんしんする",
+     "放心",
+     "to feel relieved"
+    ]
+   ],
+   "g": [
+    [
+     "〜ようにする",
+     "lesson21#1",
+     "「言わないようにする」＝尽量不说。表示努力去做（或不做）。",
+     "「言わないようにする」: I'll try not to say it. An effort to do or not to do something."
+    ],
+    [
+     "受身形",
+     "lesson19#1",
+     "「部長に聞かれた」「三人に言われた」＝被部长问，三个人对我说。做动作的人用「に」。",
+     "「部長に聞かれた」, 「三人に言われた」: I was asked by my boss, told by three people. The doer takes に."
+    ],
+    [
+     "〜ながら",
+     "lesson16#4",
+     "「学校の用意をしながら」＝一边准备上学的东西。",
+     "「学校の用意をしながら」: while getting her school things ready."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{今年|ことし}の{目標|もくひょう}",
+   "tz": "今年的目标",
+   "te": "A goal for the year",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{仕事|しごと}{始|はじ}めの{日|ひ}の{夜|よる}、{美咲|みさき}さんが{働|はたら}いているカフェに、{健太|けんた}さんが{暗|くら}い{顔|かお}で{入|はい}ってきた。",
+     "新年上班第一天的晚上，健太一脸沮丧地走进美咲工作的咖啡馆。",
+     "On the evening of the first working day of the year, Kenta came into the café where Misaki works, looking gloomy."
+    ],
+    [
+     "女",
+     "いらっしゃい。{一日目|いちにちめ}から、ずいぶん{疲|つか}れてるね。",
+     "欢迎光临。才第一天，就这么累啊。",
+     "Welcome. You look worn out, and it's only day one."
+    ],
+    [
+     "男",
+     "{今朝|けさ}、{一人|ひとり}ずつ{今年|ことし}の{目標|もくひょう}を{言|い}うことになったんだ。{社長|しゃちょう}の{前|まえ}で。",
+     "今天早上，每个人都得说今年的目标，当着社长的面。",
+     "This morning we each had to say our goal for the year. In front of the president."
+    ],
+    [
+     "女",
+     "{健太|けんた}は{何|なん}て{言|い}うつもりだったの？",
+     "你本来打算说什么？",
+     "What were you going to say?"
+    ],
+    [
+     "男",
+     "「{今年|ことし}は、{社長|しゃちょう}にご{迷惑|めいわく}をかけないように{頑張|がんば}ります」。{家|いえ}で{二十回|にじゅっかい}も{練習|れんしゅう}したんだよ。",
+     "「今年我会努力不给社长添麻烦。」我在家练了二十遍呢。",
+     "\"This year I will do my best not to cause the president any trouble.\" I practised it twenty times at home."
+    ],
+    [
+     "女",
+     "いい{目標|もくひょう}じゃない。",
+     "这目标挺好啊。",
+     "That's a good goal."
+    ],
+    [
+     "男",
+     "ところが、{前|まえ}の{人|ひと}が「お{客様|きゃくさま}に、もっと{喜|よろこ}んでいただけるように{頑張|がんば}ります」って{言|い}ったんだ。それが{頭|あたま}に{残|のこ}っちゃって。",
+     "可是，我前面的人说：「我会努力让顾客更加满意。」这句话就留在我脑子里了。",
+     "But the person before me said, \"I will do my best to please our customers even more.\" And that got stuck in my head."
+    ],
+    [
+     "女",
+     "……まさか。",
+     "……不会吧。",
+     "… Oh no."
+    ],
+    [
+     "男",
+     "「{今年|ことし}は{社長|しゃちょう}に、もっとご{迷惑|めいわく}をかけられるように{頑張|がんば}ります」。",
+     "「今年我会努力，给社长添更多的麻烦。」",
+     "\"This year I will do my best to cause the president even more trouble.\""
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、{持|も}っていたコーヒーをこぼしそうになった。",
+     "美咲差点把手里的咖啡洒了。",
+     "Misaki nearly spilled the coffee she was holding."
+    ],
+    [
+     "女",
+     "それで、{社長|しゃちょう}は？",
+     "那社长怎么说？",
+     "And what did the president say?"
+    ],
+    [
+     "男",
+     "「{楽|たの}しみにしています」って。どんな{顔|かお}だったかは、{怖|こわ}くて{見|み}られなかった。",
+     "他说：「我很期待。」什么表情，我怕得没敢看。",
+     "\"I look forward to it.\" I was too scared to see what kind of face he was making."
+    ],
+    [
+     "女",
+     "よかったね。{目標|もくひょう}なら、もう{半分|はんぶん}くらいできてるよ。",
+     "太好了。这目标，你已经完成一半了。",
+     "Well done. You're already halfway to your goal."
+    ],
+    [
+     "男",
+     "{笑|わら}わないでよ。……カフェは、どうだった？",
+     "别笑啊。……咖啡馆今天怎么样？",
+     "Don't laugh. … How was your day here?"
+    ],
+    [
+     "女",
+     "{静|しず}かだったよ。あ、でも、{初|はじ}めてのお{客|きゃく}さんが、コーヒーを{飲|の}みながら、{一人|ひとり}でずっと{笑|わら}ってた。",
+     "挺清静的。啊，不过有位第一次来的客人，一边喝咖啡，一边一个人笑个不停。",
+     "Quiet. Oh, but there was a man who'd never been in before. He sat over his coffee, laughing to himself the whole time."
+    ],
+    [
+     "男",
+     "{一人|ひとり}で？ {何|なに}かあったのかな。",
+     "一个人笑？遇上什么事了吧。",
+     "To himself? I wonder what had happened."
+    ],
+    [
+     "女",
+     "「{今年|ことし}は、{会社|かいしゃ}に{行|い}くのが{楽|たの}しみになりました」だって。これから、{毎週|まいしゅう}{来|き}てくれるみたい。",
+     "他说：「今年，去公司变成一件让人期待的事了。」以后好像每周都会来。",
+     "\"This year I'm looking forward to going to the office,\" he said. It sounds as if he'll be coming every week."
+    ],
+    [
+     "男",
+     "いいなあ。きっと、{社長|しゃちょう}がやさしいんだよ。",
+     "真好啊。他们社长一定很和气。",
+     "Lucky man. I bet he has a nice president."
+    ],
+    [
+     "女",
+     "{健太|けんた}も、そこで{働|はたら}かせてもらったら？",
+     "那你也去那儿上班好了？",
+     "Why don't you ask if you can work there?"
+    ],
+    [
+     "男",
+     "{本当|ほんとう}だよ。うちの{社長|しゃちょう}とは、{大違|おおちが}いだ。",
+     "就是啊。跟我们社长真是天差地别。",
+     "I wish I could. He's nothing like ours."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{言|い}い{間違|まちが}えたのですか。",
+     "o": [
+      "{家|いえ}で{練習|れんしゅう}するのを{忘|わす}れたから",
+      "{社長|しゃちょう}の{顔|かお}が{怖|こわ}かったから",
+      "{美咲|みさき}さんに{笑|わら}われたから",
+      "{前|まえ}の{人|ひと}の{言葉|ことば}が{頭|あたま}に{残|のこ}っていたから"
+     ],
+     "a": 4,
+     "x": "「それが頭に残っちゃって」：把前一个人的「もっと〜ように」套进去了。他练习过二十遍。",
+     "xe": "「それが頭に残っちゃって」: the 「もっと〜ように」 of the person before him got in. He had practised twenty times."
+    },
+    {
+     "q": "{一人|ひとり}で{笑|わら}っていたお{客|きゃく}さんは、だれだと{考|かんが}えられますか。",
+     "o": [
+      "{健太|けんた}さんの{前|まえ}に{目標|もくひょう}を{言|い}った{人|ひと}",
+      "{健太|けんた}さんの{会社|かいしゃ}の{社長|しゃちょう}",
+      "{美咲|みさき}さんのカフェの{店長|てんちょう}",
+      "{前|まえ}から{毎週|まいしゅう}{来|き}ているお{客|きゃく}さん"
+     ],
+     "a": 2,
+     "x": "早上社长对健太说「楽しみにしています」，这位客人也说去公司「楽しみになりました」。只有两位当事人还蒙在鼓里。他是「初めてのお客さん」，所以 4 不对。",
+     "xe": "That morning the president told Kenta 「楽しみにしています」; this customer says going to the office 「楽しみになりました」. Neither Kenta nor Misaki has noticed. He is a 「初めてのお客さん」, so not 4."
+    }
+   ],
+   "v": [
+    [
+     "仕事始め",
+     "仕事始め",
+     "しごとはじめ",
+     "新年第一天上班",
+     "first day of work in the new year"
+    ],
+    [
+     "目標",
+     "目標",
+     "もくひょう",
+     "目标",
+     "goal"
+    ],
+    [
+     "喜んで",
+     "喜ぶ",
+     "よろこぶ",
+     "高兴",
+     "to be pleased"
+    ],
+    [
+     "まさか",
+     "まさか",
+     "まさか",
+     "不会吧，难道",
+     "surely not"
+    ],
+    [
+     "こぼし",
+     "こぼす",
+     "こぼす",
+     "弄洒",
+     "to spill"
+    ],
+    [
+     "楽しみ",
+     "楽しみ",
+     "たのしみ",
+     "期待；「楽しみにする」盼着",
+     "something to look forward to; 「楽しみにする」 look forward to"
+    ],
+    [
+     "ずいぶん",
+     "ずいぶん",
+     "ずいぶん",
+     "相当，很",
+     "quite, very"
+    ],
+    [
+     "大違い",
+     "大違い",
+     "おおちがい",
+     "大不相同，天差地别",
+     "a world of difference"
+    ]
+   ],
+   "g": [
+    [
+     "ところが",
+     "lesson55#6",
+     "「ところが、前の人が……」＝可是（事情没按预想的来）。",
+     "「ところが、前の人が……」: but then, against what he expected."
+    ],
+    [
+     "〜ことになる",
+     "lesson22#2",
+     "「言うことになった」＝（不是自己决定的）定下来要说。",
+     "「言うことになった」: it was decided (not by him) that they would."
+    ],
+    [
+     "〜ように",
+     "lesson21#3",
+     "「迷惑をかけないように頑張ります」＝努力做到不添麻烦。",
+     "「迷惑をかけないように頑張ります」: do my best not to cause trouble."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "例のあれ",
+   "tz": "那件事",
+   "te": "That thing",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{課長|かちょう}"
+   },
+   "s": [
+    [
+     "",
+     "一月四日、仕事始めの朝。あいさつを終えた課長が、陳さんの机の前で足を止めた。",
+     "1 月 4 日，新年开工的早晨。打完招呼的科长，在小陈的桌前停下了脚步。",
+     "The morning of January 4, the first working day. His greetings done, the section chief stopped at Ms. Chen's desk."
+    ],
+    [
+     "男",
+     "今年もよろしく。ところで、例のあれ、今年は陳さんに任せようと思うんだ。",
+     "今年也请多关照。对了，那件事，今年我想交给你。",
+     "Here's to another good year. By the way, that thing: I'm thinking of leaving it to you this year."
+    ],
+    [
+     "女",
+     "あれ、ですね。かしこまりました。",
+     "那件事，是吧。明白了。",
+     "That thing. Certainly."
+    ],
+    [
+     "",
+     "新年会の幹事のことだ、と陳さんは思った。そろそろ自分の番だと、覚悟はしていたのだ。",
+     "小陈想，是说新年会的干事吧。她早有准备，差不多该轮到自己了。",
+     "He means organising the New Year party, thought Ms. Chen. She had been expecting her turn to come."
+    ],
+    [
+     "男",
+     "頼もしいね。さすが、三年目だけのことはある。",
+     "真可靠，不愧是第三年了。",
+     "That's the spirit. Three years here have paid off."
+    ],
+    [
+     "女",
+     "去年、先輩のを見て覚えましたから。早速ですが、人数はいかがいたしましょうか。",
+     "去年看前辈做，我就学会了。那我就先问了，人数怎么定呢？",
+     "I learned by watching how it was done last year. First of all, how many people shall we have?"
+    ],
+    [
+     "男",
+     "最初は三、四人でいいんじゃないかな。",
+     "一开始三四个人就行吧。",
+     "Three or four would do to begin with."
+    ],
+    [
+     "女",
+     "三、四人……。少し、寂しくありませんか。",
+     "三四个人……是不是有点冷清？",
+     "Three or four … Won't that be a little lonely?"
+    ],
+    [
+     "男",
+     "少ないほうが動きやすいよ。足りなければ、途中で増やせばいい。",
+     "人少好行动。不够的话，中途再加就是。",
+     "It's easier to move with a small group. If it isn't enough, we can add people halfway through."
+    ],
+    [
+     "女",
+     "途中で増やすと、お店の{方|かた}に叱られませんか。",
+     "中途加人，不会被店家说吗？",
+     "Won't the restaurant be cross if we add people halfway through?"
+    ],
+    [
+     "男",
+     "店？ 店に出すのは秋だから、まだまだ先だよ。",
+     "店？摆到店里要等秋天，还早着呢。",
+     "Shops? It won't be in the shops until autumn. That's a long way off."
+    ],
+    [
+     "女",
+     "秋、ですか。……あの、ご予算は？",
+     "秋天？……那，预算是？",
+     "Autumn? … And, er, the budget?"
+    ],
+    [
+     "男",
+     "とりあえず、三十万かな。",
+     "先三十万吧。",
+     "Three hundred thousand yen, for a start."
+    ],
+    [
+     "女",
+     "三十万！ 四人で、いったい何を召し上がるおつもりですか！",
+     "三十万！四个人，您到底打算吃什么啊！",
+     "Three hundred thousand! What on earth are the four of you planning to eat?"
+    ],
+    [
+     "男",
+     "召し上がるって……土鍋を？ 今朝、君が出した企画書の話をしてるんだけど。一人で使える小さい土鍋の。",
+     "吃……吃砂锅吗？我说的是你今天早上交的企划书啊，一个人用的小砂锅。",
+     "Eat … the pot? I'm talking about the proposal you handed in this morning. The small earthenware pot for one."
+    ],
+    [
+     "",
+     "陳さんは、鉛筆を持ったまま固まった。入社以来、ずっと待っていた言葉だった。それを、宴会の話だと思って聞いていたのだ。",
+     "小陈握着铅笔僵住了。这是她进公司以来一直在等的话。而她竟当成宴会的事来听。",
+     "Ms. Chen froze, pencil in hand. They were the words she had been waiting for since the day she joined. And she had listened to them thinking of a party."
+    ],
+    [
+     "女",
+     "課長、恐れ入りますが、最初からもう一度お願いできますか。今度は、ちゃんと驚きますので。",
+     "科长，不好意思，能请您从头再说一遍吗？这次我会好好地吃惊。",
+     "Sir, I'm sorry, but could you say it again from the beginning? This time I'll be properly surprised."
+    ],
+    [
+     "男",
+     "ははは。……陳さん、今年は、君に任せる。",
+     "哈哈哈。……小陈，今年，交给你了。",
+     "Ha ha. … Ms. Chen, this year I'm leaving it to you."
+    ],
+    [
+     "女",
+     "はい！ ありがとうございます！",
+     "是！谢谢您！",
+     "Yes! Thank you!"
+    ],
+    [
+     "男",
+     "よし。……そういえば、新年会の幹事がまだだったな。陳さん、もう人数まで考えてくれてるんだろう？",
+     "好。……说起来，新年会的干事还没定呢。小陈，你不是连人数都考虑好了吗？",
+     "Good. … Come to think of it, we still need someone to organise the New Year party. You've already been thinking about the numbers, haven't you?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "二人の話が合わなかったのは、なぜか。",
+     "o": [
+      "課長が人数を言い間違えたから",
+      "陳さんが企画書を出し忘れていたから",
+      "「あれ」が何を指すか、確かめなかったから",
+      "課長が店の予約を忘れていたから"
+     ],
+     "a": 3,
+     "x": "科长说的「例のあれ」是砂锅企划，小陈却以为是「新年会の幹事」，两人都没有挑明。",
+     "xe": "By 「例のあれ」 he meant the pot project, while she took it for 「新年会の幹事」. Neither of them said so."
+    },
+    {
+     "q": "この話の結果、陳さんはどうなりそうか。",
+     "o": [
+      "土鍋の企画も、新年会の幹事も引き受ける",
+      "新年会の幹事だけを引き受ける",
+      "土鍋の企画を、先輩と二人で進める",
+      "企画書を最初から書き直す"
+     ],
+     "a": 1,
+     "x": "科长先正式说「君に任せる」（砂锅），最后又把「幹事」也推给了她。",
+     "xe": "He formally gives her the project with 「君に任せる」, and at the end the party comes on top."
+    }
+   ],
+   "v": [
+    [
+     "幹事",
+     "幹事",
+     "かんじ",
+     "（聚会的）组织者",
+     "organiser (of a party)"
+    ],
+    [
+     "覚悟",
+     "覚悟",
+     "かくご",
+     "思想准备",
+     "being prepared for something"
+    ],
+    [
+     "頼もしい",
+     "頼もしい",
+     "たのもしい",
+     "可靠的",
+     "dependable"
+    ],
+    [
+     "早速",
+     "早速",
+     "さっそく",
+     "马上，立刻",
+     "right away"
+    ],
+    [
+     "予算",
+     "予算",
+     "よさん",
+     "预算",
+     "budget"
+    ],
+    [
+     "召し上がる",
+     "召し上がる",
+     "めしあがる",
+     "吃，喝（尊敬语）",
+     "eat, drink (honorific)"
+    ],
+    [
+     "固まった",
+     "固まる",
+     "かたまる",
+     "僵住，凝固",
+     "freeze, harden"
+    ],
+    [
+     "宴会",
+     "宴会",
+     "えんかい",
+     "宴会",
+     "party, banquet"
+    ]
+   ],
+   "g": [
+    [
+     "〜だけのことはある",
+     "lesson72#1",
+     "「三年目だけのことはある」＝不愧是第三年。表示与身份、经历相称。",
+     "「三年目だけのことはある」: just what you would expect of someone in their third year."
+    ],
+    [
+     "〜ばいい",
+     "lesson54#2",
+     "「途中で増やせばいい」＝中途增加就行。",
+     "「途中で増やせばいい」: all we need do is add some later."
+    ],
+    [
+     "尊敬語（特殊动词）",
+     "lesson27#2",
+     "「召し上がるおつもりですか」＝您打算吃……吗。「召し上がる」是「食べる」的尊敬语。",
+     "「召し上がるおつもりですか」: 召し上がる is the honorific of 食べる."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "三十一本の静けさ",
+   "tz": "三十一段寂静",
+   "te": "Thirty-one silences",
+   "s": [
+    [
+     "",
+     "仕事始めの朝、放送局のスタジオをのぞくと、ベテランの音響係が一人、マイクの前に突っ立っていた。声をかけようとしたら、静かに、とばかりに手のひらを向けられた。",
+     "开工第一天的早晨，我往电台的录音间里一看，一位资深音响师正独自呆立在话筒前。我刚要打招呼，他就把手掌朝我一伸，好像在说：安静。",
+     "On the first working morning of the year I looked into the studio at our station. One of our veteran sound engineers was standing motionless at the microphone. I was about to speak when he held up a palm as if to say: quiet."
+    ],
+    [
+     "男",
+     "……はい、結構です。今年の無音を録っていました。",
+     "……好，可以了。我在录今年的无声。",
+     "… There, that'll do. I was recording this year's silence."
+    ],
+    [
+     "女",
+     "無音を、録るんですか。",
+     "无声也要录吗？",
+     "You record silence?"
+    ],
+    [
+     "男",
+     "十秒。編集のつなぎに使うんです。声を切ったところに何も音がないと、聞いている人は放送が止まったと思う。だから、部屋の静けさを挟んでおく。",
+     "十秒。剪辑时用来衔接。要是剪掉人声的地方一点声音都没有，听众会以为广播断了。所以要垫上房间的寂静。",
+     "Ten seconds of it. It's to join edits. If there's nothing at all where a voice was cut, people think the broadcast has stopped. So you slip in the quiet of the room."
+    ],
+    [
+     "女",
+     "静けさなら、どれも同じように思えますが。",
+     "寂静嘛，我觉得听着都差不多。",
+     "I'd have thought one silence was much like another."
+    ],
+    [
+     "男",
+     "とんでもない。仕事始めの日に録って、これで三十一本目ですが、同じものは一つもありません。この年は大雪で、耳が詰まったような音。こちらは、空調を替えた年。",
+     "哪儿的话。我每年开工这天录，这是第三十一段了，没有一段相同。这年下大雪，听着像耳朵被塞住了。这段是换空调那年。",
+     "Far from it. I record one every first working day, this makes thirty-one, and no two are alike. This year we had heavy snow: it sounds as if your ears are blocked. This one's the year they changed the air conditioning."
+    ],
+    [
+     "女",
+     "編集の{方|かた}は、それを使い分けていらっしゃるんですか。",
+     "剪辑的人会区分着用吗？",
+     "Do the editors choose between them?"
+    ],
+    [
+     "男",
+     "いや、誰も気にしていません。それでいいんです。気づかれないのが、いちばんいい静けさですから。どうぞ、聞いてみてください。",
+     "不，没人在意。这样就好。不被察觉的，才是最好的寂静。您来听听看。",
+     "No, nobody cares. And that's as it should be. The best silence is the one nobody notices. Here, have a listen."
+    ],
+    [
+     "女",
+     "本当だ、少し低いですね。……あ。今、何か聞こえませんでしたか。",
+     "真的，稍微低一点。……啊，刚才是不是有什么声音？",
+     "You're right, it's a little lower. … Oh. Didn't I hear something just then?"
+    ],
+    [
+     "男",
+     "気づきましたか。最初の年の、八秒目。腹の虫です。",
+     "您听出来了？第一年的第八秒。是肚子在叫。",
+     "You noticed? The very first year, second eight. That's a stomach rumbling."
+    ],
+    [
+     "女",
+     "どなたの。",
+     "谁的？",
+     "Whose?"
+    ],
+    [
+     "男",
+     "仕事を教えてくれた先輩のです。「録り直しましょう」と言ったら、「入れとけ、静けさなんか誰も聞いちゃいない」と。……三十一年目にして、初めて聞いた人がいました。",
+     "教我干这行的前辈的。我说「重录吧」，他说：「留着，寂静这玩意儿没人听。」……到了第三十一年，头一回有人听见了。",
+     "My old teacher's. \"Let's do it again,\" I said, and he said, \"Leave it in. Nobody listens to silence.\" … And in the thirty-first year, somebody has."
+    ],
+    [
+     "女",
+     "聞けて、よかったです。",
+     "能听到，真好。",
+     "I'm glad I heard it."
+    ],
+    [
+     "男",
+     "そういえば、百人に話を聞くんだそうですね。皆さんの声の最後に、十秒、録ってありますか。",
+     "对了，听说您要采访一百个人。每个人的录音最后，留了十秒吗？",
+     "By the way, I hear you're going to interview a hundred people. Have you kept ten seconds at the end of each?"
+    ],
+    [
+     "女",
+     "いえ、声だけです。",
+     "没有，只有人声。",
+     "No, only the voices."
+    ],
+    [
+     "男",
+     "もったいない。静けさあっての声ですよ。人が話し終えたあとの部屋は、話す前とは、ちょっと違いますから。",
+     "可惜。有寂静，才有声音。人说完话之后的房间，和说话之前有点不一样。",
+     "What a waste. There's no voice without silence. A room after someone has finished talking isn't quite the room it was before."
+    ],
+    [
+     "",
+     "さっそく録音機を向け、二人で息を止めて、十まで数えた。七秒目に、腹が鳴った。私のである。",
+     "我马上举起录音机，两个人屏住呼吸，数到十。第七秒，肚子叫了。是我的。",
+     "I held out my recorder at once, and the two of us held our breath and counted to ten. At seven, a stomach rumbled. Mine."
+    ],
+    [
+     "女",
+     "……録り直しましょうか。",
+     "……要重录吗？",
+     "… Shall we do it again?"
+    ],
+    [
+     "男",
+     "入れときましょう。",
+     "留着吧。",
+     "Leave it in."
+    ]
+   ],
+   "q": [
+    {
+     "q": "放送で、部屋の静けさを使うのは何のためか。",
+     "o": [
+      "部屋ごとの音の違いを、聞く人に伝えるため",
+      "放送が途切れたと、聞く人に思わせないため",
+      "話し手の声を、よりはっきり聞かせるため",
+      "録音に入った余計な音を、隠すため"
+     ],
+     "a": 2,
+     "x": "「何も音がないと、聞いている人は放送が止まったと思う」，所以要垫上房间的寂静。",
+     "xe": "「何も音がないと、聞いている人は放送が止まったと思う」, so the quiet of the room is slipped in."
+    },
+    {
+     "q": "最後の「入れときましょう」は、どのような言葉か。",
+     "o": [
+      "女の人の声を、もう一度録ろうという提案",
+      "空調の音を、今年の記録に加えようという指示",
+      "静けさは誰も聞かないという、あきらめの言葉",
+      "昔、先輩が言ったことを思い起こさせる言葉"
+     ],
+     "a": 4,
+     "x": "当年前辈的肚子叫了，也说「入れとけ」。这次轮到她的肚子叫，他用了同样的话。",
+     "xe": "When his teacher's stomach rumbled, the teacher said 「入れとけ」. Now it is hers, and he answers in the same words."
+    }
+   ],
+   "v": [
+    [
+     "突っ立って",
+     "突っ立つ",
+     "つったつ",
+     "呆立，直挺挺地站着",
+     "to stand stock-still"
+    ],
+    [
+     "無音",
+     "無音",
+     "むおん",
+     "无声",
+     "silence, absence of sound"
+    ],
+    [
+     "つなぎ",
+     "つなぎ",
+     "つなぎ",
+     "衔接，过渡",
+     "a join, a filler"
+    ],
+    [
+     "挟んで",
+     "挟む",
+     "はさむ",
+     "夹进，插入",
+     "to insert"
+    ],
+    [
+     "詰まった",
+     "詰まる",
+     "つまる",
+     "堵塞",
+     "to be blocked"
+    ],
+    [
+     "腹の虫",
+     "腹の虫",
+     "はらのむし",
+     "肚子咕咕叫（的声音）",
+     "a rumbling stomach"
+    ],
+    [
+     "録り直し",
+     "録り直す",
+     "とりなおす",
+     "重录",
+     "to record again"
+    ],
+    [
+     "息を止めて",
+     "息を止める",
+     "いきをとめる",
+     "屏住呼吸",
+     "to hold one's breath"
+    ]
+   ],
+   "g": [
+    [
+     "〜とばかりに",
+     "lesson89#6",
+     "「静かに、とばかりに手のひらを向けられた」＝好像在说「安静」似的。",
+     "「静かに、とばかりに」: as if to say \"quiet\"."
+    ],
+    [
+     "〜あっての",
+     "lesson79#5",
+     "「静けさあっての声」＝有寂静才有声音。",
+     "「静けさあっての声」: a voice exists only thanks to silence."
+    ],
+    [
+     "〜直す",
+     "lesson54#8",
+     "「録り直しましょう」＝重录一遍吧。",
+     "「録り直しましょう」: let's record it again."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{音響係|おんきょうがかり}"
+   }
+  }
+ ]
+}

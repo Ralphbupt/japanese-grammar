@@ -1,0 +1,1152 @@
+{
+ "slug": "juken",
+ "ja": "{試験|しけん}の{日|ひ}",
+ "zh": "考大学的日子",
+ "en": "The day of the big exam",
+ "nz": "1 月中旬的周末，全国考生参加「大学入学共通テスト」。给考生鼓劲常吃炸猪排：「カツ」和「勝つ」（赢）同音。",
+ "ne": "On a weekend in mid-January students all over Japan sit the 大学入学共通テスト. People eat pork cutlet for luck: 「カツ」 sounds like 「勝つ」, to win.",
+ "pic": "A desk by a window at dawn in winter: sharpened pencils in a row, an eraser, a wrist watch, a wrapped lunch box, a small red cloth charm, a scarf over the chair",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{五人|ごにん}の「がんばって」",
+   "tz": "五个人的「加油」",
+   "te": "Five people said \"good luck\"",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の {朝|あさ}、リンさんは {大学|だいがく}の {図書館|としょかん}へ {本|ほん}を {返|かえ}しに {行|い}きました。でも、{門|もん}の {前|まえ}に {高校生|こうこうせい}が たくさん います。",
+     "星期六早上，小琳去大学图书馆还书。可是大门前有好多高中生。",
+     "On Saturday morning Lin went to the university library to return a book. But there were lots of high-school students at the gate."
+    ],
+    [
+     "女",
+     "もしもし、けんさん。{大学|だいがく}に {人|ひと}が たくさん いますよ。",
+     "喂，阿健，大学里来了好多人。",
+     "Hello, Ken. There are so many people at the university."
+    ],
+    [
+     "男",
+     "{今日|きょう}は {大学|だいがく}に {入|はい}りたい {人|ひと}の {試験|しけん}ですよ。",
+     "今天是想上大学的人考试的日子。",
+     "Today is the exam for people who want to get into university."
+    ],
+    [
+     "女",
+     "そうですか。{私|わたし}は チョコレートを もらいました。",
+     "这样啊。我收到了巧克力。",
+     "I see. Somebody gave me chocolate."
+    ],
+    [
+     "男",
+     "えっ、だれに？",
+     "啊？谁给的？",
+     "What? Who?"
+    ],
+    [
+     "女",
+     "{高校|こうこう}の {先生|せんせい}たちです。みんな「がんばって！」と {言|い}いました。",
+     "几位高中老师，都对我说「加油！」",
+     "Some high-school teachers. They all said, \"Good luck!\""
+    ],
+    [
+     "男",
+     "リンさんは {何|なん}と {言|い}いましたか。",
+     "你怎么回答的？",
+     "And what did you say?"
+    ],
+    [
+     "女",
+     "「はい、がんばります！」と {言|い}いました。{五人|ごにん}に。",
+     "我说「好，我会加油的！」对五个人都说了。",
+     "I said, \"Yes, I will!\" To five people."
+    ],
+    [
+     "男",
+     "{試験|しけん}は {受|う}けないで くださいね。",
+     "你可别去考试啊。",
+     "Please don't take the exam."
+    ],
+    [
+     "",
+     "{女|おんな}の{子|こ}が {一人|ひとり} {走|はし}って {来|き}ました。{顔|かお}が とても {青|あお}いです。",
+     "一个女孩跑了过来，脸色煞白。",
+     "A girl came running up. Her face was very pale."
+    ],
+    [
+     "女",
+     "これ、チョコレートです。がんばって！",
+     "这个巧克力给你。加油！",
+     "Here, have some chocolate. Good luck!"
+    ],
+    [
+     "男",
+     "リンさん？ {今|いま}の {人|ひと}は だれですか。",
+     "小琳？刚才那是谁？",
+     "Lin? Who was that?"
+    ],
+    [
+     "女",
+     "{本当|ほんとう}の {受験生|じゅけんせい}です。「ありがとう」と {言|い}いました。",
+     "真正的考生。她说「谢谢」。",
+     "A real examinee. She said, \"Thank you.\""
+    ],
+    [
+     "男",
+     "よかったですね。{今日|きょう}は {図書館|としょかん}も {休|やす}みですよ。",
+     "真好。对了，今天图书馆也不开门哦。",
+     "That's nice. The library is closed today, too, you know."
+    ],
+    [
+     "女",
+     "じゃあ、{家|いえ}で {勉強|べんきょう}します。{五人|ごにん}と {約束|やくそく}しましたから。",
+     "那我回家学习。毕竟我答应了五个人嘛。",
+     "Then I'll study at home. I promised five people."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {大学|だいがく}へ {行|い}きましたか。",
+     "o": [
+      "{試験|しけん}を {受|う}けたいですから",
+      "{本|ほん}を {返|かえ}したいですから",
+      "けんさんに {会|あ}いたいですから",
+      "チョコレートを もらいたいですから"
+     ],
+     "a": 2,
+     "x": "她是「本を返しに行きました」。她只是被当成了考生。",
+     "xe": "She 「本を返しに行きました」. People only took her for an examinee."
+    },
+    {
+     "q": "リンさんは もらった チョコレートを どう しましたか。",
+     "o": [
+      "{自分|じぶん}で {食|た}べました",
+      "{先生|せんせい}に {返|かえ}しました",
+      "けんさんに あげました",
+      "{受験生|じゅけんせい}に あげました"
+     ],
+     "a": 4,
+     "x": "她对跑来的女孩说「これ、チョコレートです」，那是「本当の受験生」。",
+     "xe": "To the girl who came running she said 「これ、チョコレートです」. That was 「本当の受験生」."
+    }
+   ],
+   "v": [
+    [
+     "返しに",
+     "返す",
+     "かえす",
+     "还，归还",
+     "to return, to give back"
+    ],
+    [
+     "門",
+     "門",
+     "もん",
+     "大门",
+     "gate"
+    ],
+    [
+     "高校生",
+     "高校生",
+     "こうこうせい",
+     "高中生",
+     "high-school student"
+    ],
+    [
+     "がんばって",
+     "がんばる",
+     "がんばる",
+     "加油，努力",
+     "to do one's best"
+    ],
+    [
+     "受けないで",
+     "受ける",
+     "うける",
+     "参加（考试）",
+     "to take (an exam)"
+    ],
+    [
+     "青い",
+     "青い",
+     "あおい",
+     "蓝，青；（脸色）苍白",
+     "blue; pale (of a face)"
+    ],
+    [
+     "勉強します",
+     "勉強する",
+     "べんきょうする",
+     "学习",
+     "to study"
+    ],
+    [
+     "約束しました",
+     "約束する",
+     "やくそくする",
+     "约定，答应",
+     "to promise"
+    ]
+   ],
+   "g": [
+    [
+     "〜たい",
+     "lesson12#6",
+     "「大学に入りたい人」＝想上大学的人。「たい」可以直接放在名词前面。",
+     "「大学に入りたい人」: people who want to get into university. たい can stand right before a noun."
+    ],
+    [
+     "と（引用）",
+     "lesson02#8",
+     "「『がんばって』と言いました」：「と」标出说的话。",
+     "「『がんばって』と言いました」: と marks the words said."
+    ],
+    [
+     "〜に行く",
+     "lesson17#2",
+     "「本を返しに行きました」＝去还书。「に」前面是去的目的。",
+     "「本を返しに行きました」: she went to return a book. The purpose stands before に."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{一年|いちねん}{早|はや}い{練習|れんしゅう}",
+   "tz": "早了一年的演习",
+   "te": "A Rehearsal, a Year Early",
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の{朝|あさ}{五時|ごじ}、{台所|だいどころ}から{音|おと}が{聞|き}こえました。さくらさんが{行|い}ってみると、お{父|とう}さんが、カツの{弁当|べんとう}を{作|つく}っていました。{今日|きょう}は、{大学|だいがく}{入学|にゅうがく}{共通|きょうつう}テストの{日|ひ}です。",
+     "星期六早上五点，厨房里传来响声。小樱过去一看，爸爸正在做炸猪排便当。今天是大学入学共通考试的日子。",
+     "At five on Saturday morning there were noises in the kitchen. Sakura went to look. Dad was making a lunch box with fried pork cutlet. It was the day of the big university entrance test."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、{私|わたし}の{試験|しけん}は{来年|らいねん}だよ。",
+     "爸，我是明年才考啊。",
+     "Dad, my exam is next year."
+    ],
+    [
+     "男",
+     "わかってる。{今日|きょう}は{練習|れんしゅう}だ。{来年|らいねん}、{道|みち}に{迷|まよ}わないように、{今|いま}から{会場|かいじょう}まで{行|い}ってみよう。",
+     "我知道。今天是演习。为了明年不迷路，现在就去考场走一趟吧。",
+     "I know. Today's a rehearsal. Let's go to the exam site now, so that you don't get lost next year."
+    ],
+    [
+     "女",
+     "{寒|さむ}いし、{眠|ねむ}いし、{絶対|ぜったい}に{行|い}かない。",
+     "又冷又困，我绝对不去。",
+     "It's cold, I'm sleepy, and I'm definitely not going."
+    ],
+    [
+     "",
+     "{一時間後|いちじかんご}、{二人|ふたり}は{電車|でんしゃ}に{乗|の}っていました。{周|まわ}りの{高校生|こうこうせい}たちは、{静|しず}かにノートを{見|み}ています。",
+     "一小时后，两人坐在了电车上。周围的高中生都在静静地看笔记。",
+     "An hour later they were on the train. The students around them were quietly reading their notes."
+    ],
+    [
+     "男",
+     "みんな、{頑張|がんば}れ……。",
+     "大家加油……",
+     "Good luck, everyone..."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、{声|こえ}が{出|で}てる。",
+     "爸，你说出声了。",
+     "Dad, you said that out loud."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{大学|だいがく}の{前|まえ}に{着|つ}きました。{高校生|こうこうせい}が、{次々|つぎつぎ}に{門|もん}に{入|はい}っていきます。",
+     "两人到了大学门口。高中生们一个接一个地走进校门。",
+     "They reached the university. One after another, the students went in through the gate."
+    ],
+    [
+     "男",
+     "{家|いえ}から{四十五分|よんじゅうごふん}。{道|みち}も{簡単|かんたん}だった。よし、{来年|らいねん}は{大丈夫|だいじょうぶ}だ。",
+     "从家里过来四十五分钟，路也好认。好，明年没问题了。",
+     "Forty-five minutes from home, and easy to find. Good, next year will be fine."
+    ],
+    [
+     "女",
+     "ねえ。どうして、この{大学|だいがく}に{来|き}たの？",
+     "哎，为什么来这所大学啊？",
+     "Dad, why did we come to this university?"
+    ],
+    [
+     "男",
+     "{一番|いちばん}{近|ちか}いから。ここで{試験|しけん}を{受|う}けるんだろう？",
+     "因为最近啊。不是在这儿考吗？",
+     "It's the nearest. This is where you'll take the exam, isn't it?"
+    ],
+    [
+     "女",
+     "{会場|かいじょう}は、{自分|じぶん}では{選|えら}べないよ。{来年|らいねん}の{冬|ふゆ}にならないと、わからない。",
+     "考场不能自己选的。要到明年冬天才知道。",
+     "You can't choose the place. We won't know until next winter."
+    ],
+    [
+     "男",
+     "……え？",
+     "……啊？",
+     "...What?"
+    ],
+    [
+     "",
+     "お{父|とう}さんの{口|くち}から、{白|しろ}い{息|いき}だけが{出|で}ていました。",
+     "爸爸嘴里只剩下白白的哈气。",
+     "Only a white cloud of breath came out of Dad's mouth."
+    ],
+    [
+     "女",
+     "……でも、どんな{感|かん}じか、わかったから。{来年|らいねん}は、あまり{怖|こわ}くないと{思|おも}う。",
+     "……不过，我知道是什么感觉了。明年应该不会那么害怕。",
+     "...But now I know what it feels like. I don't think I'll be so scared next year."
+    ],
+    [
+     "男",
+     "そうか。じゃあ、{弁当|べんとう}を{食|た}べて{帰|かえ}ろう。",
+     "是吗。那吃完便当就回家吧。",
+     "I see. Then let's eat our lunch and go home."
+    ],
+    [
+     "女",
+     "どこで？ {外|そと}は{寒|さむ}いよ。",
+     "在哪儿吃？外面很冷啊。",
+     "Where? It's cold out here."
+    ],
+    [
+     "男",
+     "{来年|らいねん}も、ここかもしれない。{暖|あたた}かいベンチを{探|さが}しておこう。",
+     "明年说不定还是这儿。先找好一张暖和的长椅吧。",
+     "It might be here next year too. Let's find a warm bench now, just in case."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうしてこの{大学|だいがく}に{来|き}ましたか。",
+     "o": [
+      "さくらさんが{行|い}きたい{大学|だいがく}だから",
+      "{来年|らいねん}の{会場|かいじょう}だと{思|おも}ったから",
+      "カツの{弁当|べんとう}を{食|た}べたかったから",
+      "{今日|きょう}、さくらさんの{試験|しけん}があるから"
+     ],
+     "a": 2,
+     "x": "「一番近いから。ここで試験を受けるんだろう？」：他以为离家最近的大学就是考场。考试是明年的事。",
+     "xe": "「一番近いから。ここで試験を受けるんだろう？」: he thought it would be the nearest one. Her exam is next year."
+    },
+    {
+     "q": "さくらさんは、{来|き}てみて、どうなりましたか。",
+     "o": [
+      "{道|みち}が{難|むずか}しくて、{不安|ふあん}になった",
+      "もっと{練習|れんしゅう}したくなった",
+      "{来年|らいねん}の{試験|しけん}が、{少|すこ}し{怖|こわ}くなくなった",
+      "この{大学|だいがく}に{入|はい}りたくなった"
+     ],
+     "a": 3,
+     "x": "「どんな感じか、わかったから。来年は、あまり怖くないと思う」。虽然地点不一定对，但没有白来。",
+     "xe": "「どんな感じか、わかったから。来年は、あまり怖くないと思う」. It may be the wrong place, but it did help."
+    }
+   ],
+   "v": [
+    [
+     "試験",
+     "試験",
+     "しけん",
+     "考试",
+     "exam"
+    ],
+    [
+     "道に迷わない",
+     "道に迷う",
+     "みちにまよう",
+     "迷路",
+     "to get lost"
+    ],
+    [
+     "会場",
+     "会場",
+     "かいじょう",
+     "会场，考场",
+     "venue, place of an event"
+    ],
+    [
+     "周り",
+     "周り",
+     "まわり",
+     "周围",
+     "around, surroundings"
+    ],
+    [
+     "次々に",
+     "次々に",
+     "つぎつぎに",
+     "一个接一个",
+     "one after another"
+    ],
+    [
+     "簡単",
+     "簡単",
+     "かんたん",
+     "简单",
+     "easy"
+    ],
+    [
+     "受ける",
+     "受ける",
+     "うける",
+     "参加（考试）",
+     "to take (an exam)"
+    ],
+    [
+     "選べない",
+     "選ぶ",
+     "えらぶ",
+     "选择",
+     "to choose"
+    ],
+    [
+     "怖くない",
+     "怖い",
+     "こわい",
+     "可怕，害怕",
+     "scary, scared"
+    ]
+   ],
+   "g": [
+    [
+     "〜ように（目的）",
+     "lesson21#3",
+     "「道に迷わないように」＝为了不迷路。前面多用否定形或可能形。",
+     "「道に迷わないように」: so that you don't get lost. Often after a negative or potential form."
+    ],
+    [
+     "〜ていく",
+     "lesson30#3",
+     "「門に入っていきます」＝走进门里去，离说话人越来越远。",
+     "「入っていきます」: they go in, away from the speaker."
+    ],
+    [
+     "〜かもしれない",
+     "lesson13#2",
+     "「ここかもしれない」＝说不定就是这儿。",
+     "「ここかもしれない」: it might be here."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{言|い}ってはいけない{言葉|ことば}",
+   "tz": "不能说的词",
+   "te": "Words you mustn't say",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の{朝|あさ}。{今日|きょう}は{近|ちか}くの{大学|だいがく}で、{大|おお}きな{入学|にゅうがく}{試験|しけん}がある。カフェには、{最後|さいご}の{復習|ふくしゅう}をしている{高校生|こうこうせい}が{何人|なんにん}もいた。そこへ、{健太|けんた}さんが{入|はい}ってきた。",
+     "星期六早上。今天附近的大学有一场重要的入学考试。咖啡馆里有好几个高中生在做最后的复习。这时，健太进来了。",
+     "Saturday morning. A big entrance exam was being held at a university nearby, and several high school students were in the café, going over their notes one last time. In came Kenta."
+    ],
+    [
+     "女",
+     "{健太|けんた}、{今日|きょう}は{言葉|ことば}に{気|き}をつけて。「{落|お}ちる」と「すべる」は{禁止|きんし}だから。",
+     "健太，今天说话注意点。「落」和「滑」这两个字禁止说。",
+     "Kenta, watch your words today. \"Fall\" and \"slip\" are forbidden."
+    ],
+    [
+     "男",
+     "{試験|しけん}に{失敗|しっぱい}しそうな{言葉|ことば}だからね。{大丈夫|だいじょうぶ}、わかってるよ。",
+     "因为听着像要考砸嘛。放心，我懂。",
+     "Because they sound like failing the exam. Don't worry, I know."
+    ],
+    [
+     "女",
+     "{本当|ほんとう}に？",
+     "真的？",
+     "Do you?"
+    ],
+    [
+     "男",
+     "うん。それより、{外|そと}は{道|みち}が{凍|こお}ってるよ。さっき、{駅|えき}の{前|まえ}ですべ……。",
+     "嗯。不说这个，外面路都冻住了。刚才我在车站前面滑……",
+     "Sure. Anyway, the road's frozen out there. Just now, in front of the station, I sl …"
+    ],
+    [
+     "女",
+     "{健太|けんた}。",
+     "健太。",
+     "Kenta."
+    ],
+    [
+     "男",
+     "……すばらしい{速|はや}さで、{前|まえ}に{進|すす}んだ。",
+     "……以惊人的速度，前进了一段。",
+     "… I moved forward at a wonderful speed."
+    ],
+    [
+     "女",
+     "けがは？",
+     "受伤了吗？",
+     "Are you hurt?"
+    ],
+    [
+     "男",
+     "{平気|へいき}。ただ、そのとき、{手袋|てぶくろ}がポケットから、お……お{別|わか}れした。",
+     "没事。只是那时候，手套从口袋里掉……告别了我。",
+     "I'm fine. Only, my glove f … said goodbye to my pocket."
+    ],
+    [
+     "女",
+     "……{手袋|てぶくろ}とね。",
+     "……和手套告别啊。",
+     "… Your glove did. I see."
+    ],
+    [
+     "",
+     "{隣|となり}の{席|せき}の{高校生|こうこうせい}が、ノートで{顔|かお}を{隠|かく}した。{肩|かた}が{小|ちい}さく{揺|ゆ}れている。そのとき、{健太|けんた}さんのスプーンが{床|ゆか}に{落|お}ちて、{高|たか}い{音|おと}を{立|た}てた。{店|みせ}の{中|なか}が{静|しず}かになった。",
+     "邻座的高中生用笔记本遮住了脸，肩膀微微抖动。就在这时，健太的勺子掉到地上，发出清脆的响声。店里安静了下来。",
+     "The student at the next table hid behind a notebook, shoulders shaking a little. Just then Kenta's spoon dropped to the floor with a loud clang. The café went quiet."
+    ],
+    [
+     "男",
+     "……{下|した}に、{行|い}ったね。",
+     "……它到下面去了。",
+     "… It went down there."
+    ],
+    [
+     "女",
+     "うん。{自分|じぶん}から{行|い}ったね。",
+     "嗯，它自己要去的。",
+     "Yes. It went of its own accord."
+    ],
+    [
+     "",
+     "{隣|となり}の{高校生|こうこうせい}が、とうとう{笑|わら}い{出|だ}した。そして、かばんを{持|も}って{立|た}ち{上|あ}がると、{自分|じぶん}の{消|け}しゴムを、わざと{床|ゆか}に{落|お}とした。",
+     "邻座的高中生终于笑出声来。然后拿起书包站起身，故意把自己的橡皮扔到地上。",
+     "At last the student burst out laughing. Then, standing up with bag in hand, the student dropped an eraser on the floor, on purpose."
+    ],
+    [
+     "",
+     "「{今|いま}、{落|お}ちておきました。だから、もう{落|お}ちません。{行|い}ってきます」",
+     "「我刚才先落过了，所以不会再落了。我走啦！」",
+     "\"There, I've done my falling now. So I won't fall again. I'm off!\""
+    ],
+    [
+     "女",
+     "{行|い}ってらっしゃい！",
+     "加油去吧！",
+     "Good luck!"
+    ],
+    [
+     "男",
+     "{強|つよ}いなあ、あの{子|こ}。",
+     "那孩子真厉害。",
+     "That's one tough kid."
+    ],
+    [
+     "女",
+     "{健太|けんた}のおかげかもよ。さっきまで、すごく{怖|こわ}い{顔|かお}をしてたから。",
+     "说不定是托你的福。刚才那孩子的表情还特别紧张呢。",
+     "It may be thanks to you. That was a very tense face until just now."
+    ],
+    [
+     "男",
+     "そうかな。よし、{僕|ぼく}も{手袋|てぶくろ}を{探|さが}しに{行|い}ってくる。",
+     "是吗？好，我也去找手套了。",
+     "You think so? Right, I'm off to look for my glove."
+    ],
+    [
+     "女",
+     "うん。すべらないようにね。",
+     "嗯。小心别滑倒。",
+     "OK. Be careful not to slip."
+    ],
+    [
+     "男",
+     "あ、{言|い}った！",
+     "啊，你说了！",
+     "Ha, you said it!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、{駅|えき}の{前|まえ}でどうしましたか。",
+     "o": [
+      "{道|みち}ですべって、{手袋|てぶくろ}を{落|お}とした",
+      "{高校生|こうこうせい}に、{道|みち}を{聞|き}かれた",
+      "{電車|でんしゃ}に{遅|おく}れそうになって、{走|はし}った",
+      "{友達|ともだち}と、{手|て}を{振|ふ}って{別|わか}れた"
+     ],
+     "a": 1,
+     "x": "「すべ……」「お……」都是说到一半改口的词。最后他还要去「手袋を探しに」。",
+     "xe": "「すべ……」 and 「お……」 are the words he stops himself from saying. At the end he goes 「手袋を探しに」."
+    },
+    {
+     "q": "{高校生|こうこうせい}は、なぜ{消|け}しゴムを{落|お}としましたか。",
+     "o": [
+      "{健太|けんた}さんに、{拾|ひろ}ってほしかったから",
+      "うるさい{店|みせ}に、{怒|おこ}っていたから",
+      "{先|さき}に{落|お}としておけば、{試験|しけん}には{落|お}ちないと{考|かんが}えたから",
+      "{試験|しけん}では、{消|け}しゴムを{使|つか}わないから"
+     ],
+     "a": 3,
+     "x": "「今、落ちておきました。だから、もう落ちません」。是「わざと」扔的，边笑边扔，并没有生气。",
+     "xe": "「今、落ちておきました。だから、もう落ちません」. It was done 「わざと」, and with a laugh, not in anger."
+    }
+   ],
+   "v": [
+    [
+     "復習",
+     "復習",
+     "ふくしゅう",
+     "复习",
+     "review of what one has learned"
+    ],
+    [
+     "禁止",
+     "禁止",
+     "きんし",
+     "禁止",
+     "forbidden"
+    ],
+    [
+     "すべる",
+     "すべる",
+     "すべる",
+     "滑倒；（考试）落榜",
+     "to slip; to fail (an exam)"
+    ],
+    [
+     "凍ってる",
+     "凍る",
+     "こおる",
+     "结冰，冻住",
+     "to freeze"
+    ],
+    [
+     "手袋",
+     "手袋",
+     "てぶくろ",
+     "手套",
+     "gloves"
+    ],
+    [
+     "隠した",
+     "隠す",
+     "かくす",
+     "遮住，藏",
+     "to hide"
+    ],
+    [
+     "床",
+     "床",
+     "ゆか",
+     "地板",
+     "floor"
+    ],
+    [
+     "とうとう",
+     "とうとう",
+     "とうとう",
+     "终于",
+     "at last"
+    ],
+    [
+     "わざと",
+     "わざと",
+     "わざと",
+     "故意",
+     "on purpose"
+    ]
+   ],
+   "g": [
+    [
+     "〜ておく",
+     "lesson24#1",
+     "「落ちておきました」＝先落一次放着。本来不这么用，好笑就在这里。",
+     "「落ちておきました」: did my falling in advance. Nobody normally says this; that is the joke."
+    ],
+    [
+     "〜おかげで",
+     "lesson37#1",
+     "「健太のおかげかもよ」＝说不定多亏了健太。",
+     "「健太のおかげかもよ」: it may be thanks to Kenta."
+    ],
+    [
+     "〜ようにする",
+     "lesson21#1",
+     "「すべらないようにね」＝注意别滑倒。省略了「して」。",
+     "「すべらないようにね」: take care not to slip; 「して」 is left out."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "右側担当",
+   "tz": "右侧负责人",
+   "te": "In charge of the right-hand side",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{大学|だいがく}の{職員|しょくいん}"
+   },
+   "s": [
+    [
+     "",
+     "大学入学共通テストの朝。駅の出口で友人を待っていた陳さんに、制服の高校生がおずおずと近づいてきた。「あの、試験会場は、どっちですか」。",
+     "大学入学共同考试的早晨。小陈正在车站出口等朋友，一个穿校服的高中生怯生生地走了过来：「请问，考场在哪边？」",
+     "The morning of the Common Test for university entrance. Ms. Chen was waiting for a friend at the station exit when a high-school student in uniform came up to her timidly. \"Um, which way is the exam hall?\""
+    ],
+    [
+     "女",
+     "あの信号を渡って、まっすぐですよ。頑張ってくださいね。",
+     "过了那个红绿灯一直走。加油哦。",
+     "Cross at that light and go straight on. Good luck!"
+    ],
+    [
+     "",
+     "それが始まりだった。一人が聞けば、次の一人も聞く。紺のコートに白い手袋という格好も、よくなかったらしい。{十分|じゅっぷん}後、陳さんの前には列ができていた。",
+     "这就是开端。一个人问了，下一个也来问。藏青色大衣配白手套，这身打扮似乎也不太妙。十分钟后，小陈面前排起了队。",
+     "That was how it began. When one asks, the next one asks too. Her navy coat and white gloves can't have helped. Ten minutes later there was a queue in front of Ms. Chen."
+    ],
+    [
+     "女",
+     "次の{方|かた}、どうぞ。会場は信号の先、右側でございます。お手洗いは、改札の{横|よこ}が{空|す}いております。",
+     "下一位请。考场在红绿灯前面右侧。洗手间的话，检票口旁边的人比较少。",
+     "Next, please. The hall is past the light, on the right. For the toilets, the ones by the gates are less crowded."
+    ],
+    [
+     "男",
+     "おはようございます！ 本部からの応援の{方|かた}ですね。助かります。うちの係が二人、まだ着いていなくて。",
+     "早上好！您是总部派来支援的吧，太好了。我们有两个工作人员还没到。",
+     "Good morning! You must be the extra help from headquarters. What a relief. Two of our people haven't arrived yet."
+    ],
+    [
+     "女",
+     "いえ、私は、友人を待っているだけなんですが。",
+     "不是，我只是在等朋友。",
+     "No, I'm only waiting for a friend."
+    ],
+    [
+     "男",
+     "え？ じゃあ、どうして受験生の案内を。",
+     "啊？那您怎么在给考生指路？",
+     "What? Then why are you showing candidates the way?"
+    ],
+    [
+     "女",
+     "聞かれましたので。",
+     "因为有人问我。",
+     "Because they asked me."
+    ],
+    [
+     "男",
+     "でも、お手洗いの混み具合まで、ご存じでしたよね。",
+     "可是，您连洗手间挤不挤都知道。",
+     "But you even knew how busy the toilets were."
+    ],
+    [
+     "女",
+     "三人目に聞かれたとき、見てまいりました。適当なことは申し上げられませんから。",
+     "第三个人问的时候，我去看了一下。总不能随口乱说。",
+     "When the third one asked, I went to look. I couldn't tell them just anything."
+    ],
+    [
+     "男",
+     "……うちの係より、しっかりしていらっしゃる。あの、あと三十分だけ、お願いできませんか。",
+     "……您比我们的工作人员还可靠。那个，能不能再拜托您三十分钟？",
+     "… You're better than our own staff. Could I ask you to stay just thirty minutes more?"
+    ],
+    [
+     "",
+     "陳さんは腕章を前に、少し迷った。だが、列の後ろの受験生たちが、不安そうにこちらを見ている。断れるはずがなかった。",
+     "看着递过来的袖章，小陈犹豫了一下。可队伍后面，考生们正不安地望着这边。她不可能拒绝得了。",
+     "Ms. Chen looked at the armband he held out and hesitated. But at the back of the queue the students were watching her anxiously. There was no way she could refuse."
+    ],
+    [
+     "女",
+     "承知いたしました。では、私は右側を担当いたします。左側をお願いいたします。それから、声は、もう少し明るく。",
+     "明白了。那我负责右侧，左侧就拜托您了。还有，声音请再明快一点。",
+     "Very well. I'll take the right-hand side. You take the left, please. And do sound a little more cheerful."
+    ],
+    [
+     "男",
+     "はい！ ……あれ、私が責任者なんですが。",
+     "是！……咦，负责人明明是我啊。",
+     "Yes! … Hang on, I'm the one in charge."
+    ],
+    [
+     "",
+     "やがて最後の一人が信号を渡り、駅前は急に静かになった。見ると、陳さんの友人が柱の横に立っている。二十分も前に着いていたのに、転職したのかと思って、声をかけられなかったそうだ。",
+     "不久，最后一名考生过了红绿灯，站前一下子安静下来。一看，小陈的朋友正站在柱子旁边。据说二十分钟前就到了，却以为她换了工作，没敢叫她。",
+     "At last the final student crossed at the light, and all at once it was quiet. Ms. Chen's friend was standing beside a pillar. She had been there for twenty minutes, but, thinking Ms. Chen must have changed jobs, hadn't liked to speak to her."
+    ],
+    [
+     "男",
+     "おかげさまで、全員無事に入りました。これ、係のお弁当です。どうぞお持ちください。",
+     "托您的福，全员顺利入场了。这是工作人员的便当，请您带上。",
+     "Thanks to you, everyone got in safely. Here's a staff lunch. Please take it."
+    ],
+    [
+     "女",
+     "そんな、いただくわけには……。二つも？",
+     "这怎么好意思收……还有两份？",
+     "Oh, I couldn't possibly … Two of them?"
+    ],
+    [
+     "男",
+     "お友達の分です。それと、こちらが明日の予定表。集合は七時半です。",
+     "一份是您朋友的。还有，这是明天的日程表，七点半集合。",
+     "One's for your friend. And here's the plan for tomorrow. We meet at half past seven."
+    ],
+    [
+     "女",
+     "明日？",
+     "明天？",
+     "Tomorrow?"
+    ],
+    [
+     "男",
+     "試験は、二日間ですから。",
+     "考试有两天嘛。",
+     "The exam lasts two days."
+    ],
+    [
+     "女",
+     "……明日も、右側でよろしいですか。",
+     "……明天我也负责右侧，可以吗？",
+     "… Will it be the right-hand side again?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんが受験生を案内することになったのは、なぜか。",
+     "o": [
+      "大学の職員に、前から頼まれていたから",
+      "友人が、試験を受けることになっていたから",
+      "係員の仕事に、転職したばかりだったから",
+      "一人の質問に答えたら、次々に聞かれたから"
+     ],
+     "a": 4,
+     "x": "「一人が聞けば、次の一人も聞く」。换工作是朋友的误会，职员是后来才来的。",
+     "xe": "「一人が聞けば、次の一人も聞く」. The new job was only her friend's mistake, and the official came later."
+    },
+    {
+     "q": "最後の一言から、陳さんがどうするつもりだとわかるか。",
+     "o": [
+      "明日は、友人に代わってもらう",
+      "明日も、案内を手伝う",
+      "明日は、左側を案内する",
+      "明日の仕事は、断る"
+     ],
+     "a": 2,
+     "x": "「明日も、右側でよろしいですか」：她已经在确认明天的位置，说明愿意再来。",
+     "xe": "「明日も、右側でよろしいですか」: she is already checking her position for tomorrow, so she will come."
+    }
+   ],
+   "v": [
+    [
+     "おずおずと",
+     "おずおずと",
+     "おずおずと",
+     "怯生生地",
+     "timidly"
+    ],
+    [
+     "応援",
+     "応援",
+     "おうえん",
+     "支援，声援",
+     "extra help, support"
+    ],
+    [
+     "受験生",
+     "受験生",
+     "じゅけんせい",
+     "考生",
+     "exam candidate"
+    ],
+    [
+     "適当な",
+     "適当",
+     "てきとう",
+     "随便的，敷衍的（也有「合适」的意思）",
+     "careless, random (also: suitable)"
+    ],
+    [
+     "腕章",
+     "腕章",
+     "わんしょう",
+     "袖章",
+     "armband"
+    ],
+    [
+     "承知いたしました",
+     "承知する",
+     "しょうちする",
+     "知道了，同意（谦让）",
+     "understand, agree (humble)"
+    ],
+    [
+     "転職",
+     "転職",
+     "てんしょく",
+     "换工作",
+     "change of job"
+    ],
+    [
+     "集合",
+     "集合",
+     "しゅうごう",
+     "集合",
+     "meeting up, assembly"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけにはいかない",
+     "lesson56#1",
+     "「いただくわけには……」＝不好收下。后面的「いかない」常常省略不说。",
+     "「いただくわけには……」: I can't very well accept it. いかない is often left unsaid."
+    ],
+    [
+     "〜はずがない",
+     "lesson64#4",
+     "「断れるはずがなかった」＝不可能拒绝得了。",
+     "「断れるはずがなかった」: there was no way she could refuse."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "静かな工事現場",
+   "tz": "安静的工地",
+   "te": "A quiet building site",
+   "s": [
+    [
+     "",
+     "大学入学共通テストの朝。会場の大学と塀一枚で隣り合う工事現場は、しんと静まり返っていた。作業員たちが、足音を忍ばせて歩いている。指揮をとるのは、この道三十五年の現場監督だ。",
+     "大学入学共通考试的早晨。与考场所在的大学只隔一堵围墙的工地，一片寂静。工人们蹑手蹑脚地走着。指挥他们的，是干了三十五年的工地主任。",
+     "The morning of the Common Test for university admission. On the building site next to one of the venues, with only a wall between, all was hushed. The workmen were going about on tiptoe. In charge was a site foreman of thirty-five years' standing."
+    ],
+    [
+     "男",
+     "今日は、音の出る作業は一切しません。{金|かな}づち一本でも落としたら、昼飯抜きだと言ってあります。",
+     "今天凡是出声的活儿一概不干。我跟他们说了，谁哪怕掉了一把锤子，午饭就别吃了。",
+     "No noisy work today, none at all. I've told them that anyone who drops so much as a hammer goes without lunch."
+    ],
+    [
+     "女",
+     "いっそ、お休みにするわけには。",
+     "不能干脆放假吗？",
+     "Couldn't you simply close for the day?"
+    ],
+    [
+     "男",
+     "会社にも、休みにすればいいものを、と言われました。でも、風であのシートがあおられると、ばたばたと、よく響くんです。押さえておく人間が要る。",
+     "公司也说，放一天假不就好了。可是那些防护布被风一掀，啪嗒啪嗒响得厉害。得有人按住。",
+     "That's what head office said: why on earth not close? But when the wind gets under those sheets they flap, and it carries. Somebody has to hold them down."
+    ],
+    [
+     "女",
+     "では、皆さん、今日は{一日|いちにち}。",
+     "那大家今天一整天……",
+     "So all of you, all day today …"
+    ],
+    [
+     "男",
+     "ええ。{大|だい}の男が二十人、布を握って立っているんです。",
+     "对。二十个大男人，就攥着布站着。",
+     "Yes. Twenty grown men, standing there holding on to cloth."
+    ],
+    [
+     "女",
+     "ご自身も、受験をなさったんですか。",
+     "您自己也考过大学吗？",
+     "Did you sit the exams yourself?"
+    ],
+    [
+     "男",
+     "二度、落ちました。……そこの大学に。",
+     "考了两次，都没考上。……就是那所大学。",
+     "Failed twice. … To get in there."
+    ],
+    [
+     "女",
+     "お隣の、ですか。",
+     "隔壁这所？",
+     "Next door?"
+    ],
+    [
+     "男",
+     "三度目は受けずに、就職しました。そうしたら、最初に回された現場が、あそこの三号館です。入れてもらえなかった大学に、毎朝、誰よりも早く入っていました。",
+     "第三次没考，就工作了。结果头一个被派去的工地，就是那边的三号楼。当初不肯收我的大学，我每天早上比谁都早进去。",
+     "I didn't try a third time, I got a job. And the first site they sent me to was Building Three, over there. The university that wouldn't let me in, and I was in it every morning before anyone else."
+    ],
+    [
+     "女",
+     "複雑なお気持ちだったでしょうね。",
+     "心里一定五味杂陈吧。",
+     "You must have had mixed feelings."
+    ],
+    [
+     "男",
+     "窓枠の一本くらい、曲げてつけてやろうかと思いましたよ。でも、手が言うことを聞かない。あの席に座るのは、受かったやつばかりじゃない。これから受けるやつも座るんだと思うとね。",
+     "我还想过，干脆给它装歪一根窗框。可手不听使唤。一想到坐在那些位子上的不光是考上的，还有接下来要考的人，就下不了手。",
+     "I had half a mind to put in one window frame crooked. But my hands wouldn't do it. It isn't only those who've passed who sit in those seats. Those who are about to try sit there, too."
+    ],
+    [
+     "",
+     "チャイムが鳴った。二十人が、申し合わせたように動きを止めた。監督は、塀の向こうの三号館を見上げている。",
+     "铃声响了。二十个人像约好了一样停下动作。主任抬头望着围墙那边的三号楼。",
+     "A chime sounded. Twenty men stopped moving as if by agreement. The foreman was looking up at Building Three beyond the wall."
+    ],
+    [
+     "男",
+     "二階のいちばん奥の教室だけ、暖房の効きが悪いんですよ。どうしても、あそこまで回りきらなくて。それが、ずっと気になっていて。",
+     "只有二楼最里头那间教室，暖气不太热。怎么弄都送不到那儿。这事我一直惦记着。",
+     "The room at the far end of the second floor doesn't heat properly. We never could get it to reach that far. It's been on my mind ever since."
+    ],
+    [
+     "女",
+     "確かめに行かれたことは。",
+     "您去看过吗？",
+     "Have you ever gone to check?"
+    ],
+    [
+     "男",
+     "今日行ければ、いちばんいいんですがね。受験票がないと、入れないんです。",
+     "今天能去是最好的。可没有准考证，进不去。",
+     "Today would be the day for it. But you can't get in without an admission slip."
+    ],
+    [
+     "",
+     "昼休み、三号館の二階で、いちばん奥の窓が開いた。上着を脱いだ受験生が一人、顔を出し、気持ちよさそうに冷たい風に当たっている。「……暑いのか」。監督はそれだけ言うと、シートを握り直した。",
+     "午休时，三号楼二层最里面的窗户打开了。一个脱了外套的考生探出头来，惬意地吹着冷风。「……是热了啊。」主任只说了这么一句，又重新攥紧了防护布。",
+     "At the lunch break the farthest window on the second floor of Building Three opened. A candidate with his jacket off leaned out, happily taking the cold air. \"… Too warm, is it,\" was all the foreman said, and he took a fresh grip on the sheet."
+    ]
+   ],
+   "q": [
+    {
+     "q": "現場を休みにしなかったのは、なぜか。",
+     "o": [
+      "布が風で音を立てないよう、押さえるため",
+      "工事が、予定より遅れてしまっているため",
+      "会社に、休んではいけないと言われたため",
+      "受験生が、塀を越えて入らないようにするため"
+     ],
+     "a": 1,
+     "x": "「風であのシートがあおられると、ばたばたと、よく響く」「押さえておく人間が要る」。公司反而说可以放假。",
+     "xe": "「風であのシートがあおられると、ばたばたと、よく響く」, so 「押さえておく人間が要る」. Head office had actually suggested closing."
+    },
+    {
+     "q": "「……暑いのか」と言ったとき、監督はどんな気持ちだったか。",
+     "o": [
+      "受験生が、試験に集中していないことに腹を立てた",
+      "窓枠を曲げておかなかったことを、悔やんだ",
+      "自分も、あの席で受験したかったと思った",
+      "気がかりだった教室が、暖かいと知って安心した"
+     ],
+     "a": 4,
+     "x": "他一直惦记那间教室「暖房の効きが悪い」。考生脱了外套吹风，说明里面够暖和。",
+     "xe": "He had long worried that the room's 「暖房の効きが悪い」. A candidate with his jacket off shows that it is warm."
+    }
+   ],
+   "v": [
+    [
+     "塀",
+     "塀",
+     "へい",
+     "围墙",
+     "wall (round a site)"
+    ],
+    [
+     "足音を忍ばせて",
+     "足音を忍ばせる",
+     "あしおとをしのばせる",
+     "蹑手蹑脚",
+     "to walk on tiptoe"
+    ],
+    [
+     "指揮をとる",
+     "指揮をとる",
+     "しきをとる",
+     "指挥",
+     "to be in charge"
+    ],
+    [
+     "あおられる",
+     "あおる",
+     "あおる",
+     "（风）吹动，掀起",
+     "(of wind) to blow about"
+    ],
+    [
+     "申し合わせた",
+     "申し合わせる",
+     "もうしあわせる",
+     "事先约好",
+     "to agree beforehand"
+    ],
+    [
+     "窓枠",
+     "窓枠",
+     "まどわく",
+     "窗框",
+     "window frame"
+    ],
+    [
+     "効き",
+     "効き",
+     "きき",
+     "效果",
+     "effect"
+    ],
+    [
+     "受験票",
+     "受験票",
+     "じゅけんひょう",
+     "准考证",
+     "examination admission slip"
+    ],
+    [
+     "握り直した",
+     "握り直す",
+     "にぎりなおす",
+     "重新握紧",
+     "to take a fresh grip"
+    ]
+   ],
+   "g": [
+    [
+     "いっさい〜ない",
+     "lesson79#7",
+     "「一切しません」＝完全不做。",
+     "「一切しません」: we do none of it at all."
+    ],
+    [
+     "〜ものを",
+     "lesson80#1",
+     "「休みにすればいいものを」＝放假不就好了（偏偏不放）。",
+     "「休みにすればいいものを」: you could simply close, and yet you don't."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{現場監督|げんばかんとく}"
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@ const { studyTiers } = require("../../lib/word-list");
 const { QUIZ_PUBLIC } = require("../../build-quiz");
 const { fixReadings } = require("../../lib/ruby-fixes");
 const {
-  ROOT, extHint, ARTICLE_LEVELS, WORDS_PUBLIC, WORDS_LIVE, WRITING_PUBLIC, SITE, SITE_PATH, AUDIO_BASE,
+  ROOT, extHint, WORDS_PUBLIC, WORDS_LIVE, WRITING_PUBLIC, SITE, SITE_PATH, AUDIO_BASE,
   SUBSET_PAGES, PAGE_LANGS,
 } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
@@ -15,7 +15,7 @@ const { pageWords, gaEsc, grammarAudioBody } = require("../learn/audio-page");
 const { VL_JS_HASH, WL_JS_HASH } = require("../learn/word-pages");
 const { plus } = require("./about");
 const { writeQuizDataByLang } = require("./data");
-const { ARTICLES } = require("../read/news");
+const { TOPICS } = require("../read/life");
 const { WR_JS_HASH } = require("../read/writing");
 const { gaExam } = require("../text/exam-seen");
 const { furiganaText, markWord, wordReading } = require("../text/furigana");
@@ -645,7 +645,7 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
       if (WRITING_PUBLIC) quizPageIds.push(wrId);
       console.log(`  Generated dist/${wrId}/ (${WR.length} writing prompts${WRITING_PUBLIC ? "" : ", not public"})`);
     }
-    if (ARTICLE_LEVELS[lv] && ARTICLES.length) await writeArticlePages(level, { navLinks, renderQuiz });
+    if (TOPICS.length) await writeArticlePages(level, { navLinks, renderQuiz });
     if (!mocks.length) continue;
     // Mock tests: the test file, and its answer key loaded only after submitting.
     // The level's word dictionary: transcript words are tappable in the review (2026-11-26).

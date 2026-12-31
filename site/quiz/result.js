@@ -14,13 +14,11 @@
     if (have.indexOf('vl-' + (EN ? 'en' : 'zh')) >= 0) out.push('<a href="' + base + lv + '-vocabulary-list/" data-listen="vl" data-where="result">' + t(LEVEL + ' 词汇听读（真题考过的词）', LEVEL + ' vocabulary audio (words the real tests used)') + '</a>');
     return out.length ? '<p class="q-podcast q-listen">' + ICO_EAR + t('通勤、走路时也能学：', 'Study on the go: ') + out.join(' · ') + '</p>' : '';
   }
-  // The level's news stories (2026-12-18), after a set with reading or listening in it: most
-  // readers start a set straight away and never see the tab at the top of the page.
-  function newsLink(audio) {
-    var lv = String(LEVEL || '').toLowerCase();
+  // The level's 每日日语 (a story a day; the podcast's news until 2026-12-31), after a set with reading or listening in it:
+  // most readers start a set straight away and never see the page's row in the sidebar.
+  function dailyLink() {
     if ((' ' + (app.getAttribute('data-listen') || '') + ' ').indexOf(' news ') < 0) return '';
-    return '<a href="' + (EN ? '/' : '/zh/') + lv + (audio ? '-news-audio/' : '-news/') + '" data-listen="' + (audio ? 'news-audio' : 'news') + '" data-where="result">' +
-      (audio ? t(LEVEL + ' 日语新闻，先听再对照文字', LEVEL + ' news: listen, then check the text') : t('一篇 ' + LEVEL + ' 日语新闻（有翻译，生词点一下就能查）', 'an ' + LEVEL + ' news story (translated, tap a word to look it up)')) + '</a>';
+    return '<a href="' + (EN ? '/' : '/zh/') + String(LEVEL || '').toLowerCase() + '-news/" data-listen="news" data-where="result">' + t(LEVEL + ' 每日日语：每天一篇小故事，能读能听', LEVEL + ' daily Japanese: a short story every day, to read and to hear') + '</a>';
   }
   function podcastLine() {
     var lv = /^N[45]$/.test(LEVEL || '') ? 'N5-N4' : 'N4-N3', lvTxt = lv.replace('-', '–');
@@ -30,7 +28,7 @@
     var main = a(base + '?level=' + lv + '&' + utm, t('每天一则日语新闻（' + lvTxt + '，逐句讲解）', 'a Japanese news story every day (' + lvTxt + ', explained)'));
     var ja = a(base + 'nihongo/?' + utm, t('全日语的「日本語で聞くニュース」（N3–N2）', 'the all-Japanese 日本語で聞くニュース (N3–N2)'));
     var list = /^N[45]$/.test(LEVEL || '') ? main : /^N[12]$/.test(LEVEL || '') ? ja + t('，或', ', or ') + main : main + t('，或', ', or ') + ja;
-    var news = newsLink(true);
+    var news = dailyLink();
     // With the stories on the site itself, one link to the podcast is enough.
     if (news) list = news + t('，或播客：', ', or the podcast: ') + (/^N[12]$/.test(LEVEL || '') ? ja : main);
     return '<p class="q-podcast">' + ICO_EAR + t('继续练听力：', 'Keep listening: ') + list + '</p>';
@@ -160,7 +158,7 @@
   }
   var ICO_WAVE = ico('<path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/>'), ICO_CHAT = ico('<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>'), ICO_CHEV = ico('<path d="m9 18 6-6-6-6"/>');
   // 继续学习: the level's news, grammar audio and vocabulary audio pages that exist (#quiz-app
-  // data-listen, as listenLine / newsLink read it), each a whole card to tap. After a set with
+  // data-listen, as listenLine / dailyLink read it), each a whole card to tap. After a set with
   // listening in it the line about the podcast stays, under the cards.
   function rsMore(hasCk, askId) {
     var have = ' ' + (app.getAttribute('data-listen') || '') + ' ', lv = String(LEVEL || '').toLowerCase(), base = EN ? '/' : '/zh/', cs = [];
@@ -168,7 +166,7 @@
       return '<a class="q-go-c" href="' + base + lv + href + '" data-listen="' + key + '" data-where="result"><span class="q-go-ic">' + icon + '</span><span class="q-go-tx"><b>' + title + '</b><i>' + desc + '</i></span><span class="q-go-ar" aria-hidden="true">' + ICO_CHEV + '</span></a>';
     };
     if (/^n[1-5]$/.test(lv)) {
-      if (have.indexOf(' news ') >= 0) cs.push(card('-news/', 'news', ICO_BOOK, t('日语新闻', 'Japanese news'), t('阅读真实语境中的日语，支持翻译和查词', 'Real Japanese to read, with a translation and tap-to-look-up')));
+      if (have.indexOf(' news ') >= 0) cs.push(card('-news/', 'news', ICO_BOOK, t('每日日语', 'Daily Japanese'), t('每天一篇在日本生活的小故事，能读能听', 'A short story from life in Japan every day')));
       if (have.indexOf(' ga ') >= 0) cs.push(card('-grammar-audio/', 'ga', ICO_EAR, t('语法听读', 'Grammar audio'), t('边听边学，巩固语法知识', 'Listen as you go: every grammar point read aloud')));
       if (have.indexOf(' vl-' + (EN ? 'en' : 'zh') + ' ') >= 0) cs.push(card('-vocabulary-list/', 'vl', ICO_WAVE, t('词汇听读', 'Vocabulary audio'), t('通过听读复习真题词汇', 'Review the words past tests used, by ear')));
     }

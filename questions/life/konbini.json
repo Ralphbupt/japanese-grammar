@@ -1,0 +1,1127 @@
+{
+ "slug": "konbini",
+ "ja": "コンビニ",
+ "zh": "便利店",
+ "en": "The convenience store",
+ "nz": "结账时店员常问「温めますか」（要加热吗）、「袋はご利用ですか」（要袋子吗）。听懂这两句就不慌了。",
+ "ne": "At the till you will often hear 「温めますか」 (shall I heat it?) and 「袋はご利用ですか」 (do you need a bag?). Know these two and you are fine.",
+ "pic": "A Japanese convenience store at night seen from the street, warm light from the big windows, a bicycle parked outside, steam from a case of hot buns on the counter",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{一番|いちばん} {大切|たいせつ}な ページ",
+   "tz": "最重要的一页",
+   "te": "The most important page",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{授業|じゅぎょう}の あと、{二人|ふたり}は コンビニへ {行|い}きました。リンさんは けんさんの ノートを コピーします。",
+     "下课后，两人去了便利店。小琳要复印阿健的笔记。",
+     "After class the two went to a convenience store. Lin is going to copy Ken's notes."
+    ],
+    [
+     "女",
+     "この {機械|きかい}は {初|はじ}めてです。{最初|さいしょ}に お{金|かね}を {入|い}れますか。",
+     "这个机器我第一次用。先放钱吗？",
+     "I've never used this machine. Does the money go in first?"
+    ],
+    [
+     "男",
+     "はい。{一枚|いちまい} {十円|じゅうえん}です。ノートは ここに {置|お}いて ください。",
+     "对。一张十日元。笔记本放在这里。",
+     "Yes. It's ten yen a page. Put the notebook here."
+    ],
+    [
+     "女",
+     "はい。けんさんは {字|じ}が きれいですね。この {赤|あか}い {星|ほし}は {何|なん}ですか。",
+     "好。你的字真好看。这个红星星是什么？",
+     "OK. Your writing is beautiful, Ken. What are these red stars?"
+    ],
+    [
+     "男",
+     "{大切|たいせつ}な ところです。{星|ほし}が {三|みっ}つの ところは、{一番|いちばん} {大切|たいせつ}です。",
+     "是重要的地方。三颗星的最重要。",
+     "Those are the important parts. Three stars means most important."
+    ],
+    [
+     "女",
+     "この ページは {星|ほし}が たくさん ありますね。「{駅|えき}の {前|まえ}、みそ、{星|ほし} {三|みっ}つ。{公園|こうえん}の {隣|となり}、しお、{星|ほし} {二|ふた}つ」。……{歴史|れきし}の {授業|じゅぎょう}ですか。",
+     "这一页有好多星星啊。「车站前，味噌，三颗星。公园旁边，盐，两颗星。」……是历史课吗？",
+     "This page has lots of stars. \"In front of the station, miso, three stars. Next to the park, salt, two stars.\" … Is this from the history class?"
+    ],
+    [
+     "男",
+     "その ページは コピーしないで ください！ ラーメンの {地図|ちず}です。",
+     "那一页别复印！那是拉面地图。",
+     "Please don't copy that page! It's a ramen map."
+    ],
+    [
+     "女",
+     "{授業|じゅぎょう}の とき、かきましたか。",
+     "上课的时候画的？",
+     "Did you draw it in class?"
+    ],
+    [
+     "男",
+     "……はい。{先生|せんせい}の {話|はなし}が {長|なが}かったですから。",
+     "……嗯，因为老师讲得太长了。",
+     "… Yes. The teacher talked for so long."
+    ],
+    [
+     "",
+     "リンさんは {笑|わら}いました。そして、もう {一度|いちど} お{金|かね}を {入|い}れました。",
+     "小琳笑了，然后又放了一次钱。",
+     "Lin laughed. Then she put in some more money."
+    ],
+    [
+     "男",
+     "リンさん、それは カラーの ボタンですよ。",
+     "小琳，那是彩色的按钮哦。",
+     "Lin, that's the button for colour."
+    ],
+    [
+     "女",
+     "はい。この ページだけ、カラーで お{願|ねが}いします。",
+     "对。就这一页，我要彩色的。",
+     "Yes. Just this page, in colour, please."
+    ]
+   ],
+   "q": [
+    {
+     "q": "みそと しおの ページは {何|なん}の ページでしたか。",
+     "o": [
+      "{歴史|れきし}の {授業|じゅぎょう}",
+      "{駅|えき}の {名前|なまえ}",
+      "{料理|りょうり}の {作|つく}り{方|かた}",
+      "ラーメンの {店|みせ}の {地図|ちず}"
+     ],
+     "a": 4,
+     "x": "「ラーメンの地図です」。历史课是小琳的猜测。",
+     "xe": "「ラーメンの地図です」. The history class was only Lin's guess."
+    },
+    {
+     "q": "リンさんは {最後|さいご}に {何|なに}を しますか。",
+     "o": [
+      "{地図|ちず}の ページを カラーで コピーします",
+      "ノートを ぜんぶ カラーで コピーします",
+      "コピーを {止|や}めて ノートを {返|かえ}します",
+      "ラーメンの {店|みせ}へ けんさんと {行|い}きます"
+     ],
+     "a": 1,
+     "x": "「このページだけ、カラーでお願いします」：只有拉面地图那页印彩色。",
+     "xe": "「このページだけ、カラーでお願いします」: only the ramen map is copied in colour."
+    }
+   ],
+   "v": [
+    [
+     "授業",
+     "授業",
+     "じゅぎょう",
+     "课",
+     "class, lesson"
+    ],
+    [
+     "機械",
+     "機械",
+     "きかい",
+     "机器",
+     "machine"
+    ],
+    [
+     "初めて",
+     "初めて",
+     "はじめて",
+     "第一次",
+     "for the first time"
+    ],
+    [
+     "置いて",
+     "置く",
+     "おく",
+     "放",
+     "to put"
+    ],
+    [
+     "字",
+     "字",
+     "じ",
+     "字",
+     "letters, handwriting"
+    ],
+    [
+     "星",
+     "星",
+     "ほし",
+     "星星",
+     "star"
+    ],
+    [
+     "大切な",
+     "大切",
+     "たいせつ",
+     "重要，珍贵",
+     "important"
+    ],
+    [
+     "地図",
+     "地図",
+     "ちず",
+     "地图",
+     "map"
+    ]
+   ],
+   "g": [
+    [
+     "〜とき",
+     "lesson15#9",
+     "「授業のとき、かきましたか」＝上课的时候画的吗？名词用「の」连接「とき」。",
+     "「授業のとき、かきましたか」: did you draw it during class? A noun takes の before とき."
+    ],
+    [
+     "〜の中で一番",
+     "lesson08#3",
+     "「一番大切です」＝最重要。「一番」放在形容词前面。",
+     "「一番大切です」: the most important. 一番 stands before the adjective."
+    ],
+    [
+     "は",
+     "lesson01#2",
+     "「このページは星がたくさんあります」：用「は」先提出话题「这一页」，再说它怎么样。",
+     "「このページは星がたくさんあります」: は sets the topic, this page, and then you say something about it."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "「{大丈夫|だいじょうぶ}です」",
+   "tz": "「大丈夫です」",
+   "te": "\"I'm All Right\"",
+   "s": [
+    [
+     "",
+     "{夜|よる}{八時|はちじ}、さくらさんは、{塾|じゅく}の{帰|かえ}りにお{父|とう}さんとコンビニに{寄|よ}りました。{寒|さむ}い{夜|よる}でした。お{父|とう}さんがおでんを{買|か}いに{入|はい}って、さくらさんは{外|そと}で{待|ま}っていました。",
+     "晚上八点，小樱从补习班回家，和爸爸顺路去便利店。那天晚上很冷。爸爸进去买关东煮，小樱在外面等着。",
+     "At eight in the evening, on the way home from cram school, Sakura and her father stopped at a convenience store. It was a cold night. He went in to buy oden and she waited outside."
+    ],
+    [
+     "男",
+     "お{待|ま}たせ。おでん、{買|か}ってきたよ。あつっ、あつっ。",
+     "久等了，关东煮买来啦。烫，好烫！",
+     "Here we are. I got the oden. Ow, hot, hot!"
+    ],
+    [
+     "女",
+     "どうして{手|て}で{持|も}ってるの？ {袋|ふくろ}は？",
+     "你怎么用手端着？袋子呢？",
+     "Why are you carrying it in your hands? Where's the bag?"
+    ],
+    [
+     "男",
+     "「{袋|ふくろ}はご{利用|りよう}ですか」と{聞|き}かれて、「{大丈夫|だいじょうぶ}です」と{言|い}ったんだ。",
+     "店员问我「要袋子吗」，我说「大丈夫です」。",
+     "They asked if I wanted a bag, and I said, \"Daijobu desu.\""
+    ],
+    [
+     "女",
+     "それは、「いらない」という{意味|いみ}になるよ。",
+     "那意思就成了「不要」啊。",
+     "That means \"No, thank you.\""
+    ],
+    [
+     "男",
+     "えっ、「お{願|ねが}いします」のつもりだったのに。",
+     "咦，我本来是想说「麻烦给我」的。",
+     "Really? I meant \"Yes, please.\""
+    ],
+    [
+     "女",
+     "……もしかして、お{箸|はし}も？",
+     "……该不会筷子也？",
+     "...Don't tell me. The chopsticks too?"
+    ],
+    [
+     "男",
+     "「{大丈夫|だいじょうぶ}です」って{言|い}った。",
+     "也说了「大丈夫です」。",
+     "I said, \"Daijobu desu.\""
+    ],
+    [
+     "女",
+     "もう。どうやって{食|た}べるの？",
+     "真是的，那怎么吃啊？",
+     "Oh, Dad. How are we going to eat it?"
+    ],
+    [
+     "男",
+     "もう{一度|いちど}{行|い}ってくる。{今度|こんど}は、{全部|ぜんぶ}「お{願|ねが}いします」と{言|い}うから。",
+     "我再去一趟。这回我全都说「お願いします」。",
+     "I'll go back. This time I'll say \"Yes, please\" to everything."
+    ],
+    [
+     "",
+     "{五分後|ごふんご}、お{父|とう}さんは、{大|おお}きい{袋|ふくろ}を{持|も}って{出|で}てきました。",
+     "五分钟后，爸爸提着一个大袋子出来了。",
+     "Five minutes later he came out with a big bag."
+    ],
+    [
+     "女",
+     "お{箸|はし}、もらえた？",
+     "筷子要到了吗？",
+     "Did you get the chopsticks?"
+    ],
+    [
+     "男",
+     "もらえた。{袋|ふくろ}も、スプーンも、ストローももらった。",
+     "要到了。袋子、勺子、吸管也都拿了。",
+     "I did. And a bag, and spoons, and straws."
+    ],
+    [
+     "女",
+     "ストロー……。その{肉|にく}まんは？",
+     "吸管……那这肉包子呢？",
+     "Straws... And the steamed buns?"
+    ],
+    [
+     "男",
+     "「ご{一緒|いっしょ}に{肉|にく}まんもいかがですか」「お{願|ねが}いします」。",
+     "「要不要再来个肉包子？」「お願いします。」",
+     "\"Would you like some steamed buns with that?\" \"Yes, please.\""
+    ],
+    [
+     "女",
+     "じゃあ、この{紙|かみ}は？",
+     "那这张纸呢？",
+     "Then what's this piece of paper?"
+    ],
+    [
+     "男",
+     "{節分|せつぶん}の{巻|ま}き{寿司|ずし}の{予約|よやく}だ。{二月|にがつ}{三日|みっか}に、{六本|ろっぽん}{来|く}る。",
+     "是节分寿司卷的预订单。二月三日，六根。",
+     "An order for sushi rolls, for Setsubun. Six of them are coming on February 3."
+    ],
+    [
+     "女",
+     "{六本|ろっぽん}も！ お{父|とう}さん、そんなに{食|た}べられるの？",
+     "六根！爸，你吃得了那么多？",
+     "Six! Dad, can you eat that much?"
+    ],
+    [
+     "男",
+     "……{大丈夫|だいじょうぶ}です。",
+     "……「大丈夫です」。",
+     "...\"Daijobu desu.\""
+    ],
+    [
+     "女",
+     "それは、どっちの{意味|いみ}？",
+     "你这是哪个意思？",
+     "Which one do you mean?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうして{最初|さいしょ}に{袋|ふくろ}をもらえませんでしたか。",
+     "o": [
+      "{店|みせ}の{人|ひと}が「いらない」と{思|おも}ったから",
+      "お{父|とう}さんが「いらない」と{言|い}ったから",
+      "{店|みせ}に{袋|ふくろ}がなかったから",
+      "おでんが{熱|あつ}かったから"
+     ],
+     "a": 1,
+     "x": "爸爸说「大丈夫です」，本意是「お願いします」，但店员听成了「いらない」。他没有直接说不要。",
+     "xe": "He said 「大丈夫です」 and meant 「お願いします」, but it was taken as 「いらない」. He never said he didn't want one."
+    },
+    {
+     "q": "お{父|とう}さんは、どうして{巻|ま}き{寿司|ずし}を{予約|よやく}しましたか。",
+     "o": [
+      "さくらさんに{頼|たの}まれたから",
+      "{六本|ろっぽん}{食|た}べたかったから",
+      "お{箸|はし}をもらうためだったから",
+      "{何|なに}を{聞|き}かれても「お{願|ねが}いします」と{言|い}ったから"
+     ],
+     "a": 4,
+     "x": "他第二次进店前说「全部『お願いします』と言うから」，结果什么都答应了，连二月的寿司卷也订了。",
+     "xe": "Before going back he says 「全部『お願いします』と言うから」, so he said yes to everything, even the sushi rolls for February."
+    }
+   ],
+   "v": [
+    [
+     "塾",
+     "塾",
+     "じゅく",
+     "补习班",
+     "cram school"
+    ],
+    [
+     "寄りました",
+     "寄る",
+     "よる",
+     "顺路去",
+     "to drop in, to stop by"
+    ],
+    [
+     "袋",
+     "袋",
+     "ふくろ",
+     "袋子",
+     "bag"
+    ],
+    [
+     "ご利用",
+     "利用",
+     "りよう",
+     "使用",
+     "use"
+    ],
+    [
+     "意味",
+     "意味",
+     "いみ",
+     "意思",
+     "meaning"
+    ],
+    [
+     "お箸",
+     "箸",
+     "はし",
+     "筷子",
+     "chopsticks"
+    ],
+    [
+     "節分",
+     "節分",
+     "せつぶん",
+     "节分（立春前一天，有吃寿司卷的习惯）",
+     "the day before spring begins, when many people eat a thick sushi roll"
+    ],
+    [
+     "予約",
+     "予約",
+     "よやく",
+     "预订",
+     "booking, order in advance"
+    ]
+   ],
+   "g": [
+    [
+     "〜という",
+     "lesson25#1",
+     "「『いらない』という意味」＝「不要」这个意思。说明内容。",
+     "「『いらない』という意味」: the meaning \"I don't need it\". という gives the content."
+    ],
+    [
+     "可能形",
+     "lesson11#1",
+     "「お箸、もらえた？」「そんなに食べられるの？」＝筷子要到了吗？吃得了那么多吗？",
+     "「もらえた？」: did you manage to get them? 「食べられるの？」: can you eat that much?"
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{社長|しゃちょう}と{二人|ふたり}になったとき",
+   "tz": "和社长单独在一起的时候",
+   "te": "Alone with the president",
+   "who": {
+    "女": "{店員|てんいん}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{夜|よる}のコンビニに、{健太|けんた}さんが{走|はし}って{入|はい}ってきた。まっすぐコピー{機|き}のところへ{行|い}き、ふたを{開|あ}けて、{固|かた}まった。",
+     "晚上，健太跑进便利店，直奔复印机，掀开盖子，愣住了。",
+     "Kenta came running into a convenience store at night. He went straight to the copy machine, lifted the lid and froze."
+    ],
+    [
+     "男",
+     "すみません。さっき、ここに{紙|かみ}を{一枚|いちまい}{忘|わす}れたと{思|おも}うんですが。",
+     "不好意思，我刚才好像把一张纸忘在这儿了。",
+     "Excuse me. I think I left a sheet of paper here a while ago."
+    ],
+    [
+     "女",
+     "お{忘|わす}れ{物|もの}ですね。{何枚|なんまい}かお{預|あず}かりしております。どのような{紙|かみ}でしょうか。",
+     "您是忘了东西吧。我们保管着几张，请问是什么样的纸？",
+     "Something left behind? We're keeping a few sheets. What kind of paper was it?"
+    ],
+    [
+     "男",
+     "{手|て}で{書|か}いた{紙|かみ}です。できれば、{中|なか}は{見|み}ないでいただきたいんですが。",
+     "是手写的。可以的话，希望您别看内容……",
+     "It's handwritten. If possible, I'd rather you didn't read it."
+    ],
+    [
+     "女",
+     "{確認|かくにん}してからお{渡|わた}しすることになっておりまして……。",
+     "按规定，我们要确认之后才能交还……",
+     "I'm afraid we have to check before we hand anything over …"
+    ],
+    [
+     "男",
+     "……{一番|いちばん}{上|うえ}に、「{社長|しゃちょう}と{二人|ふたり}になったとき」と{書|か}いてあります。",
+     "……最上面写着「和社长单独在一起的时候」。",
+     "… At the top it says \"When alone with the president\"."
+    ],
+    [
+     "女",
+     "こちらですね。「{一|いち}、{天気|てんき}。{二|に}、{犬|いぬ}。{三|さん}、おなか」。",
+     "是这张吧。「一、天气。二、狗。三、肚子。」",
+     "This must be it. \"One: weather. Two: dogs. Three: stomach.\""
+    ],
+    [
+     "男",
+     "それです。エレベーターで{社長|しゃちょう}と{二人|ふたり}になると、いつも{頭|あたま}が{真|ま}っ{白|しろ}になるので。",
+     "就是它。每次在电梯里和社长单独在一起，我脑子就一片空白。",
+     "That's it. Whenever I'm alone in the lift with the president, my mind goes blank."
+    ],
+    [
+     "女",
+     "ああ、{話|はな}すことのリストなんですね。",
+     "哦，是聊天话题的清单啊。",
+     "Ah, it's a list of things to talk about."
+    ],
+    [
+     "",
+     "ほかに{客|きゃく}はいなかった。{店員|てんいん}は{紙|かみ}を{渡|わた}そうとして、もう{一度|いちど}だけ{見|み}た。",
+     "店里没有别的客人。店员正要把纸递过去，又看了一眼。",
+     "There were no other customers. The clerk was about to hand him the paper, but looked at it once more."
+    ],
+    [
+     "女",
+     "あの、{余計|よけい}なことかもしれませんが、{三番|さんばん}はやめたほうがいいと{思|おも}います。",
+     "那个，也许是我多嘴，不过第三个还是算了吧。",
+     "Um, it may be none of my business, but I'd leave out number three."
+    ],
+    [
+     "男",
+     "「おなかがすきましたね」って{言|い}うつもりなんですけど。",
+     "我是打算说「肚子饿了呢」。",
+     "I was going to say, \"I'm getting hungry, aren't you?\""
+    ],
+    [
+     "女",
+     "{慌|あわ}てると、「おなか」しか{言|い}えないかもしれませんよ。",
+     "一慌张，说不定只说得出「肚子」两个字哦。",
+     "If you panic, \"stomach\" may be the only word that comes out."
+    ],
+    [
+     "男",
+     "……{危|あぶ}なかった。あの、ちょっとだけ、{練習|れんしゅう}させてもらえませんか。",
+     "……好险。那个，能让我稍微练习一下吗？",
+     "… That was close. Um, could I practise on you, just for a moment?"
+    ],
+    [
+     "女",
+     "……どうぞ。",
+     "……请。",
+     "… Go ahead."
+    ],
+    [
+     "男",
+     "{今日|きょう}は、{寒|さむ}いですね。",
+     "今天，真冷啊。",
+     "It's cold today, isn't it?"
+    ],
+    [
+     "女",
+     "そうですね。",
+     "是啊。",
+     "Yes, it is."
+    ],
+    [
+     "",
+     "{二人|ふたり}とも、しばらく{黙|だま}っていた。",
+     "两个人都沉默了一会儿。",
+     "For a while neither of them spoke."
+    ],
+    [
+     "女",
+     "……{二番|にばん}、どうぞ。",
+     "……请说第二个。",
+     "… Number two, please."
+    ],
+    [
+     "男",
+     "い、{犬|いぬ}は、お{好|す}きですか。",
+     "狗、狗，您喜欢吗？",
+     "D-do you like dogs?"
+    ],
+    [
+     "女",
+     "{猫|ねこ}のほうが{好|す}きです。",
+     "我更喜欢猫。",
+     "I prefer cats."
+    ],
+    [
+     "男",
+     "……もう、{話|はな}すことがありません。",
+     "……我没话可说了。",
+     "… I've got nothing left to say."
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}です。エレベーターなら、もう{着|つ}いています。",
+     "没关系。要是电梯，早就到了。",
+     "That's all right. In a lift, you'd be there by now."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんが{忘|わす}れた{紙|かみ}には、{何|なに}が{書|か}いてありましたか。",
+     "o": [
+      "{社長|しゃちょう}に{渡|わた}す{手紙|てがみ}",
+      "コピー{機|き}の{使|つか}い{方|かた}",
+      "{社長|しゃちょう}と{話|はな}すことのリスト",
+      "コンビニで{買|か}う{物|もの}"
+     ],
+     "a": 3,
+     "x": "「話すことのリストなんですね」：和社长独处时聊的话题。",
+     "xe": "「話すことのリストなんですね」: topics for when he is alone with the president."
+    },
+    {
+     "q": "{店員|てんいん}は、どうして{三番|さんばん}はやめたほうがいいと{言|い}いましたか。",
+     "o": [
+      "{社長|しゃちょう}は{犬|いぬ}より{猫|ねこ}が{好|す}きだから",
+      "{慌|あわ}てると、{変|へん}な{言|い}い{方|かた}になりそうだから",
+      "コンビニの{中|なか}では{練習|れんしゅう}できないから",
+      "エレベーターの{中|なか}は{寒|さむ}いから"
+     ],
+     "a": 2,
+     "x": "「慌てると、『おなか』しか言えないかもしれませんよ」。喜欢猫的是店员自己。",
+     "xe": "「慌てると、『おなか』しか言えないかもしれませんよ」. It is the clerk who prefers cats."
+    }
+   ],
+   "v": [
+    [
+     "固まった",
+     "固まる",
+     "かたまる",
+     "僵住，凝固",
+     "to freeze, go stiff"
+    ],
+    [
+     "お預かり",
+     "預かる",
+     "あずかる",
+     "保管（别人的东西）",
+     "to keep, look after"
+    ],
+    [
+     "確認",
+     "確認",
+     "かくにん",
+     "确认",
+     "check, confirmation"
+    ],
+    [
+     "頭が真っ白になる",
+     "頭が真っ白になる",
+     "あたまがまっしろになる",
+     "脑子一片空白",
+     "one's mind goes blank"
+    ],
+    [
+     "余計",
+     "余計",
+     "よけい",
+     "多余；「余計なこと」多管闲事",
+     "unnecessary; 「余計なこと」 none of one's business"
+    ],
+    [
+     "慌てる",
+     "慌てる",
+     "あわてる",
+     "慌张",
+     "to panic, be flustered"
+    ],
+    [
+     "危なかった",
+     "危ない",
+     "あぶない",
+     "危险；「危なかった」好险",
+     "dangerous; 「危なかった」 that was close"
+    ],
+    [
+     "黙って",
+     "黙る",
+     "だまる",
+     "沉默，不说话",
+     "to fall silent"
+    ]
+   ],
+   "g": [
+    [
+     "〜ことになっている",
+     "lesson55#3",
+     "「確認してからお渡しすることになっておりまして」＝按店里规定，确认后才能交还。",
+     "「確認してからお渡しすることになっておりまして」: that is the shop's rule."
+    ],
+    [
+     "〜しか〜ない",
+     "lesson41#2",
+     "「『おなか』しか言えない」＝只说得出「おなか」。",
+     "「『おなか』しか言えない」: can say nothing but 「おなか」."
+    ],
+    [
+     "〜ようとする",
+     "lesson44#1",
+     "「渡そうとして」＝正要递过去的时候。",
+     "「渡そうとして」: just as she was about to hand it over."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "お箸は一膳で",
+   "tz": "筷子一双",
+   "te": "One pair of chopsticks",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店員|てんいん}"
+   },
+   "s": [
+    [
+     "",
+     "夜十時のコンビニ。仕事帰りの陳さんは、温めるだけの鍋が並ぶ棚の前に、もう三十分も立っていた。手に取っては戻し、手帳に何か書いている。",
+     "晚上十点的便利店。下班路上的小陈，在摆着加热即食小火锅的货架前已经站了三十分钟。她拿起来又放回去，在本子上写着什么。",
+     "A convenience store at ten at night. On her way home from work, Ms. Chen had been standing for half an hour in front of the ready-to-heat hot pots, picking one up, putting it back, writing in a notebook."
+    ],
+    [
+     "男",
+     "お客様、何かお探しでしょうか。",
+     "这位顾客，您在找什么吗？",
+     "Can I help you find something?"
+    ],
+    [
+     "女",
+     "いえ、ただ、拝見しているだけでございます。",
+     "不，我只是看看而已。",
+     "No, I'm merely looking, thank you."
+    ],
+    [
+     "男",
+     "もう三十分ほど、ご覧になっていますよね。",
+     "您已经看了三十分钟左右了吧。",
+     "You've been looking for about thirty minutes."
+    ],
+    [
+     "女",
+     "怪しい者ではございません！ お一人で鍋を買う{方|かた}が、どんなお顔でお帰りになるのか、知りたかっただけで。",
+     "我不是可疑的人！我只是想知道，一个人买火锅的人，是带着什么样的表情回家的。",
+     "I'm not a suspicious person! I only wanted to know what sort of face people have when they buy a hot pot for themselves."
+    ],
+    [
+     "男",
+     "……お客様、それは、かなり怪しいです。",
+     "……这位顾客，这相当可疑。",
+     "… Madam, that is quite suspicious."
+    ],
+    [
+     "女",
+     "申し訳ございません。実は、一人用の土鍋を作る仕事をしておりまして。",
+     "非常抱歉。其实，我的工作是做一个人用的砂锅。",
+     "I'm so sorry. The fact is, my job is to make an earthenware pot for one."
+    ],
+    [
+     "男",
+     "なんだ、そうでしたか。もう少しで、店長を呼ぶところでしたよ。",
+     "什么嘛，原来是这样。我差点就去叫店长了。",
+     "Oh, is that all! I was just about to call the manager."
+    ],
+    [
+     "女",
+     "あの、レジにいらっしゃって、何かお気づきになることはありませんか。",
+     "请问，您在收银台有没有注意到什么？",
+     "When you're at the till, is there anything you notice?"
+    ],
+    [
+     "男",
+     "そうですね……。前は、鍋を買う{方|かた}に「お箸は一膳でよろしいですか」と聞いていたんです。",
+     "这个嘛……以前，有人买火锅，我会问：「筷子一双可以吗？」",
+     "Let me see … I used to ask people buying a hot pot, \"Is one pair of chopsticks all right?\""
+    ],
+    [
+     "女",
+     "はい。私もよく聞かれます。",
+     "是的，我也常被这么问。",
+     "Yes, I often get asked that."
+    ],
+    [
+     "男",
+     "すると、皆さん、一瞬だけ黙るんですよ。寒い夜は、特に。それで、聞くのをやめました。今は「お箸、お入れしますね」とだけ。",
+     "结果，大家都会沉默那么一瞬间。寒冷的夜晚尤其如此。于是我就不问了，现在只说「筷子给您放进去了」。",
+     "And everyone goes silent, just for a second. On cold nights especially. So I stopped asking. Now I only say, \"I'll put some chopsticks in.\""
+    ],
+    [
+     "",
+     "陳さんは手帳を見た。箱に書く言葉の候補として、いちばん{上|うえ}に、太い字で「一人用」とある。しばらく眺めてから、彼女はそこに静かに線を引いた。",
+     "小陈看了看本子。作为写在包装盒上的备选文字，最上面用粗笔写着「一人用」。她端详了一会儿，默默地在上面划了一道线。",
+     "Ms. Chen looked at her notebook. At the top of a list of words for the box stood 「一人用」 (for one person), in thick letters. She gazed at it for a while, then quietly drew a line through it."
+    ],
+    [
+     "女",
+     "書かなくても、買う{方|かた}はちゃんとご存じですよね。",
+     "就算不写，买的人自己也清楚得很。",
+     "Even if we don't write it, the people who buy it know perfectly well."
+    ],
+    [
+     "男",
+     "まあ、本人が一番わかっていますからね。……それ、お買い上げでよろしいですか。",
+     "是啊，本人是最明白的。……那个，您要买吗？",
+     "Well, nobody knows it better than they do. … Will you be buying that one?"
+    ],
+    [
+     "女",
+     "あ、はい。温めてください。それから、お箸は……。",
+     "啊，是的，请帮我加热。还有，筷子……",
+     "Oh, yes. Could you heat it, please? And the chopsticks …"
+    ],
+    [
+     "男",
+     "はい、お入れしておきますね。",
+     "好的，我给您放进去。",
+     "Yes, I'll put some in."
+    ],
+    [
+     "女",
+     "一膳で！",
+     "一双！",
+     "One pair!"
+    ],
+    [
+     "",
+     "自分でも驚くほど、堂々とした声だった。すると、後ろに並んでいた会社員が、弁当を台に置きながら、負けずに言った。「僕も、一膳で」。",
+     "那声音理直气壮，连她自己都吃了一惊。这时，排在后面的一位上班族把便当放到台上，不甘示弱地说：「我也是，一双。」",
+     "It came out so boldly that she surprised herself. Then the office worker behind her put his boxed meal on the counter and, not to be outdone, said, \"One pair for me too.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "店員が箸の数を聞くのをやめたのは、なぜか。",
+     "o": [
+      "聞くと、寂しい気持ちにさせると感じたから",
+      "聞かなくても、顔を見れば数がわかるから",
+      "数を間違えて、客に叱られたことがあるから",
+      "店長に、時間がかかると注意されたから"
+     ],
+     "a": 1,
+     "x": "「皆さん、一瞬だけ黙るんですよ。寒い夜は、特に」：他察觉到这句话会触到一个人吃饭的寂寞。",
+     "xe": "「皆さん、一瞬だけ黙るんですよ。寒い夜は、特に」: he noticed that the question touched on being alone."
+    },
+    {
+     "q": "陳さんが「一人用」という字に線を引いたのは、なぜか。",
+     "o": [
+      "二人で使える土鍋に変えることにしたから",
+      "もっと太い字で書き直そうと思ったから",
+      "わざわざ箱に書く必要はないと思ったから",
+      "店員に、売れない言葉だと言われたから"
+     ],
+     "a": 3,
+     "x": "划掉后她说「書かなくても、買う方はちゃんとご存じですよね」。店员没有谈过卖得好不好。",
+     "xe": "She explains: 「書かなくても、買う方はちゃんとご存じですよね」. The clerk said nothing about what sells."
+    }
+   ],
+   "v": [
+    [
+     "棚",
+     "棚",
+     "たな",
+     "架子",
+     "shelf"
+    ],
+    [
+     "拝見して",
+     "拝見する",
+     "はいけんする",
+     "看（谦让语）",
+     "look at (humble)"
+    ],
+    [
+     "怪しい",
+     "怪しい",
+     "あやしい",
+     "可疑的",
+     "suspicious"
+    ],
+    [
+     "一膳",
+     "一膳",
+     "いちぜん",
+     "（筷子）一双",
+     "one pair (of chopsticks)"
+    ],
+    [
+     "一瞬",
+     "一瞬",
+     "いっしゅん",
+     "一瞬间",
+     "an instant"
+    ],
+    [
+     "候補",
+     "候補",
+     "こうほ",
+     "候选",
+     "candidate, option"
+    ],
+    [
+     "眺めて",
+     "眺める",
+     "ながめる",
+     "端详，眺望",
+     "gaze at"
+    ],
+    [
+     "お買い上げ",
+     "お買い上げ",
+     "おかいあげ",
+     "购买（店员用的敬语）",
+     "purchase (polite, said by shop staff)"
+    ]
+   ],
+   "g": [
+    [
+     "〜ところだった",
+     "lesson71#6",
+     "「店長を呼ぶところでした」＝差点就叫了店长。其实没有叫。",
+     "「店長を呼ぶところでした」: I very nearly called the manager, but didn't."
+    ],
+    [
+     "尊敬語：お〜になる",
+     "lesson27#3",
+     "「お帰りになる」「お気づきになる」＝回家、注意到的尊敬说法。",
+     "「お帰りになる」「お気づきになる」: the honorific pattern for going home and noticing."
+    ],
+    [
+     "〜ほど",
+     "lesson40#1",
+     "「自分でも驚くほど」＝到了连自己都吃惊的程度。",
+     "「自分でも驚くほど」: to a degree that surprised even her."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "王様の「温めますか」",
+   "tz": "国王的「需要加热吗」",
+   "te": "\"Shall I heat that?\" said the king",
+   "s": [
+    [
+     "",
+     "夜更けのコンビニで弁当を差し出すと、レジの男性が、地の底から響くような声で言った。「温めますか」。思わず、お願いします、と頭を下げてしまった。聞けば、舞台俳優だという。休憩時間に話を聞いた。",
+     "深夜的便利店，我把便当递过去，收银的男士用仿佛从地底传来的声音说：「需要加热吗？」我不由得低头说了声「拜托了」。一问才知道，他是舞台剧演员。我在他休息时采访了他。",
+     "Late at night in a convenience store I handed over my boxed meal, and the man at the till spoke in a voice that seemed to rise from the depths of the earth: \"Shall I heat that?\" \"Please,\" I said, bowing before I knew it. He turned out to be a stage actor. I talked to him during his break."
+    ],
+    [
+     "女",
+     "さっきのは、どういう役ですか。",
+     "刚才那是什么角色？",
+     "What part was that just now?"
+    ],
+    [
+     "男",
+     "国を追われた王です。来月、その役のオーディションがありまして。稽古場を借りるお金もないので、こちらで少々。",
+     "被逐出国土的国王。下个月有这个角色的试镜。我没钱租排练场，就在这儿稍微练练。",
+     "A king driven from his country. The audition's next month. I can't afford a rehearsal room, so I do a little here."
+    ],
+    [
+     "女",
+     "レジで、稽古を。",
+     "在收银台排练？",
+     "You rehearse at the till."
+    ],
+    [
+     "男",
+     "同じ{台詞|せりふ}を一晩に何十回も、毎回違う相手に言える。こんな稽古場は、ここをおいてほかにありません。「袋はご利用ですか」は恋人との別れ、「年齢確認をお願いします」は裁判官でやっています。",
+     "同一句台词一晚上能说几十遍，而且每次对象都不同。这样的排练场，除了这儿再没有第二处。「需要袋子吗」我用和恋人分手的语气，「请确认年龄」用法官的语气。",
+     "I can say the same line dozens of times a night, to a different person each time. There's no rehearsal room like it anywhere else. \"Would you like a bag?\" I do as parting from a lover, \"Please confirm your age\" as a judge."
+    ],
+    [
+     "女",
+     "お店の{方|かた}は、何もおっしゃいませんか。",
+     "店里的人没说什么吗？",
+     "Doesn't the shop object?"
+    ],
+    [
+     "男",
+     "店長には、普通に言え、と再三注意されています。でも、その普通というのが、いちばん難しい役でして。",
+     "店长再三提醒我：正常说话。可「正常」偏偏是最难演的角色。",
+     "The manager has told me time and again to say it normally. But normal is the hardest part there is."
+    ],
+    [
+     "女",
+     "お客さんの反応は、どうですか。",
+     "客人反应如何？",
+     "And the customers?"
+    ],
+    [
+     "男",
+     "皆さん、手元の携帯を見ていらっしゃいますから。ただ一人、毎晩おにぎりを一つ買われる、年配の{方|かた}がいましてね。私が王でも悪魔でも、眉ひとつ動かさない。",
+     "大家都看着手机呢。只有一位，每晚来买一个饭团的老人家。不管我演国王还是恶魔，眉毛都不动一下。",
+     "They're all looking at their phones. But there's one, an older customer who buys a single rice ball every night. King or devil, not an eyebrow moves."
+    ],
+    [
+     "女",
+     "手ごわいですね。",
+     "真难对付。",
+     "A tough audience."
+    ],
+    [
+     "男",
+     "それが去年の暮れ、父が倒れたと電話があった晩です。芝居どころではなくて、ただ、「温めますか」と言った。そうしたら、初めて顔を上げて、「今日のが、いちばんよかった」と。",
+     "去年年底，有天晚上来电话说我父亲倒下了。哪还顾得上演戏，我只是说了句「需要加热吗」。那位第一次抬起头来，说：「今天这句，最好。」",
+     "Then, late last year, the night I got a call that my father had collapsed. Acting was the last thing on my mind; I simply said, \"Shall I heat that?\" And for the first time that customer looked up. \"Tonight's was the best.\""
+    ],
+    [
+     "女",
+     "……お父さまは、その後。",
+     "……令尊后来呢？",
+     "… And your father?"
+    ],
+    [
+     "男",
+     "ただの、ぎっくり腰でした。以来、あの言い方をもう一度と思うんですが、狙うと、どうしても芝居になる。いっそ、また腰をやってくれないものかと。",
+     "只是闪了腰。从那以后我一直想再说一次那样的话，可一刻意，怎么都成了演戏。我甚至想，他要不要再闪一次腰。",
+     "Just his back. Ever since, I've been trying to say it that way again, but the moment I aim for it, it's acting. I almost wish he'd do his back in once more."
+    ],
+    [
+     "",
+     "休憩が終わり、男性はレジへ戻った。礼を言って店を出ようとした私の背に、悲痛な声が飛んできた。「お客様！」。振り返ると、すべてを失った王が、割り箸を一膳、捧げ持って立っていた。",
+     "休息结束，他回到了收银台。我道过谢正要出门，背后传来一声悲痛的呼喊：「客人！」回头一看，失去了一切的国王，正双手捧着一双一次性筷子站在那里。",
+     "His break over, he went back to the till. I thanked him and was on my way out when an anguished cry struck my back: \"Madam!\" I turned. A king who had lost everything stood there, holding out in both hands a pair of disposable chopsticks."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性がコンビニを稽古の場にしているのは、なぜか。",
+     "o": [
+      "店長に、声の大きさを褒められたから",
+      "客が、芝居を楽しみに見に来るから",
+      "同じ言葉を、大勢の相手に何度も言えるから",
+      "役の王が、店で働くという設定だから"
+     ],
+     "a": 3,
+     "x": "「同じ台詞を一晩に何十回も、毎回違う相手に言える」。店长其实让他正常说话，客人多半在看手机。",
+     "xe": "「同じ台詞を一晩に何十回も、毎回違う相手に言える」. The manager wants him to speak normally, and most customers look at their phones."
+    },
+    {
+     "q": "年配の客が「いちばんよかった」と言ったのは、どんな「温めますか」か。",
+     "o": [
+      "国を追われた王になりきって言ったもの",
+      "演じることを忘れて、ただ口にしたもの",
+      "店長の注意どおり、練習を重ねて言ったもの",
+      "父の具合を知って、明るく言おうとしたもの"
+     ],
+     "a": 2,
+     "x": "那晚「芝居どころではなくて、ただ、『温めますか』と言った」，后来一刻意，就「どうしても芝居になる」。",
+     "xe": "That night it was 「芝居どころではなくて、ただ、『温めますか』と言った」. When he aims for it, it becomes acting."
+    }
+   ],
+   "v": [
+    [
+     "夜更け",
+     "夜更け",
+     "よふけ",
+     "深夜",
+     "late at night"
+    ],
+    [
+     "国を追われた",
+     "追われる",
+     "おわれる",
+     "被赶出",
+     "to be driven out"
+    ],
+    [
+     "稽古",
+     "稽古",
+     "けいこ",
+     "排练，练习",
+     "rehearsal, practice"
+    ],
+    [
+     "台詞",
+     "台詞",
+     "せりふ",
+     "台词",
+     "a line (in a play)"
+    ],
+    [
+     "再三",
+     "再三",
+     "さいさん",
+     "再三，屡次",
+     "again and again"
+    ],
+    [
+     "眉ひとつ動かさない",
+     "眉ひとつ動かさない",
+     "まゆひとつうごかさない",
+     "面不改色",
+     "not to move an eyebrow"
+    ],
+    [
+     "手ごわい",
+     "手ごわい",
+     "てごわい",
+     "难对付的",
+     "tough, formidable"
+    ],
+    [
+     "ぎっくり腰",
+     "ぎっくり腰",
+     "ぎっくりごし",
+     "闪了腰",
+     "a strained back"
+    ],
+    [
+     "悲痛",
+     "悲痛",
+     "ひつう",
+     "悲痛",
+     "anguished"
+    ],
+    [
+     "捧げ持って",
+     "捧げ持つ",
+     "ささげもつ",
+     "双手恭敬地捧着",
+     "to hold up reverently in both hands"
+    ]
+   ],
+   "g": [
+    [
+     "〜をおいて〜ない",
+     "lesson77#1",
+     "「ここをおいてほかにありません」＝除了这里再没有别处。",
+     "「ここをおいてほかにありません」: there is nowhere but here."
+    ],
+    [
+     "〜どころではない",
+     "lesson59#5",
+     "「芝居どころではなくて」＝哪里还顾得上演戏。",
+     "「芝居どころではなくて」: in no state to act."
+    ],
+    [
+     "〜ないものか",
+     "lesson65#2",
+     "「また腰をやってくれないものか」＝要是能再闪一次就好了（说笑的愿望）。",
+     "「やってくれないものか」: if only he would. A wish, here a joking one."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{店員|てんいん}"
+   }
+  }
+ ]
+}

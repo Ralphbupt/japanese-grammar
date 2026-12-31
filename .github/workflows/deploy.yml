@@ -10,10 +10,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Daily rebuild (03:30 JST, in practice hours later: GitHub runs schedules late): /discuss/ threads posted
-  # since the last push get their own page and sitemap entry, and the podcast's new stories come in.
+  # Daily rebuild (from 00:07 JST, in practice hours later: GitHub runs schedules late): the day's 每日日语 story goes
+  # into its page and sitemap.xml, and /discuss/ threads posted since the last push get their own page.
   schedule:
-    - cron: '30 18 * * *'
+    - cron: '7 15 * * *'
 
 permissions:
   contents: read
@@ -52,16 +52,6 @@ jobs:
       - run: pip install genanki
 
       - run: npm ci
-
-      # The 新闻 tab of reading and listening: the podcast's newest stories. If this fails, the build
-      # uses the stories committed in questions/articles/.
-      - name: Bring in the podcast's latest news
-        continue-on-error: true
-        timeout-minutes: 5
-        run: |
-          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Ralphbupt/japanese-daily-news.git "$RUNNER_TEMP/podcast"
-          git -C "$RUNNER_TEMP/podcast" sparse-checkout set scripts
-          node import-articles.js "$RUNNER_TEMP/podcast"
 
       - run: npm run build
       - run: python build-anki.py

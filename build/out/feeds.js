@@ -100,7 +100,7 @@ ${levelFacts}
 - [N1 grammar checklist](${SITE}N1_grammar_list/): All ~100 N1 grammar points.` : ""}
 ${llmsWords.map((v) => `- [JLPT ${v.toUpperCase()} words to study](${SITE}${v}-words/): Every word of the level in the order to learn it, with reading, meaning, a definition in easy Japanese, an example and audio; new words each day and spaced review, free, no sign-up.`).join("\n")}
 ${llmsVocabList.map((v) => `- [JLPT ${v.toUpperCase()} vocabulary list](${SITE}${v}-vocabulary-list/): High-frequency words from real ${v.toUpperCase()} past tests (2010–2026) with readings, meanings and counts.`).join("\n")}
-${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji/): On/kun readings, meanings, example words and past-test appearances.`).join("\n")}${llmsNews.length ? "\n" + llmsNews.map((v) => `- [JLPT ${v.toUpperCase()} graded news](${SITE}${v}-news/): Short Japanese news stories adapted for ${v.toUpperCase()} learners.`).join("\n") : ""}
+${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji/): On/kun readings, meanings, example words and past-test appearances.`).join("\n")}${llmsNews.length ? "\n" + llmsNews.map((v) => `- [JLPT ${v.toUpperCase()} daily Japanese](${SITE}${v}-news/): A new short story from life in Japan every day for ${v.toUpperCase()} learners, with audio, furigana, translation, words, grammar and two questions.`).join("\n") : ""}
 
 ## Practice, mock tests and flashcards
 

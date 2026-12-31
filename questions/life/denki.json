@@ -1,0 +1,1207 @@
+{
+ "slug": "denki",
+ "ja": "{冬|ふゆ}の{電気代|でんきだい}",
+ "zh": "冬天的电费",
+ "en": "The winter electricity bill",
+ "nz": "冬天最费电的常是空调。很多人家用「こたつ」：桌子下面有暖炉，盖着被子，钻进去就不想出来。",
+ "ne": "In winter the air conditioner often uses the most power. Many homes have a kotatsu, a low table with a heater and a quilt. Once in, nobody wants to get out.",
+ "pic": "A kotatsu table with a patterned quilt in a small living room at night, mandarin oranges in a bowl, a sleeping cat half under the quilt, a paper bill without writing, frost on the window",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "リンさんの {電気代|でんきだい}",
+   "tz": "小琳的电费",
+   "te": "Lin's electricity bill",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の {夜|よる}、{外|そと}は とても {寒|さむ}いです。けんさんと リンさんは こたつに {入|はい}って います。けんさんは {小|ちい}さい {紙|かみ}を {見|み}て います。",
+     "星期三晚上，外面很冷。阿健和小琳窝在被炉里。阿健在看一张小纸片。",
+     "On Wednesday evening it is very cold outside. Ken and Lin are sitting at the kotatsu. Ken is looking at a small piece of paper."
+    ],
+    [
+     "男",
+     "{先月|せんげつ}の {電気代|でんきだい}は {一万二千円|いちまんにせんえん}です。{高|たか}いですね。",
+     "上个月的电费是一万两千日元，好贵啊。",
+     "Last month's electricity was twelve thousand yen. That's a lot."
+    ],
+    [
+     "女",
+     "{私|わたし}は {三千円|さんぜんえん}でしたよ。",
+     "我是三千。",
+     "Mine was three thousand."
+    ],
+    [
+     "男",
+     "{三千円|さんぜんえん}！ {部屋|へや}は {寒|さむ}くないですか。",
+     "三千！房间不冷吗？",
+     "Three thousand! Isn't your room cold?"
+    ],
+    [
+     "女",
+     "{寒|さむ}いですよ。エアコンを {使|つか}いませんから。",
+     "冷啊，我不开空调。",
+     "It is. I don't use the heater."
+    ],
+    [
+     "男",
+     "じゃあ、{服|ふく}を たくさん {着|き}て いますか。",
+     "那你穿很多衣服？",
+     "Then do you wear a lot of clothes?"
+    ],
+    [
+     "女",
+     "いいえ。{毎日|まいにち}、{暖|あたた}かい {所|ところ}に いますから。{宿題|しゅくだい}を したり、テレビを {見|み}たり します。",
+     "不。我每天都待在暖和的地方，写写作业，看看电视。",
+     "No. I'm in a warm place every day. I do my homework there and watch TV."
+    ],
+    [
+     "男",
+     "いい {所|ところ}ですね。{図書館|としょかん}ですか。",
+     "真是好地方。图书馆吗？",
+     "Sounds nice. The library?"
+    ],
+    [
+     "女",
+     "{図書館|としょかん}に テレビは ありませんよ。",
+     "图书馆可没有电视。",
+     "There's no TV at the library."
+    ],
+    [
+     "男",
+     "{友|とも}だちの {家|いえ}ですか。",
+     "朋友家？",
+     "A friend's place?"
+    ],
+    [
+     "女",
+     "はい。{大|おお}きい こたつが あります。",
+     "对，那儿有个大被炉。",
+     "Yes. There's a big kotatsu."
+    ],
+    [
+     "",
+     "けんさんは こたつを {見|み}ました。リンさんを {見|み}ました。それから、もう {一度|いちど} {紙|かみ}を {見|み}ました。",
+     "阿健看看被炉，看看小琳，然后又看了一眼那张纸。",
+     "Ken looked at the kotatsu. He looked at Lin. Then he looked at the paper once more."
+    ],
+    [
+     "男",
+     "……リンさん。",
+     "……小琳。",
+     "… Lin."
+    ],
+    [
+     "女",
+     "はい。みかんを どうぞ。",
+     "在。请吃橘子。",
+     "Yes? Have a mandarin."
+    ],
+    [
+     "男",
+     "これは {電気代|でんきだい}ですか。",
+     "这是电费吗？",
+     "Is this for the electricity?"
+    ],
+    [
+     "女",
+     "はい、{先月|せんげつ}のです。{今月|こんげつ}は いちごを {持|も}って {来|き}ますね。",
+     "对，是上个月的。这个月我带草莓来。",
+     "Yes, for last month. I'll bring strawberries for this one."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんの {電気代|でんきだい}は どうして {安|やす}いですか。",
+     "o": [
+      "{毎日|まいにち} けんさんの {部屋|へや}に いますから",
+      "{服|ふく}を たくさん {着|き}て いますから",
+      "{毎日|まいにち} {図書館|としょかん}に いますから",
+      "{新|あたら}しい エアコンを {使|つか}いますから"
+     ],
+     "a": 1,
+     "x": "她白天晚上都在「大きいこたつ」那里，而那正是阿健的被炉。图书馆、多穿衣服都被她否定了。",
+     "xe": "She spends her days at the 「大きいこたつ」, and that is Ken's. She says no to the library and to extra clothes."
+    },
+    {
+     "q": "リンさんは どうして みかんを {持|も}って {来|き}ましたか。",
+     "o": [
+      "テレビが {見|み}たいですから",
+      "{友|とも}だちが {好|す}きですから",
+      "{先月|せんげつ}の {電気代|でんきだい}ですから",
+      "いちごが ありませんから"
+     ],
+     "a": 3,
+     "x": "「これは電気代ですか」「はい、先月のです」。草莓是下一次，付这个月的。",
+     "xe": "「これは電気代ですか」「はい、先月のです」. The strawberries come next, for this month."
+    }
+   ],
+   "v": [
+    [
+     "電気代",
+     "電気代",
+     "でんきだい",
+     "电费",
+     "electricity bill"
+    ],
+    [
+     "先月",
+     "先月",
+     "せんげつ",
+     "上个月",
+     "last month"
+    ],
+    [
+     "使いません",
+     "使う",
+     "つかう",
+     "使用",
+     "to use"
+    ],
+    [
+     "宿題",
+     "宿題",
+     "しゅくだい",
+     "作业",
+     "homework"
+    ],
+    [
+     "暖かい",
+     "暖かい",
+     "あたたかい",
+     "暖和",
+     "warm"
+    ],
+    [
+     "服",
+     "服",
+     "ふく",
+     "衣服",
+     "clothes"
+    ],
+    [
+     "今月",
+     "今月",
+     "こんげつ",
+     "这个月",
+     "this month"
+    ],
+    [
+     "こたつ",
+     "こたつ",
+     "こたつ",
+     "被炉（带暖气的矮桌）",
+     "low table with a heater"
+    ]
+   ],
+   "g": [
+    [
+     "〜たり〜たりする",
+     "lesson07#3",
+     "「宿題をしたり、テレビを見たりします」：从做的事里举出几件。",
+     "「宿題をしたり、テレビを見たりします」: names a few of the things you do."
+    ],
+    [
+     "い形容词（否定）",
+     "lesson08#1",
+     "「寒くないですか」＝不冷吗？",
+     "「寒くないですか」: isn't it cold?"
+    ],
+    [
+     "の（省略名词）",
+     "lesson02#4",
+     "「先月のです」＝是上个月的（电费）。「の」后面的名词可以省略。",
+     "「先月のです」: it's last month's. The noun after の can be left out."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "こたつの{勝負|しょうぶ}",
+   "tz": "被炉对决",
+   "te": "The Kotatsu Duel",
+   "s": [
+    [
+     "",
+     "{電気代|でんきだい}の{紙|かみ}を{見|み}て、お{父|とう}さんは{静|しず}かになりました。その{夜|よる}から、{二人|ふたり}は、こたつのある{部屋|へや}だけで{過|す}ごすことになりました。ほかの{部屋|へや}の{暖房|だんぼう}は、{全部|ぜんぶ}{消|け}しました。",
+     "看了电费单，爸爸沉默了。从那天晚上起，两人只在有被炉的房间里待着。其他房间的暖气全都关了。",
+     "When Dad saw the electricity bill, he went quiet. From that evening they were to live only in the room with the kotatsu, the heated table. All the other heating was turned off."
+    ],
+    [
+     "男",
+     "ああ、{暖|あたた}かい。もう{出|で}られないな。",
+     "啊，真暖和。再也出不去了。",
+     "Ah, it's warm. I'll never get out again."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、みかんがなくなったよ。",
+     "爸，橘子没了。",
+     "Dad, we're out of mandarins."
+    ],
+    [
+     "男",
+     "{台所|だいどころ}にあるだろう。",
+     "厨房里有吧。",
+     "There are some in the kitchen."
+    ],
+    [
+     "女",
+     "{取|と}ってきて。",
+     "你去拿。",
+     "Go and get them."
+    ],
+    [
+     "男",
+     "さくらのほうが{若|わか}いよ。",
+     "你比较年轻。",
+     "You're younger."
+    ],
+    [
+     "女",
+     "お{父|とう}さんのほうが、{台所|だいどころ}に{近|ちか}い。",
+     "你离厨房比较近。",
+     "You're nearer to the kitchen."
+    ],
+    [
+     "男",
+     "じゃあ、{先|さき}にこたつから{出|で}た{人|ひと}が{負|ま}けだ。{負|ま}けた{人|ひと}が、みかんも、お{茶|ちゃ}も{持|も}ってくる。",
+     "那好，谁先出被炉就算谁输。输的人把橘子和茶都拿来。",
+     "All right, whoever leaves the kotatsu first loses. The loser brings the mandarins, and the tea."
+    ],
+    [
+     "女",
+     "いいよ。{絶対|ぜったい}に{出|で}ないから。",
+     "行啊。我绝对不出去。",
+     "Fine. I'm not getting out, ever."
+    ],
+    [
+     "",
+     "{十分後|じゅっぷんご}、{玄関|げんかん}のベルが{鳴|な}りました。{二人|ふたり}は、{動|うご}きません。",
+     "十分钟后，门铃响了。两人都不动。",
+     "Ten minutes later the doorbell rang. Neither of them moved."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、お{客|きゃく}さん。",
+     "爸，有客人。",
+     "Dad, there's someone at the door."
+    ],
+    [
+     "男",
+     "さくらの{友|とも}だちかもしれないよ。",
+     "说不定是你的朋友呢。",
+     "It might be a friend of yours."
+    ],
+    [
+     "",
+     "ベルが、もう{一度|いちど}{鳴|な}りました。{外|そと}から、「お{荷物|にもつ}でーす」という{声|こえ}が{聞|き}こえました。",
+     "门铃又响了一次。外面传来喊声：「有您的包裹——」",
+     "The bell rang again. A voice outside called, \"Parcel for you!\""
+    ],
+    [
+     "女",
+     "……もう！",
+     "……真是的！",
+     "...Oh, honestly!"
+    ],
+    [
+     "",
+     "さくらさんは、{玄関|げんかん}に{走|はし}っていって、{重|おも}そうな{箱|はこ}を{持|も}って{戻|もど}ってきました。",
+     "小樱跑到门口，抱着一个看起来很重的箱子回来了。",
+     "Sakura ran to the door and came back with a heavy-looking box."
+    ],
+    [
+     "男",
+     "はい、さくらの{負|ま}け。みかん、お{願|ねが}いします。",
+     "好，你输了。橘子，拜托啦。",
+     "You lose, Sakura. Mandarins, please."
+    ],
+    [
+     "女",
+     "いいよ。……おじさんから、みかん、{十|じゅっ}キロ。",
+     "好啊……叔叔寄来的橘子，十公斤。",
+     "Sure... Ten kilos of mandarins, from Uncle."
+    ],
+    [
+     "男",
+     "おっ、ちょうどよかった。{一|ひと}つちょうだい。",
+     "哦，来得正好。给我一个。",
+     "Oh, just in time. Give me one."
+    ],
+    [
+     "女",
+     "これは、{寒|さむ}い{玄関|げんかん}まで{行|い}った{人|ひと}のみかん。お{父|とう}さんのは、{台所|だいどころ}。",
+     "这是给跑去冷冰冰的门口的人吃的。你的在厨房。",
+     "These are for the person who went out to the cold hall. Yours are in the kitchen."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{箱|はこ}を{見|み}て、{台所|だいどころ}のほうを{見|み}て、ゆっくり{立|た}ち{上|あ}がりました。",
+     "爸爸看看箱子，又看看厨房的方向，慢慢地站了起来。",
+     "Dad looked at the box, looked towards the kitchen, and slowly got up."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どうしてこたつから{出|で}ましたか。",
+     "o": [
+      "みかんを{取|と}りに{行|い}きたかったから",
+      "{荷物|にもつ}を{受|う}け{取|と}らなければならなかったから",
+      "お{父|とう}さんに「{若|わか}い」と{言|い}われたから",
+      "{友|とも}だちが{来|き}たから"
+     ],
+     "a": 2,
+     "x": "外面喊「お荷物でーす」，再不去送货的人就走了。说是朋友只是爸爸的借口。",
+     "xe": "Someone calls 「お荷物でーす」, and somebody has to take it. The friend was only Dad's excuse."
+    },
+    {
+     "q": "お{父|とう}さんは、{最後|さいご}にどうして{立|た}ちましたか。",
+     "o": [
+      "お{客|きゃく}さんが{来|き}たから",
+      "おじさんに{電話|でんわ}をするから",
+      "こたつが{熱|あつ}くなったから",
+      "{自分|じぶん}のみかんを{取|と}りに{行|い}くから"
+     ],
+     "a": 4,
+     "x": "小樱说箱子里的是她的，「お父さんのは、台所」，他只好自己去厨房拿。",
+     "xe": "Sakura says that the ones in the box are hers, 「お父さんのは、台所」, so he has to go and get his own."
+    }
+   ],
+   "v": [
+    [
+     "電気代",
+     "電気代",
+     "でんきだい",
+     "电费",
+     "electricity bill, cost of electricity"
+    ],
+    [
+     "こたつ",
+     "こたつ",
+     "こたつ",
+     "被炉（带取暖器和被子的矮桌）",
+     "low table with a heater and a quilt"
+    ],
+    [
+     "過ごす",
+     "過ごす",
+     "すごす",
+     "度过",
+     "to spend (time)"
+    ],
+    [
+     "暖房",
+     "暖房",
+     "だんぼう",
+     "暖气",
+     "heating"
+    ],
+    [
+     "消しました",
+     "消す",
+     "けす",
+     "关掉",
+     "to turn off"
+    ],
+    [
+     "若い",
+     "若い",
+     "わかい",
+     "年轻",
+     "young"
+    ],
+    [
+     "負け",
+     "負け",
+     "まけ",
+     "输",
+     "defeat, losing"
+    ],
+    [
+     "お客さん",
+     "お客さん",
+     "おきゃくさん",
+     "客人",
+     "visitor"
+    ],
+    [
+     "立ち上がりました",
+     "立ち上がる",
+     "たちあがる",
+     "站起来",
+     "to stand up"
+    ]
+   ],
+   "g": [
+    [
+     "〜ことになる",
+     "lesson22#2",
+     "「過ごすことになりました」＝结果就变成了那样过。不强调是谁的决定。",
+     "「過ごすことになりました」: it came about that they would live there."
+    ],
+    [
+     "〜のほうが（比较）",
+     "lesson08#3",
+     "「さくらのほうが若い」＝还是小樱年轻。两者相比。",
+     "「さくらのほうが若い」: you are the younger one of us two."
+    ],
+    [
+     "〜という",
+     "lesson25#1",
+     "「『お荷物でーす』という声」＝喊着「お荷物でーす」的声音。",
+     "「『お荷物でーす』という声」: a voice saying \"parcel\"."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{冬|ふゆ}の{電気|でんき}{代|だい}",
+   "tz": "冬天的电费",
+   "te": "The winter electricity bill",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の{夜|よる}、{美咲|みさき}さんは{自分|じぶん}の{部屋|へや}で、{電気代|でんきだい}のお{知|し}らせを{見|み}ていた。{隣|となり}に{座|すわ}っている{健太|けんた}さんは、{部屋|へや}の{中|なか}なのに、コートを{脱|ぬ}ごうとしない。",
+     "星期三晚上，美咲在自己的房间里看着电费通知单。坐在旁边的健太明明在屋里，却不肯脱大衣。",
+     "On Wednesday evening Misaki was in her flat, looking at the electricity bill. Beside her sat Kenta, who would not take off his coat although they were indoors."
+    ],
+    [
+     "女",
+     "おかしいな。{先月|せんげつ}の{二倍|にばい}だって。{無駄|むだ}には{使|つか}ってないのに。",
+     "奇怪。说是上个月的两倍。我又没浪费。",
+     "That's strange. It's twice last month's. And I don't waste any."
+    ],
+    [
+     "男",
+     "それより、どうして、こんなに{寒|さむ}いの？",
+     "先不说这个，怎么这么冷？",
+     "Never mind that. Why is it so cold in here?"
+    ],
+    [
+     "女",
+     "{冬|ふゆ}の{部屋|へや}は、こういうものでしょう？",
+     "冬天的屋子不就是这样吗？",
+     "Isn't that how rooms are in winter?"
+    ],
+    [
+     "男",
+     "{外|そと}のほうが{暖|あたた}かいよ。エアコンは？",
+     "外面还暖和些。空调呢？",
+     "It's warmer outside. What about the air conditioner?"
+    ],
+    [
+     "女",
+     "{朝|あさ}からつけっぱなし。そのほうが{安|やす}いって{聞|き}いたから。",
+     "从早上一直开着。听说这样更省钱。",
+     "On since this morning. I heard it's cheaper to leave it running."
+    ],
+    [
+     "男",
+     "……ずっとついていて、この{寒|さむ}さ？",
+     "……一直开着，还这么冷？",
+     "… It's been on all day, and it's this cold?"
+    ],
+    [
+     "女",
+     "うん。だから、{帽子|ぼうし}をかぶって{寝|ね}てる。",
+     "嗯。所以我戴着帽子睡觉。",
+     "Yes. That's why I sleep with a hat on."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは{立|た}ち{上|あ}がり、{探偵|たんてい}のように{部屋|へや}を{調|しら}べ{始|はじ}めた。{窓|まど}は{閉|し}まっている。ドアも{閉|し}まっている。エアコンの{下|した}に{手|て}を{出|だ}すと、{冷|つめ}たい{風|かぜ}が{吹|ふ}いてきた。",
+     "健太站起来，像侦探一样检查起房间。窗户关着，门也关着。把手伸到空调下面，吹来的是冷风。",
+     "Kenta stood up and began to search the room like a detective. The window was shut. The door was shut. When he held his hand under the air conditioner, a cold wind blew on it."
+    ],
+    [
+     "男",
+     "{美咲|みさき}、リモコンを{見|み}せて。",
+     "美咲，遥控器给我看看。",
+     "Misaki, show me the remote."
+    ],
+    [
+     "女",
+     "はい。{店|みせ}を{出|だ}すお{金|かね}をためたいから、{十八度|じゅうはちど}にしてあるの。",
+     "给。我想攒开店的钱，所以设的是十八度。",
+     "Here. I'm saving up for my shop, so it's set to eighteen degrees."
+    ],
+    [
+     "男",
+     "{温度|おんど}の{上|うえ}に、{何|なん}て{書|か}いてある？",
+     "温度上面写着什么？",
+     "What does it say above the temperature?"
+    ],
+    [
+     "女",
+     "……{冷房|れいぼう}。",
+     "……制冷。",
+     "… \"Cooling\"."
+    ],
+    [
+     "男",
+     "{冷房|れいぼう}だね。",
+     "是制冷呢。",
+     "Cooling."
+    ],
+    [
+     "女",
+     "ということは、{私|わたし}は、{一月|いちがつ}に……。",
+     "这么说，我在一月份……",
+     "So you mean, in January, I …"
+    ],
+    [
+     "男",
+     "{高|たか}いお{金|かね}を{払|はら}って、{部屋|へや}を{冷|ひ}やしてたんだ。",
+     "花了大价钱，给屋子降温。",
+     "You've been paying good money to cool your room."
+    ],
+    [
+     "",
+     "{健太|けんた}さんがボタンを{押|お}すと、やがて{暖|あたた}かい{風|かぜ}が{出|で}てきた。{美咲|みさき}さんは、しばらく{何|なに}も{言|い}わなかった。",
+     "健太按下按钮，不久就吹出了暖风。美咲好一会儿没说话。",
+     "Kenta pressed a button, and before long warm air came out. For a while Misaki said nothing."
+    ],
+    [
+     "女",
+     "{暖|あたた}かい……。{冬|ふゆ}って、こんなに{暖|あたた}かかったんだ。",
+     "好暖和……。原来冬天这么暖和。",
+     "It's warm … I never knew winter was this warm."
+    ],
+    [
+     "男",
+     "{美咲|みさき}でも、こんな{失敗|しっぱい}をするんだね。{今日|きょう}は、いい{日|ひ}だなあ。",
+     "原来你也会犯这种错啊。今天真是个好日子。",
+     "So even you make mistakes like this. What a lovely day."
+    ],
+    [
+     "女",
+     "……だれにも{言|い}わないで。",
+     "……不许告诉别人。",
+     "… Don't tell anyone."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、コートを{脱|ぬ}ぎかけて、ふと{手|て}を{止|と}めた。",
+     "健太大衣脱到一半，忽然停住了手。",
+     "Kenta had his coat half off when he suddenly stopped."
+    ],
+    [
+     "男",
+     "……ねえ。{夏|なつ}は、{何|なに}になってたの？",
+     "……喂。夏天的时候，设的是什么？",
+     "… Wait. What was it set to in summer?"
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、{長|なが}い{間|あいだ}、{黙|だま}っていた。",
+     "美咲沉默了很久。",
+     "For a long while Misaki said nothing."
+    ],
+    [
+     "女",
+     "……{去年|きょねん}の{夏|なつ}は、すごく{暑|あつ}かったよね。",
+     "……去年夏天，真的特别热，对吧。",
+     "… It was a terribly hot summer last year, wasn't it?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美咲|みさき}さんの{部屋|へや}は、どうして{寒|さむ}かったのですか。",
+     "o": [
+      "{窓|まど}が{開|あ}いたままだったから",
+      "{電気|でんき}{代|だい}を{払|はら}っていなかったから",
+      "エアコンがついていなかったから",
+      "エアコンが{冷房|れいぼう}になっていたから"
+     ],
+     "a": 4,
+     "x": "遥控器上写着「冷房」，一直在给屋子降温。窗户是关着的，空调也一直开着。",
+     "xe": "The remote said 「冷房」: it had been cooling the room. The window was shut and the machine was on."
+    },
+    {
+     "q": "{最後|さいご}の{言葉|ことば}から、どんなことが{考|かんが}えられますか。",
+     "o": [
+      "{去年|きょねん}の{夏|なつ}は、{暖房|だんぼう}をつけていたかもしれない",
+      "{去年|きょねん}の{夏|なつ}は、エアコンを{使|つか}わなかった",
+      "{去年|きょねん}の{夏|なつ}は、{電気|でんき}{代|だい}が{安|やす}かった",
+      "{去年|きょねん}の{夏|なつ}は、いつもより{涼|すず}しかった"
+     ],
+     "a": 1,
+     "x": "健太问「夏は、何になってたの？」，她沉默之后说「すごく暑かった」：恐怕夏天开的是制热。",
+     "xe": "Asked 「夏は、何になってたの？」 she is silent, then says 「すごく暑かった」: in summer it was probably on heating."
+    }
+   ],
+   "v": [
+    [
+     "電気代",
+     "電気代",
+     "でんきだい",
+     "电费",
+     "electricity bill"
+    ],
+    [
+     "無駄",
+     "無駄",
+     "むだ",
+     "浪费，白费",
+     "waste"
+    ],
+    [
+     "探偵",
+     "探偵",
+     "たんてい",
+     "侦探",
+     "detective"
+    ],
+    [
+     "吹いて",
+     "吹く",
+     "ふく",
+     "（风）吹",
+     "to blow"
+    ],
+    [
+     "温度",
+     "温度",
+     "おんど",
+     "温度",
+     "temperature"
+    ],
+    [
+     "冷房",
+     "冷房",
+     "れいぼう",
+     "冷气，制冷",
+     "air conditioning, cooling"
+    ],
+    [
+     "冷やして",
+     "冷やす",
+     "ひやす",
+     "使变冷，冷却",
+     "to cool, chill"
+    ],
+    [
+     "失敗",
+     "失敗",
+     "しっぱい",
+     "失败，出错",
+     "mistake, failure"
+    ],
+    [
+     "脱ぎ",
+     "脱ぐ",
+     "ぬぐ",
+     "脱",
+     "to take off (clothes)"
+    ]
+   ],
+   "g": [
+    [
+     "〜っぱなし",
+     "lesson49#3",
+     "「つけっぱなし」＝一直开着不关。",
+     "「つけっぱなし」: left on all the time."
+    ],
+    [
+     "〜かけ",
+     "lesson42#6",
+     "「脱ぎかけて」＝脱到一半。",
+     "「脱ぎかけて」: half out of it."
+    ],
+    [
+     "〜ものだ",
+     "lesson56#5",
+     "「こういうものでしょう？」＝本来就是这样吧？",
+     "「こういうものでしょう？」: isn't that just how it is?"
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "五分だけのこたつ",
+   "tz": "只坐五分钟的被炉",
+   "te": "Five minutes at the kotatsu",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{電器屋|でんきや}の{主人|しゅじん}"
+   },
+   "s": [
+    [
+     "女",
+     "すみません。電気代がかからない暖房を、探しているんですが。",
+     "您好，我想找一种不费电的取暖设备。",
+     "Excuse me. I'm looking for a heater that doesn't use much electricity."
+    ],
+    [
+     "",
+     "夜の商店街の、小さな電器屋。主人は、店の真ん中に置いたこたつに入ったまま、片手だけ上げて客を迎えた。",
+     "夜晚商店街上的一家小电器店。老板坐在摆在店中央的被炉里，只举起一只手迎接客人。",
+     "A small electrical shop in the shopping street, at night. The owner, sitting at a kotatsu in the middle of the shop, greeted his customer by raising one hand."
+    ],
+    [
+     "男",
+     "それなら、これだね。こたつ。部屋じゅうを暖めるより、ずっと安いよ。",
+     "那就是它了，被炉。比起把整个房间弄暖和，便宜多了。",
+     "Then this is what you want. A kotatsu. It's far cheaper than heating the whole room."
+    ],
+    [
+     "女",
+     "安いに越したことはないんですが……。こたつを買うと、何もできなくなると伺いました。",
+     "便宜当然最好……。不过我听说，买了被炉就什么都干不成了。",
+     "The cheaper the better, of course … But I've heard that once you buy a kotatsu, you never get anything done."
+    ],
+    [
+     "男",
+     "ただの噂だよ。私は一日じゅう入ってるけど、ちゃんと働いてる。",
+     "那只是谣传。我整天都坐在里面，照样好好干活。",
+     "That's only a rumour. I'm in it all day, and I get my work done."
+    ],
+    [
+     "",
+     "そこへ、電球を買いに客が来た。主人は座ったまま、長い棒で棚の電球を引き寄せ、棒の先のかごで代金を受け取った。見事な腕前だった。",
+     "这时，来了一位买灯泡的客人。老板坐着没动，用一根长棍把架上的灯泡勾过来，又用棍子一头的篮子收了钱。真是一手绝活。",
+     "Just then a customer came in for a light bulb. Without getting up, the owner drew one from the shelf with a long pole, and took the money in a basket on the end of it. It was masterly."
+    ],
+    [
+     "女",
+     "……ご主人。最後にお立ちになったのは、いつですか。",
+     "……老板，您最后一次站起来是什么时候？",
+     "… When did you last stand up?"
+    ],
+    [
+     "男",
+     "昼には立ったよ。……いや、あれは、昨日か。",
+     "中午站过啊。……不对，那是昨天。",
+     "I stood up at noon. … No, that was yesterday."
+    ],
+    [
+     "女",
+     "噂は、本当なんですね。",
+     "看来传言是真的。",
+     "So the rumour is true."
+    ],
+    [
+     "男",
+     "まあまあ。五分だけ、入ってごらんよ。買わなくていいから。",
+     "别急嘛。就坐五分钟试试，不买也行。",
+     "Now, now. Just try it for five minutes. You needn't buy it."
+    ],
+    [
+     "女",
+     "五分だけですよ。……あ。……ああ。",
+     "就五分钟哦。……啊。……啊啊。",
+     "Only five minutes. … Oh. … Ohh."
+    ],
+    [
+     "",
+     "みかんが出た。商店街の昔の話が出た。主人の孫が、初めて逆上がりに挑戦した話が始まった。そのとき、店の時計が九時を打った。",
+     "橘子端出来了，商店街的往事聊起来了，老板的孙子第一次挑战单杠翻身的故事也开始了。就在这时，店里的钟敲了九下。",
+     "Mandarins appeared. Stories of the street in the old days appeared. The tale of his grandchild's first attempt at a backward circle on the bar began. And then the shop clock struck nine."
+    ],
+    [
+     "女",
+     "九時！ 一時間半も、たっています！",
+     "九点！都过了一个半小时了！",
+     "Nine! It's been an hour and a half!"
+    ],
+    [
+     "男",
+     "おかしいな。五分のはずなんだが。",
+     "奇怪，应该才五分钟啊。",
+     "That's odd. It should be five minutes."
+    ],
+    [
+     "女",
+     "いけません。これを買ったら、春まで仕事が進みません。ほかに、何かございませんか。",
+     "不行。买了它，到春天工作都不会有进展。还有别的吗？",
+     "This won't do. If I buy this, I'll get no work done till spring. Is there anything else?"
+    ],
+    [
+     "男",
+     "じゃあ、これ。湯たんぽ。お湯を入れるだけだから、コンセントも要らない。",
+     "那就这个，热水袋。灌上热水就行，连插座都不用。",
+     "Then this. A hot-water bottle. You just fill it with hot water. You don't even need a socket."
+    ],
+    [
+     "",
+     "陳さんは湯たんぽを抱えて、急いで帰っていった。ところが、二日後の夜、また店の戸が開いた。",
+     "小陈抱着热水袋匆匆回去了。可是两天后的晚上，店门又开了。",
+     "Hugging the hot-water bottle, Ms. Chen hurried home. But two nights later the shop door opened again."
+    ],
+    [
+     "男",
+     "おや。湯たんぽ、だめだったかい。",
+     "哎哟，热水袋不好用吗？",
+     "Hello. Was the hot-water bottle no good?"
+    ],
+    [
+     "女",
+     "いえ、とても暖かいです。ただ、その……お孫さんが、逆上がりができたかどうか、伺っていなかったものですから。",
+     "不，很暖和。只是，那个……您孙子到底翻上去了没有，我还没听您说呢。",
+     "No, it's lovely and warm. It's only … you hadn't told me whether your grandchild managed it."
+    ],
+    [
+     "男",
+     "なるほど。",
+     "原来如此。",
+     "I see."
+    ],
+    [
+     "",
+     "主人は、こたつ布団の{端|はし}を、黙って持ち上げた。",
+     "老板默默地掀起了被炉被子的一角。",
+     "Without a word he lifted the edge of the kotatsu quilt."
+    ],
+    [
+     "男",
+     "あんた、一番電気代のかからない方法を、見つけたね。",
+     "你啊，找到了最省电费的办法。",
+     "You've found the way that uses least electricity of all."
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんが、こたつを買わなかったのは、なぜか。",
+     "o": [
+      "思っていたより、値段が高かったから",
+      "部屋が狭くて、置く場所がなかったから",
+      "入ると出られなくなり、仕事が進まないから",
+      "湯たんぽのほうが、暖かかったから"
+     ],
+     "a": 3,
+     "x": "「これを買ったら、春まで仕事が進みません」。她坐进去一个半小时都没出来。",
+     "xe": "「これを買ったら、春まで仕事が進みません」. She had just spent an hour and a half in it."
+    },
+    {
+     "q": "主人の言う「一番電気代のかからない方法」とは、何か。",
+     "o": [
+      "店のこたつに、入りに来ること",
+      "湯たんぽを、毎晩使うこと",
+      "部屋で、体を動かすこと",
+      "夜は、早く寝てしまうこと"
+     ],
+     "a": 1,
+     "x": "她拿孙子的故事当借口又来了，老板掀起被子请她坐。用店里的被炉，自己家就不花电费。",
+     "xe": "The grandchild is her excuse. If she comes and sits at the shop's kotatsu, she pays for no electricity at all."
+    }
+   ],
+   "v": [
+    [
+     "暖房",
+     "暖房",
+     "だんぼう",
+     "暖气，取暖设备",
+     "heating"
+    ],
+    [
+     "噂",
+     "噂",
+     "うわさ",
+     "传言",
+     "rumour"
+    ],
+    [
+     "電球",
+     "電球",
+     "でんきゅう",
+     "灯泡",
+     "light bulb"
+    ],
+    [
+     "引き寄せ",
+     "引き寄せる",
+     "ひきよせる",
+     "拉到身边",
+     "draw towards one"
+    ],
+    [
+     "腕前",
+     "腕前",
+     "うでまえ",
+     "本领，手艺",
+     "skill"
+    ],
+    [
+     "逆上がり",
+     "逆上がり",
+     "さかあがり",
+     "（单杠）翻身上杠",
+     "backward circle on a bar"
+    ],
+    [
+     "挑戦",
+     "挑戦",
+     "ちょうせん",
+     "挑战，尝试",
+     "attempt, challenge"
+    ],
+    [
+     "湯たんぽ",
+     "湯たんぽ",
+     "ゆたんぽ",
+     "热水袋",
+     "hot-water bottle"
+    ]
+   ],
+   "g": [
+    [
+     "〜に越したことはない",
+     "lesson70#4",
+     "「安いに越したことはない」＝便宜当然最好。",
+     "「安いに越したことはない」: the cheaper the better, of course."
+    ],
+    [
+     "〜てごらん",
+     "lesson54#4",
+     "「入ってごらんよ」＝进来试试嘛。对晚辈或亲近的人用。",
+     "「入ってごらんよ」: go on, try it. To someone younger or close."
+    ],
+    [
+     "〜ものだから",
+     "lesson60#5",
+     "「伺っていなかったものですから」＝因为还没听您说。找借口的语气。",
+     "「伺っていなかったものですから」: well, you see, I hadn't heard. The tone of an excuse."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "三百四十円の赤字",
+   "tz": "三百四十日元的赤字",
+   "te": "A deficit of 340 yen",
+   "s": [
+    [
+     "",
+     "夜の八時過ぎ、ある税理士の家を訪ねると、廊下も寝室も真っ暗だった。明かりがついているのは居間だけで、家族五人が、一つのこたつに足を突っ込んでいる。",
+     "晚上八点多，我拜访一位税务师的家，走廊和卧室全都一片漆黑。只有起居室亮着灯，一家五口把脚伸在同一个被炉里。",
+     "Some time after eight in the evening I called at the home of a tax accountant. The hall and bedrooms were pitch dark. Only the living room was lit, and there all five of the family had their feet under a single kotatsu."
+    ],
+    [
+     "男",
+     "去年の冬に始めた、電気代の削減計画です。帳簿もつけています。",
+     "这是去年冬天开始的电费削减计划。我还记了账。",
+     "It's our plan for cutting the electricity bill, begun last winter. I keep accounts, too."
+    ],
+    [
+     "女",
+     "ご家族は、賛成なさったんですか。",
+     "家里人都赞成吗？",
+     "Was your family in favour?"
+    ],
+    [
+     "男",
+     "猛反対でした。その反対をよそに、居間以外の暖房を切ったんです。娘は口をきかなくなり、息子は寝袋で部屋に立てこもりました。でも、三日目には寒さに負けて、全員ここに。",
+     "强烈反对。我不顾反对，把起居室以外的暖气全关了。女儿不跟我说话，儿子钻进睡袋死守房间。不过第三天就都冻得投降，全到这儿来了。",
+     "Fiercely against. I paid no heed and turned off the heating everywhere but here. My daughter stopped speaking to me, my son barricaded himself in his room in a sleeping bag. But on the third day the cold beat them, and here they all were."
+    ],
+    [
+     "女",
+     "効果は、ありましたか。",
+     "有效果吗？",
+     "Did it work?"
+    ],
+    [
+     "男",
+     "電気代は、見事に減りました。計算どおりです。ところが、別の費目に異変が出ましてね。",
+     "电费减得很漂亮，和计算的一样。可是，别的科目出现了异常。",
+     "The electricity bill came down beautifully, just as calculated. But something odd began to happen under another heading."
+    ],
+    [
+     "女",
+     "別の、といいますと。",
+     "别的科目，是指？",
+     "Another heading?"
+    ],
+    [
+     "男",
+     "みかんです。人間、こたつに入ると、みかんを食べる。ひと箱が四日で消えるんです。続いて、せんべい、トランプ、すごろく。全員がそろっていると、何かと物が要るんですよ。",
+     "是橘子。人一进被炉就要吃橘子。一箱四天就没了。接着是煎饼、扑克牌、双六棋。人一凑齐，这样那样的东西都得买。",
+     "Mandarins. Put people under a kotatsu, and they eat mandarins. A whole box vanished in four days. Then rice crackers, playing cards, a board game. When everyone's together, one thing or another is always needed."
+    ],
+    [
+     "女",
+     "差し引きすると、どうなりましたか。",
+     "加减一算，结果如何？",
+     "And on balance?"
+    ],
+    [
+     "男",
+     "……三百四十円の、赤字です。",
+     "……赤字三百四十日元。",
+     "… A deficit of three hundred and forty yen."
+    ],
+    [
+     "女",
+     "それは、惜しいですね。",
+     "那可真可惜。",
+     "What a pity."
+    ],
+    [
+     "男",
+     "赤字の事業は、打ち切ってしかるべきです。それで先月、「この冬はやめる」と発表したら、また猛反対に遭いました。口をきかなかった娘まで、机を叩いて。",
+     "亏损的项目理应终止。所以上个月我宣布「今年冬天不搞了」，结果又遭到强烈反对。连当初不理我的女儿，都拍了桌子。",
+     "A loss-making project ought to be shut down. So last month I announced, \"We're not doing it this winter,\" and again met with fierce opposition. Even my daughter, the one who wouldn't speak to me, banged on the table."
+    ],
+    [
+     "女",
+     "それで、今年も続いているんですね。",
+     "所以今年还在继续。",
+     "And so it goes on this year."
+    ],
+    [
+     "男",
+     "ええ。ただ、税理士として、この三百四十円をどの費目に入れるかで、三日悩みました。食費では、実態に合わない。光熱費でもない。",
+     "是的。不过作为税务师，这三百四十日元该算在哪个科目，我烦恼了三天。算伙食费，不符合实际情况。也不是水电费。",
+     "Yes. But as an accountant I agonised for three days over where to enter those three hundred and forty yen. Food wouldn't reflect the facts. Nor is it heating and lighting."
+    ],
+    [
+     "女",
+     "結局、何になさったんですか。",
+     "最后您算成了什么？",
+     "What did you settle on?"
+    ],
+    [
+     "",
+     "男性は黙って帳簿を開き、いちばん下の{行|ぎょう}を指した。几帳面な字で、「交際費」とある。「お父さん、早く。お父さんの番」。娘さんが、さいころを突き出した。",
+     "他默默翻开账本，指着最下面一行。上面用工整的字写着：「社交费」。「爸，快点，轮到你了。」女儿把骰子递到了他面前。",
+     "Without a word he opened the ledger and pointed to the bottom line. In a neat hand it said: \"Social expenses.\" \"Come on, Dad. It's your turn.\" His daughter thrust the dice at him."
+    ]
+   ],
+   "q": [
+    {
+     "q": "電気代が減ったのに、赤字になったのは、なぜか。",
+     "o": [
+      "居間の暖房を、強くしすぎたから",
+      "家族が集まり、ほかの出費が増えたから",
+      "息子が、新しい寝袋を買ったから",
+      "税理士が、計算を間違えていたから"
+     ],
+     "a": 2,
+     "x": "「全員がそろっていると、何かと物が要る」：橘子、煎饼、扑克牌、双六棋。",
+     "xe": "「全員がそろっていると、何かと物が要る」: mandarins, crackers, cards, a board game."
+    },
+    {
+     "q": "三百四十円を「交際費」としたことに、どんな思いが読み取れるか。",
+     "o": [
+      "仕事の客にも、みかんを配りたい",
+      "食費を多く使ったことを、隠しておきたい",
+      "家族と過ごすために使ったお金だと認めたい",
+      "家族には、もうお金をかけたくない"
+     ],
+     "a": 3,
+     "x": "「食費では、実態に合わない」。交际费本是和客户来往的费用，这里是和家人相处的开销。",
+     "xe": "「食費では、実態に合わない」. 交際費 is normally for dealings with clients; here it is what being with his family cost."
+    }
+   ],
+   "v": [
+    [
+     "突っ込んで",
+     "突っ込む",
+     "つっこむ",
+     "伸进，塞进",
+     "to stick into"
+    ],
+    [
+     "削減",
+     "削減",
+     "さくげん",
+     "削减",
+     "reduction"
+    ],
+    [
+     "帳簿",
+     "帳簿",
+     "ちょうぼ",
+     "账本",
+     "account book"
+    ],
+    [
+     "立てこもりました",
+     "立てこもる",
+     "たてこもる",
+     "闭门不出，据守",
+     "to barricade oneself in"
+    ],
+    [
+     "費目",
+     "費目",
+     "ひもく",
+     "费用科目",
+     "item of expenditure"
+    ],
+    [
+     "異変",
+     "異変",
+     "いへん",
+     "异常变化",
+     "something unusual"
+    ],
+    [
+     "差し引き",
+     "差し引き",
+     "さしひき",
+     "加减相抵",
+     "balance"
+    ],
+    [
+     "赤字",
+     "赤字",
+     "あかじ",
+     "赤字，亏损",
+     "deficit"
+    ],
+    [
+     "打ち切って",
+     "打ち切る",
+     "うちきる",
+     "终止",
+     "to discontinue"
+    ],
+    [
+     "実態",
+     "実態",
+     "じったい",
+     "实际情况",
+     "the actual state of things"
+    ]
+   ],
+   "g": [
+    [
+     "〜をよそに",
+     "lesson83#3",
+     "「その反対をよそに」＝不顾家人的反对。",
+     "「その反対をよそに」: paying no heed to their objections."
+    ],
+    [
+     "〜てしかるべきだ",
+     "lesson86#2",
+     "「打ち切ってしかるべきです」＝理应终止。",
+     "「打ち切ってしかるべきです」: it ought by rights to be ended."
+    ],
+    [
+     "〜として",
+     "lesson47#1",
+     "「税理士として」＝作为税务师。",
+     "「税理士として」: as a tax accountant."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{税理士|ぜいりし}"
+   }
+  }
+ ]
+}

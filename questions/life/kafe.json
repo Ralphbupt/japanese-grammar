@@ -1,0 +1,1142 @@
+{
+ "slug": "kafe",
+ "ja": "カフェ",
+ "zh": "咖啡店",
+ "en": "The café",
+ "nz": "点单时常被问「店内ですか、お持ち帰りですか」：在店里喝，还是带走？人多时先占座位再点单。",
+ "ne": "When you order you will be asked 「店内ですか、お持ち帰りですか」: for here or to take away? When it is busy, people take a seat first and then order.",
+ "pic": "A small old-fashioned Japanese café: a cup of coffee and a slice of cheesecake on a wooden table by the window, a closed book, a second empty chair, rain-soft light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{動|うご}かないで ください",
+   "tz": "请不要动",
+   "te": "Please don't move",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の {午後|ごご}、カフェは {静|しず}かです。{隣|となり}の {席|せき}に おじいさんが います。{紙|かみ}と {鉛筆|えんぴつ}を {持|も}って います。",
+     "星期四下午，咖啡馆里很安静。邻座有一位老爷爷，拿着纸和铅笔。",
+     "It is Thursday afternoon and the café is quiet. At the next table sits an old man with paper and a pencil."
+    ],
+    [
+     "女",
+     "けんさん、{動|うご}かないで ください。",
+     "阿健，别动。",
+     "Ken, don't move."
+    ],
+    [
+     "男",
+     "えっ、どうしてですか。",
+     "咦，为什么？",
+     "What? Why?"
+    ],
+    [
+     "女",
+     "{隣|となり}の {人|ひと}が {私|わたし}たちの {絵|え}を かいて います。",
+     "旁边的人在画我们。",
+     "The man next to us is drawing us."
+    ],
+    [
+     "男",
+     "{本当|ほんとう}ですか。{私|わたし}の {髪|かみ}は {大丈夫|だいじょうぶ}ですか。",
+     "真的？我的头发还行吗？",
+     "Really? Is my hair all right?"
+    ],
+    [
+     "女",
+     "いいですよ。{私|わたし}の {顔|かお}は どうですか。",
+     "很好。我的脸怎么样？",
+     "It's fine. How's my face?"
+    ],
+    [
+     "男",
+     "きれいです。……でも、カップが {重|おも}いです。{手|て}が {痛|いた}いです。",
+     "很好看。……可是杯子好重，手好疼。",
+     "Lovely. … But this cup is heavy. My hand hurts."
+    ],
+    [
+     "女",
+     "だめですよ。{置|お}かないで ください。{私|わたし}も ケーキが {食|た}べたいです。",
+     "不行，别放下。我也很想吃蛋糕呢。",
+     "No, don't put it down. I want to eat my cake, too."
+    ],
+    [
+     "",
+     "{二人|ふたり}は {二十分|にじゅっぷん} {動|うご}きませんでした。それから、おじいさんが {鉛筆|えんぴつ}を {置|お}いて、{二人|ふたり}の テーブルに {来|き}ました。",
+     "两人二十分钟没有动。后来，老爷爷放下铅笔，走到他们桌边。",
+     "For twenty minutes neither of them moved. Then the old man put down his pencil and came to their table."
+    ],
+    [
+     "女",
+     "あのう、{絵|え}を {見|み}ても いいですか。",
+     "请问，可以看看画吗？",
+     "Excuse me, may we see the picture?"
+    ],
+    [
+     "",
+     "おじいさんは {絵|え}を {見|み}せました。{大|おお}きい ケーキの {絵|え}でした。「ありがとう。もう {食|た}べても いいですよ」と {言|い}いました。",
+     "老爷爷把画给他们看。画的是一块大大的蛋糕。他说：「谢谢，现在可以吃了。」",
+     "The old man showed them. It was a picture of a big piece of cake. \"Thank you,\" he said. \"You can eat it now.\""
+    ],
+    [
+     "女",
+     "……ケーキ。{私|わたし}たちは いませんね。",
+     "……蛋糕。没有我们。",
+     "… The cake. We aren't in it."
+    ],
+    [
+     "男",
+     "あ、いますよ！ ケーキの {後|うし}ろを {見|み}て ください。{私|わたし}の {指|ゆび}です！",
+     "啊，有的！你看蛋糕后面，是我的手指！",
+     "Oh, but we are! Look behind the cake. That's my finger!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{二人|ふたり}は どうして {動|うご}きませんでしたか。",
+     "o": [
+      "おじいさんが「{動|うご}かないで」と {言|い}いましたから",
+      "コーヒーが とても {熱|あつ}かったですから",
+      "{二人|ふたり}の {絵|え}だと {思|おも}いましたから",
+      "とても {疲|つか}れて いましたから"
+     ],
+     "a": 3,
+     "x": "小琳说「隣の人が私たちの絵をかいています」。说「動かないで」的是小琳，不是老爷爷。",
+     "xe": "Lin said 「隣の人が私たちの絵をかいています」. It was Lin, not the old man, who said 「動かないで」."
+    },
+    {
+     "q": "{絵|え}の {中|なか}に {何|なに}が ありましたか。",
+     "o": [
+      "ケーキと けんさんの {指|ゆび}",
+      "リンさんの {顔|かお}",
+      "カップと {鉛筆|えんぴつ}",
+      "おじいさんの テーブル"
+     ],
+     "a": 1,
+     "x": "「大きいケーキの絵でした」，蛋糕后面还有「私の指です」：阿健的手指。",
+     "xe": "「大きいケーキの絵でした」, and behind the cake 「私の指です」: Ken's finger."
+    }
+   ],
+   "v": [
+    [
+     "席",
+     "席",
+     "せき",
+     "座位",
+     "seat"
+    ],
+    [
+     "鉛筆",
+     "鉛筆",
+     "えんぴつ",
+     "铅笔",
+     "pencil"
+    ],
+    [
+     "静か",
+     "静か",
+     "しずか",
+     "安静",
+     "quiet"
+    ],
+    [
+     "動かないで",
+     "動く",
+     "うごく",
+     "动",
+     "to move"
+    ],
+    [
+     "絵",
+     "絵",
+     "え",
+     "画",
+     "picture, drawing"
+    ],
+    [
+     "指",
+     "指",
+     "ゆび",
+     "手指",
+     "finger"
+    ],
+    [
+     "午後",
+     "午後",
+     "ごご",
+     "下午",
+     "afternoon"
+    ],
+    [
+     "隣",
+     "隣",
+     "となり",
+     "旁边，隔壁",
+     "next to"
+    ]
+   ],
+   "g": [
+    [
+     "〜ないでください",
+     "lesson05#2",
+     "「動かないでください」＝请不要动。",
+     "「動かないでください」: please don't move."
+    ],
+    [
+     "〜がいる",
+     "lesson17#1",
+     "「おじいさんがいます」：人和动物用「います」，东西用「あります」。",
+     "「おじいさんがいます」: people and animals take います, things take あります."
+    ],
+    [
+     "〜てもいい",
+     "lesson05#3",
+     "「もう食べてもいいですよ」＝现在可以吃了。",
+     "「もう食べてもいいですよ」: you may eat now."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "すぐ{戻|もど}ります",
+   "tz": "我马上回来",
+   "te": "Back in a Minute",
+   "s": [
+    [
+     "",
+     "{学校|がっこう}の{帰|かえ}り、さくらさんは{駅前|えきまえ}のカフェで{宿題|しゅくだい}をしていました。すると、{隣|となり}の{席|せき}の{男|おとこ}の{人|ひと}が、{声|こえ}をかけてきました。",
+     "放学路上，小樱在车站前的咖啡馆写作业。这时，邻座的男人跟她搭了话。",
+     "After school Sakura was doing her homework in a café near the station. Then the man at the next table spoke to her."
+    ],
+    [
+     "男",
+     "すみません。{電話|でんわ}をしてくるので、{荷物|にもつ}を{見|み}ていてもらえませんか。すぐ{戻|もど}ります。",
+     "不好意思，我去打个电话，能帮我看一下东西吗？马上回来。",
+     "Excuse me. I'm going to make a call. Could you watch my things? I'll be back in a minute."
+    ],
+    [
+     "女",
+     "あ、はい。",
+     "啊，好的。",
+     "Oh, yes."
+    ],
+    [
+     "",
+     "{十分|じゅっぷん}たちました。{二十分|にじゅっぷん}たちました。{男|おとこ}の{人|ひと}は、{戻|もど}ってきません。{宿題|しゅくだい}は{終|お}わって、ココアもなくなりました。",
+     "十分钟过去了，二十分钟过去了，那个人没有回来。小樱的作业写完了，可可也喝光了。",
+     "Ten minutes passed. Twenty minutes passed. The man didn't come back. Sakura finished her homework, and her cocoa."
+    ],
+    [
+     "女",
+     "どうしよう。{帰|かえ}れない……。",
+     "怎么办，没法回家啊……",
+     "What shall I do? I can't go home..."
+    ],
+    [
+     "",
+     "{四十分後|よんじゅっぷんご}、{男|おとこ}の{人|ひと}が、{汗|あせ}をかいて{走|はし}ってきました。",
+     "四十分钟后，那个人满头大汗地跑了过来。",
+     "After forty minutes the man came running in, covered in sweat."
+    ],
+    [
+     "男",
+     "あった！ {僕|ぼく}のかばん！",
+     "在这儿！我的包！",
+     "There it is! My bag!"
+    ],
+    [
+     "女",
+     "お{帰|かえ}りなさい。{長|なが}い{電話|でんわ}でしたね。",
+     "您回来啦。电话打了好久啊。",
+     "Welcome back. That was a long call."
+    ],
+    [
+     "男",
+     "いえ、{電話|でんわ}は{三分|さんぷん}で{終|お}わったんです。でも、{店|みせ}に{戻|もど}ったら、{荷物|にもつ}もないし、あなたもいなくて……。",
+     "不，电话三分钟就打完了。可是回到店里，东西不见了，你也不见了……",
+     "No, the call took three minutes. But when I got back to the café, my things were gone, and so were you..."
+    ],
+    [
+     "女",
+     "えっ。{私|わたし}、ずっとここにいましたよ。",
+     "咦？我一直在这儿啊。",
+     "What? I've been here the whole time."
+    ],
+    [
+     "男",
+     "ええ。それで、{交番|こうばん}に{行|い}ったんです。「{荷物|にもつ}を{取|と}られました」と。",
+     "是啊。于是我去了派出所，说「东西被偷了」。",
+     "Yes. So I went to the police box. \"My things have been stolen,\" I said."
+    ],
+    [
+     "女",
+     "{私|わたし}、どろぼうですか。",
+     "我成小偷了？",
+     "So I'm a thief?"
+    ],
+    [
+     "男",
+     "{本当|ほんとう}にすみません。{警察|けいさつ}の{人|ひと}と{店|みせ}に{戻|もど}って、わかりました。{僕|ぼく}は、{隣|となり}のカフェに{入|はい}っていたんです。",
+     "实在对不起。我和警察回到店里，才明白，我进的是隔壁那家咖啡馆。",
+     "I'm so sorry. I went back with the police officer, and then I understood. I had gone into the café next door."
+    ],
+    [
+     "女",
+     "ああ……。いすもテーブルも、{同|おな}じ{色|いろ}ですからね。",
+     "啊……椅子和桌子的颜色都一样嘛。",
+     "Ah... The chairs and tables are the same colour."
+    ],
+    [
+     "男",
+     "お{礼|れい}に、ケーキをごちそうさせてください。すぐ{買|か}ってきます。",
+     "为表谢意，请让我请你吃块蛋糕。我马上买来。",
+     "Please let me buy you some cake to thank you. I'll get it right away."
+    ],
+    [
+     "女",
+     "えっ、いいんですか。",
+     "咦，可以吗？",
+     "Oh, are you sure?"
+    ],
+    [
+     "男",
+     "ええ。……あの、もう{一度|いちど}、{荷物|にもつ}を{見|み}ていてもらえますか。",
+     "嗯……那个，能再帮我看一下东西吗？",
+     "Of course... Um, could you watch my things again?"
+    ],
+    [
+     "女",
+     "だめです。{一緒|いっしょ}に{行|い}きます。",
+     "不行。我跟您一起去。",
+     "No. I'm coming with you."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{男|おとこ}の{人|ひと}は、どうして{四十分|よんじゅっぷん}も{戻|もど}りませんでしたか。",
+     "o": [
+      "{電話|でんわ}がとても{長|なが}かったから",
+      "{違|ちが}う{店|みせ}に{入|はい}って、{荷物|にもつ}を{取|と}られたと{思|おも}ったから",
+      "{警察|けいさつ}の{人|ひと}に{電話|でんわ}をしていたから",
+      "ケーキを{買|か}いに{行|い}っていたから"
+     ],
+     "a": 2,
+     "x": "「電話は三分で終わった」。他误进了隔壁的店，以为东西被偷，还去了派出所。",
+     "xe": "「電話は三分で終わった」. He went into the café next door by mistake, thought he had been robbed and went to the police box."
+    },
+    {
+     "q": "さくらさんは、{最後|さいご}にどうして「だめです」と{言|い}いましたか。",
+     "o": [
+      "ケーキが{好|す}きではないから",
+      "{宿題|しゅくだい}がまだ{終|お}わっていないから",
+      "どろぼうと{言|い}われて、{怒|おこ}っているから",
+      "また{長|なが}い{時間|じかん}{待|ま}つのが{嫌|いや}だから"
+     ],
+     "a": 4,
+     "x": "她刚刚等了四十分钟，不想再来一次，所以说「一緒に行きます」。请吃蛋糕她是高兴的。",
+     "xe": "She has just waited forty minutes and doesn't want that again, so 「一緒に行きます」. She is happy about the cake."
+    }
+   ],
+   "v": [
+    [
+     "宿題",
+     "宿題",
+     "しゅくだい",
+     "作业",
+     "homework"
+    ],
+    [
+     "声をかけて",
+     "声をかける",
+     "こえをかける",
+     "搭话",
+     "to speak to someone"
+    ],
+    [
+     "荷物",
+     "荷物",
+     "にもつ",
+     "行李，随身物品",
+     "things, bags"
+    ],
+    [
+     "汗",
+     "汗",
+     "あせ",
+     "汗",
+     "sweat"
+    ],
+    [
+     "ずっと",
+     "ずっと",
+     "ずっと",
+     "一直",
+     "all the time"
+    ],
+    [
+     "交番",
+     "交番",
+     "こうばん",
+     "派出所，警务室",
+     "police box"
+    ],
+    [
+     "どろぼう",
+     "どろぼう",
+     "どろぼう",
+     "小偷",
+     "thief"
+    ],
+    [
+     "お礼",
+     "お礼",
+     "おれい",
+     "谢礼，道谢",
+     "thanks, a thank-you"
+    ],
+    [
+     "ごちそう",
+     "ごちそうする",
+     "ごちそうする",
+     "请客",
+     "to treat someone to food"
+    ]
+   ],
+   "g": [
+    [
+     "使役＋てください",
+     "lesson18#2",
+     "「ごちそうさせてください」＝请让我请客。客气地提出自己想做的事。",
+     "「ごちそうさせてください」: please let me treat you. A polite way to offer."
+    ],
+    [
+     "〜てもらえませんか",
+     "lesson20#4",
+     "「荷物を見ていてもらえませんか」＝能帮我看一下东西吗？礼貌的请求。",
+     "「見ていてもらえませんか」: could you watch them for me? A polite request."
+    ],
+    [
+     "〜たら",
+     "lesson10#1",
+     "「店に戻ったら、荷物もないし」＝回到店里一看，东西没了。做了之后才发现。",
+     "「店に戻ったら」: when I got back, I found that... A discovery after an action."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{隣|となり}の{人|ひと}"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{逃|に}げる{社員|しゃいん}",
+   "tz": "逃跑的员工",
+   "te": "The employee who runs away",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "お{客|きゃく}さん"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の{午後|ごご}のカフェ。{今年|ことし}に{入|はい}ってから{毎週|まいしゅう}{来|く}る{男|おとこ}の{人|ひと}が、{今日|きょう}はコーヒーを{前|まえ}に、{何度|なんど}もため{息|いき}をついていた。",
+     "星期四下午的咖啡馆。今年以来每周都来的一位男士，今天对着咖啡，一次次地叹气。",
+     "A Thursday afternoon at the café. A man who had been coming every week since the start of the year sat over his coffee, sighing again and again."
+    ],
+    [
+     "女",
+     "お{口|くち}に{合|あ}いませんでしたか。",
+     "不合您口味吗？",
+     "Is it not to your taste?"
+    ],
+    [
+     "男",
+     "いえ、コーヒーはおいしいです。ちょっと、{会社|かいしゃ}のことで{悩|なや}んでいまして。",
+     "不，咖啡很好喝。我是在为公司的事发愁。",
+     "Oh no, the coffee is very good. It's just something at the office."
+    ],
+    [
+     "女",
+     "{私|わたし}でよければ、うかがいますけど。",
+     "您不介意的话，可以跟我说说。",
+     "I'm happy to listen, if I'll do."
+    ],
+    [
+     "男",
+     "うちの{若|わか}い{社員|しゃいん}が、{私|わたし}の{顔|かお}を{見|み}たとたん、{逃|に}げるんです。",
+     "我们公司有个年轻员工，一看见我就逃。",
+     "There's a young man in my company who runs away when he sees me."
+    ],
+    [
+     "女",
+     "{逃|に}げる？",
+     "逃？",
+     "Runs away?"
+    ],
+    [
+     "男",
+     "エレベーターで{会|あ}うと、「{階段|かいだん}で{行|い}きます」と{言|い}って{降|お}りてしまう。{会社|かいしゃ}は{九階|きゅうかい}なのに。",
+     "在电梯里碰到，他就说「我走楼梯」，然后下去。可公司在九楼啊。",
+     "If we meet in the lift he says \"I'll take the stairs\" and gets out. And the office is on the ninth floor."
+    ],
+    [
+     "女",
+     "……{体|からだ}には、よさそうですね。",
+     "……对身体倒是挺好的。",
+     "… It must be good for his health."
+    ],
+    [
+     "男",
+     "{去年|きょねん}、{私|わたし}に{送|おく}るはずのメールを、お{母|かあ}さんに{送|おく}ってしまったんですよ。{私|わたし}は、あの{話|はなし}が{大好|だいす}きなんですが。",
+     "去年，他把本该发给我的邮件发给了他妈妈。我倒是很喜欢那件事。",
+     "Last year he sent his mother a mail that was meant for me. I love that story myself."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、{持|も}っていたお{盆|ぼん}を{落|お}としそうになった。そんなことをする{人|ひと}は、{一人|ひとり}しか{知|し}らない。{健太|けんた}さんだ。",
+     "美咲差点把手里的托盘摔了。会干这种事的人，她只认识一个：健太。",
+     "Misaki nearly dropped her tray. She knew only one person who would do such a thing: Kenta."
+    ],
+    [
+     "女",
+     "……その{方|かた}と、お{話|はなし}がしたいんですね。",
+     "……您是想和那位聊聊，对吧。",
+     "… You'd like to talk with him, then."
+    ],
+    [
+     "男",
+     "ええ。でも、{社長|しゃちょう}に{急|きゅう}に{話|はな}しかけられたら{怖|こわ}いでしょう。{何|なに}を{話|はな}せばいいのか、わからなくて。",
+     "是啊。可是突然被社长搭话，会害怕吧。我不知道该聊什么。",
+     "Yes. But it must be frightening when the president suddenly speaks to you. I don't know what to talk about."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、{健太|けんた}さんの{財布|さいふ}に{入|はい}っている{紙|かみ}を{思|おも}い{出|だ}した。{社長|しゃちょう}と{話|はな}すことを{書|か}いた、あの{紙|かみ}だ。",
+     "美咲想起了健太钱包里的那张纸，上面写着和社长聊天的话题。",
+     "Misaki remembered a piece of paper in Kenta's wallet: his list of things to talk about with the president."
+    ],
+    [
+     "女",
+     "まず、{天気|てんき}の{話|はなし}がいいと{思|おも}います。その{次|つぎ}は……{犬|いぬ}ですね。",
+     "我觉得先聊天气比较好。接下来……聊狗。",
+     "I'd begin with the weather. And after that … dogs."
+    ],
+    [
+     "男",
+     "{犬|いぬ}？ {私|わたし}は{飼|か}っていませんが。",
+     "狗？可我没养狗。",
+     "Dogs? But I don't have one."
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}です。きっと、{話|はなし}が{続|つづ}きますから。",
+     "没关系，一定聊得下去。",
+     "That's all right. I'm sure you'll have plenty to say."
+    ],
+    [
+     "男",
+     "なるほど。では、{三番目|さんばんめ}は？",
+     "原来如此。那第三个呢？",
+     "I see. And what comes third?"
+    ],
+    [
+     "女",
+     "{三番目|さんばんめ}は、やめておいたほうがいいです。",
+     "第三个还是别说了。",
+     "I'd stay away from a third."
+    ],
+    [
+     "男",
+     "ありがとう。{忘|わす}れないように、{書|か}いておきます。",
+     "谢谢。我记下来，免得忘了。",
+     "Thank you. I'll write it down, so that I don't forget."
+    ],
+    [
+     "",
+     "{男|おとこ}の{人|ひと}は{小|ちい}さな{紙|かみ}を{出|だ}すと、「{一|いち}、{天気|てんき}。{二|に}、{犬|いぬ}」とていねいに{書|か}いて、{財布|さいふ}に{入|い}れた。",
+     "男士拿出一张小纸，工工整整地写下「一、天气。二、狗」，放进了钱包。",
+     "The man took out a small piece of paper, wrote carefully \"One: weather. Two: dogs\", and put it in his wallet."
+    ],
+    [
+     "女",
+     "……{似|に}てるなあ、{二人|ふたり}とも。",
+     "……真像啊，这两个人。",
+     "… They're so alike, those two."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{男|おとこ}の{人|ひと}は、{何|なに}に{悩|なや}んでいますか。",
+     "o": [
+      "コーヒーが{口|くち}に{合|あ}わないこと",
+      "{若|わか}い{社員|しゃいん}が、{自分|じぶん}を{怖|こわ}がって{逃|に}げること",
+      "{会社|かいしゃ}が{九階|きゅうかい}にあって、{階段|かいだん}が{大変|たいへん}なこと",
+      "お{母|かあ}さんから、メールが{来|こ}ないこと"
+     ],
+     "a": 2,
+     "x": "「うちの若い社員が、私の顔を見たとたん、逃げるんです」。走楼梯的是员工。",
+     "xe": "「うちの若い社員が、私の顔を見たとたん、逃げるんです」. It is the employee who takes the stairs."
+    },
+    {
+     "q": "{美咲|みさき}さんは、どうして{犬|いぬ}の{話|はなし}をすすめましたか。",
+     "o": [
+      "{男|おとこ}の{人|ひと}が、{犬|いぬ}を{飼|か}っているから",
+      "{美咲|みさき}さんが、{犬|いぬ}を{大好|だいす}きだから",
+      "{健太|けんた}さんが、{犬|いぬ}の{話|はなし}を{準備|じゅんび}しているから",
+      "{天気|てんき}の{話|はなし}は、すぐに{終|お}わるから"
+     ],
+     "a": 3,
+     "x": "她想起了健太钱包里写着话题的纸。男士说「飼っていません」。",
+     "xe": "She remembered the list in Kenta's wallet. The man says 「飼っていません」."
+    }
+   ],
+   "v": [
+    [
+     "ため息",
+     "ため息",
+     "ためいき",
+     "叹气",
+     "sigh"
+    ],
+    [
+     "お口に合いません",
+     "口に合う",
+     "くちにあう",
+     "合口味",
+     "to suit one's taste"
+    ],
+    [
+     "悩んで",
+     "悩む",
+     "なやむ",
+     "烦恼",
+     "to worry"
+    ],
+    [
+     "逃げる",
+     "逃げる",
+     "にげる",
+     "逃跑，躲避",
+     "to run away"
+    ],
+    [
+     "社員",
+     "社員",
+     "しゃいん",
+     "公司职员",
+     "employee"
+    ],
+    [
+     "お盆",
+     "お盆",
+     "おぼん",
+     "托盘",
+     "tray"
+    ],
+    [
+     "話しかけられたら",
+     "話しかける",
+     "はなしかける",
+     "搭话",
+     "to speak to"
+    ],
+    [
+     "飼って",
+     "飼う",
+     "かう",
+     "养（动物）",
+     "to keep (a pet)"
+    ],
+    [
+     "似てる",
+     "似る",
+     "にる",
+     "像，相似",
+     "to be alike"
+    ]
+   ],
+   "g": [
+    [
+     "〜しか〜ない",
+     "lesson41#2",
+     "「一人しか知らない」＝只认识一个（这样的人）。",
+     "「一人しか知らない」: she knows only one such person."
+    ],
+    [
+     "〜たとたん（に）",
+     "lesson48#1",
+     "「私の顔を見たとたん、逃げる」＝一看见我的脸，马上就逃。",
+     "「私の顔を見たとたん、逃げる」: the moment he sees my face."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "無口な職人",
+   "tz": "沉默寡言的匠人",
+   "te": "A craftsman of few words",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{職人|しょくにん}"
+   },
+   "s": [
+    [
+     "",
+     "木曜日の午後、小さなカフェ。陳さんの前に座っているのは、四十年、土鍋を作り続けてきた職人だ。会って二十分になるが、「コーヒー」と注文したきり、ほとんど口を開かない。",
+     "星期四下午，一家小小的咖啡馆。坐在小陈面前的，是一位做了四十年砂锅的匠人。见面已经二十分钟了，他点了一声「咖啡」之后，就几乎没再开过口。",
+     "Thursday afternoon in a small café. Opposite Ms. Chen sat a craftsman who had been making earthenware pots for forty years. They had met twenty minutes ago, and since ordering \"Coffee\" he had hardly opened his mouth."
+    ],
+    [
+     "女",
+     "昔お作りになった{小鍋|こなべ}をお送りくださり、ありがとうございました。昨日の晩、早速使わせていただきました。",
+     "谢谢您寄来您以前做的小锅。我昨晚马上就用了。",
+     "Thank you for sending me the small pot you made years ago. I used it at once, last night."
+    ],
+    [
+     "男",
+     "……うん。",
+     "……嗯。",
+     "… Mm."
+    ],
+    [
+     "女",
+     "一人で食べても、寂しくならない鍋を作りたいんです。お力をお貸しいただけないでしょうか。",
+     "我想做一口一个人吃也不会觉得寂寞的锅。能请您助我一臂之力吗？",
+     "I want to make a pot that doesn't make you feel lonely when you eat by yourself. Would you help me?"
+    ],
+    [
+     "男",
+     "……ふうん。",
+     "……哦。",
+     "… Hm."
+    ],
+    [
+     "女",
+     "もちろん、ご無理にとは申しません。ご検討いただかれ……いえ、ご検討なさっていただかせて……。",
+     "当然，我不敢勉强。如蒙您予以考……不，恳请您让我予以考虑……",
+     "Of course I wouldn't dream of pressing you. If you were to be so good as to have been … no, if I might be allowed to have you consider …"
+    ],
+    [
+     "男",
+     "敬語。",
+     "敬语。",
+     "Keigo."
+    ],
+    [
+     "女",
+     "はい！ 間違えました！",
+     "是！我说错了！",
+     "Yes! I got it wrong!"
+    ],
+    [
+     "男",
+     "要らん。疲れる。",
+     "不用。累。",
+     "Don't need it. It's tiring."
+    ],
+    [
+     "",
+     "また沈黙が続いた。陳さんは資料を出しかけて、やめた。窓から冷たい風が入ってくる。冷えた手を温めようと、彼女はカップを両手で包んだ。職人の目が、ふとその手に止まった。",
+     "又是一阵沉默。小陈正要拿出资料，又作罢了。冷风从窗缝里吹进来。为了暖一暖冰凉的手，她用双手捧住了杯子。匠人的目光忽然停在了那双手上。",
+     "Another silence. Ms. Chen was about to take out her papers, then thought better of it. A cold draught came in at the window. To warm her chilled hands she wrapped them round her cup. The craftsman's eyes came to rest on those hands."
+    ],
+    [
+     "男",
+     "取っ手、使わないのか。",
+     "你不用把手吗？",
+     "Don't you use the handle?"
+    ],
+    [
+     "女",
+     "あ、行儀が悪いですよね。寒いと、つい、こうしてしまって。手をつないでいるみたいで、落ち着くんです。",
+     "啊，这样不太雅观吧。天一冷，我就不知不觉这么拿。好像跟谁牵着手似的，心里踏实。",
+     "Oh, it's bad manners, isn't it? When it's cold I do this without thinking. It feels like holding hands. It calms me."
+    ],
+    [
+     "",
+     "職人は胸のポケットから短い鉛筆を取り出し、紙ナプキンに線を引き始めた。丸い、小さな鍋。取っ手がない代わりに、両手で包むのにちょうどいい丸みがあった。",
+     "匠人从胸前的口袋里掏出一支短铅笔，在纸巾上画起线来。一口圆圆的小锅，没有把手。取而代之的，是正好能用双手捧住的弧度。",
+     "From his breast pocket he took a short pencil and began to draw on a paper napkin. A small round pot. It had no handles. Instead it had a curve just right for two hands."
+    ],
+    [
+     "女",
+     "でも、熱くて持てないのではありませんか。",
+     "可是，不会烫得拿不住吗？",
+     "But won't it be too hot to hold?"
+    ],
+    [
+     "男",
+     "初めはな。だが、最後の汁を飲むころには、ちょうどよくなる。……一日の終わりに、それくらいの楽しみがあってもいいだろう。",
+     "一开始是。不过，等到喝最后那点汤的时候，就正好了。……一天结束时，有这么点乐趣也不坏吧。",
+     "At first. But by the time you drink the last of the soup, it's just right. … At the end of the day a person can have that much to look forward to."
+    ],
+    [
+     "",
+     "今度は、陳さんが黙った。二十分間で一番長いその言葉を、忘れないように、胸の中で繰り返していた。",
+     "这次轮到小陈沉默了。为了不忘记这二十分钟里最长的一句话，她在心里反复念着。",
+     "This time it was Ms. Chen who was silent. So as not to forget them, she was repeating to herself the longest words of those twenty minutes."
+    ],
+    [
+     "男",
+     "……で、いつ要る。",
+     "……那，什么时候要？",
+     "… So when do you need it?"
+    ],
+    [
+     "女",
+     "えっと、絵は明日！ 会議、明日だから。この紙、もらっていい？",
+     "呃，画明天要！明天开会。这张纸给我行吗？",
+     "Um, the drawing, tomorrow! Meeting's tomorrow. Can I have this napkin?"
+    ],
+    [
+     "男",
+     "……それは、崩し過ぎだ。",
+     "……你这也太随便了。",
+     "… That's overdoing it."
+    ]
+   ],
+   "q": [
+    {
+     "q": "職人が鍋の絵を描き始めたきっかけは、何か。",
+     "o": [
+      "陳さんの敬語が、とても丁寧だったこと",
+      "陳さんが、カップを両手で包んでいたこと",
+      "陳さんが、会議の資料を見せたこと",
+      "陳さんが、昔の小鍋をほめたこと"
+     ],
+     "a": 2,
+     "x": "他的目光「ふとその手に止まった」，听她说像「手をつないでいる」，就画了没有把手的锅。资料她没拿出来。",
+     "xe": "His eyes 「ふとその手に止まった」, and after hearing about 「手をつないでいる」 he draws a pot without handles. She never takes out her papers."
+    },
+    {
+     "q": "「それは、崩し過ぎだ」とあるが、何が崩し過ぎなのか。",
+     "o": [
+      "職人が描いた、鍋の形",
+      "明日までという、短い期限",
+      "陳さんの、カップの持ち方",
+      "陳さんの、くだけた話し方"
+     ],
+     "a": 4,
+     "x": "他说过敬语「要らん」，她就一下子变成「この紙、もらっていい？」这种过于随便的说法。",
+     "xe": "He had said of keigo 「要らん」, and she jumps straight to 「この紙、もらっていい？」, which is far too casual."
+    }
+   ],
+   "v": [
+    [
+     "口を開かない",
+     "口を開く",
+     "くちをひらく",
+     "开口说话",
+     "open one's mouth, speak"
+    ],
+    [
+     "職人",
+     "職人",
+     "しょくにん",
+     "匠人，手艺人",
+     "craftsman"
+    ],
+    [
+     "検討",
+     "検討",
+     "けんとう",
+     "研究，考虑",
+     "consideration"
+    ],
+    [
+     "沈黙",
+     "沈黙",
+     "ちんもく",
+     "沉默",
+     "silence"
+    ],
+    [
+     "包んだ",
+     "包む",
+     "つつむ",
+     "包住，捧住",
+     "wrap (one's hands) round"
+    ],
+    [
+     "取っ手",
+     "取っ手",
+     "とって",
+     "把手",
+     "handle"
+    ],
+    [
+     "行儀が悪い",
+     "行儀が悪い",
+     "ぎょうぎがわるい",
+     "没规矩，不雅观",
+     "bad-mannered"
+    ],
+    [
+     "丸み",
+     "丸み",
+     "まるみ",
+     "弧度，圆润",
+     "roundness, curve"
+    ],
+    [
+     "崩し",
+     "崩す",
+     "くずす",
+     "（使端正的东西）变随便，弄乱",
+     "loosen, make less formal"
+    ]
+   ],
+   "g": [
+    [
+     "〜きり",
+     "lesson74#4",
+     "「注文したきり、ほとんど口を開かない」＝点了单之后就再没怎么开口。",
+     "「注文したきり、ほとんど口を開かない」: since ordering, he has hardly spoken."
+    ],
+    [
+     "〜かけ",
+     "lesson42#6",
+     "「出しかけて、やめた」＝刚要拿出来，又停下了。",
+     "「出しかけて、やめた」: started to take it out, then stopped."
+    ],
+    [
+     "〜かわりに",
+     "lesson66#6",
+     "「取っ手がない代わりに」＝没有把手，但作为补偿，有合手的弧度。",
+     "「取っ手がない代わりに」: no handles, but to make up for it, a curve."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "十五人目の椅子",
+   "tz": "第十五个人的椅子",
+   "te": "The fifteenth chair",
+   "s": [
+    [
+     "",
+     "約束の三時を二十分過ぎても、百人のうちの十五人目は現れなかった。窓際の席で、{空|あ}いた椅子と録音機を前にしていると、隣で新聞を読むともなしに眺めていた男性が、口を開いた。",
+     "约好三点，过了二十分钟，一百人中的第十五位还没出现。我坐在靠窗的位子，面前是空椅子和录音机。旁边一位漫不经心地看着报纸的男士，开口了。",
+     "Twenty minutes past the agreed three o'clock, number fifteen of my hundred had still not appeared. I was sitting by the window, facing an empty chair and my recorder, when the man at the next table, who had been idly looking at a newspaper, spoke."
+    ],
+    [
+     "男",
+     "待ちぼうけですか。",
+     "被放鸽子了？",
+     "Stood up, are you?"
+    ],
+    [
+     "女",
+     "そのようです。取材のお約束だったんですが。",
+     "好像是。本来约好了采访。",
+     "So it seems. I had an interview arranged."
+    ],
+    [
+     "男",
+     "録音機と{空|あ}いた椅子じゃ、絵になりませんね。……ラジオなら、絵はいいのか。",
+     "录音机对着把空椅子，画面可不好看。……哦，广播的话，画面无所谓。",
+     "A recorder and an empty chair. Not much of a picture. … Though I suppose on the radio that doesn't matter."
+    ],
+    [
+     "女",
+     "よく、ラジオだとおわかりですね。",
+     "您怎么知道是广播？",
+     "How did you know it's for the radio?"
+    ],
+    [
+     "男",
+     "え。いや、それは……その機械の、顔つきでね。で、どんな人です、来ないのは。",
+     "啊？不是，那个……看那机器的长相嘛。那，没来的，是什么样的人？",
+     "What? Oh, well … it's the look of the machine. So who is it that hasn't come?"
+    ],
+    [
+     "女",
+     "腹話術を、二十六年なさってきた{方|かた}です。舞台ではお人形を相手に、それはもう、よくおしゃべりになるそうで。",
+     "是一位演了二十六年腹语的艺人。听说在台上对着人偶，那可真是滔滔不绝。",
+     "Someone who has been a ventriloquist for twenty-six years. On stage with his dummy, I hear, he never stops talking."
+    ],
+    [
+     "男",
+     "ほう。何を聞くつもりだったんですか。",
+     "哦。你本来打算问什么？",
+     "Oh? What were you going to ask?"
+    ],
+    [
+     "女",
+     "お人形がいないときは、どんな声で話されるのか、と。",
+     "想问他，人偶不在的时候，他用什么样的声音说话。",
+     "What his voice is like when the dummy isn't there."
+    ],
+    [
+     "男",
+     "……そりゃあ、来ないな。",
+     "……那是不会来的。",
+     "… Well, then he won't come."
+    ],
+    [
+     "女",
+     "なぜ、そう思われますか。",
+     "您为什么这么想？",
+     "Why do you think so?"
+    ],
+    [
+     "男",
+     "言いにくいことは全部、相棒に言わせてきた男でしょう。客への文句も、女房への詫びも。相棒を取り上げられたら最後、ひと言も出やしない。店の前まで来て、足がすくんで、まあ、隣の席に座るのがやっとだ。",
+     "这种人，难开口的话全都让搭档替他说吧。对客人的抱怨也好，对老婆的道歉也好。搭档一旦被拿走，他就一个字也说不出来了。走到店门口，腿都发软，嗯，能坐到旁边的位子上就不错了。",
+     "A man like that has let his partner say everything that's hard to say. Grumbles at the audience, apologies to his wife. Take the partner away and he won't get a word out. He'll come as far as the café, his knees will go, and, well, the next table is the best he can manage."
+    ],
+    [
+     "",
+     "私は、録音機に目をやった。三時から、回したままになっている。",
+     "我朝录音机看了一眼。从三点起，它就一直在转。",
+     "I glanced at my recorder. It had been running since three."
+    ],
+    [
+     "女",
+     "……百人目に、どうしてもお願いしたい人がいるんです。でも、断られ続けていて。「話すことなんか、何もない」と。",
+     "……第一百个，我有个无论如何都想请的人。可他一直拒绝我，说「没什么可说的」。",
+     "… There's someone I dearly want as my hundredth. But he keeps refusing. \"I've got nothing to say,\" he tells me."
+    ],
+    [
+     "男",
+     "何もないやつは、そんなにきっぱり断りませんよ。探してるんだ。どの口で言えばいいか。",
+     "真没什么的人，不会拒绝得那么干脆。他是在找，找该用哪张嘴来说。",
+     "A man with nothing doesn't refuse as flatly as that. He's looking. For which mouth to say it with."
+    ],
+    [
+     "",
+     "男性は伝票をつかんで立ち上がり、口を真一文字に結んだまま、会釈をした。すると、私の向かいの{空|あ}いた椅子から、甲高い、陽気な声がした。「十五人目は、今ので足りるかい？」。",
+     "他抓起账单站起身，嘴巴抿成一条线，向我点了点头。就在这时，我对面那把空椅子上，传来一个又尖又快活的声音：「第十五个，刚才那些够不够呀？」",
+     "He took his bill, stood up and nodded to me, his lips pressed in a straight line. And from the empty chair opposite me came a high, cheerful voice: \"Will that do for number fifteen?\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "隣の男性について、わかることはどれか。",
+     "o": [
+      "取材の相手を、昔からよく知る友人である",
+      "約束していた、取材の相手その人である",
+      "百人目を頼まれて、断っている人である",
+      "店で偶然、隣に座っただけの客である"
+     ],
+     "a": 2,
+     "x": "最后他闭着嘴，空椅子上却传出声音：「十五人目は、今ので足りるかい？」他就是那位腹语艺人。拒绝做第一百位的是另一个人。",
+     "xe": "His lips are closed and yet the empty chair says 「十五人目は、今ので足りるかい？」: he is the ventriloquist. The one refusing to be the hundredth is somebody else."
+    },
+    {
+     "q": "百人目を断り続ける人を、男性はどう見ているか。",
+     "o": [
+      "話すことが、本当に何もない",
+      "取材を受けるのが、面倒なだけだ",
+      "言いたいことの、言い{方|かた}に迷っている",
+      "腹話術のように、人に話させたがっている"
+     ],
+     "a": 3,
+     "x": "「何もないやつは、そんなにきっぱり断りませんよ。探してるんだ。どの口で言えばいいか」。",
+     "xe": "「何もないやつは、そんなにきっぱり断りませんよ。探してるんだ。どの口で言えばいいか」."
+    }
+   ],
+   "v": [
+    [
+     "待ちぼうけ",
+     "待ちぼうけ",
+     "まちぼうけ",
+     "白等，空等",
+     "being stood up"
+    ],
+    [
+     "腹話術",
+     "腹話術",
+     "ふくわじゅつ",
+     "腹语术",
+     "ventriloquism"
+    ],
+    [
+     "相棒",
+     "相棒",
+     "あいぼう",
+     "搭档",
+     "partner"
+    ],
+    [
+     "詫び",
+     "詫び",
+     "わび",
+     "道歉",
+     "apology"
+    ],
+    [
+     "足がすくんで",
+     "足がすくむ",
+     "あしがすくむ",
+     "腿发软，迈不开步",
+     "to freeze, one's legs fail"
+    ],
+    [
+     "きっぱり",
+     "きっぱり",
+     "きっぱり",
+     "断然，干脆",
+     "flatly"
+    ],
+    [
+     "伝票",
+     "伝票",
+     "でんぴょう",
+     "账单",
+     "bill"
+    ],
+    [
+     "真一文字",
+     "真一文字",
+     "まいちもんじ",
+     "一条直线",
+     "a straight line"
+    ],
+    [
+     "会釈",
+     "会釈",
+     "えしゃく",
+     "点头致意",
+     "a slight bow"
+    ],
+    [
+     "甲高い",
+     "甲高い",
+     "かんだかい",
+     "（声音）尖而高",
+     "high-pitched"
+    ]
+   ],
+   "g": [
+    [
+     "〜ともなしに",
+     "lesson88#5",
+     "「読むともなしに眺めていた」＝漫不经心地看着，并没真在读。",
+     "「読むともなしに眺めていた」: looking without really reading."
+    ],
+    [
+     "〜たら最後",
+     "lesson81#4",
+     "「取り上げられたら最後」＝一旦被拿走就完了。",
+     "「取り上げられたら最後」: once it's taken away, that's the end."
+    ],
+    [
+     "〜まま",
+     "lesson49#1",
+     "「回したままになっている」＝一直开着没关。",
+     "「回したまま」: left running."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{隣|となり}の{客|きゃく}"
+   }
+  }
+ ]
+}

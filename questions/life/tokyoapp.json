@@ -1,0 +1,1158 @@
+{
+ "slug": "tokyoapp",
+ "ja": "{東京|とうきょう}アプリ",
+ "zh": "东京 App：住在东京可以领积分",
+ "en": "The Tokyo app: points for residents",
+ "nz": "东京都给在都内有住民登记、有个人编号卡的 15 岁以上的人发 11,000 积分，在「東京アプリ」里申请，到 2027 年 4 月 1 日为止。",
+ "ne": "Tokyo gives 11,000 points to people aged 15 or over who are registered there and have a My Number card. You apply in the 東京アプリ until April 1, 2027.",
+ "pic": "A low table in a small warm Tokyo flat: two pairs of hands, one young and one old, over a smartphone with a blank screen and a blank card, two cups of green tea, evening city lights in the window",
+ "src": {
+  "url": "https://www.tokyoapp.metro.tokyo.lg.jp/tokyoapp-seikatsu-support/index.html",
+  "zh": "东京都官网：东京 App 生活支援事业（2026 年 12 月 31 日核对，申请条件和步骤以官网为准）",
+  "en": "Official page (in Japanese), checked on December 31, 2026. It has the current conditions and steps."
+ },
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "カードは どこ",
+   "tz": "卡在哪儿",
+   "te": "Where is the card?",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "けんさんの テーブルに スマホが {二|ふた}つ あります。{二人|ふたり}は {今日|きょう}、「{東京|とうきょう}アプリ」で ポイントを もらいます。",
+     "阿健的桌上放着两部手机。两人今天要在「东京 App」上领积分。",
+     "There are two smartphones on Ken's table. Today the two are going to get their points in the Tokyo App."
+    ],
+    [
+     "女",
+     "{東京|とうきょう}に {住所|じゅうしょ}が ある {十五歳|じゅうごさい}{以上|いじょう}の {人|ひと}は、もらう ことが できますね。",
+     "住址在东京、15 岁以上的人就可以领，对吧？",
+     "People aged fifteen or over with an address in Tokyo can get them, right?"
+    ],
+    [
+     "男",
+     "はい。マイナンバーカードも いります。",
+     "对，还需要个人编号卡。",
+     "Yes. You need your My Number card, too."
+    ],
+    [
+     "女",
+     "{持|も}って きました。",
+     "我带来了。",
+     "I've brought mine."
+    ],
+    [
+     "男",
+     "カードを スマホに つけて ください。{最後|さいご}に、この ボタンを {押|お}します。",
+     "请把卡贴在手机上。最后按这个按钮。",
+     "Hold the card against the phone. Last, you press this button."
+    ],
+    [
+     "女",
+     "……はい、できました！ けんさんの カードは？",
+     "……好，弄好了！你的卡呢？",
+     "… There, done! And your card?"
+    ],
+    [
+     "男",
+     "あります。この {部屋|へや}の どこかに。",
+     "有啊，就在这个房间的某个地方。",
+     "I have one. Somewhere in this room."
+    ],
+    [
+     "",
+     "{部屋|へや}には {服|ふく}の {山|やま}と {本|ほん}の {山|やま}が ありました。{二人|ふたり}は {一時間|いちじかん} さがしました。",
+     "房间里有一堆衣服和一堆书。两人找了一个小时。",
+     "In the room there was a mountain of clothes and a mountain of books. They searched for an hour."
+    ],
+    [
+     "女",
+     "{鍵|かぎ}が ありましたよ。",
+     "找到一把钥匙。",
+     "I found a key."
+    ],
+    [
+     "男",
+     "あっ、{去年|きょねん}から さがして いました！",
+     "啊，我从去年就在找它！",
+     "Oh, I've been looking for that since last year!"
+    ],
+    [
+     "女",
+     "{図書館|としょかん}の {本|ほん}も あります。でも、カードは ありません。{財布|さいふ}の {中|なか}は {見|み}ましたか。",
+     "还有图书馆的书。可是没有卡。钱包里看过了吗？",
+     "There's a library book, too. But no card. Did you look in your wallet?"
+    ],
+    [
+     "男",
+     "いいえ。……あ、ありました。",
+     "没有。……啊，找到了。",
+     "No. … Oh. Here it is."
+    ],
+    [
+     "女",
+     "えっ……。",
+     "啊……",
+     "Oh …"
+    ],
+    [
+     "男",
+     "すみません。でも、{部屋|へや}が きれいに なりました！",
+     "对不起。不过，房间变干净了！",
+     "I'm sorry. But the room is clean now!"
+    ],
+    [
+     "女",
+     "……けんさん、ケーキを お{願|ねが}いします。{大|おお}きい ケーキを。",
+     "……阿健，请我吃蛋糕。要大的。",
+     "… Ken, I'd like a cake, please. A big one."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんの カードは どこに ありましたか。",
+     "o": [
+      "{服|ふく}の {山|やま}の {中|なか}",
+      "テーブルの {上|うえ}",
+      "{図書館|としょかん}の {本|ほん}の {中|なか}",
+      "{財布|さいふ}の {中|なか}"
+     ],
+     "a": 4,
+     "x": "问「財布の中は見ましたか」，他一看：「あ、ありました」。衣服堆里找到的是钥匙之类的别的东西。",
+     "xe": "Asked 「財布の中は見ましたか」, he looks: 「あ、ありました」. The search of the room turned up other things, such as a key."
+    },
+    {
+     "q": "{一時間後|いちじかんご}、{部屋|へや}は どう なりましたか。",
+     "o": [
+      "きれいに なりました",
+      "{狭|せま}く なりました",
+      "{暗|くら}く なりました",
+      "{本|ほん}が {多|おお}く なりました"
+     ],
+     "a": 1,
+     "x": "「部屋がきれいになりました」：找卡的时候顺便收拾好了。",
+     "xe": "「部屋がきれいになりました」: looking for the card, they tidied it up."
+    }
+   ],
+   "v": [
+    [
+     "住所",
+     "住所",
+     "じゅうしょ",
+     "住址",
+     "address"
+    ],
+    [
+     "以上",
+     "以上",
+     "いじょう",
+     "以上（包括这个数）",
+     "or more"
+    ],
+    [
+     "いります",
+     "いる",
+     "いる",
+     "需要",
+     "to need"
+    ],
+    [
+     "押します",
+     "押す",
+     "おす",
+     "按",
+     "to press"
+    ],
+    [
+     "服",
+     "服",
+     "ふく",
+     "衣服",
+     "clothes"
+    ],
+    [
+     "鍵",
+     "鍵",
+     "かぎ",
+     "钥匙",
+     "key"
+    ],
+    [
+     "図書館",
+     "図書館",
+     "としょかん",
+     "图书馆",
+     "library"
+    ],
+    [
+     "財布",
+     "財布",
+     "さいふ",
+     "钱包",
+     "wallet"
+    ]
+   ],
+   "g": [
+    [
+     "〜くなる / 〜になる",
+     "lesson08#4",
+     "「きれいになりました」＝变干净了。な形容词加「に」再加「なる」。",
+     "「きれいになりました」: it has become clean. な-adjective + に + なる."
+    ],
+    [
+     "〜てください",
+     "lesson05#2",
+     "「スマホにつけてください」＝请贴在手机上。",
+     "「スマホにつけてください」: please hold it against the phone."
+    ],
+    [
+     "疑问词 + か",
+     "lesson16#1",
+     "「この部屋のどこかに」＝在这个房间的某个地方。",
+     "「この部屋のどこかに」: somewhere in this room."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{一人|ひとり}でできる",
+   "tz": "我一个人能行",
+   "te": "I Can Do It Alone",
+   "s": [
+    [
+     "",
+     "{夜|よる}、お{父|とう}さんは{台所|だいどころ}で、スマホと{戦|たたか}っていました。{東京|とうきょう}アプリで、ポイントを{申|もう}し{込|こ}みたいのです。",
+     "晚上，爸爸在厨房和手机搏斗。他想在东京 App 里申请积分。",
+     "It was evening, and Dad was fighting with his phone in the kitchen. He wanted to apply for points in the Tokyo App."
+    ],
+    [
+     "女",
+     "{手伝|てつだ}おうか。",
+     "要我帮忙吗？",
+     "Shall I help?"
+    ],
+    [
+     "男",
+     "いや、{今日|きょう}は{一人|ひとり}でやってみる。{暗証番号|あんしょうばんごう}も、ちゃんと{調|しら}べておいた。",
+     "不用，今天我要自己试试。密码我也提前查好了。",
+     "No, today I'm going to try it by myself. I've even looked up my PIN."
+    ],
+    [
+     "女",
+     "すごい。じゃあ、{見|み}てるだけにするね。",
+     "厉害。那我就只看着。",
+     "Impressive. Then I'll just watch."
+    ],
+    [
+     "男",
+     "「カードをスマホに{当|あ}ててください」。はい、{当|あ}てました。……あれ？ だめだ。",
+     "「请将卡贴在手机上。」好，贴了……咦？不行。",
+     "\"Hold your card against the phone.\" Right, I'm holding it... Huh? It doesn't work."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、{言|い}ってもいい？",
+     "爸，我能说句话吗？",
+     "Dad, may I say something?"
+    ],
+    [
+     "男",
+     "だめ。{一人|ひとり}でやるんだから。……カードが{古|ふる}いのかな。",
+     "不行，我要自己来……是卡太旧了吗？",
+     "No. I'm doing this alone... Maybe the card's too old."
+    ],
+    [
+     "女",
+     "じゃあ、{独|ひと}り{言|ごと}を{言|い}うね。「そのカード、{魚|さかな}や{野菜|やさい}を{買|か}うときのじゃないかなあ」。",
+     "那我自言自语一下。「那张卡，不是买鱼买菜的时候用的吗？」",
+     "Then I'll just talk to myself. \"Isn't that the card for buying fish and vegetables?\""
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{手|て}の{中|なか}のカードを{見|み}ました。それは、マイナンバーカードではなくて、スーパーのポイントカードでした。",
+     "爸爸看了看手里的卡。那不是个人编号卡，而是超市的积分卡。",
+     "Dad looked at the card in his hand. It wasn't his My Number card. It was his points card from the supermarket."
+    ],
+    [
+     "男",
+     "……ポイントをもらうんだから、ポイントカードだと{思|おも}うだろう。",
+     "……既然是领积分，当然会以为是积分卡嘛。",
+     "...It's for getting points. Anyone would think of the points card."
+    ],
+    [
+     "女",
+     "{思|おも}わない。",
+     "不会。",
+     "No, they wouldn't."
+    ],
+    [
+     "男",
+     "お、{今度|こんど}は{読|よ}んだ！ ボタンも{押|お}した。……{申|もう}し{込|こ}めた！ {一人|ひとり}でできたぞ！",
+     "哦，这回读出来了！按钮也按了……申请成功！我一个人做到了！",
+     "Oh, it's reading it now! And I've pressed the button... I've applied! I did it all alone!"
+    ],
+    [
+     "女",
+     "うん、{一人|ひとり}でね。……ねえ、{私|わたし}の{分|ぶん}は？",
+     "嗯，一个人哦……对了，我那份呢？",
+     "Yes. All alone... So, what about mine?"
+    ],
+    [
+     "男",
+     "さくらは、まだ{子|こ}どもだから……。",
+     "你还是小孩子嘛……",
+     "You're still a child, so..."
+    ],
+    [
+     "女",
+     "「{十五歳|じゅうごさい}{以上|いじょう}」って{書|か}いてあるよ。{私|わたし}、もうもらえるの。",
+     "上面写着「15 岁以上」。我已经能领了。",
+     "It says \"15 or over\". I can get them too now."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{画面|がめん}とさくらさんを、{何度|なんど}も{見|み}ました。",
+     "爸爸看看屏幕，又看看小樱，来回看了好几遍。",
+     "Dad looked from the screen to Sakura and back, again and again."
+    ],
+    [
+     "男",
+     "{十五歳|じゅうごさい}{以上|いじょう}……。いつ、そんなに{大|おお}きくなったの？",
+     "15 岁以上……你什么时候长这么大了？",
+     "15 or over... When did you get so big?"
+    ],
+    [
+     "女",
+     "お{父|とう}さんがスマホを{見|み}ている{間|あいだ}に。",
+     "在你看手机的时候。",
+     "While you were looking at your phone."
+    ]
+   ],
+   "q": [
+    {
+     "q": "カードは、{最初|さいしょ}、どうして{読|よ}めませんでしたか。",
+     "o": [
+      "お{父|とう}さんのカードが{古|ふる}かったから",
+      "{暗証番号|あんしょうばんごう}を{忘|わす}れたから",
+      "{違|ちが}うカードを{当|あ}てていたから",
+      "ボタンを{押|お}さなかったから"
+     ],
+     "a": 3,
+     "x": "他贴的是「スーパーのポイントカード」，不是个人编号卡。「カードが古いのかな」只是他的猜测。",
+     "xe": "He was holding 「スーパーのポイントカード」, not his My Number card. 「カードが古いのかな」 is only his guess."
+    },
+    {
+     "q": "お{父|とう}さんは、{何|なに}を{見|み}てびっくりしましたか。",
+     "o": [
+      "さくらさんがもう{十五歳|じゅうごさい}{以上|いじょう}だということ",
+      "さくらさんがもう{申|もう}し{込|こ}んだということ",
+      "ポイントがすぐにもらえるということ",
+      "さくらさんが{独|ひと}り{言|ごと}を{言|い}ったこと"
+     ],
+     "a": 1,
+     "x": "「いつ、そんなに大きくなったの？」：他一直当小樱是孩子，看到「十五歳以上」才意识到。小樱还没申请。",
+     "xe": "「いつ、そんなに大きくなったの？」: he still thought of her as a child until he read 「十五歳以上」. She hasn't applied yet."
+    }
+   ],
+   "v": [
+    [
+     "戦って",
+     "戦う",
+     "たたかう",
+     "战斗，搏斗",
+     "to fight"
+    ],
+    [
+     "申し込みたい",
+     "申し込む",
+     "もうしこむ",
+     "申请",
+     "to apply"
+    ],
+    [
+     "手伝おう",
+     "手伝う",
+     "てつだう",
+     "帮忙",
+     "to help"
+    ],
+    [
+     "暗証番号",
+     "暗証番号",
+     "あんしょうばんごう",
+     "密码（数字）",
+     "PIN"
+    ],
+    [
+     "調べて",
+     "調べる",
+     "しらべる",
+     "查",
+     "to look up"
+    ],
+    [
+     "当てて",
+     "当てる",
+     "あてる",
+     "贴上，使接触",
+     "to hold against"
+    ],
+    [
+     "独り言",
+     "独り言",
+     "ひとりごと",
+     "自言自语",
+     "talking to oneself"
+    ],
+    [
+     "押した",
+     "押す",
+     "おす",
+     "按",
+     "to press"
+    ],
+    [
+     "画面",
+     "画面",
+     "がめん",
+     "屏幕",
+     "screen"
+    ]
+   ],
+   "g": [
+    [
+     "〜あいだに",
+     "lesson33#1",
+     "「スマホを見ている間に」＝在看手机的时候（不知不觉发生了变化）。",
+     "「スマホを見ている間に」: while you were looking at your phone, something happened in that time."
+    ],
+    [
+     "〜てみる",
+     "lesson30#5",
+     "「一人でやってみる」＝自己试着做做看。",
+     "「一人でやってみる」: I'll try doing it alone."
+    ],
+    [
+     "〜ておく",
+     "lesson24#1",
+     "「調べておいた」＝事先查好了。",
+     "「調べておいた」: I looked it up beforehand."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "だまされない{男|おとこ}",
+   "tz": "不会上当的男人",
+   "te": "The man who can't be fooled",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の{夜|よる}。{健太|けんた}さんは{美咲|みさき}さんに{手伝|てつだ}ってもらいながら、{東京|とうきょう}アプリに{登録|とうろく}していた。{東京|とうきょう}に{住|す}んでいる{人|ひと}が、ポイントをもらえるアプリだ。",
+     "星期二晚上。健太在美咲的帮助下注册「东京 App」。住在东京的人，可以用它领积分。",
+     "Tuesday evening. With Misaki's help, Kenta was registering in the Tokyo App, which gives points to people who live in Tokyo."
+    ],
+    [
+     "男",
+     "よし、{次|つぎ}は{暗証番号|あんしょうばんごう}だ。{美咲|みさき}、あっちを{向|む}いて。",
+     "好，接下来是密码。美咲，转过去。",
+     "OK, now the PIN. Misaki, look the other way."
+    ],
+    [
+     "女",
+     "はいはい。{見|み}てないよ。",
+     "好好好，我没看。",
+     "All right, all right. I'm not looking."
+    ],
+    [
+     "男",
+     "{説明|せつめい}にも{書|か}いてあるんだ。「{職員|しょくいん}が{突然|とつぜん}{電話|でんわ}をして、カードの{番号|ばんごう}を{聞|き}くことはありません」だって。",
+     "说明上也写着：「工作人员不会突然打电话询问您的卡号。」",
+     "It says so in the instructions too: \"Our staff will never phone you out of the blue and ask for your card number.\""
+    ],
+    [
+     "女",
+     "{大事|だいじ}なことだね。{健太|けんた}は、すぐ{信|しん}じちゃいそうだし。",
+     "这很重要。你看着就容易轻信。",
+     "That's worth knowing. You do look like someone who'd believe anything."
+    ],
+    [
+     "男",
+     "{失礼|しつれい}だな。{僕|ぼく}は{絶対|ぜったい}にだまされないよ。",
+     "真没礼貌。我绝对不会上当。",
+     "How rude. Nobody's ever going to fool me."
+    ],
+    [
+     "",
+     "ちょうどそのとき、{健太|けんた}さんの{電話|でんわ}が{鳴|な}った。{知|し}らない{番号|ばんごう}だった。",
+     "就在这时，健太的手机响了，是个陌生号码。",
+     "At that very moment Kenta's phone rang. It was a number he didn't know."
+    ],
+    [
+     "男",
+     "はい、そうですが。……カードの{番号|ばんごう}？ {教|おし}えるわけがないでしょう！ もうかけてこないでください！",
+     "喂，我是。……卡号？我怎么可能告诉你！请别再打来了！",
+     "Yes, speaking. … My card number? As if I'd tell you! Don't call here again!"
+    ],
+    [
+     "",
+     "{健太|けんた}さんは{電話|でんわ}を{切|き}ると、{胸|むね}を{張|は}った。",
+     "健太挂了电话，挺起了胸膛。",
+     "Kenta hung up and puffed out his chest."
+    ],
+    [
+     "男",
+     "{聞|き}いた？ {本当|ほんとう}にかかってきたよ！",
+     "听见了吗？真的打来了！",
+     "Did you hear that? They really called!"
+    ],
+    [
+     "女",
+     "すごいタイミングだね。どこからだって？",
+     "真是巧。对方说是哪儿的？",
+     "What timing. Who did they say they were?"
+    ],
+    [
+     "男",
+     "{最後|さいご}まで{聞|き}かなかった。ああいう{電話|でんわ}は、すぐに{切|き}るべきなんだ。",
+     "我没听完。那种电话就应该马上挂掉。",
+     "I didn't listen to the end. You should hang up on calls like that at once."
+    ],
+    [
+     "女",
+     "それは{正|ただ}しい。でも、{留守番|るすばん}{電話|でんわ}に{何|なに}か{入|はい}ってるよ。",
+     "这倒没错。不过，好像有条语音留言。",
+     "Quite right. But there's a voice message for you."
+    ],
+    [
+     "",
+     "{健太|けんた}さんはスマホを{耳|みみ}に{当|あ}てた。{得意|とくい}そうな{顔|かお}が、{少|すこ}しずつ{変|か}わっていった。",
+     "健太把手机贴到耳边。那副得意的表情，一点点变了。",
+     "Kenta put the phone to his ear. Little by little the proud look on his face changed."
+    ],
+    [
+     "男",
+     "……{歯医者|はいしゃ}さんだった。{明日|あした}の{予約|よやく}のことで、{診察|しんさつ}カードの{番号|ばんごう}を{教|おし}えてください、って。",
+     "……是牙科诊所。说是关于明天的预约，请我告诉他们诊疗卡的号码。",
+     "… It was the dentist. About tomorrow's appointment. They'd like the number on my patient's card."
+    ],
+    [
+     "女",
+     "カードは{守|まも}れたね。{歯|は}のほうは、わからないけど。",
+     "卡是保住了。牙就不好说了。",
+     "Well, your card is safe. I'm not so sure about your teeth."
+    ],
+    [
+     "",
+     "{健太|けんた}さんはすぐに{電話|でんわ}をかけ{直|なお}し、{相手|あいて}には{見|み}えないのに、{何度|なんど}も{頭|あたま}を{下|さ}げた。",
+     "健太马上回了电话，明明对方看不见，他却鞠了好几个躬。",
+     "Kenta called back at once and bowed again and again, although nobody could see him."
+    ],
+    [
+     "男",
+     "「しっかりしていらっしゃいますね」って、ほめられちゃった。",
+     "对方夸我「您警惕性真高」。",
+     "They told me I was \"very careful\". That's a compliment."
+    ],
+    [
+     "女",
+     "よかったね。それで、{登録|とうろく}は？",
+     "太好了。那注册呢？",
+     "How nice. And the registration?"
+    ],
+    [
+     "男",
+     "あっ、{時間切|じかんぎ}れだ。また{最初|さいしょ}からだって。",
+     "啊，超时了。说要从头再来。",
+     "Oh. It timed out. I have to start all over again."
+    ],
+    [
+     "女",
+     "じゃあ、あっち、{向|む}いてるね。",
+     "那，我先转过去了。",
+     "Then I'll look the other way."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{電話|でんわ}をかけてきたのは、だれでしたか。",
+     "o": [
+      "{東京|とうきょう}アプリの{職員|しょくいん}",
+      "カード{会社|かいしゃ}の{人|ひと}",
+      "{歯医者|はいしゃ}の{人|ひと}",
+      "{美咲|みさき}さんの{友達|ともだち}"
+     ],
+     "a": 3,
+     "x": "「歯医者さんだった。明日の予約のことで」。要的是「診察カード」的号码，不是信用卡。",
+     "xe": "「歯医者さんだった。明日の予約のことで」. They wanted the number of his 「診察カード」, the patient's card."
+    },
+    {
+     "q": "{美咲|みさき}さんは、{最後|さいご}にどうしてほかの{方|ほう}を{向|む}くのですか。",
+     "o": [
+      "{健太|けんた}さんがまた{暗証番号|あんしょうばんごう}を{入|い}れるから",
+      "{健太|けんた}さんの{顔|かお}を{見|み}ると{笑|わら}ってしまうから",
+      "{健太|けんた}さんの{電話|でんわ}の{話|はなし}を{聞|き}きたくないから",
+      "{自分|じぶん}のスマホで{登録|とうろく}を{始|はじ}めるから"
+     ],
+     "a": 1,
+     "x": "开头健太输密码时说「あっちを向いて」。现在「また最初から」，所以她先转过去了。",
+     "xe": "At the start he said 「あっちを向いて」 before entering his PIN. Now it is 「また最初から」, so she turns away again."
+    }
+   ],
+   "v": [
+    [
+     "登録",
+     "登録",
+     "とうろく",
+     "注册，登记",
+     "registration"
+    ],
+    [
+     "暗証番号",
+     "暗証番号",
+     "あんしょうばんごう",
+     "密码（数字）",
+     "PIN"
+    ],
+    [
+     "突然",
+     "突然",
+     "とつぜん",
+     "突然",
+     "suddenly, out of the blue"
+    ],
+    [
+     "だまされない",
+     "だます",
+     "だます",
+     "欺骗（「だまされる」上当）",
+     "to deceive (「だまされる」 be fooled)"
+    ],
+    [
+     "胸を張った",
+     "胸を張る",
+     "むねをはる",
+     "挺起胸膛，得意",
+     "to puff out one's chest, be proud"
+    ],
+    [
+     "留守番電話",
+     "留守番電話",
+     "るすばんでんわ",
+     "语音留言，电话答录",
+     "voicemail, answering machine"
+    ],
+    [
+     "診察",
+     "診察",
+     "しんさつ",
+     "看病，诊察",
+     "medical examination"
+    ],
+    [
+     "守れた",
+     "守る",
+     "まもる",
+     "保护",
+     "to protect"
+    ],
+    [
+     "頭を下げた",
+     "頭を下げる",
+     "あたまをさげる",
+     "低头鞠躬",
+     "to bow"
+    ]
+   ],
+   "g": [
+    [
+     "〜べきだ",
+     "lesson56#3",
+     "「すぐに切るべきなんだ」＝应该马上挂掉。",
+     "「すぐに切るべきなんだ」: you should hang up at once."
+    ],
+    [
+     "〜わけがない",
+     "lesson26#2",
+     "「教えるわけがないでしょう」＝怎么可能告诉你。",
+     "「教えるわけがないでしょう」: there's no way I'd tell you."
+    ],
+    [
+     "〜直す",
+     "lesson54#8",
+     "「かけ直し」＝重新打一次（电话）。",
+     "「かけ直し」: called again."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "家内には内緒で",
+   "tz": "瞒着我太太",
+   "te": "Not a word to my wife",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{大家|おおや}さん"
+   },
+   "s": [
+    [
+     "",
+     "夜八時、陳さんの部屋のチャイムが鳴った。一階に住む大家さんが、スマホとカードを手に、しきりに階段の下を気にしながら立っている。",
+     "晚上八点，小陈房间的门铃响了。住在一楼的房东站在门口，手里拿着手机和卡，不停地留意着楼梯下面。",
+     "At eight in the evening Ms. Chen's doorbell rang. The landlord, who lived on the ground floor, was standing there with a smartphone and a card in his hand, glancing again and again down the stairs."
+    ],
+    [
+     "男",
+     "陳さん、東京アプリって知ってるかい。ポイントがもらえるってやつ。",
+     "小陈，你知道东京 App 吗？说是能领积分的那个。",
+     "Ms. Chen, do you know the Tokyo App? The one that gives you points."
+    ],
+    [
+     "女",
+     "はい。一万一千ポイントですよね。私も、もう申し込みました。",
+     "知道，是一万一千积分吧。我也已经申请了。",
+     "Yes, 11,000 points. I've already applied myself."
+    ],
+    [
+     "男",
+     "じゃあ、教えてくれないか。ただし、家内には内緒だ。「機械は私がいないとだめね」が口癖でね。一度でいいから、驚かせてやりたいんだよ。",
+     "那能教教我吗？不过，要瞒着我太太。她的口头禅是「机器的事你没我不行」。哪怕一次也好，我真想让她吃一惊。",
+     "Then could you show me? But not a word to my wife. \"You're hopeless with machines without me,\" she always says. Just once I'd like to surprise her."
+    ],
+    [
+     "女",
+     "かしこまりました。まず、カードの暗証番号はおわかりですか。四けたのものを二つ使います。",
+     "明白了。首先，您知道卡的密码吗？要用到两个四位数的。",
+     "Very well. First, do you know the PINs for your card? You need two, with four digits each."
+    ],
+    [
+     "男",
+     "もちろんだとも。一つ目は、ええと、三……。",
+     "当然知道。第一个是，呃，三……",
+     "Of course I do. The first one is, er, three …"
+    ],
+    [
+     "女",
+     "おっしゃらないでください！ 後ろを向いておりますから、ご自分でどうぞ。",
+     "请不要说出来！我转过身去，您自己输入。",
+     "Please don't say it! I'll turn round, and you put it in yourself."
+    ],
+    [
+     "男",
+     "水くさいなあ。陳さんになら、聞かれたってかまわないよ。",
+     "太见外了。被你听到也没关系。",
+     "Oh, come now. I don't mind if you hear."
+    ],
+    [
+     "女",
+     "私がかまいます。……入力できましたら、カードをスマホに当ててください。",
+     "我介意。……输好了的话，请把卡贴在手机上。",
+     "I mind. … When you've done that, hold the card against the phone."
+    ],
+    [
+     "男",
+     "当てたぞ。……おお、できた。なんだ、簡単じゃないか。じゃ、おやすみ！",
+     "贴了。……哦，成了。什么嘛，这不挺简单的。那，晚安！",
+     "There. … Oh, it worked. Why, there's nothing to it. Good night, then!"
+    ],
+    [
+     "女",
+     "お待ちください！ 最後に申し込みのボタンを押さないことには、ポイントは届きません。",
+     "请等一下！最后不按申请按钮，积分是不会到的。",
+     "Wait! Unless you press the button to apply at the end, no points will come."
+    ],
+    [
+     "男",
+     "危ない、危ない。……よし、押した。これで、私の勝ちだ。",
+     "好险，好险。……好，按了。这下，是我赢了。",
+     "That was close. … Right, pressed. I've won."
+    ],
+    [
+     "",
+     "大家さんが胸を張ったそのとき、手の中のスマホが鳴った。画面を見た顔が、みるみる赤くなっていく。",
+     "房东挺起胸膛的那一刻，手里的手机响了。看着屏幕，他的脸眼看着红了起来。",
+     "Just as he puffed out his chest, the phone in his hand chimed. As he looked at the screen, his face grew redder and redder."
+    ],
+    [
+     "女",
+     "どうかなさいましたか。",
+     "您怎么了？",
+     "Is something the matter?"
+    ],
+    [
+     "男",
+     "家内だ。「無事に申し込めましたか。私はとっくに済ませました。陳さんへのお礼のりんごを、忘れていますよ」……。",
+     "是我太太。「顺利申请好了吗？我早就办完了。给小陈的谢礼苹果，你忘了带哦」……",
+     "It's my wife. \"Did you manage it? I did mine ages ago. You forgot the apples to thank Ms. Chen with\" …"
+    ],
+    [
+     "女",
+     "奥様、すべてご存じだったんですね。",
+     "您太太全都知道啊。",
+     "So she knew all along."
+    ],
+    [
+     "男",
+     "知ってたなら、ひとこと言ってくれたっていいじゃないか。",
+     "既然知道，跟我说一声不行吗？",
+     "If she knew, she might have said something."
+    ],
+    [
+     "女",
+     "お一人でなさるのを、楽しみに待っていらっしゃったんだと思いますよ。",
+     "我想，她是在满心期待着您自己完成呢。",
+     "I think she was looking forward to seeing you do it on your own."
+    ],
+    [
+     "男",
+     "……じゃあ、全部一人でやったことにしておいてくれ。",
+     "……那，就当是我一个人全办好的吧。",
+     "… Then let's say I did it all by myself."
+    ],
+    [
+     "",
+     "階段の下から、とうとうこらえきれなくなったような笑い声が聞こえてきた。りんごを抱えた奥さんが、そこに立っていた。",
+     "楼梯下面传来了像是终于憋不住的笑声。抱着苹果的房东太太，就站在那里。",
+     "From the foot of the stairs came a laugh, as if somebody could hold it in no longer. His wife was standing there, her arms full of apples."
+    ]
+   ],
+   "q": [
+    {
+     "q": "大家さんは、なぜ陳さんのところへ来たのか。",
+     "o": [
+      "妻のスマホが壊れて困っていたから",
+      "妻に知られずに申し込み、驚かせたかったから",
+      "妻に頼まれて、りんごを届けるつもりだったから",
+      "暗証番号を忘れてしまったから"
+     ],
+     "a": 2,
+     "x": "「家内には内緒だ」「一度でいいから、驚かせてやりたい」。苹果是后来太太在短信里提到的。",
+     "xe": "「家内には内緒だ」「一度でいいから、驚かせてやりたい」. The apples only come up later, in his wife's message."
+    },
+    {
+     "q": "奥さんについて、この話からわかることは何か。",
+     "o": [
+      "機械が苦手で、陳さんに頼っている",
+      "夫が申し込んだことを知って怒っている",
+      "ポイントのことを、この夜初めて知った",
+      "自分の分は済ませ、夫を黙って見守っていた"
+     ],
+     "a": 4,
+     "x": "短信里说「私はとっくに済ませました」，而房东抱怨「ひとこと言ってくれたっていい」，说明她一直没说破。",
+     "xe": "She writes 「私はとっくに済ませました」, and his complaint 「ひとこと言ってくれたっていい」 shows she had kept quiet about it."
+    }
+   ],
+   "v": [
+    [
+     "しきりに",
+     "しきりに",
+     "しきりに",
+     "不停地，频频",
+     "again and again"
+    ],
+    [
+     "家内",
+     "家内",
+     "かない",
+     "（自己的）妻子",
+     "my wife"
+    ],
+    [
+     "内緒",
+     "内緒",
+     "ないしょ",
+     "秘密，瞒着",
+     "secret"
+    ],
+    [
+     "口癖",
+     "口癖",
+     "くちぐせ",
+     "口头禅",
+     "pet phrase"
+    ],
+    [
+     "暗証番号",
+     "暗証番号",
+     "あんしょうばんごう",
+     "密码",
+     "PIN"
+    ],
+    [
+     "水くさい",
+     "水くさい",
+     "みずくさい",
+     "见外",
+     "too formal between friends"
+    ],
+    [
+     "みるみる",
+     "みるみる",
+     "みるみる",
+     "眼看着",
+     "before one's eyes"
+    ],
+    [
+     "とっくに",
+     "とっくに",
+     "とっくに",
+     "早就",
+     "long ago"
+    ],
+    [
+     "こらえ",
+     "こらえる",
+     "こらえる",
+     "忍住",
+     "hold back"
+    ]
+   ],
+   "g": [
+    [
+     "〜ないことには",
+     "lesson68#3",
+     "「ボタンを押さないことには、ポイントは届きません」＝不按就不会到。后面接否定的结果。",
+     "「ボタンを押さないことには、ポイントは届きません」: unless you press it, nothing comes."
+    ],
+    [
+     "尊敬語（特殊动词）",
+     "lesson27#2",
+     "「なさいましたか」「ご存じ」分别是「した」「知っている」的尊敬说法。",
+     "「なさいましたか」「ご存じ」: the honorific forms of した and 知っている."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "鍵屋が開けられなかったもの",
+   "tz": "锁匠打不开的东西",
+   "te": "What the locksmith couldn't open",
+   "s": [
+    [
+     "",
+     "古い金庫も指先の感覚ひとつで開けてしまう鍵屋がいる。それほどの腕を持ちながらも、東京アプリの申し込みでは、自分の暗証番号に締め出されたのだという。",
+     "有位锁匠，连旧保险柜都能凭指尖的感觉打开。可就是有这般手艺的人，申请东京 App 时，却被自己的密码挡在了门外。",
+     "There is a locksmith who can open even an old safe by the feel in his fingertips. Yet for all his skill, when he applied in the Tokyo App he was locked out by his own PIN."
+    ],
+    [
+     "女",
+     "ご自分で決めた番号ですよね。",
+     "是您自己定的密码吧？",
+     "It's a number you chose yourself, isn't it?"
+    ],
+    [
+     "男",
+     "半分はね。カードを作るとき、何も浮かばずにいたら、女房が横から「結婚記念日にしたら」と、番号をささやいた。そのとおりに押したんです。",
+     "算一半吧。办卡时我一个数都想不出来，老伴在旁边说：「用结婚纪念日吧。」还小声报了数字，我就照着按了。",
+     "Half. When I got the card, my mind was a blank, so my wife whispered from the side, \"Use our wedding anniversary,\" and told me the digits. I pressed what she said."
+    ],
+    [
+     "女",
+     "でしたら、忘れようがありませんね。",
+     "那就没法忘了吧。",
+     "Then you could hardly forget it."
+    ],
+    [
+     "男",
+     "でしょう。ところが先週、いざ申し込もうと、三月の四日、と入れたら、違いますと出る。四十六年も祝ってきた日ですよ。機械がおかしいに決まってる。",
+     "是吧。可上星期正要申请，我输入三月四日，却显示不对。那可是庆祝了四十六年的日子啊。肯定是机器有毛病。",
+     "You'd think so. But last week, when I came to apply, I put in the fourth of March, and it said: wrong. A day I've been celebrating for forty-six years! Obviously the machine was at fault."
+    ],
+    [
+     "女",
+     "それで、どうなさったんですか。",
+     "那您怎么办的？",
+     "So what did you do?"
+    ],
+    [
+     "男",
+     "女房を呼んで、文句を言ったんです。すると、画面をのぞいて、「あら。十四日ですよ」と。",
+     "我把老伴叫来抱怨。她往屏幕上一看，说：「哎呀，是十四号。」",
+     "Called my wife and complained. She peered at the screen. \"Oh. It's the fourteenth, dear.\""
+    ],
+    [
+     "女",
+     "……ええと、つまり、四十六年間。",
+     "……呃，也就是说，四十六年来……",
+     "… Er, so for forty-six years …"
+    ],
+    [
+     "男",
+     "毎年、十日早く祝っていたわけです。花を買って、寿司までとって。女房は毎回、「ありがとう」と言うだけで。",
+     "每年都早庆祝了十天。又买花，又叫寿司的。老伴每次都只说一句「谢谢」。",
+     "I'd been celebrating ten days early every year. Flowers, sushi, the lot. And every time she just said, \"Thank you.\""
+    ],
+    [
+     "女",
+     "本当の記念日のほうは、何もなさらずに。",
+     "真正的纪念日那天，就什么也没做？",
+     "And on the real day, nothing at all?"
+    ],
+    [
+     "男",
+     "ええ。ただ、今思えば、毎年そのころになると、夕飯に赤飯が出ていたんですよ。何かいいことでもあったのか、と聞いたこともある。",
+     "是啊。不过现在想想，每年到那时候，晚饭都会端上红豆饭。我还问过她：是有什么喜事吗？",
+     "Nothing. Though, come to think of it, every year around then there was festive red-bean rice for supper. I even asked her once if something nice had happened."
+    ],
+    [
+     "女",
+     "一度も、間違いだとはおっしゃらなかったんですか。",
+     "她一次都没说您弄错了？",
+     "She never once told you it was wrong?"
+    ],
+    [
+     "男",
+     "「いつ気づくかと思って」。……金庫なら、指先でわかるんですがね。すぐ隣に、四十六年も開いていない鍵があったとは。",
+     "「我想看看你什么时候发现。」……要是保险柜，我指尖一碰就知道。谁想到身边就有一把锁，四十六年都没打开。",
+     "\"I was wondering when you'd notice.\" … With a safe, my fingers tell me. To think there was a lock right beside me, unopened for forty-six years."
+    ],
+    [
+     "女",
+     "申し込みのほうは。",
+     "那申请呢？",
+     "And the application?"
+    ],
+    [
+     "男",
+     "女房の言うとおりに入れたら、あっさり通りました。ああ、放送してくださって構いませんよ。番号は、今朝変えましたから。今度は、誰にも教えません。女房にも。",
+     "照老伴说的一输，一下就通过了。哦，这段播出去也没关系，密码我今早换了。这回谁也不告诉，包括老伴。",
+     "I put in what my wife said and it went straight through. Oh, you're welcome to broadcast this. I changed the number this morning. And this time I'm telling no one. Not even her."
+    ],
+    [
+     "",
+     "そこへ、お茶を運んできた奥さんが、湯飲みを置きながら、こともなげに言った。「三月四日でしょう」。男性の手が、宙で止まった。",
+     "这时，端茶进来的太太一边放下茶杯，一边若无其事地说：「是三月四号吧。」他的手停在了半空。",
+     "Just then his wife, who had come in with the tea, said casually as she put down the cups, \"The fourth of March, I suppose.\" His hand stopped in mid-air."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が最初に入れた番号が違っていたのは、なぜか。",
+     "o": [
+      "暗証番号を、前の週に変えたばかりだったから",
+      "妻が、わざと違う番号を教えていたから",
+      "結婚記念日を、間違えて覚えていたから",
+      "アプリの調子が、たまたま悪かったから"
+     ],
+     "a": 3,
+     "x": "密码是妻子说的正确日期（十四日），而他一直以为是四日：「毎年、十日早く祝っていたわけです」。「機械がおかしい」只是他的埋怨。",
+     "xe": "The PIN was the right date, given by his wife; he believed it was the fourth: 「毎年、十日早く祝っていたわけです」. 「機械がおかしい」 was only his complaint."
+    },
+    {
+     "q": "最後に男性の手が止まったのは、なぜか。",
+     "o": [
+      "新しい番号を、妻に言い当てられたから",
+      "妻が、本当の記念日を忘れていたから",
+      "番号が放送されると、気づいたから",
+      "今年の記念日を、また間違えたから"
+     ],
+     "a": 1,
+     "x": "他说新密码「女房にも」不告诉，妻子却随口说出「三月四日でしょう」。",
+     "xe": "He had said he would tell nobody, 「女房にも」, and she says at once 「三月四日でしょう」."
+    }
+   ],
+   "v": [
+    [
+     "締め出された",
+     "締め出す",
+     "しめだす",
+     "关在门外",
+     "to lock out"
+    ],
+    [
+     "ささやいた",
+     "ささやく",
+     "ささやく",
+     "小声说，耳语",
+     "to whisper"
+    ],
+    [
+     "女房",
+     "女房",
+     "にょうぼう",
+     "老婆，老伴（说自己的妻子）",
+     "(my) wife"
+    ],
+    [
+     "いざ",
+     "いざ",
+     "いざ",
+     "真要（做某事时）",
+     "when it comes to actually doing it"
+    ],
+    [
+     "文句",
+     "文句",
+     "もんく",
+     "牢骚，抱怨",
+     "complaint"
+    ],
+    [
+     "のぞいて",
+     "のぞく",
+     "のぞく",
+     "探头看",
+     "to peer at"
+    ],
+    [
+     "あっさり",
+     "あっさり",
+     "あっさり",
+     "轻易地，干脆地",
+     "easily, without fuss"
+    ],
+    [
+     "こともなげに",
+     "こともなげに",
+     "こともなげに",
+     "若无其事地",
+     "casually, as if it were nothing"
+    ],
+    [
+     "宙",
+     "宙",
+     "ちゅう",
+     "半空",
+     "mid-air"
+    ]
+   ],
+   "g": [
+    [
+     "〜ながらも",
+     "lesson80#4",
+     "「それほどの腕を持ちながらも」＝虽然有那样的手艺，却……",
+     "「それほどの腕を持ちながらも」: for all his skill."
+    ],
+    [
+     "〜とは",
+     "lesson87#5",
+     "「開いていない鍵があったとは」＝没想到竟然有。句尾省略了惊讶的话。",
+     "「開いていない鍵があったとは」: to think there was. The surprise is left unsaid."
+    ],
+    [
+     "〜ようがない",
+     "lesson44#2",
+     "「忘れようがありません」＝想忘也没法忘。",
+     "「忘れようがありません」: there is no way to forget it."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{鍵屋|かぎや}"
+   }
+  }
+ ]
+}

@@ -44,3 +44,6 @@ images/choukai/.index.lock
 .cache/
 audio/grammar/
 audio/vocab/
+
+# recordings of the daily stories: only on audio.jpnotes.dev (about 160 MB a month)
+audio/life/

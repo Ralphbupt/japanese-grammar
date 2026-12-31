@@ -1,0 +1,1170 @@
+{
+ "slug": "henpin",
+ "ja": "{返品|へんぴん}",
+ "zh": "退货",
+ "en": "Taking it back",
+ "nz": "退货要带「レシート」（小票）。能不能退、几天以内能退，每家店自己定，买之前看一眼。",
+ "ne": "Bring the レシート, the receipt. Whether and until when you can return something is up to the shop, so look before you buy.",
+ "pic": "A shop counter with an open cardboard box, tissue paper, a folded sweater, a small blank receipt, two pairs of hands on either side, soft daylight",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{鳴|な}らない {時計|とけい}",
+   "tz": "不响的闹钟",
+   "te": "The clock that doesn't ring",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の {午後|ごご}、けんさんは {店|みせ}に {時計|とけい}を {返|かえ}しに {来|き}ました。{三週間|さんしゅうかん} {前|まえ}に この {店|みせ}の サイトで {買|か}った {時計|とけい}です。リンさんも いっしょです。",
+     "星期五下午，阿健来店里退闹钟，是三个星期前在这家店的网站上买的。小琳也一起来了。",
+     "On Friday afternoon Ken came to the shop to take back a clock. He bought it on their website three weeks ago. Lin is with him."
+    ],
+    [
+     "男",
+     "すみません、この {時計|とけい}は {壊|こわ}れて います。{朝|あさ} {六時|ろくじ}に {鳴|な}りません。",
+     "不好意思，这个闹钟坏了，早上六点不响。",
+     "Excuse me, this clock is broken. It doesn't ring at six in the morning."
+    ],
+    [
+     "",
+     "{店員|てんいん}が ボタンを {押|お}しました。ジリリリ！ {店|みせ}の {人|ひと}が みんな こちらを {見|み}ました。",
+     "店员按下按钮。丁零零零！店里的人全都看了过来。",
+     "The shop assistant pressed a button. Rrrring! Everyone in the shop looked at them."
+    ],
+    [
+     "女",
+     "{元気|げんき}な {時計|とけい}ですね。",
+     "这个闹钟很有精神嘛。",
+     "That's a very lively clock."
+    ],
+    [
+     "男",
+     "{変|へん}ですね。{毎朝|まいあさ}、{静|しず}かですよ。",
+     "奇怪，每天早上都很安静的。",
+     "That's strange. It's quiet every morning."
+    ],
+    [
+     "女",
+     "けんさんは {寝|ね}て いますから、{聞|き}こえません。",
+     "你在睡觉，所以听不见。",
+     "You're asleep, so you don't hear it."
+    ],
+    [
+     "男",
+     "いいえ。{今朝|けさ}は {五時|ごじ}に {起|お}きて、{時計|とけい}を {見|み}て いました。{隣|となり}の {人|ひと}も {変|へん}です。「{夕方|ゆうがた}、うるさいです」と {言|い}います。{私|わたし}は {夕方|ゆうがた}、アルバイトで {家|いえ}に いません。",
+     "不是。今天早上我五点就起来，一直盯着闹钟。邻居也怪怪的，说我「傍晚很吵」。可我傍晚打工，不在家。",
+     "No. This morning I got up at five and watched the clock. My neighbour is strange, too, and says, \"You're noisy in the evening.\" But I'm at work then, not at home."
+    ],
+    [
+     "女",
+     "{夕方|ゆうがた}……。{何時|なんじ}ですか。",
+     "傍晚……几点？",
+     "In the evening … What time?"
+    ],
+    [
+     "男",
+     "{六時|ろくじ}です。",
+     "六点。",
+     "At six."
+    ],
+    [
+     "女",
+     "……けんさん、{時計|とけい}を {見|み}せて ください。",
+     "……阿健，把闹钟给我看看。",
+     "… Ken, show me the clock."
+    ],
+    [
+     "",
+     "{時計|とけい}の {後|うし}ろに、{小|ちい}さい {字|じ}が ありました。「{午後|ごご} {六時|ろくじ}」。",
+     "闹钟背面有一行小字：「下午六点」。",
+     "On the back of the clock there were small letters: \"6 p.m.\""
+    ],
+    [
+     "男",
+     "……{返|かえ}さなくても いいですね。",
+     "……不用退了。",
+     "… I don't have to take it back."
+    ],
+    [
+     "女",
+     "はい。でも、{隣|となり}の {人|ひと}に お{菓子|かし}を {買|か}わなければ なりませんよ。",
+     "嗯。不过，你得给邻居买点心了。",
+     "No. But you have to buy your neighbour some sweets."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{時計|とけい}は どうして {朝|あさ} {鳴|な}りませんでしたか。",
+     "o": [
+      "{壊|こわ}れて いましたから",
+      "けんさんが {止|と}めましたから",
+      "{電池|でんち}が ありませんでしたから",
+      "{午後|ごご} {六時|ろくじ}に {鳴|な}りますから"
+     ],
+     "a": 4,
+     "x": "闹钟背面写着「午後六時」，设成了傍晚六点。店员一按就响，没坏。",
+     "xe": "The back says 「午後六時」: it was set for the evening. It rang when the button was pressed, so it isn't broken."
+    },
+    {
+     "q": "{隣|となり}の {人|ひと}は、{夕方|ゆうがた} {何|なん}の {音|おと}を {聞|き}いて いましたか。",
+     "o": [
+      "けんさんの {声|こえ}",
+      "けんさんの {時計|とけい}",
+      "けんさんの {電話|でんわ}",
+      "{隣|となり}の {店|みせ}の ボタン"
+     ],
+     "a": 2,
+     "x": "邻居说「夕方、うるさいです」，时间是六点，而那时阿健不在家，响的是闹钟。",
+     "xe": "The neighbour says 「夕方、うるさいです」, at six, when Ken is out. It was his clock."
+    }
+   ],
+   "v": [
+    [
+     "壊れて",
+     "壊れる",
+     "こわれる",
+     "坏掉",
+     "to break, to be broken"
+    ],
+    [
+     "鳴りません",
+     "鳴る",
+     "なる",
+     "响",
+     "to ring"
+    ],
+    [
+     "押しました",
+     "押す",
+     "おす",
+     "按",
+     "to press"
+    ],
+    [
+     "今朝",
+     "今朝",
+     "けさ",
+     "今天早上",
+     "this morning"
+    ],
+    [
+     "起きて",
+     "起きる",
+     "おきる",
+     "起床",
+     "to get up"
+    ],
+    [
+     "うるさい",
+     "うるさい",
+     "うるさい",
+     "吵",
+     "noisy"
+    ],
+    [
+     "字",
+     "字",
+     "じ",
+     "字",
+     "letter, character"
+    ],
+    [
+     "返さなくて",
+     "返す",
+     "かえす",
+     "退还，归还",
+     "to take back, to return"
+    ]
+   ],
+   "g": [
+    [
+     "〜なくてもいい",
+     "lesson06#3",
+     "「返さなくてもいいです」＝不用退。",
+     "「返さなくてもいいです」: I don't have to take it back."
+    ],
+    [
+     "〜なければならない",
+     "lesson06#2",
+     "「買わなければなりません」＝必须买。",
+     "「買わなければなりません」: you have to buy some."
+    ],
+    [
+     "〜ている（状态）",
+     "lesson05#1",
+     "「壊れています」＝坏了，现在是坏的状态。",
+     "「壊れています」: it is broken, the state it is in now."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{返品|へんぴん}の{列|れつ}",
+   "tz": "退货的队伍",
+   "te": "The Returns Queue",
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{夜|よる}、さくらさんは、デパートの{返品|へんぴん}の{列|れつ}に{並|なら}んでいました。お{父|とう}さんの{誕生日|たんじょうび}に{買|か}った{手袋|てぶくろ}を、{返|かえ}したいのです。{前|まえ}の{人|ひと}が、{後|うし}ろを{向|む}きました。",
+     "星期五晚上，小樱在百货商场排队退货。她想退掉给爸爸生日买的手套。前面的人转过了头。",
+     "On Friday evening Sakura was in the returns queue at a department store. She wanted to take back the gloves she had bought for her father's birthday. The person in front turned round."
+    ],
+    [
+     "男",
+     "……さくら？",
+     "……小樱？",
+     "...Sakura?"
+    ],
+    [
+     "女",
+     "お{父|とう}さん！ どうしてここにいるの？",
+     "爸！你怎么在这儿？",
+     "Dad! What are you doing here?"
+    ],
+    [
+     "男",
+     "{手袋|てぶくろ}を、{返|かえ}しに{来|き}たんだ。{昨日|きのう}{買|か}ったんだけど。",
+     "我来退手套，昨天买的。",
+     "I came to return some gloves. I bought them yesterday."
+    ],
+    [
+     "女",
+     "えっ、{返|かえ}すの？ {暖|あたた}かいって、{喜|よろこ}んでいたのに。",
+     "咦，要退？你昨天还高兴地说好暖和呢。",
+     "What, you're returning them? You were so happy with them. You said they were warm."
+    ],
+    [
+     "男",
+     "うん、ちょっとね。……さくらは？",
+     "嗯，有点事……你呢？",
+     "Yes, well... And you?"
+    ],
+    [
+     "",
+     "さくらさんは、{袋|ふくろ}を{後|うし}ろに{隠|かく}しました。でも、もう{遅|おそ}いです。{同|おな}じ{店|みせ}の、{同|おな}じ{大|おお}きさの{袋|ふくろ}でした。",
+     "小樱把袋子藏到身后，可是已经晚了。那是同一家店、一样大小的袋子。",
+     "Sakura hid her bag behind her back. But it was too late. It was from the same shop, and the same size."
+    ],
+    [
+     "女",
+     "……{誕生日|たんじょうび}のプレゼント。{昨日|きのう}、お{父|とう}さんが{自分|じぶん}で{買|か}ったから、もういらないと{思|おも}って。",
+     "……是生日礼物。昨天你自己买了，我想你用不着了。",
+     "...It's your birthday present. You bought some yourself yesterday, so I thought you didn't need it."
+    ],
+    [
+     "男",
+     "……ごめん。{実|じつ}は、{昨日|きのう}の{夜|よる}、{見|み}ちゃったんだ。{台所|だいどころ}の{棚|たな}の、{上|うえ}のほうにあった{箱|はこ}。",
+     "……对不起。其实，昨晚我看见了，厨房架子上面的那个盒子。",
+     "...I'm sorry. The truth is, I saw it last night. The box high up on the kitchen shelf."
+    ],
+    [
+     "女",
+     "えっ。じゃあ、お{父|とう}さんが{返|かえ}すのは……。",
+     "咦？那你退掉是因为……",
+     "What? Then you're returning yours because..."
+    ],
+    [
+     "男",
+     "さくらのが、ほしいから。",
+     "因为我想要你送的。",
+     "Because I want yours."
+    ],
+    [
+     "",
+     "「{次|つぎ}の{方|かた}、どうぞ」。お{父|とう}さんは、{急|いそ}いで{自分|じぶん}の{袋|ふくろ}を{出|だ}しました。さくらさんは、{袋|ふくろ}を{持|も}ったまま、{列|れつ}から{出|で}ました。",
+     "「下一位，请。」爸爸赶紧递上自己的袋子。小樱拿着袋子，走出了队伍。",
+     "\"Next, please.\" Dad quickly put his own bag on the counter. Sakura, still holding hers, stepped out of the queue."
+    ],
+    [
+     "男",
+     "お{待|ま}たせ。……{日曜日|にちようび}は、ちゃんとびっくりするからね。",
+     "久等了……星期天我会好好吃惊的。",
+     "Sorry to keep you waiting... On Sunday I'll be properly surprised."
+    ],
+    [
+     "女",
+     "できるの？ お{父|とう}さん、うそが{下手|へた}だよ。",
+     "你行吗？你可不会撒谎。",
+     "Can you? You're a bad liar, Dad."
+    ],
+    [
+     "男",
+     "{練習|れんしゅう}するよ。「わあ、{手袋|てぶくろ}だ！」……どう？",
+     "我会练习的。「哇，是手套！」……怎么样？",
+     "I'll practise. \"Oh! Gloves!\"... How was that?"
+    ],
+    [
+     "女",
+     "まず、{箱|はこ}を{開|あ}けて。それから{言|い}って。",
+     "你先打开盒子，然后再说。",
+     "First you open the box. Then you say it."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうして{自分|じぶん}で{買|か}った{手袋|てぶくろ}を{返|かえ}しましたか。",
+     "o": [
+      "さくらさんのプレゼントを{使|つか}いたいから",
+      "{大|おお}きさが{合|あ}わなかったから",
+      "あまり{温|あたた}かくなかったから",
+      "さくらさんに{返|かえ}しなさいと{言|い}われたから"
+     ],
+     "a": 1,
+     "x": "他看见了厨房架子上的盒子，知道有礼物，所以说「さくらのが、ほしいから」。买来的那双其实很暖和。",
+     "xe": "He had seen the box on the shelf and says 「さくらのが、ほしいから」. His own gloves were warm enough."
+    },
+    {
+     "q": "さくらさんは、どうして{列|れつ}から{出|で}ましたか。",
+     "o": [
+      "{店|みせ}の{人|ひと}が{忙|いそが}しそうだったから",
+      "{手袋|てぶくろ}を{返|かえ}さなくてもよくなったから",
+      "レシートを{忘|わす}れたから",
+      "{別|べつ}の{物|もの}を{買|か}いたくなったから"
+     ],
+     "a": 2,
+     "x": "知道爸爸想要她送的，就没必要退了，所以「袋を持ったまま、列から出ました」。",
+     "xe": "Now that she knows he wants her present, she needn't return it: 「袋を持ったまま、列から出ました」."
+    }
+   ],
+   "v": [
+    [
+     "返品",
+     "返品",
+     "へんぴん",
+     "退货",
+     "returning goods"
+    ],
+    [
+     "列",
+     "列",
+     "れつ",
+     "队伍",
+     "queue"
+    ],
+    [
+     "手袋",
+     "手袋",
+     "てぶくろ",
+     "手套",
+     "gloves"
+    ],
+    [
+     "隠しました",
+     "隠す",
+     "かくす",
+     "藏",
+     "to hide"
+    ],
+    [
+     "遅い",
+     "遅い",
+     "おそい",
+     "晚；慢",
+     "late; slow"
+    ],
+    [
+     "棚",
+     "棚",
+     "たな",
+     "架子",
+     "shelf"
+    ],
+    [
+     "箱",
+     "箱",
+     "はこ",
+     "盒子",
+     "box"
+    ],
+    [
+     "うそ",
+     "うそ",
+     "うそ",
+     "谎话",
+     "lie"
+    ],
+    [
+     "下手",
+     "下手",
+     "へた",
+     "不擅长，笨拙",
+     "bad at"
+    ]
+   ],
+   "g": [
+    [
+     "〜たまま",
+     "lesson24#7",
+     "「袋を持ったまま、列から出ました」＝手里还拿着袋子，就走出了队伍。",
+     "「袋を持ったまま」: still holding the bag, she left the queue."
+    ],
+    [
+     "〜と思う",
+     "lesson32#1",
+     "「もういらないと思って」＝心想已经用不着了。「と思って」说明理由。",
+     "「もういらないと思って」: I thought you didn't need it. Gives her reason."
+    ],
+    [
+     "〜さ（名词化）",
+     "lesson31#6",
+     "「大きさ」＝大小。形容词「い」换成「さ」就成了名词。",
+     "「大きさ」: size. Change い to さ and an adjective becomes a noun."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "もう{忘|わす}れないノート",
+   "tz": "再也不忘的笔记本",
+   "te": "The never-forget notebook",
+   "who": {
+    "女": "{店員|てんいん}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{金曜日|きんようび}の{夕方|ゆうがた}。{健太|けんた}さんは、{店|みせ}のレジに{一冊|いっさつ}のノートを{置|お}いた。{表紙|ひょうし}に、{大|おお}きく「もう{忘|わす}れない！」と{書|か}いてある。",
+     "星期五傍晚。健太把一个笔记本放到商店的收银台上，封面上写着大大的「再也不忘！」。",
+     "Early Friday evening. Kenta laid a notebook on the counter of a shop. On the cover it said in large letters, \"Never forget again!\""
+    ],
+    [
+     "男",
+     "すみません。これを{返品|へんぴん}したいんですが。",
+     "不好意思，我想退这个。",
+     "Excuse me. I'd like to return this."
+    ],
+    [
+     "女",
+     "かしこまりました。レシートはお{持|も}ちでしょうか。",
+     "好的。请问您带小票了吗？",
+     "Certainly. Do you have the receipt?"
+    ],
+    [
+     "男",
+     "あ……{忘|わす}れました。すぐに{取|と}ってきます！",
+     "啊……忘了。我马上去拿！",
+     "Oh … I forgot it. I'll run and get it!"
+    ],
+    [
+     "",
+     "{三十分|さんじゅっぷん}{後|ご}、{健太|けんた}さんは、{息|いき}を{切|き}らして{戻|もど}ってきた。",
+     "三十分钟后，健太气喘吁吁地回来了。",
+     "Thirty minutes later Kenta was back, out of breath."
+    ],
+    [
+     "男",
+     "レシートです！",
+     "小票！",
+     "Here's the receipt!"
+    ],
+    [
+     "女",
+     "ありがとうございます。では、{商品|しょうひん}をお{願|ねが}いいたします。",
+     "谢谢。那请把商品给我。",
+     "Thank you very much. And the item, please?"
+    ],
+    [
+     "男",
+     "……{家|いえ}に、{置|お}いてきました。",
+     "……放在家里了。",
+     "… I left it at home."
+    ],
+    [
+     "",
+     "また{三十分|さんじゅっぷん}{後|ご}。もうすぐ{店|みせ}が{閉|し}まる{時間|じかん}だった。",
+     "又过了三十分钟，商店快要关门了。",
+     "Another thirty minutes later. It was nearly closing time."
+    ],
+    [
+     "男",
+     "{今度|こんど}は、{両方|りょうほう}あります……。",
+     "这次，两样都有了……",
+     "This time I've got both …"
+    ],
+    [
+     "女",
+     "お{疲|つか}れさまでした。よろしければ、{返品|へんぴん}の{理由|りゆう}を{教|おし}えていただけますか。",
+     "您辛苦了。方便的话，能告诉我退货的原因吗？",
+     "You've had quite a time of it. May I ask why you're returning it?"
+    ],
+    [
+     "男",
+     "このノートに{書|か}けば、{何|なに}も{忘|わす}れなくなると{聞|き}いたんです。でも、{僕|ぼく}には{効果|こうか}がないみたいで。",
+     "我听说写在这个本子上就什么都不会忘。可是，对我好像没用。",
+     "I was told that if you write things in it you never forget anything. But it doesn't seem to work for me."
+    ],
+    [
+     "女",
+     "……そのよう、ですね。",
+     "……看来，是这样。",
+     "… So it would seem."
+    ],
+    [
+     "",
+     "{店員|てんいん}はノートを{開|ひら}いて、ふと{手|て}を{止|と}めた。",
+     "店员翻开笔记本，忽然停住了手。",
+     "The clerk opened the notebook and stopped."
+    ],
+    [
+     "女",
+     "お{客様|きゃくさま}。{最初|さいしょ}のページに、{何|なに}か{書|か}いてありますが。",
+     "先生，第一页上写着字呢。",
+     "Sir, there's something written on the first page."
+    ],
+    [
+     "男",
+     "あ、さっき{家|いえ}で{書|か}きました。{今度|こんど}こそ{忘|わす}れないようにと{思|おも}って。",
+     "啊，刚才在家写的。我想这次一定不能忘。",
+     "Oh, I wrote that at home just now. So that I wouldn't forget this time."
+    ],
+    [
+     "女",
+     "「レシートとノート、{両方|りょうほう}{持|も}っていく」。",
+     "「小票和笔记本，两样都带去。」",
+     "\"Take both the receipt and the notebook.\""
+    ],
+    [
+     "男",
+     "はい、そうです。",
+     "对，没错。",
+     "Yes, that's it."
+    ],
+    [
+     "女",
+     "{申|もう}し{訳|わけ}ございません。お{使|つか}いになった{物|もの}は、{返品|へんぴん}できないことになっておりまして……。",
+     "非常抱歉。按规定，用过的东西是不能退的……",
+     "I'm very sorry. I'm afraid we can't take back anything that has been used …"
+    ],
+    [
+     "男",
+     "あっ。……そうですよね。",
+     "啊。……说得也是。",
+     "Oh. … No, of course not."
+    ],
+    [
+     "女",
+     "ただ、お{客様|きゃくさま}。{今回|こんかい}は、{両方|りょうほう}お{持|も}ちになりましたよね。",
+     "不过，先生。这次您两样都带来了吧。",
+     "But, sir. This time you did bring both, didn't you?"
+    ],
+    [
+     "男",
+     "ええ、まあ。",
+     "嗯，是啊。",
+     "Well, yes."
+    ],
+    [
+     "女",
+     "{効果|こうか}は、あったのではないでしょうか。",
+     "这不是有效果吗？",
+     "Then perhaps it did work."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、ノートをじっと{見|み}つめた。だんだん、{目|め}が{輝|かがや}いてきた。",
+     "健太盯着笔记本看了好一会儿，眼睛渐渐亮了起来。",
+     "Kenta stared at the notebook. Slowly his eyes began to shine."
+    ],
+    [
+     "男",
+     "……すごい。もう{一冊|いっさつ}ください。これをなくしたときのために。",
+     "……太厉害了。再给我来一本，弄丢了好备用。",
+     "… It's amazing. I'll take another one. For when I lose this."
+    ]
+   ],
+   "q": [
+    {
+     "q": "どうして、ノートを{返品|へんぴん}できませんでしたか。",
+     "o": [
+      "もう{使|つか}ってしまったから",
+      "レシートをなくしたから",
+      "{店|みせ}が{閉|し}まってしまったから",
+      "{理由|りゆう}を{言|い}わなかったから"
+     ],
+     "a": 1,
+     "x": "「お使いになった物は、返品できない」，而他在第一页上写了字。小票第二趟就拿来了。",
+     "xe": "「お使いになった物は、返品できない」, and he had written on the first page. The receipt he had brought on his second trip."
+    },
+    {
+     "q": "{店員|てんいん}は、どうして「{効果|こうか}はあった」と{考|かんが}えましたか。",
+     "o": [
+      "{健太|けんた}さんが、{店|みせ}までの{道|みち}を{覚|おぼ}えたから",
+      "{健太|けんた}さんが、{返品|へんぴん}の{理由|りゆう}を{言|い}えたから",
+      "{健太|けんた}さんが、もう{一冊|いっさつ}{買|か}ったから",
+      "{健太|けんた}さんが、{今度|こんど}は{何|なに}も{忘|わす}れなかったから"
+     ],
+     "a": 4,
+     "x": "他在本子上写了「両方持っていく」，结果「今回は、両方お持ちになりました」。再买一本是在这之后。",
+     "xe": "He had written 「両方持っていく」, and 「今回は、両方お持ちになりました」. He bought the second one only afterwards."
+    }
+   ],
+   "v": [
+    [
+     "表紙",
+     "表紙",
+     "ひょうし",
+     "封面",
+     "cover"
+    ],
+    [
+     "返品",
+     "返品",
+     "へんぴん",
+     "退货",
+     "returning goods"
+    ],
+    [
+     "戻って",
+     "戻る",
+     "もどる",
+     "回来，返回",
+     "to come back"
+    ],
+    [
+     "商品",
+     "商品",
+     "しょうひん",
+     "商品",
+     "goods, item"
+    ],
+    [
+     "理由",
+     "理由",
+     "りゆう",
+     "理由，原因",
+     "reason"
+    ],
+    [
+     "効果",
+     "効果",
+     "こうか",
+     "效果",
+     "effect"
+    ],
+    [
+     "見つめた",
+     "見つめる",
+     "みつめる",
+     "凝视，盯着看",
+     "to stare at"
+    ],
+    [
+     "輝いて",
+     "輝く",
+     "かがやく",
+     "发亮，闪耀",
+     "to shine"
+    ],
+    [
+     "なくした",
+     "なくす",
+     "なくす",
+     "弄丢",
+     "to lose"
+    ]
+   ],
+   "g": [
+    [
+     "〜こそ",
+     "lesson52#2",
+     "「今度こそ」＝这次一定。前面失败了两次。",
+     "「今度こそ」: this time for sure, after failing twice."
+    ],
+    [
+     "お〜になる",
+     "lesson27#3",
+     "「お使いになった」「お持ちになりました」＝（您）用过；带来了。尊敬语。",
+     "「お使いになった」「お持ちになりました」: respectful forms for what the customer did."
+    ],
+    [
+     "〜ようになる / 〜なくなる",
+     "lesson21#6",
+     "「何も忘れなくなる」＝变得什么都不会忘。",
+     "「何も忘れなくなる」: get to the point of forgetting nothing."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "右足が二つ",
+   "tz": "两只右脚",
+   "te": "Two right feet",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店員|てんいん}"
+   },
+   "s": [
+    [
+     "女",
+     "恐れ入ります。この長靴、両方とも、右足なんです。",
+     "不好意思，这双雨靴两只都是右脚的。",
+     "Excuse me. These rubber boots are both for the right foot."
+    ],
+    [
+     "",
+     "金曜日の夜、{雑貨店|ざっかてん}のレジ。陳さんは、日付順にきっちり並べたレシートの束から、迷わず一枚を抜き出した。",
+     "星期五晚上，杂货店的收银台。小陈从按日期排得整整齐齐的一沓收据里，毫不犹豫地抽出了一张。",
+     "Friday evening, at the till of a gift shop. From a bundle of receipts in perfect order of date Ms. Chen drew out one without a moment's hesitation."
+    ],
+    [
+     "男",
+     "拝見します。右と……右。本当ですね。大変失礼いたしました。",
+     "我看看。右脚和……右脚。真的。非常抱歉。",
+     "Let me see. Right … and right. So they are. I'm terribly sorry."
+    ],
+    [
+     "女",
+     "おととい買って、昨日、気がつきました。せっかくなので、一応、{一日|いちにち}履いてみたんですが。",
+     "前天买的，昨天发现的。难得买了，我姑且穿了一天试试。",
+     "I bought them the day before yesterday and noticed yesterday. Since I had them, I did wear them for a day."
+    ],
+    [
+     "男",
+     "お履きになったんですか。両方、右で。",
+     "您穿了？两只都是右脚的？",
+     "You wore them? Two right boots?"
+    ],
+    [
+     "女",
+     "慣れれば、何とかなるかと思いまして。でも、駅で知らない{方|かた}に「その足、大丈夫ですか」と心配されてしまいました。",
+     "我想习惯了也许就行。可是在车站，有个不认识的人担心地问我：「您的脚，没事吧？」",
+     "I thought I might get used to it. But at the station a stranger got worried and asked, \"Is your foot all right?\""
+    ],
+    [
+     "男",
+     "それは、そうでしょうね……。すぐに、新しいものとお取り替えいたします。",
+     "那也难怪……。我马上给您换新的。",
+     "I can imagine … I'll exchange them for a new pair at once."
+    ],
+    [
+     "",
+     "しかし、店員は棚を探し、奥の倉庫まで見て、申し訳なさそうに戻ってきた。",
+     "可是，店员找了货架，又去看了里面的仓库，一脸歉意地回来了。",
+     "But the assistant searched the shelves, looked in the storeroom at the back, and returned with an apologetic face."
+    ],
+    [
+     "男",
+     "あいにく、このお色は、これが最後でございました。ご返金でも、よろしいでしょうか。",
+     "很不巧，这个颜色这是最后一双了。给您退款可以吗？",
+     "Unfortunately those were the last in this colour. Would a refund be all right?"
+    ],
+    [
+     "女",
+     "仕方がありませんね。気に入っていたんですけれど。",
+     "没办法呢。我还挺喜欢的。",
+     "It can't be helped. I did like them, though."
+    ],
+    [
+     "",
+     "店員は長靴を返品の棚に置こうとして、ふと手を止めた。棚に、同じ色の長靴が、もう{一足|いっそく}あった。",
+     "店员正要把雨靴放到退货架上，忽然停住了手。架子上还有一双同样颜色的雨靴。",
+     "He was about to put the boots on the shelf for returns when he stopped. On the shelf was another pair in the same colour."
+    ],
+    [
+     "男",
+     "お客様。これ、今日の昼に返品されたものなんですが……理由が。",
+     "这位顾客，这是今天中午退回来的……理由是……",
+     "Madam. These were brought back at noon today, and the reason …"
+    ],
+    [
+     "女",
+     "まさか。",
+     "不会吧。",
+     "You don't mean …"
+    ],
+    [
+     "男",
+     "「両方とも、左足」。",
+     "「两只都是左脚的」。",
+     "\"Both for the left foot.\""
+    ],
+    [
+     "",
+     "二人は黙って、四つの長靴を床に並べた。右、右、左、左。それを一つずつ入れ替えると、何事もなかったかのように、{二足|にそく}の長靴ができあがった。",
+     "两人默默地把四只雨靴摆在地上：右，右，左，左。各换一只，就像什么都没发生过一样，变成了两双雨靴。",
+     "In silence they stood the four boots on the floor. Right, right, left, left. They swapped one for one, and there, as if nothing had ever been wrong, were two pairs."
+    ],
+    [
+     "女",
+     "箱に入れるときに、取り違えたんですね。よかった。もう{一足|いっそく}は、ぜひ、その{方|かた}に。",
+     "是装盒的时候装错了吧。太好了。另一双请一定要给那位客人。",
+     "They must have got mixed up when they were packed. How nice. Do let the other person have the second pair."
+    ],
+    [
+     "男",
+     "はい、すぐにご連絡いたします。その{方|かた}も、{一日|いちにち}履いてみたとおっしゃっていました。",
+     "好的，我马上联系。那位也说，他试着穿了一天。",
+     "Yes, I'll get in touch right away. He said he'd worn his for a day too."
+    ],
+    [
+     "女",
+     "まあ。左、二つで？",
+     "哎呀，两只左脚？",
+     "Goodness. In two left boots?"
+    ],
+    [
+     "男",
+     "ええ。「こんな変な長靴を履いているのは自分だけだと思っていたら、駅で、もっと変な人を見た。心配で、つい声をかけてしまった」と。",
+     "是的。他说：「我以为穿这么怪的雨靴的只有我一个，结果在车站看见了一个更怪的人。我很担心，忍不住就搭了话。」",
+     "Yes. \"I thought I was the only one going about in such odd boots,\" he said, \"and then at the station I saw somebody even odder. I was so worried that I spoke to her.\""
+    ],
+    [
+     "女",
+     "……えっ。",
+     "……啊。",
+     "… Oh."
+    ],
+    [
+     "男",
+     "……あの。",
+     "……那个。",
+     "… Um."
+    ],
+    [
+     "女",
+     "その{方|かた}に、お伝えください。おかげさまで、足は、治りました、と。",
+     "请转告那位先生：托他的福，我的脚已经好了。",
+     "Please tell him from me that my foot is quite better now, thank you."
+    ]
+   ],
+   "q": [
+    {
+     "q": "店員は、どうやって陳さんの長靴の問題を解決したか。",
+     "o": [
+      "倉庫にあった、新しい長靴と取り替えた",
+      "返品された別の{一足|いっそく}と、片方ずつ入れ替えた",
+      "長靴の代金を、全額返した",
+      "別の色の長靴を、選んでもらった"
+     ],
+     "a": 2,
+     "x": "另一双是「両方とも、左足」，「一つずつ入れ替えると」就成了两双。仓库里已经没有这个颜色了。",
+     "xe": "The other pair was 「両方とも、左足」, so swapping one for one made two pairs. There were none left in the storeroom."
+    },
+    {
+     "q": "駅で陳さんに声をかけたのは、誰だったか。",
+     "o": [
+      "長靴を売った、店員",
+      "陳さんの、昔の友人",
+      "足のけがに詳しい、医者",
+      "左足の長靴を二つ買った客"
+     ],
+     "a": 4,
+     "x": "退左脚雨靴的客人说在车站见到「もっと変な人」并「声をかけてしまった」，那个人正是小陈。",
+     "xe": "The customer with two left boots told him that at the station he saw 「もっと変な人」 and spoke to her. That was Ms. Chen."
+    }
+   ],
+   "v": [
+    [
+     "雑貨店",
+     "雑貨店",
+     "ざっかてん",
+     "杂货店",
+     "gift shop, general shop"
+    ],
+    [
+     "束",
+     "束",
+     "たば",
+     "一沓，一捆",
+     "bundle"
+    ],
+    [
+     "一応",
+     "一応",
+     "いちおう",
+     "姑且",
+     "just in case, for what it's worth"
+    ],
+    [
+     "倉庫",
+     "倉庫",
+     "そうこ",
+     "仓库",
+     "storeroom"
+    ],
+    [
+     "あいにく",
+     "あいにく",
+     "あいにく",
+     "不巧",
+     "unfortunately"
+    ],
+    [
+     "返金",
+     "返金",
+     "へんきん",
+     "退款",
+     "refund"
+    ],
+    [
+     "返品",
+     "返品",
+     "へんぴん",
+     "退货",
+     "returned goods"
+    ],
+    [
+     "取り違えた",
+     "取り違える",
+     "とりちがえる",
+     "拿错，弄混",
+     "mix up, take by mistake"
+    ]
+   ],
+   "g": [
+    [
+     "お〜になる",
+     "lesson27#3",
+     "「お履きになったんですか」＝「履いた」的尊敬说法。",
+     "「お履きになったんですか」: the honorific of 履いた."
+    ],
+    [
+     "〜かのように",
+     "lesson52#5",
+     "「何事もなかったかのように」＝仿佛什么都没发生过似的。",
+     "「何事もなかったかのように」: as if nothing had ever been wrong."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "返品の棚",
+   "tz": "退货架",
+   "te": "The shelf of returns",
+   "s": [
+    [
+     "",
+     "路地の奥の雑貨店に、「返品の棚」がある。客が返しに来た品が並び、一つずつ、手書きの{札|ふだ}が下がっている。書いてあるのは値段と、返品の理由だ。",
+     "小巷深处的一家杂货店里，有个「退货架」。上面摆着客人退回来的东西，每件都挂着手写的牌子，写着价格和退货理由。",
+     "In a small shop at the end of an alley there is a \"shelf of returns\". On it stand things customers have brought back, each with a handwritten tag. The tag gives the price, and the reason it was returned."
+    ],
+    [
+     "女",
+     "理由は、隠しておきたいものではないんですか。",
+     "退货理由，一般不是想藏起来吗？",
+     "Wouldn't one rather hide the reason?"
+    ],
+    [
+     "男",
+     "返す人は、嘘をつきませんから。これほど信用できる説明書はありません。先週まで、「音が小さくて起きられない」という目覚まし時計があったんです。",
+     "来退货的人不说假话。没有比这更可信的说明书了。上星期之前，这儿还有个闹钟，写着「声音太小，叫不醒」。",
+     "People returning things don't lie. You couldn't ask for more reliable instructions. Until last week we had an alarm clock: \"Too quiet to wake me.\""
+    ],
+    [
+     "女",
+     "それが、売れたんですか。",
+     "那卖出去了吗？",
+     "And somebody bought it?"
+    ],
+    [
+     "男",
+     "ええ、赤ん坊のいるお父さんに。「これを探していた」と。こちらの湯飲みは、「大きすぎて、飲み終わるまで席を立てない」。昨日、将棋の好きな{方|かた}が、取り置きにしていかれました。",
+     "卖了，卖给一位家里有婴儿的爸爸。他说：「我找的就是这个。」这只茶杯是「太大了，不喝完就没法离席」。昨天一位爱下将棋的客人预留了。",
+     "Yes, a father with a baby. \"Just what I've been looking for,\" he said. This teacup is \"So big I can't get up until I've finished it.\" Yesterday someone fond of shogi asked me to put it aside."
+    ],
+    [
+     "女",
+     "理由が、そのまま売り文句になる。返しに来た{方|かた}は、この{札|ふだ}を見て、何かおっしゃいませんか。",
+     "理由直接成了卖点。来退货的人看到这牌子，没说什么吗？",
+     "The reason becomes the selling point. And what do they say when they see their own words on a tag?"
+    ],
+    [
+     "男",
+     "フライパンを「使いこなせない」と返した{方|かた}が、ひと月後に{札|ふだ}を見て、買い戻していかれました。「書かれると、悔しい」と。",
+     "有位客人退回了平底锅，理由是「驾驭不了」。一个月后看见牌子，又买回去了，说：「被人写出来，真不甘心。」",
+     "Someone returned a frying pan: \"Can't master it.\" A month later they saw the tag and bought it back. \"It stings,\" they said, \"seeing it in writing.\""
+    ],
+    [
+     "女",
+     "負けず嫌いな{方|かた}ですね。",
+     "真是位不服输的客人。",
+     "Not one to be beaten."
+    ],
+    [
+     "男",
+     "まあ、欠点なんて、相手次第ですよ。……ただ、そこの傘だけは、手を焼いています。三度売れて、三度戻ってきた。",
+     "嗐，算不算缺点，因人而异嘛。……只有那把伞，让我伤脑筋。卖出去三回，退回来三回。",
+     "Well, a fault is only a fault to some. … But that umbrella there has me beaten. Sold three times, and back three times."
+    ],
+    [
+     "女",
+     "理由は……「さす機会がない」？",
+     "理由是……「没机会撑」？",
+     "The reason … \"Never get to use it\"?"
+    ],
+    [
+     "男",
+     "買うと、降らなくなるんです。梅雨のさなかに買った{方|かた}を皮切りに、三人とも。偶然と言ってしまえば、それまでですがね。",
+     "一买，就不下雨了。从梅雨正盛时买的那位开始，三个人都这样。要说是巧合，那也就没什么好说的了。",
+     "Once you buy it, it stops raining. It began with someone who bought it in the middle of the rainy season, and it's been the same for all three. Call it chance, of course, and there's no more to be said."
+    ],
+    [
+     "女",
+     "晴れるなら、喜ばれそうですが。",
+     "能放晴的话，大家应该高兴才对。",
+     "I'd have thought people would be glad of fine weather."
+    ],
+    [
+     "男",
+     "三人目は、農家の{方|かた}だったんですよ。「頼むから、引き取ってくれ」と、走ってこられました。戻ってきた晩は、土砂降りです。",
+     "第三位是种地的。他一路跑来说：「求求你，收回去吧。」退回来的当晚，就下了倾盆大雨。",
+     "The third was a farmer. Came running in: \"Please, I beg you, take it back.\" And the night it came back, it poured."
+    ],
+    [
+     "女",
+     "……これ、いただきます。",
+     "……这个，我买了。",
+     "… I'll take it."
+    ],
+    [
+     "男",
+     "おやめなさい。四度目の{札|ふだ}は、書きたくない。",
+     "您别买。我可不想写第四张牌子。",
+     "Don't. I've no wish to write a fourth tag."
+    ],
+    [
+     "女",
+     "明日、取材で船に乗るんです。",
+     "明天我要坐船去采访。",
+     "I'm going on a boat tomorrow, for an interview."
+    ],
+    [
+     "男",
+     "……それは、お包みしましょう。",
+     "……那我给您包起来。",
+     "… Allow me to wrap it."
+    ],
+    [
+     "",
+     "店を出ると、みぞれが降っていた。さっそく傘を開こうと、包みに手をかけた。みぞれは、やんだ。",
+     "走出店门，外面下着雨夹雪。我正好要撑伞，伸手去拆包装。雨夹雪，停了。",
+     "Outside, sleet was falling. I laid a hand on the wrapping to open my umbrella then and there. The sleet stopped."
+    ]
+   ],
+   "q": [
+    {
+     "q": "店主が、返品の理由を{札|ふだ}に書くのは、なぜか。",
+     "o": [
+      "同じ品を、二度と返されないようにするため",
+      "返しに来た客を、笑わせるため",
+      "値段を下げる理由を、わかってもらうため",
+      "正直な説明として、役に立つと考えているため"
+     ],
+     "a": 4,
+     "x": "「返す人は、嘘をつきませんから。これほど信用できる説明書はありません」。",
+     "xe": "「返す人は、嘘をつきませんから。これほど信用できる説明書はありません」."
+    },
+    {
+     "q": "店主が、急に傘を売る気になったのは、なぜか。",
+     "o": [
+      "「私」が、返品しないと約束したから",
+      "船に乗る人には、降らない傘が役立つから",
+      "みぞれが降ってきて、傘が必要になったから",
+      "農家の人に、早く売るよう頼まれていたから"
+     ],
+     "a": 2,
+     "x": "听说「明日、取材で船に乗る」就改口了：买了就不下雨的伞，对她正合适。",
+     "xe": "He changes his mind at 「明日、取材で船に乗るんです」: an umbrella that keeps the rain away suits her exactly."
+    }
+   ],
+   "v": [
+    [
+     "路地",
+     "路地",
+     "ろじ",
+     "小巷",
+     "alley"
+    ],
+    [
+     "札",
+     "札",
+     "ふだ",
+     "牌子，标签",
+     "tag"
+    ],
+    [
+     "取り置き",
+     "取り置き",
+     "とりおき",
+     "（商品）预留",
+     "putting an item aside"
+    ],
+    [
+     "売り文句",
+     "売り文句",
+     "うりもんく",
+     "卖点，广告词",
+     "sales pitch"
+    ],
+    [
+     "手を焼いて",
+     "手を焼く",
+     "てをやく",
+     "伤脑筋，棘手",
+     "to have trouble with"
+    ],
+    [
+     "さなか",
+     "さなか",
+     "さなか",
+     "正当……的时候",
+     "in the midst of"
+    ],
+    [
+     "引き取って",
+     "引き取る",
+     "ひきとる",
+     "收回，领回",
+     "to take back"
+    ],
+    [
+     "土砂降り",
+     "土砂降り",
+     "どしゃぶり",
+     "倾盆大雨",
+     "downpour"
+    ],
+    [
+     "みぞれ",
+     "みぞれ",
+     "みぞれ",
+     "雨夹雪",
+     "sleet"
+    ]
+   ],
+   "g": [
+    [
+     "〜を皮切りに",
+     "lesson76#6",
+     "「買った方を皮切りに、三人とも」＝从那位开始，接连三个人都这样。",
+     "「買った方を皮切りに」: starting with that customer, one after another."
+    ],
+    [
+     "〜ばそれまでだ",
+     "lesson86#6",
+     "「偶然と言ってしまえば、それまで」＝要说是巧合，那就没话可说了。",
+     "「偶然と言ってしまえば、それまで」: call it chance and that's the end of it."
+    ],
+    [
+     "〜次第だ",
+     "lesson74#3",
+     "「相手次第」＝取决于对方是谁。",
+     "「相手次第」: it depends on the person."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{店主|てんしゅ}"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1190 @@
+{
+ "slug": "biyouin",
+ "ja": "{美容院|びよういん}",
+ "zh": "美发店",
+ "en": "The hairdresser",
+ "nz": "想让人照着剪，最简单的是给对方看照片，说「こんな感じで」（像这样）。只想剪短一点，说「少しだけ」。",
+ "ne": "The easiest way to say what you want is a photo and 「こんな感じで」 (like this). For just a little: 「少しだけ」.",
+ "pic": "A small neighbourhood hair salon: an empty chair in front of a big round mirror, scissors and combs on a tray, a cape over the arm of the chair, a plant in the window, afternoon light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{髪|かみ}の {旅行|りょこう}",
+   "tz": "头发的旅行",
+   "te": "The hair that went travelling",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の {夕方|ゆうがた}、けんさんは {駅|えき}の {前|まえ}で リンさんを {待|ま}って いました。{女|おんな}の {人|ひと}が {前|まえ}に {来|き}ました。",
+     "星期六傍晚，阿健在车站前等小琳。一个女生走到他面前。",
+     "On Saturday evening Ken was waiting for Lin in front of the station. A woman came up to him."
+    ],
+    [
+     "女",
+     "けんさん、{私|わたし}ですよ。",
+     "阿健，是我呀。",
+     "Ken, it's me."
+    ],
+    [
+     "男",
+     "えっ、リンさん？ {髪|かみ}が {短|みじか}いですね！",
+     "啊，小琳？头发好短！",
+     "What, Lin? Your hair is so short!"
+    ],
+    [
+     "女",
+     "はい。{三|さん}センチだけ {切|き}りたかったです。でも、{十五|じゅうご}センチ {切|き}りました。",
+     "嗯。我只想剪三厘米，结果剪了十五厘米。",
+     "Yes. I wanted three centimetres off. It was fifteen."
+    ],
+    [
+     "男",
+     "{美容師|びようし}さんが まちがえましたか。",
+     "美发师弄错了吗？",
+     "Did the hairdresser make a mistake?"
+    ],
+    [
+     "女",
+     "いいえ。{私|わたし}が {寝|ね}て いましたから。",
+     "不，是因为我睡着了。",
+     "No. I was asleep."
+    ],
+    [
+     "男",
+     "{寝|ね}て いました？",
+     "睡着了？",
+     "Asleep?"
+    ],
+    [
+     "女",
+     "はい。{夢|ゆめ}の {中|なか}で、{一人|ひとり}で {電車|でんしゃ}に {乗|の}って いました。{駅員|えきいん}さんが「もっと {行|い}きますか」と {聞|き}きました。",
+     "嗯。我梦见自己一个人坐着电车。站务员问我：「还要再往前吗？」",
+     "Yes. In my dream I was on a train, all by myself. Someone from the railway asked, \"Further?\""
+    ],
+    [
+     "男",
+     "リンさんは {何|なん}と {言|い}いましたか。",
+     "你怎么说？",
+     "And what did you say?"
+    ],
+    [
+     "女",
+     "「はい、もっと！」と {三回|さんかい} {言|い}いました。",
+     "「要，再往前！」我说了三次。",
+     "I said, \"Yes, further!\" Three times."
+    ],
+    [
+     "男",
+     "……それは {美容師|びようし}さんの {声|こえ}ですね。「もっと {切|き}りますか」。",
+     "……那是美发师的声音吧。「还要再剪吗？」",
+     "… That was the hairdresser's voice. \"Shall I cut more?\""
+    ],
+    [
+     "女",
+     "そうです。",
+     "没错。",
+     "Right."
+    ],
+    [
+     "男",
+     "{電車|でんしゃ}は どこまで {行|い}きましたか。",
+     "电车开到哪儿了？",
+     "How far did the train go?"
+    ],
+    [
+     "女",
+     "{海|うみ}まで {行|い}きました。とても きれいでした！",
+     "一直开到了海边。美极了！",
+     "All the way to the sea. It was beautiful!"
+    ],
+    [
+     "男",
+     "いい {旅行|りょこう}でしたね。",
+     "真是一趟好旅行。",
+     "That was a good trip."
+    ],
+    [
+     "女",
+     "はい。でも、{髪|かみ}が {帰|かえ}って くる {日|ひ}は、{来年|らいねん}です。",
+     "是啊。不过头发要到明年才回得来。",
+     "Yes. But my hair won't be back until next year."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんの {髪|かみ}は どうして {短|みじか}く なりましたか。",
+     "o": [
+      "{美容師|びようし}さんが {寝|ね}て いましたから",
+      "けんさんが「{短|みじか}く」と {言|い}いましたから",
+      "{短|みじか}い {髪|かみ}が {好|す}きですから",
+      "{夢|ゆめ}の {中|なか}で「もっと」と {言|い}いましたから"
+     ],
+     "a": 4,
+     "x": "睡着的是小琳。她在梦里喊了三次「はい、もっと！」，美发师就继续剪了。",
+     "xe": "It was Lin who slept. In her dream she said 「はい、もっと！」 three times, and the hairdresser went on cutting."
+    },
+    {
+     "q": "{夢|ゆめ}の {中|なか}で、リンさんは {何|なに}を しましたか。",
+     "o": [
+      "{駅|えき}で けんさんを {待|ま}ちました",
+      "{海|うみ}で {友|とも}だちと {遊|あそ}びました",
+      "{電車|でんしゃ}で {海|うみ}へ {行|い}きました",
+      "{店|みせ}で {髪|かみ}を {洗|あら}いました"
+     ],
+     "a": 3,
+     "x": "「一人で電車に乗っていました」「海まで行きました」：一个人坐电车到了海边。",
+     "xe": "「一人で電車に乗っていました」「海まで行きました」: she went to the sea by train, alone."
+    }
+   ],
+   "v": [
+    [
+     "髪",
+     "髪",
+     "かみ",
+     "头发",
+     "hair"
+    ],
+    [
+     "短い",
+     "短い",
+     "みじかい",
+     "短",
+     "short"
+    ],
+    [
+     "切りました",
+     "切る",
+     "きる",
+     "剪，切",
+     "to cut"
+    ],
+    [
+     "夢",
+     "夢",
+     "ゆめ",
+     "梦",
+     "dream"
+    ],
+    [
+     "乗って",
+     "乗る",
+     "のる",
+     "乘坐",
+     "to ride, to get on"
+    ],
+    [
+     "もっと",
+     "もっと",
+     "もっと",
+     "更，再多",
+     "more, further"
+    ],
+    [
+     "海",
+     "海",
+     "うみ",
+     "海",
+     "sea"
+    ],
+    [
+     "来年",
+     "来年",
+     "らいねん",
+     "明年",
+     "next year"
+    ]
+   ],
+   "g": [
+    [
+     "〜ている",
+     "lesson05#1",
+     "「寝ていました」＝当时正在睡。过去的某一刻正在进行。",
+     "「寝ていました」: I was sleeping. Something going on at a moment in the past."
+    ],
+    [
+     "と（引用）",
+     "lesson02#8",
+     "「『もっと行きますか』と聞きました」：「と」前面是说的话。",
+     "「『もっと行きますか』と聞きました」: と comes after the words that were said."
+    ],
+    [
+     "まで",
+     "lesson02#6",
+     "「海まで行きました」＝一直到了海边。",
+     "「海まで行きました」: I went as far as the sea."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "この{人|ひと}と{同|おな}じに",
+   "tz": "剪成和这个人一样",
+   "te": "Just Like This Man",
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}、お{父|とう}さんが{髪|かみ}を{切|き}りに{行|い}きました。いつもの{店|みせ}が{休|やす}みで、{初|はじ}めての{美容院|びよういん}に{入|はい}ったそうです。{帰|かえ}ってきたお{父|とう}さんを{見|み}て、さくらさんは、{本|ほん}を{落|お}としました。",
+     "星期六，爸爸去剪头发。平时去的店休息，听说他进了一家没去过的美发店。看到爸爸回来的样子，小樱手里的书都掉到了地上。",
+     "On Saturday Dad went to have his hair cut. His usual place was closed, so he tried a new one. When Sakura saw him come home, she dropped her book."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、その{髪|かみ}、どうしたの？",
+     "爸，你这头发怎么了？",
+     "Dad, what happened to your hair?"
+    ],
+    [
+     "男",
+     "{変|へん}だろう。{俳優|はいゆう}さんみたいにしてもらうつもりだったのに。",
+     "怪吧。本来是想剪成那个演员那样的。",
+     "It's odd, isn't it? I wanted to look like that actor."
+    ],
+    [
+     "女",
+     "{私|わたし}が{送|おく}った{写真|しゃしん}、ちゃんと{見|み}せた？",
+     "我发给你的照片，你给人家看了吗？",
+     "Did you show them the photo I sent you?"
+    ],
+    [
+     "男",
+     "{見|み}せたよ。「この{人|ひと}と{同|おな}じにしてください」って。{美容師|びようし}さんは、「いい{写真|しゃしん}ですね」と{笑|わら}っていた。",
+     "看了啊。我说「请剪成和这个人一样」。美发师还笑着说：「照片真好。」",
+     "I did. I said, \"Make me look the same as this man.\" The hairdresser smiled and said, \"What a nice photo.\""
+    ],
+    [
+     "女",
+     "「いい{写真|しゃしん}」？ それから？",
+     "「照片真好」？然后呢？",
+     "\"A nice photo\"? And then?"
+    ],
+    [
+     "男",
+     "{眼鏡|めがね}を{取|と}っていたから、{何|なに}も{見|み}えなかった。かけたら、こうなっていた。",
+     "我把眼镜摘了，什么都看不见。一戴上，就成这样了。",
+     "I'd taken my glasses off, so I couldn't see a thing. When I put them on again, it was like this."
+    ],
+    [
+     "女",
+     "スマホを{見|み}せて。",
+     "给我看看手机。",
+     "Show me your phone."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{美容院|びよういん}で{見|み}せた{写真|しゃしん}を{出|だ}しました。",
+     "爸爸翻出了在店里给人看的那张照片。",
+     "Dad brought up the photo he had shown at the hairdresser's."
+    ],
+    [
+     "女",
+     "……お{父|とう}さん、これ、{俳優|はいゆう}さんじゃないよ。",
+     "……爸，这不是演员啊。",
+     "...Dad, this isn't the actor."
+    ],
+    [
+     "男",
+     "えっ。あ、{隣|となり}の{写真|しゃしん}を{押|お}しちゃったのか。",
+     "咦？啊，我点成旁边那张了？",
+     "What? Oh, I must have pressed the one next to it."
+    ],
+    [
+     "",
+     "それは、{十年前|じゅうねんまえ}の{海|うみ}の{写真|しゃしん}でした。{男|おとこ}の{人|ひと}が、{小|ちい}さいさくらさんを{肩|かた}に{乗|の}せて、{笑|わら}っています。",
+     "那是一张十年前在海边的照片。一个男人让小小的小樱坐在肩膀上，笑着。",
+     "It was a photo from ten years ago, at the sea. A man was laughing, with little Sakura on his shoulders."
+    ],
+    [
+     "男",
+     "じゃあ、{美容師|びようし}さんが{見|み}た「この{人|ひと}」は……。",
+     "那美发师看到的「这个人」……",
+     "Then the man the hairdresser saw was..."
+    ],
+    [
+     "女",
+     "{十年前|じゅうねんまえ}のお{父|とう}さんだよ。{上手|じょうず}だね、{本当|ほんとう}に{同|おな}じ。",
+     "是十年前的你。手艺真好，真的一模一样。",
+     "You, ten years ago. They did it well. It's exactly the same."
+    ],
+    [
+     "男",
+     "{恥|は}ずかしいなあ。{会社|かいしゃ}で{何|なん}と{言|い}われるかな。{明日|あした}、{直|なお}してもらおうか。",
+     "好难为情啊。公司的人会怎么说？明天让人改一改吧。",
+     "How embarrassing. What will they say at work? Maybe I'll have it fixed tomorrow."
+    ],
+    [
+     "女",
+     "……{別|べつ}に、{直|なお}さなくてもいいんじゃない。",
+     "……也不用特意去改吧。",
+     "...You don't have to have it fixed."
+    ],
+    [
+     "男",
+     "えっ、{似合|にあ}ってる？",
+     "咦，好看吗？",
+     "Oh, does it suit me?"
+    ],
+    [
+     "女",
+     "{言|い}ってない。{写真|しゃしん}と{同|おな}じだと{言|い}っただけ。",
+     "我可没说。我只是说和照片一样。",
+     "I didn't say that. I only said it's the same as in the photo."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{美容師|びようし}さんは、{誰|だれ}の{写真|しゃしん}を{見|み}ましたか。",
+     "o": [
+      "{有名|ゆうめい}な{俳優|はいゆう}さん",
+      "{初|はじ}めて{会|あ}った{男|おとこ}の{人|ひと}",
+      "{十年前|じゅうねんまえ}のお{父|とう}さん",
+      "{小|ちい}さいさくらさんだけ"
+     ],
+     "a": 3,
+     "x": "本来要给看演员的照片，结果点了旁边那张：「十年前のお父さんだよ」。",
+     "xe": "He meant to show the actor but pressed the photo next to it: 「十年前のお父さんだよ」."
+    },
+    {
+     "q": "さくらさんは、お{父|とう}さんの{髪|かみ}をどう{思|おも}っていますか。",
+     "o": [
+      "そのままでもいいと{思|おも}っている",
+      "{俳優|はいゆう}さんのほうがいいと{思|おも}っている",
+      "{早|はや}く{直|なお}したほうがいいと{思|おも}っている",
+      "{会社|かいしゃ}の{人|ひと}に{笑|わら}われると{思|おも}っている"
+     ],
+     "a": 1,
+     "x": "「直さなくてもいいんじゃない」：嘴上不承认好看，其实觉得这样挺好。担心公司的人怎么说的是爸爸。",
+     "xe": "「直さなくてもいいんじゃない」: she won't say it suits him, but she likes it as it is. The one who worries about work is her father."
+    }
+   ],
+   "v": [
+    [
+     "髪",
+     "髪",
+     "かみ",
+     "头发",
+     "hair"
+    ],
+    [
+     "美容院",
+     "美容院",
+     "びよういん",
+     "美发店",
+     "hairdresser's"
+    ],
+    [
+     "落としました",
+     "落とす",
+     "おとす",
+     "弄掉",
+     "to drop"
+    ],
+    [
+     "俳優",
+     "俳優",
+     "はいゆう",
+     "演员",
+     "actor"
+    ],
+    [
+     "送った",
+     "送る",
+     "おくる",
+     "发送",
+     "to send"
+    ],
+    [
+     "肩",
+     "肩",
+     "かた",
+     "肩膀",
+     "shoulder"
+    ],
+    [
+     "恥ずかしい",
+     "恥ずかしい",
+     "はずかしい",
+     "难为情",
+     "embarrassing"
+    ],
+    [
+     "直して",
+     "直す",
+     "なおす",
+     "修改，改好",
+     "to fix, to correct"
+    ],
+    [
+     "似合ってる",
+     "似合う",
+     "にあう",
+     "适合，好看",
+     "to suit"
+    ]
+   ],
+   "g": [
+    [
+     "〜てもらう",
+     "lesson20#3",
+     "「直してもらおうか」＝请人家改一改吧。让别人为自己做。",
+     "「直してもらおうか」: maybe I'll have it fixed. Someone does it for you."
+    ],
+    [
+     "〜みたいだ",
+     "lesson14#2",
+     "「俳優さんみたいに」＝像演员那样。",
+     "「俳優さんみたいに」: like the actor."
+    ],
+    [
+     "〜なくてもいい",
+     "lesson06#3",
+     "「直さなくてもいい」＝不改也行。",
+     "「直さなくてもいい」: you don't have to fix it."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{一本|いっぽん}の{白髪|しらが}",
+   "tz": "一根白头发",
+   "te": "One white hair",
+   "who": {
+    "女": "{美容|びよう}{師|し}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}、{健太|けんた}さんは{近所|きんじょ}の{美容院|びよういん}に{行|い}った。{髪|かみ}を{切|き}っていた{美容師|びようし}が、ふと{手|て}を{止|と}めた。",
+     "星期六，健太去了附近的美发店。正在剪头发的美发师忽然停住了手。",
+     "On Saturday Kenta went to a hairdresser near his flat. She was busy cutting when suddenly she stopped."
+    ],
+    [
+     "女",
+     "お{客様|きゃくさま}、{白髪|しらが}が{一本|いっぽん}ございます。{切|き}っておきますね。",
+     "先生，您有一根白头发。我帮您剪掉吧。",
+     "You have one white hair, sir. I'll just cut it off."
+    ],
+    [
+     "男",
+     "えっ、{僕|ぼく}に{白髪|しらが}？ {待|ま}ってください、{切|き}らないで！",
+     "啊，我有白头发？等一下，别剪！",
+     "What, me? A white hair? Wait, don't cut it!"
+    ],
+    [
+     "女",
+     "でも、{目立|めだ}ちますよ。",
+     "可是很显眼哦。",
+     "But it does stand out."
+    ],
+    [
+     "男",
+     "{目立|めだ}つほうがいいんです。よく{見|み}えるようにしてください。",
+     "显眼才好呢。请剪得让人一眼就能看到。",
+     "That's what I want. Please cut it so that everyone can see it."
+    ],
+    [
+     "女",
+     "……{見|み}えるように、ですか。",
+     "……让人看到，是吗？",
+     "… So that they can see it?"
+    ],
+    [
+     "男",
+     "{会社|かいしゃ}で、いつも「{学生|がくせい}みたいだね」と{言|い}われるんです。{白髪|しらが}があれば、{苦労|くろう}しているように{見|み}えるでしょう？",
+     "在公司，大家老说我「像个学生」。有了白头发，看起来就像吃过苦的人，对吧？",
+     "At work they always tell me I look like a student. With a white hair I'll look like a man who has been through a lot, won't I?"
+    ],
+    [
+     "女",
+     "まあ……{一本|いっぽん}{分|ぶん}くらいは。",
+     "嗯……大概能有一根的分量吧。",
+     "Well … about one hair's worth."
+    ],
+    [
+     "",
+     "{美容師|びようし}は{鏡|かがみ}で{横|よこ}の{髪|かみ}を{見|み}せてくれた。{確|たし}かに、{一本|いっぽん}だけ{白|しろ}く{光|ひか}っている。{健太|けんた}さんは、まるで{宝物|たからもの}でも{見|み}つけたかのように、うっとりと{眺|なが}めた。",
+     "美发师用镜子照给他看侧面的头发。确实，有一根闪着白光。健太看得入了迷，仿佛发现了什么宝贝。",
+     "With a mirror she showed him the side of his head. Sure enough, a single hair shone white. Kenta gazed at it as if he had found a treasure."
+    ],
+    [
+     "男",
+     "いいなあ。うちの{社長|しゃちょう}と{同|おな}じだ。",
+     "真好啊。和我们社长一样。",
+     "Beautiful. Just like our president's."
+    ],
+    [
+     "女",
+     "では、この{一本|いっぽん}が{目立|めだ}つように、{周|まわ}りを{短|みじか}くいたしますね。",
+     "那我把周围剪短些，好让这一根显眼。",
+     "Then I'll cut the hair around it short, so that this one stands out."
+    ],
+    [
+     "男",
+     "お{願|ねが}いします。{火曜日|かようび}の{会議|かいぎ}では、こちら{側|がわ}をみんなに{向|む}けて{座|すわ}ります。",
+     "拜托了。星期二开会，我要把这一侧朝着大家坐。",
+     "Please do. At the meeting on Tuesday I'll sit with this side towards everyone."
+    ],
+    [
+     "",
+     "{切|き}り{終|お}わると、{美容師|びようし}は{丁寧|ていねい}に{髪|かみ}を{洗|あら}って、{乾|かわ}かした。それから{鏡|かがみ}を{見|み}て、{黙|だま}ってしまった。",
+     "剪完以后，美发师仔细地洗了头，吹干。然后看着镜子，不说话了。",
+     "When she had finished she washed his hair with care and dried it. Then she looked in the mirror and said nothing."
+    ],
+    [
+     "男",
+     "どうですか、{僕|ぼく}の{白髪|しらが}は。",
+     "怎么样，我的白头发？",
+     "So how does it look, my white hair?"
+    ],
+    [
+     "女",
+     "それが……なくなりました。",
+     "这个……不见了。",
+     "Well … it's gone."
+    ],
+    [
+     "男",
+     "えっ、{抜|ぬ}けたんですか！",
+     "啊，掉了吗！",
+     "What? Did it fall out?"
+    ],
+    [
+     "女",
+     "いえ、{流|なが}れました。……タオルの{糸|いと}だったようです。",
+     "不，是冲走了。……好像是毛巾上的线。",
+     "No, it was washed away. … It seems to have been a thread from the towel."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、しばらく{何|なに}も{言|い}わなかった。",
+     "健太好一会儿没说话。",
+     "For a while Kenta said nothing at all."
+    ],
+    [
+     "男",
+     "……{僕|ぼく}の{苦労|くろう}は、{糸|いと}だったんですね。",
+     "……原来我吃过的苦，是一根线啊。",
+     "… So all my hardship was a thread."
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}です、お{客様|きゃくさま}。{会社|かいしゃ}でしっかり{働|はたら}けば、{本物|ほんもの}は、すぐに{出|で}てきますよ。",
+     "没关系的，先生。只要在公司好好干，真的很快就会长出来。",
+     "Don't worry, sir. If you work hard at that company of yours, the real ones will soon be here."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{白髪|しらが}を{切|き}らないでほしかったのですか。",
+     "o": [
+      "{髪|かみ}が{少|すこ}なくなるのが{心配|しんぱい}だったから",
+      "{苦労|くろう}している{人|ひと}に{見|み}られたかったから",
+      "{美容師|びようし}に{悪|わる}いと{思|おも}ったから",
+      "{社長|しゃちょう}に{切|き}るなと{言|い}われたから"
+     ],
+     "a": 2,
+     "x": "「白髪があれば、苦労しているように見えるでしょう？」：他不想再被人说像学生。社长只是也有白头发。",
+     "xe": "「白髪があれば、苦労しているように見えるでしょう？」: he is tired of looking like a student. The president merely has white hair too."
+    },
+    {
+     "q": "{白髪|しらが}だと{思|おも}っていた{物|もの}は、{本当|ほんとう}は{何|なん}でしたか。",
+     "o": [
+      "{鏡|かがみ}の{光|ひかり}",
+      "{美容師|びようし}の{髪|かみ}",
+      "{短|みじか}く{切|き}った{髪|かみ}",
+      "タオルの{糸|いと}"
+     ],
+     "a": 4,
+     "x": "「タオルの糸だったようです」。一洗就冲走了。",
+     "xe": "「タオルの糸だったようです」. It was gone after one wash."
+    }
+   ],
+   "v": [
+    [
+     "白髪",
+     "白髪",
+     "しらが",
+     "白头发",
+     "white hair"
+    ],
+    [
+     "目立ちます",
+     "目立つ",
+     "めだつ",
+     "显眼",
+     "to stand out"
+    ],
+    [
+     "苦労",
+     "苦労",
+     "くろう",
+     "辛苦，吃苦",
+     "hardship, trouble"
+    ],
+    [
+     "鏡",
+     "鏡",
+     "かがみ",
+     "镜子",
+     "mirror"
+    ],
+    [
+     "宝物",
+     "宝物",
+     "たからもの",
+     "宝贝",
+     "treasure"
+    ],
+    [
+     "うっとり",
+     "うっとり",
+     "うっとり",
+     "入迷，陶醉",
+     "spellbound"
+    ],
+    [
+     "乾かした",
+     "乾かす",
+     "かわかす",
+     "弄干，吹干",
+     "to dry"
+    ],
+    [
+     "抜けた",
+     "抜ける",
+     "ぬける",
+     "脱落，掉",
+     "to fall out"
+    ],
+    [
+     "糸",
+     "糸",
+     "いと",
+     "线",
+     "thread"
+    ],
+    [
+     "本物",
+     "本物",
+     "ほんもの",
+     "真货，真的",
+     "the real thing"
+    ]
+   ],
+   "g": [
+    [
+     "〜ように見える",
+     "lesson49#5",
+     "「苦労しているように見える」＝看起来像是吃过苦。",
+     "「苦労しているように見える」: to look as if you have had a hard time."
+    ],
+    [
+     "〜かのように",
+     "lesson52#5",
+     "「見つけたかのように」＝仿佛发现了（宝贝）似的。",
+     "「見つけたかのように」: as if he had found one."
+    ],
+    [
+     "〜くらい",
+     "lesson40#2",
+     "「一本分くらいは」＝大概一根的程度。",
+     "「一本分くらい」: about one hair's worth."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "切らない美容師",
+   "tz": "不剪头发的理发师",
+   "te": "The hairdresser who wouldn't cut",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{美容師|びようし}"
+   },
+   "s": [
+    [
+     "女",
+     "責任者に見えるように、お願いします。",
+     "请把我弄得像个负责人。",
+     "Make me look like the person in charge, please."
+    ],
+    [
+     "男",
+     "責任者……。ええと、何センチぐらいでしょうか。",
+     "负责人……呃，大概几厘米呢？",
+     "In charge … Um, how many centimetres would that be?"
+    ],
+    [
+     "",
+     "土曜日の午後、美容院の鏡の中で、陳さんは硬い顔をしていた。来週の金曜日、初めて自分の企画を、役員の前で発表するのだ。",
+     "星期六下午，美容院的镜子里，小陈神情僵硬。下周五，她将第一次在董事们面前发表自己的企划。",
+     "Saturday afternoon. In the salon mirror Ms. Chen's face was stiff. Next Friday, for the first time, she would present a project of her own to the directors."
+    ],
+    [
+     "女",
+     "長さはお任せします。信頼できて、少し厳しそうで、それでいて、話しかけやすい感じに。",
+     "长度您看着办。要让人觉得可靠，有点严厉，同时又容易搭话。",
+     "I leave the length to you. Trustworthy, a little stern, and yet easy to talk to."
+    ],
+    [
+     "男",
+     "なかなか忙しい髪型ですね。",
+     "这发型可真够忙的。",
+     "That's quite a busy hairstyle."
+    ],
+    [
+     "女",
+     "先日も、取引先の{方|かた}に「担当の{方|かた}を呼んでください」と言われたんです。私が担当なのに。",
+     "前几天，还有客户对我说「请叫负责的人来」。明明我就是负责的人。",
+     "Only the other day a client asked me to fetch the person in charge. I was the person in charge."
+    ],
+    [
+     "男",
+     "それは悔しいですね。……で、発表は金曜日。",
+     "那是挺憋屈的。……然后，发表是星期五。",
+     "That's galling. … And the presentation's on Friday."
+    ],
+    [
+     "女",
+     "はい。ですから、思い切り切ってください。",
+     "是的。所以，请大胆地剪吧。",
+     "Yes. So please cut it, and don't hold back."
+    ],
+    [
+     "男",
+     "今日は、切りません。",
+     "今天不剪。",
+     "I'm not cutting it today."
+    ],
+    [
+     "女",
+     "……ここ、美容院ですよね？",
+     "……这里是美容院吧？",
+     "… This is a hairdresser's, isn't it?"
+    ],
+    [
+     "男",
+     "大事な日の直前に別人になろうとする{方|かた}は、たいてい後悔なさいます。二十年もやっていれば、お顔でわかりますよ。",
+     "在重要日子前夕想变成另一个人的顾客，多半会后悔。干了二十年，看脸就知道。",
+     "People who try to become someone else just before a big day usually regret it. After twenty years I can tell by the face."
+    ],
+    [
+     "女",
+     "どんな顔でしょうか。",
+     "是什么样的脸呢？",
+     "What sort of face?"
+    ],
+    [
+     "男",
+     "「髪さえ変えれば何とかなる」という顔です。",
+     "「只要换个发型就总会有办法」的脸。",
+     "The \"if only I change my hair, it'll work out\" face."
+    ],
+    [
+     "女",
+     "……何とか、なりませんか。",
+     "……没办法吗？",
+     "… Won't it?"
+    ],
+    [
+     "男",
+     "髪だけでは、何とも。以前、「社長らしく」と頼まれて、ばっさり切った{方|かた}がいましてね。翌朝、社員全員に「失恋ですか」と聞かれたそうです。",
+     "光靠头发，没辙。以前有位客人要我剪得「像个社长」，我就一刀剪短了。据说第二天早上，全体员工都问他「是失恋了吗」。",
+     "Not with hair alone. I once had someone who asked to look \"like a company president\", and I cut it all off. Next morning, I'm told, every single employee asked, \"Broken heart?\""
+    ],
+    [
+     "",
+     "陳さんは、その日初めて笑った。美容師は髪を丁寧に洗って乾かすと、いつもの分け目のとおりに整え、椅子をくるりと回した。",
+     "小陈那天第一次笑了。理发师仔细地把头发洗好吹干，按平时的分缝理顺，把椅子转了一圈。",
+     "Ms. Chen laughed for the first time that day. He washed and dried her hair with care, arranged it along its usual parting, and spun the chair round."
+    ],
+    [
+     "女",
+     "……いつもの私ですね。",
+     "……是平时的我呢。",
+     "… It's just me as usual."
+    ],
+    [
+     "男",
+     "はい。当日の朝、鏡の前で慌てずに済みます。これが一番、責任者らしい髪型ですよ。",
+     "是的。当天早上，您不用在镜子前手忙脚乱。这才是最像负责人的发型。",
+     "Yes. On the morning itself you won't be in a panic at the mirror. That's the most in-charge hairstyle there is."
+    ],
+    [
+     "女",
+     "ありがとうございます。何だか、肩の力が抜けました。でも、何も切っていただいていないのに、お代は……。",
+     "谢谢您，不知怎么，肩膀放松下来了。可是什么都没剪，费用……",
+     "Thank you. Somehow I feel lighter. But you haven't cut anything, so as for the charge …"
+    ],
+    [
+     "男",
+     "いただきます。",
+     "要收的。",
+     "There is one."
+    ],
+    [
+     "女",
+     "あ、いただくんですね。",
+     "啊，要收啊。",
+     "Oh. There is."
+    ],
+    [
+     "男",
+     "シャンプーはしましたから。それに、切るより断るほうが、技術が要るんです。",
+     "洗头是洗了的。再说，比起剪，拒绝更需要技术。",
+     "I did shampoo it. Besides, saying no takes more skill than cutting."
+    ]
+   ],
+   "q": [
+    {
+     "q": "美容師が髪を切らなかったのは、なぜか。",
+     "o": [
+      "陳さんの望む髪型が、難しすぎたから",
+      "大事な日の前に大きく変えると、後悔すると思ったから",
+      "前に髪を切った客に、強く叱られたから",
+      "発表のあとに、もう一度来てほしかったから"
+     ],
+     "a": 2,
+     "x": "「大事な日の直前に別人になろうとする方は、たいてい後悔なさいます」。「社長」那位客人是例子，没有说骂过他。",
+     "xe": "「大事な日の直前に別人になろうとする方は、たいてい後悔なさいます」. The \"president\" is only an example; nobody scolded him."
+    },
+    {
+     "q": "美容師の言う「責任者らしい髪型」とは、どんなものか。",
+     "o": [
+      "少し厳しそうに見えるもの",
+      "思い切って短く切ったもの",
+      "社長が好むような、立派なもの",
+      "当日の朝、慌てずに支度できるもの"
+     ],
+     "a": 4,
+     "x": "「当日の朝、鏡の前で慌てずに済みます。これが一番、責任者らしい髪型ですよ」。1 是小陈一开始的要求。",
+     "xe": "「当日の朝、鏡の前で慌てずに済みます。これが一番、責任者らしい髪型ですよ」. Option 1 was Ms. Chen's own request."
+    }
+   ],
+   "v": [
+    [
+     "役員",
+     "役員",
+     "やくいん",
+     "董事，高管",
+     "company director"
+    ],
+    [
+     "信頼",
+     "信頼",
+     "しんらい",
+     "信赖",
+     "trust"
+    ],
+    [
+     "取引先",
+     "取引先",
+     "とりひきさき",
+     "客户，业务伙伴",
+     "business client"
+    ],
+    [
+     "悔しい",
+     "悔しい",
+     "くやしい",
+     "不甘心，憋屈",
+     "galling, frustrating"
+    ],
+    [
+     "直前",
+     "直前",
+     "ちょくぜん",
+     "即将……之前",
+     "just before"
+    ],
+    [
+     "ばっさり",
+     "ばっさり",
+     "ばっさり",
+     "（剪、砍）利落地一下子",
+     "(cut) in one bold stroke"
+    ],
+    [
+     "失恋",
+     "失恋",
+     "しつれん",
+     "失恋",
+     "a broken heart"
+    ],
+    [
+     "肩の力が抜け",
+     "肩の力が抜ける",
+     "かたのちからがぬける",
+     "放松下来",
+     "to relax, feel the tension go"
+    ]
+   ],
+   "g": [
+    [
+     "〜さえ〜ば",
+     "lesson40#4",
+     "「髪さえ変えれば何とかなる」＝只要换了发型就行。",
+     "「髪さえ変えれば何とかなる」: if only I change my hair, all will be well."
+    ],
+    [
+     "〜ずに済む",
+     "lesson71#5",
+     "「慌てずに済みます」＝不用慌张就能过去。",
+     "「慌てずに済みます」: you get by without a panic."
+    ],
+    [
+     "〜ようとする",
+     "lesson44#1",
+     "「別人になろうとする」＝想要变成另一个人。",
+     "「別人になろうとする」: try to become someone else."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "向かいの頭",
+   "tz": "对门的脑袋",
+   "te": "The head across the street",
+   "s": [
+    [
+     "",
+     "道をはさんで、床屋が二軒、向かい合っている。主人どうしは、三十年、口をきいていないと評判だ。その一方の店で、かねがね気になっていたことを尋ねてみた。",
+     "隔着一条路，两家理发店面对面。据说两位老板三十年没说过话了。我在其中一家，问了一件好奇已久的事。",
+     "Two barber's shops face each other across a street. It's well known that their owners haven't spoken for thirty years. In one of them I asked something I had long been wondering about."
+    ],
+    [
+     "女",
+     "ご自分の髪は、どなたが切っていらっしゃるんですか。",
+     "您自己的头发，是谁剪的？",
+     "Who cuts your own hair?"
+    ],
+    [
+     "男",
+     "……言いたくねえなあ。",
+     "……这个嘛，不想说。",
+     "… I'd rather not say."
+    ],
+    [
+     "女",
+     "差し支えなければ、で結構です。",
+     "方便的话再说就好。",
+     "Only if you don't mind."
+    ],
+    [
+     "男",
+     "向かいだよ。",
+     "对门。",
+     "Him over the road."
+    ],
+    [
+     "女",
+     "向かい、というと……あの、お向かいですか。",
+     "对门……是说，那个对门？",
+     "Over the road … you mean, that road?"
+    ],
+    [
+     "男",
+     "月に一度、休みの日にな。黙って座って、黙って切られて、黙って帰ってくる。二週間たつと、今度はあいつが黙って来る。",
+     "每月一次，趁店休那天。一声不吭地坐下，一声不吭地让他剪，一声不吭地回来。过两个星期，就轮到他一声不吭地过来。",
+     "Once a month, on our day off. I sit down without a word, get cut without a word, come home without a word. Two weeks later, he comes over here. Without a word."
+    ],
+    [
+     "女",
+     "座っているあいだも、ひと言も。",
+     "坐着剪的时候，也一句话都不说？",
+     "Not a word even in the chair?"
+    ],
+    [
+     "男",
+     "「痛い」とも言わねえ。去年、耳をちょいとやられたときも、黙って帰ってきた。二週間後、あいつの耳が少し赤くなったのは、まあ、偶然だ。",
+     "连「疼」都不说。去年耳朵被他碰破了一点，我也一声没吭就回来了。两星期后他的耳朵有点发红，那嘛，纯属巧合。",
+     "I don't even say \"ouch\". Last year he nicked my ear, and I came home without a word. If his own ear was a bit red two weeks later, well, that was pure chance."
+    ],
+    [
+     "女",
+     "そもそも、けんかの原因は何だったんでしょう。",
+     "当初是为什么吵架的呢？",
+     "What was the quarrel about in the first place?"
+    ],
+    [
+     "男",
+     "それが、忘れた。向こうも忘れてるだろうよ。といって、子どもじゃあるまいし、いまさら「何だったっけ」とは聞けねえだろう。",
+     "忘了。他大概也忘了。可话说回来，又不是小孩子，事到如今总不能问「当年是为啥来着」吧。",
+     "I've forgotten. So has he, I dare say. Still, we're not children. You can't very well go and ask now, \"What was it again?\""
+    ],
+    [
+     "女",
+     "でしたら、よその店で切ってもらうという手も。",
+     "那也可以去别家店剪呀。",
+     "You could always go to some other shop."
+    ],
+    [
+     "男",
+     "ばか言っちゃいけない。このへんで、あいつのほかに、まともに切れるやつがいるもんか。",
+     "别说傻话。这一带除了他，哪还有剪得像样的？",
+     "Don't be daft. There's nobody else round here who can cut hair properly."
+    ],
+    [
+     "女",
+     "腕は、認めていらっしゃるんですね。",
+     "您是认可他手艺的。",
+     "So you do admit he's good."
+    ],
+    [
+     "男",
+     "認めちゃいねえよ。いいかい、俺の頭は、あいつの看板なんだ。変に刈ろうものなら、俺が{一日中|いちにちじゅう}店に立って、あいつの下手くそを宣伝してやれる。だから向こうは、手が抜けない。",
+     "谁认可了。你听着，我这脑袋就是他的招牌。他要敢乱剪，我就整天站在店里，替他宣传手艺有多烂。所以他不敢偷工减料。",
+     "I admit nothing. Look, my head is his signboard. If he dared botch it, I'd stand in this shop all day long, advertising how useless he is. So he can't slack off."
+    ],
+    [
+     "女",
+     "では、お向かいのご主人の頭は。",
+     "那对门老板的脑袋呢？",
+     "And his head?"
+    ],
+    [
+     "男",
+     "俺の看板だよ。……こっちだって、三十年、手を抜いたことはねえ。",
+     "是我的招牌。……我这边三十年来，也没偷过一次懒。",
+     "That's my signboard. … I've not slacked in thirty years either."
+    ],
+    [
+     "",
+     "店を出ると、向かいの主人が店先を掃いていた。襟足まで、非の打ちどころのない頭である。見とれていると、主人はほうきの柄で、私の出てきた店をくいと指した。「あっちの頭も、悪くないだろう」。",
+     "走出店门，对门的老板正在扫店门口。连后颈的发际都无可挑剔的一颗脑袋。我正看得出神，他用扫帚柄朝我刚出来的那家店一指，说：「那边那颗脑袋，也不赖吧？」",
+     "When I came out, the owner opposite was sweeping his doorstep. His head was flawless, right down to the nape. As I stood admiring it, he jabbed his broom handle towards the shop I had just left. \"Not a bad head over there either, is it?\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が向かいの店で髪を切ってもらうのは、なぜか。",
+     "o": [
+      "けんかの原因を、聞き出したいから",
+      "休みの日が、同じ曜日だから",
+      "仲直りのきっかけを、待っているから",
+      "ほかに腕の確かな床屋がいないから"
+     ],
+     "a": 4,
+     "x": "「あいつのほかに、まともに切れるやつがいるもんか」：嘴上不认，其实认定只有他行。",
+     "xe": "「あいつのほかに、まともに切れるやつがいるもんか」: he won't admit it, but no one else will do."
+    },
+    {
+     "q": "「俺の頭は、あいつの看板」とは、どういう意味か。",
+     "o": [
+      "相手の腕のよしあしが、自分の頭でわかる",
+      "自分の髪型を、相手が勝手にまねている",
+      "自分が、相手の店の宣伝を頼まれている",
+      "相手の店の看板に、自分の頭が描いてある"
+     ],
+     "a": 1,
+     "x": "剪坏了他就站在店里「下手くそを宣伝してやれる」，所以对方的手艺全在他头上。",
+     "xe": "If it were botched, he could 「下手くそを宣伝してやれる」: the other man's skill shows on his head."
+    }
+   ],
+   "v": [
+    [
+     "口をきいて",
+     "口をきく",
+     "くちをきく",
+     "说话，交谈",
+     "to speak (to someone)"
+    ],
+    [
+     "評判",
+     "評判",
+     "ひょうばん",
+     "传闻，有名",
+     "reputation, talk of the town"
+    ],
+    [
+     "かねがね",
+     "かねがね",
+     "かねがね",
+     "早就，一直以来",
+     "for some time now"
+    ],
+    [
+     "差し支えなければ",
+     "差し支えない",
+     "さしつかえない",
+     "不妨碍，方便",
+     "to be no problem"
+    ],
+    [
+     "看板",
+     "看板",
+     "かんばん",
+     "招牌",
+     "signboard"
+    ],
+    [
+     "刈ろう",
+     "刈る",
+     "かる",
+     "剪（头发），割",
+     "to crop, to cut"
+    ],
+    [
+     "手が抜けない",
+     "手を抜く",
+     "てをぬく",
+     "偷工减料，偷懒",
+     "to cut corners"
+    ],
+    [
+     "襟足",
+     "襟足",
+     "えりあし",
+     "后颈发际",
+     "the hairline at the nape"
+    ],
+    [
+     "非の打ちどころのない",
+     "非の打ちどころがない",
+     "ひのうちどころがない",
+     "无可挑剔",
+     "flawless"
+    ],
+    [
+     "見とれて",
+     "見とれる",
+     "みとれる",
+     "看得入迷",
+     "to gaze in admiration"
+    ]
+   ],
+   "g": [
+    [
+     "〜じゃあるまいし",
+     "lesson91#4",
+     "「子どもじゃあるまいし」＝又不是小孩子。",
+     "「子どもじゃあるまいし」: it's not as if we were children."
+    ],
+    [
+     "〜ようものなら",
+     "lesson70#2",
+     "「変に刈ろうものなら」＝要是敢乱剪的话（后果可不得了）。",
+     "「変に刈ろうものなら」: if he dared to cut it badly."
+    ],
+    [
+     "〜ものか/〜もんか",
+     "lesson43#5",
+     "「いるもんか」＝哪里会有。",
+     "「いるもんか」: as if there were anyone."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{床屋|とこや}"
+   }
+  }
+ ]
+}

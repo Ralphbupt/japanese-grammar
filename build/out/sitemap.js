@@ -12,7 +12,7 @@ const cnameHost = new URL(SITE).hostname;
 
 function run(site) {
   const {
-    today, aboutPageGenerated, changelogGenerated, policyPages, newsDate, quizPageIds, levelPageIds, lessonPages,
+    today, aboutPageGenerated, changelogGenerated, policyPages, storyDate, quizPageIds, levelPageIds, lessonPages,
   } = site;
 
   // ─── Sitemap ───
@@ -42,7 +42,7 @@ function run(site) {
   if (APP_LIVE) pushLangUrls("app", gitLastModTime("build/config.js") || today, "monthly", "0.6");
   if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
   const quizLastMod = (id) => {
-    if (newsDate[id]) return newsDate[id];
+    if (storyDate[id]) return storyDate[id];
     let m;
     if ((m = id.match(/^n([1-5])-kanji$/))) return gitLastModTime(`questions/kanji/n${m[1]}.json`) || today;
     if ((m = id.match(/^n([1-5])-words$/))) return gitLastModTime(`questions/word-list/n${m[1]}.json`) || today;
@@ -52,7 +52,7 @@ function run(site) {
     if ((m = id.match(/^n([1-5])-(?:practice|listening|reading|vocabulary|grammar|mock-test)$/))) return gitLastModTime(`questions/N${m[1]}`) || today;
     return gitLastModTime("questions") || today;
   };
-  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, quizLastMod(id), newsDate[id] ? "daily" : "weekly", "0.8");
+  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, quizLastMod(id), storyDate[id] ? "daily" : "weekly", "0.8");
   // Anki landing page (downloadable flashcards). Decks are derived from lesson
   // content, so the page effectively changes when any lesson last changed.
   sitemapUrls.push(`  <url>

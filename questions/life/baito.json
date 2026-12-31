@@ -1,0 +1,1163 @@
+{
+ "slug": "baito",
+ "ja": "アルバイト",
+ "zh": "打工",
+ "en": "The part-time job",
+ "nz": "在店里打工，不管几点来，第一句常常是「おはようございます」。下班先走说「お先に失礼します」。",
+ "ne": "In many workplaces the first greeting is 「おはようございます」, whatever the time. Leaving before the others you say 「お先に失礼します」.",
+ "pic": "The back room of a small Japanese shop: an apron on a hook, a time clock on the wall without numbers, a tray with cups, a stool, a door open to the bright shop",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{十分|じゅっぷん}と {三時間|さんじかん}",
+   "tz": "十分钟和三小时",
+   "te": "Ten minutes and three hours",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{月曜日|げつようび}の {夜|よる}、リンさんが けんさんの {部屋|へや}に {来|き}ました。{白|しろ}い エプロンを して います。",
+     "星期一晚上，小琳来到阿健的房间，身上还系着白围裙。",
+     "On Monday evening Lin came to Ken's place. She was wearing a white apron."
+    ],
+    [
+     "男",
+     "{今日|きょう}は パン{屋|や}の {面接|めんせつ}でしたね。どうでしたか。",
+     "今天是面包店的面试吧。怎么样？",
+     "You had your interview at the bakery today. How was it?"
+    ],
+    [
+     "女",
+     "{面接|めんせつ}は {十分|じゅっぷん}でした。{仕事|しごと}は {三時間|さんじかん}でした。",
+     "面试十分钟，工作三小时。",
+     "The interview was ten minutes. The work was three hours."
+    ],
+    [
+     "男",
+     "もう {働|はたら}きましたか。",
+     "你已经上班了？",
+     "You worked already?"
+    ],
+    [
+     "女",
+     "はい。{店長|てんちょう}と {話|はな}して いた とき、お{客|きゃく}さんが たくさん {来|き}ました。{店|みせ}の {人|ひと}は、{店長|てんちょう}だけでした。",
+     "嗯。跟店长谈话的时候，来了好多客人，店里只有店长一个人。",
+     "Yes. While I was talking to the manager, lots of customers came. And the manager was all alone."
+    ],
+    [
+     "男",
+     "それで？",
+     "然后呢？",
+     "And then?"
+    ],
+    [
+     "女",
+     "{私|わたし}が パンを {袋|ふくろ}に {入|い}れました。「いらっしゃいませ」も {言|い}いましたよ。{百回|ひゃっかい} ぐらい。",
+     "我帮忙把面包装进袋子，还喊了「欢迎光临」，大概一百次。",
+     "I put the bread into bags. I said \"Welcome!\" too, about a hundred times."
+    ],
+    [
+     "男",
+     "{店長|てんちょう}は {何|なん}と {言|い}いましたか。",
+     "店长怎么说？",
+     "What did the manager say?"
+    ],
+    [
+     "女",
+     "「ありがとう」と {言|い}いました。",
+     "店长说「谢谢」。",
+     "\"Thank you.\""
+    ],
+    [
+     "男",
+     "アルバイトは {決|き}まりましたね。おめでとうございます！",
+     "那打工的事定下来了吧，恭喜！",
+     "So you have the job. Congratulations!"
+    ],
+    [
+     "女",
+     "……あ。{聞|き}きませんでした。{忙|いそが}しかったですから。",
+     "……啊，我没问。因为太忙了。",
+     "… Oh. I didn't ask. We were so busy."
+    ],
+    [
+     "",
+     "リンさんの スマホが {鳴|な}りました。パン{屋|や}の {店長|てんちょう}からです。「リンさん、エプロンは {明日|あした} {持|も}って {来|き}て ください。{朝|あさ} {七時|しちじ}です」",
+     "小琳的手机响了，是面包店店长发来的：「小琳，围裙明天带来吧。早上七点。」",
+     "Lin's phone rang. It was a message from the manager. \"Lin, bring the apron back tomorrow. Seven in the morning.\""
+    ],
+    [
+     "女",
+     "……けんさん、これは「はい」ですか。",
+     "……阿健，这算是「录用」吗？",
+     "… Ken, is that a yes?"
+    ],
+    [
+     "男",
+     "{朝|あさ}{七時|しちじ}は、「はい」ですよ！",
+     "早上七点，那就是「录用」啦！",
+     "Seven in the morning? That's a yes!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {今日|きょう} {働|はたら}きましたか。",
+     "o": [
+      "{面接|めんせつ}が {三時間|さんじかん} ありましたから",
+      "{今日|きょう}が {最初|さいしょ}の {仕事|しごと}の {日|ひ}でしたから",
+      "{店|みせ}が とても {忙|いそが}しかったですから",
+      "けんさんが「{働|はたら}いて」と {言|い}いましたから"
+     ],
+     "a": 3,
+     "x": "谈话的时候来了好多客人，「店の人は、店長だけでした」，她就帮忙了。",
+     "xe": "Customers came during the interview and 「店の人は、店長だけでした」, so she helped."
+    },
+    {
+     "q": "リンさんは {明日|あした} {何時|なんじ}に パン{屋|や}へ {行|い}きますか。",
+     "o": [
+      "{朝|あさ} {七時|しちじ}",
+      "{朝|あさ} {十時|じゅうじ}",
+      "{夜|よる} {七時|しちじ}",
+      "{何時|なんじ}でも いいです"
+     ],
+     "a": 1,
+     "x": "店长的消息写着「朝七時です」。",
+     "xe": "The manager's message says 「朝七時です」."
+    }
+   ],
+   "v": [
+    [
+     "面接",
+     "面接",
+     "めんせつ",
+     "面试",
+     "interview"
+    ],
+    [
+     "働きました",
+     "働く",
+     "はたらく",
+     "工作",
+     "to work"
+    ],
+    [
+     "お客さん",
+     "お客さん",
+     "おきゃくさん",
+     "客人",
+     "customer"
+    ],
+    [
+     "袋",
+     "袋",
+     "ふくろ",
+     "袋子",
+     "bag"
+    ],
+    [
+     "決まりました",
+     "決まる",
+     "きまる",
+     "决定，定下来",
+     "to be decided"
+    ],
+    [
+     "忙しかった",
+     "忙しい",
+     "いそがしい",
+     "忙",
+     "busy"
+    ],
+    [
+     "白い",
+     "白い",
+     "しろい",
+     "白色的",
+     "white"
+    ]
+   ],
+   "g": [
+    [
+     "〜とき",
+     "lesson15#9",
+     "「店長と話していたとき」＝跟店长谈话的时候。",
+     "「店長と話していたとき」: while I was talking to the manager."
+    ],
+    [
+     "〜くらい / 〜ぐらい",
+     "lesson17#4",
+     "「百回ぐらい」＝一百次左右。",
+     "「百回ぐらい」: about a hundred times."
+    ],
+    [
+     "い形容词（过去）",
+     "lesson08#1",
+     "「忙しかったです」＝（当时）很忙。去掉「い」加「かった」。",
+     "「忙しかったです」: it was busy. Drop い, add かった."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{七月|しちがつ}{二十五日|にじゅうごにち}の{予定|よてい}",
+   "tz": "七月二十五日的安排",
+   "te": "A Plan for July 25",
+   "who": {
+    "女": "さくら",
+    "男": "{店長|てんちょう}"
+   },
+   "s": [
+    [
+     "",
+     "{月曜日|げつようび}、{学校|がっこう}の{帰|かえ}り、さくらさんは、{小|ちい}さい{花屋|はなや}でアルバイトの{面接|めんせつ}を{受|う}けていました。{店|みせ}の{中|なか}は、いいにおいがしました。",
+     "星期一放学后，小樱在一家小花店参加打工面试。店里飘着好闻的香味。",
+     "On Monday after school Sakura had an interview for a part-time job at a small flower shop. It smelled lovely inside."
+    ],
+    [
+     "男",
+     "いつから{働|はたら}けますか。",
+     "你什么时候能开始来？",
+     "When can you start?"
+    ],
+    [
+     "女",
+     "{二月|にがつ}からです。{土曜日|どようび}と{日曜日|にちようび}に{働|はたら}けます。あの……{先|さき}に、{言|い}わなければいけないことがあるんです。",
+     "二月开始，星期六和星期天都可以。那个……有件事我得先说。",
+     "In February. I can work on Saturdays and Sundays. Um … there's something I have to tell you first."
+    ],
+    [
+     "男",
+     "{何|なん}でしょう。",
+     "什么事？",
+     "What is it?"
+    ],
+    [
+     "女",
+     "{私|わたし}、{七月|しちがつ}までしか{働|はたら}けません。{夏|なつ}からは、{受験|じゅけん}の{勉強|べんきょう}をするので。",
+     "我只能干到七月。夏天开始我要准备高考。",
+     "I can only work until July. From summer I'll be studying for the entrance exam."
+    ],
+    [
+     "",
+     "{店長|てんちょう}は、{何|なに}も{言|い}わないで、カレンダーを{取|と}りました。{一月|いちがつ}、{二月|にがつ}、{三月|さんがつ}……。{七月|しちがつ}のところで、{手|て}が{止|と}まりました。",
+     "店长什么也没说，拿起日历。一月、二月、三月……翻到七月，他的手停住了。",
+     "Without a word the manager took down the calendar. January, February, March … At July his hand stopped."
+    ],
+    [
+     "女",
+     "……やっぱり、だめですよね。",
+     "……果然还是不行吧。",
+     "… I suppose that won't do."
+    ],
+    [
+     "男",
+     "{七月|しちがつ}の{最後|さいご}の{日曜日|にちようび}は、{二十五日|にじゅうごにち}ですね。{何|なに}が{食|た}べたいですか。",
+     "七月最后一个星期天是二十五号。你想吃什么？",
+     "The last Sunday in July is the 25th. What would you like to eat?"
+    ],
+    [
+     "女",
+     "え？",
+     "咦？",
+     "Pardon?"
+    ],
+    [
+     "男",
+     "さくらさんのお{別|わか}れ{会|かい}です。",
+     "给你开的告别会啊。",
+     "At your goodbye party."
+    ],
+    [
+     "女",
+     "お{別|わか}れ{会|かい}……。まだ、{働|はたら}いていませんけど。",
+     "告别会……我还没开始上班呢。",
+     "Goodbye party … But I haven't started yet."
+    ],
+    [
+     "男",
+     "{花|はな}はね、{終|お}わる{日|ひ}があるから、みんな、{大事|だいじ}にするんです。アルバイトも{同|おな}じですよ。",
+     "花啊，正因为有凋谢的那一天，大家才会珍惜。打工也一样。",
+     "People take good care of flowers because they don't last. It's the same with a job."
+    ],
+    [
+     "女",
+     "……はい。",
+     "……嗯。",
+     "… Yes."
+    ],
+    [
+     "男",
+     "{肉|にく}ですか、{魚|さかな}ですか。",
+     "吃肉，还是吃鱼？",
+     "Meat or fish?"
+    ],
+    [
+     "女",
+     "……ケーキがいいです。",
+     "……我想吃蛋糕。",
+     "… Cake, please."
+    ],
+    [
+     "",
+     "{店長|てんちょう}は、{七月|しちがつ}{二十五日|にじゅうごにち}のところに、「さくらさん、ケーキ」と、{大|おお}きく{書|か}きました。",
+     "店长在七月二十五号那一格写下了大大的「小樱，蛋糕」。",
+     "In the space for July 25 the manager wrote in big letters: \"Sakura, cake\"."
+    ],
+    [
+     "女",
+     "あの、それで、{面接|めんせつ}は……。",
+     "那个，那面试……",
+     "Um, and the interview …"
+    ],
+    [
+     "男",
+     "{合格|ごうかく}ですよ。もう、ケーキの{予定|よてい}がありますから。",
+     "通过了啊。蛋糕都安排好了嘛。",
+     "You've got the job. The cake is already on the calendar."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、{面接|めんせつ}で{何|なに}を{心配|しんぱい}していましたか。",
+     "o": [
+      "{花|はな}の{名前|なまえ}を{知|し}らないこと",
+      "{土曜日|どようび}に{働|はたら}けないこと",
+      "{七月|しちがつ}までしか{働|はたら}けないこと",
+      "{受験|じゅけん}の{勉強|べんきょう}が{難|むずか}しいこと"
+     ],
+     "a": 3,
+     "x": "她先坦白「七月までしか働けません」，以为「やっぱり、だめですよね」。",
+     "xe": "She confesses 「七月までしか働けません」 and expects 「やっぱり、だめですよね」."
+    },
+    {
+     "q": "{店長|てんちょう}は、カレンダーに{何|なに}を{書|か}きましたか。",
+     "o": [
+      "さくらさんのお{別|わか}れ{会|かい}のケーキ",
+      "さくらさんの{試験|しけん}の{日|ひ}",
+      "{花|はな}を{売|う}り{始|はじ}める{日|ひ}",
+      "{次|つぎ}の{面接|めんせつ}の{時間|じかん}"
+     ],
+     "a": 1,
+     "x": "「さくらさん、ケーキ」：还没上班，告别会先定下来了，所以面试当然是合格。",
+     "xe": "「さくらさん、ケーキ」: her goodbye party is fixed before she has started, so of course she has the job."
+    }
+   ],
+   "v": [
+    [
+     "花屋",
+     "花屋",
+     "はなや",
+     "花店",
+     "flower shop"
+    ],
+    [
+     "面接",
+     "面接",
+     "めんせつ",
+     "面试",
+     "interview"
+    ],
+    [
+     "受けて",
+     "受ける",
+     "うける",
+     "接受，参加（考试、面试）",
+     "to take, to have (an interview)"
+    ],
+    [
+     "受験",
+     "受験",
+     "じゅけん",
+     "应考，升学考试",
+     "taking an entrance exam"
+    ],
+    [
+     "店長",
+     "店長",
+     "てんちょう",
+     "店长",
+     "shop manager"
+    ],
+    [
+     "お別れ会",
+     "お別れ会",
+     "おわかれかい",
+     "告别会",
+     "goodbye party"
+    ],
+    [
+     "大事に",
+     "大事",
+     "だいじ",
+     "珍惜，重要",
+     "important, with care"
+    ],
+    [
+     "合格",
+     "合格",
+     "ごうかく",
+     "合格，通过",
+     "passing, being accepted"
+    ],
+    [
+     "予定",
+     "予定",
+     "よてい",
+     "安排，计划",
+     "plan"
+    ]
+   ],
+   "g": [
+    [
+     "〜がする",
+     "lesson32#5",
+     "「いいにおいがしました」＝闻到了香味。气味、声音用「がする」。",
+     "「いいにおいがしました」: it smelled good. Smells and sounds take がする."
+    ],
+    [
+     "可能形",
+     "lesson11#1",
+     "「働けますか」＝能工作吗。「働く」变成「働ける」。",
+     "「働けますか」: can you work? 働く becomes 働ける."
+    ],
+    [
+     "〜なければいけない",
+     "lesson06#2",
+     "「言わなければいけないこと」＝必须说的事。",
+     "「言わなければいけないこと」: something I have to say."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "だれも{働|はたら}けない{土曜日|どようび}",
+   "tz": "谁都不能上班的星期六",
+   "te": "The Saturday nobody can work",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{店長|てんちょう}"
+   },
+   "s": [
+    [
+     "",
+     "{月曜日|げつようび}の{夜|よる}。カフェの{仕事|しごと}が{終|お}わったあと、{店長|てんちょう}が{来月|らいげつ}の{予定|よてい}{表|ひょう}を{見|み}ながら、{悲|かな}しそうな{顔|かお}をしていた。",
+     "星期一晚上。咖啡馆打烊后，店长看着下个月的排班表，一脸难过。",
+     "Monday evening. The café had closed, and the manager was looking at next month's schedule with a sad face."
+    ],
+    [
+     "男",
+     "{美咲|みさき}さん、{来月|らいげつ}の{最初|さいしょ}の{土曜日|どようび}なんだけど、{働|はたら}けるよね？",
+     "美咲，下个月第一个星期六，你能上班吧？",
+     "Misaki, the first Saturday of next month. You can work, can't you?"
+    ],
+    [
+     "女",
+     "すみません。その{日|ひ}は、ちょっと……。",
+     "不好意思，那天有点……",
+     "I'm sorry. That day is a bit …"
+    ],
+    [
+     "男",
+     "えっ、{美咲|みさき}さんも？ これで{四人|よにん}{全員|ぜんいん}だよ。みんな、{何|なん}の{用|よう}があるんだろう。",
+     "啊？连你也？这下四个人全都不行了。大家都有什么事啊？",
+     "What, you too? That makes all four of you. What on earth have you all got on?"
+    ],
+    [
+     "女",
+     "さあ……。{人|ひと}によって、いろいろだと{思|おも}います。",
+     "这个嘛……。我想各人有各人的事。",
+     "Well … It differs from person to person, I suppose."
+    ],
+    [
+     "男",
+     "{中村|なかむら}くんは、「{歯|は}が{痛|いた}くなる{予定|よてい}です」って{言|い}うんだ。{来月|らいげつ}の{話|はなし}だよ？",
+     "中村说「我预定那天牙疼」。那可是下个月的事啊。",
+     "Nakamura says he's \"planning to have a toothache\". Next month!"
+    ],
+    [
+     "女",
+     "……{計画|けいかく}{的|てき}ですね。",
+     "……真有计划性。",
+     "… He does like to plan ahead."
+    ],
+    [
+     "男",
+     "{木村|きむら}さんは、「{犬|いぬ}の{誕生|たんじょう}{日|び}」。{犬|いぬ}は{飼|か}えないって、{先週|せんしゅう}{言|い}ってたのに。",
+     "木村说是「狗的生日」。上周还说家里不能养狗呢。",
+     "Kimura says it's \"the dog's birthday\". Last week she told me she can't have a dog."
+    ],
+    [
+     "女",
+     "……これから、{飼|か}うんじゃないでしょうか。",
+     "……大概是接下来要养吧。",
+     "… Perhaps she's going to get one."
+    ],
+    [
+     "",
+     "{店長|てんちょう}はため{息|いき}をついて、{窓|まど}の{外|そと}を{見|み}た。",
+     "店长叹了口气，望向窗外。",
+     "The manager sighed and looked out of the window."
+    ],
+    [
+     "男",
+     "{正直|しょうじき}に{言|い}ってほしい。{僕|ぼく}は、みんなに{嫌|きら}われてるのかな。",
+     "你老实告诉我，我是不是被大家讨厌了？",
+     "Tell me honestly. Does everyone dislike me?"
+    ],
+    [
+     "女",
+     "それはありません。{絶対|ぜったい}に。",
+     "没有的事。绝对没有。",
+     "Not at all. I promise you."
+    ],
+    [
+     "男",
+     "この{店|みせ}も、{来月|らいげつ}で{二十年|にじゅうねん}なんだ。それなのに、{大事|だいじ}な{土曜日|どようび}に{休|やす}むしかないなんて。",
+     "这家店下个月就满二十年了。偏偏在重要的星期六只能关门。",
+     "Next month this café will be twenty years old. And now I'll have to close on an important Saturday."
+    ],
+    [
+     "女",
+     "{休|やす}まなくても{大丈夫|だいじょうぶ}です。その{日|ひ}は、{貸|か}し{切|き}りの{予約|よやく}が{入|はい}っていますから。",
+     "不用关门。那天已经有包场预约了。",
+     "You won't have to close. There's a booking for the whole café that day."
+    ],
+    [
+     "男",
+     "{貸|か}し{切|き}り？ {聞|き}いてないよ。{何人|なんにん}？",
+     "包场？我没听说啊。几个人？",
+     "The whole café? Nobody told me. How many people?"
+    ],
+    [
+     "女",
+     "{十五人|じゅうごにん}です。{前|まえ}に{働|はたら}いていた{人|ひと}たちも{来|く}るので。",
+     "十五个人。以前在这儿工作过的人也来。",
+     "Fifteen. The people who used to work here are coming too."
+    ],
+    [
+     "男",
+     "……{前|まえ}に、{働|はたら}いていた{人|ひと}たち？",
+     "……以前在这儿工作过的人？",
+     "… The people who used to work here?"
+    ],
+    [
+     "女",
+     "あ。",
+     "啊。",
+     "Oh."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは、めったに{失敗|しっぱい}しない。だから、だれよりも{本人|ほんにん}が{驚|おどろ}いていた。",
+     "美咲很少出错。所以，最吃惊的是她自己。",
+     "Misaki very seldom makes a mistake. So nobody was more surprised than she was."
+    ],
+    [
+     "男",
+     "……だれの{予約|よやく}なの？",
+     "……是谁预约的？",
+     "… Whose booking is it?"
+    ],
+    [
+     "女",
+     "{私|わたし}たちです。{店長|てんちょう}は、その{日|ひ}は、{働|はたら}かないで{座|すわ}っていてください。",
+     "是我们。店长，那天请您别干活，坐着就好。",
+     "Ours. That day you're not to work. You're to sit down."
+    ],
+    [
+     "",
+     "{店長|てんちょう}は、{予定|よてい}{表|ひょう}で{顔|かお}を{隠|かく}した。しばらくして、{小|ちい}さな{声|こえ}が{聞|き}こえた。",
+     "店长用排班表遮住了脸。过了一会儿，传来小小的声音。",
+     "The manager hid his face behind the schedule. After a while a small voice came from behind it."
+    ],
+    [
+     "男",
+     "……{中村|なかむら}くん、{歯|は}が{痛|いた}いのに、ケーキは{食|た}べられるの？",
+     "……中村不是牙疼吗，能吃蛋糕？",
+     "… With that toothache, will Nakamura be able to eat cake?"
+    ],
+    [
+     "女",
+     "{夕方|ゆうがた}には、{治|なお}る{予定|よてい}です。",
+     "预定傍晚就好。",
+     "He's planning to be better by the evening."
+    ]
+   ],
+   "q": [
+    {
+     "q": "どうして、だれも{土曜日|どようび}に{働|はたら}けないと{言|い}ったのですか。",
+     "o": [
+      "みんな、{店長|てんちょう}が{嫌|きら}いになったから",
+      "みんなで、{店|みせ}の{二十年|にじゅうねん}を{祝|いわ}うつもりだから",
+      "みんな、{歯医者|はいしゃ}に{行|い}く{予定|よてい}だから",
+      "みんなで、{犬|いぬ}の{誕生|たんじょう}{日|び}を{祝|いわ}うから"
+     ],
+     "a": 2,
+     "x": "「この店も、来月で二十年」，包场的是「私たちです」。牙疼和狗的生日都是编出来的理由。",
+     "xe": "「この店も、来月で二十年」, and the booking is 「私たちです」. The toothache and the dog's birthday are made up."
+    },
+    {
+     "q": "{美咲|みさき}さんは、どんな{失敗|しっぱい}をしましたか。",
+     "o": [
+      "{予約|よやく}を{入|い}れるのを{忘|わす}れた",
+      "{予定|よてい}{表|ひょう}を{書|か}き{間違|まちが}えた",
+      "{秘密|ひみつ}の{計画|けいかく}を、{話|はな}してしまった",
+      "{来月|らいげつ}の{土曜日|どようび}に、{休|やす}むと{言|い}った"
+     ],
+     "a": 3,
+     "x": "「前に働いていた人たちも来るので」一出口，她就「あ」了一声：惊喜泄露了。",
+     "xe": "After 「前に働いていた人たちも来るので」 she says 「あ」: she has given the surprise away."
+    }
+   ],
+   "v": [
+    [
+     "予定表",
+     "予定表",
+     "よていひょう",
+     "日程表，排班表",
+     "schedule"
+    ],
+    [
+     "計画的",
+     "計画的",
+     "けいかくてき",
+     "有计划的",
+     "planned, well organised"
+    ],
+    [
+     "正直",
+     "正直",
+     "しょうじき",
+     "老实，坦率",
+     "honest"
+    ],
+    [
+     "嫌われてる",
+     "嫌う",
+     "きらう",
+     "讨厌",
+     "to dislike"
+    ],
+    [
+     "貸し切り",
+     "貸し切り",
+     "かしきり",
+     "包场",
+     "exclusive booking, hiring the whole place"
+    ],
+    [
+     "本人",
+     "本人",
+     "ほんにん",
+     "本人",
+     "the person himself or herself"
+    ],
+    [
+     "誕生日",
+     "誕生日",
+     "たんじょうび",
+     "生日",
+     "birthday"
+    ],
+    [
+     "治る",
+     "治る",
+     "なおる",
+     "（病）好，痊愈",
+     "to get well"
+    ]
+   ],
+   "g": [
+    [
+     "〜によって / 〜による",
+     "lesson35#4",
+     "「人によって、いろいろ」＝因人而异。",
+     "「人によって、いろいろ」: it differs from person to person."
+    ],
+    [
+     "めったに〜ない",
+     "lesson53#6",
+     "「めったに失敗しない」＝很少出错。",
+     "「めったに失敗しない」: hardly ever makes a mistake."
+    ],
+    [
+     "〜てほしい",
+     "lesson30#2",
+     "「正直に言ってほしい」＝希望你老实说。",
+     "「正直に言ってほしい」: I want you to tell me honestly."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "初めての面接官",
+   "tz": "第一次当面试官",
+   "te": "The first-time interviewer",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{学生|がくせい}"
+   },
+   "s": [
+    [
+     "女",
+     "本日は、お忙しい中、弊社にお越しくださいまして、誠に光栄に存じます。",
+     "今天承蒙您百忙之中光临敝公司，深感荣幸。",
+     "We are deeply honoured that you have found the time to visit our company today."
+    ],
+    [
+     "男",
+     "こちらこそ、よろしくお願いします。……あの、席、逆ではないでしょうか。面接官の{方|かた}は、普通、奥だと思います。",
+     "也请您多多关照。……那个，座位是不是反了？面试官一般坐里面。",
+     "Thank you for having me. … Um, aren't these seats the wrong way round? I think the interviewer usually sits at the far side."
+    ],
+    [
+     "",
+     "月曜日の午後、小さな会議室。新しい土鍋の試食会を手伝う、学生アルバイトの面接である。陳さんが人を面接するのは、生まれて初めてだった。",
+     "星期一下午，小会议室。这是新砂锅试吃会的学生兼职面试。小陈有生以来第一次面试别人。",
+     "Monday afternoon in a small meeting room. They were interviewing for a student to help at the tastings for the new pot. Ms. Chen had never interviewed anyone in her life."
+    ],
+    [
+     "女",
+     "失礼いたしました。では、まず、私の自己紹介を。……いえ、逆ですね。お願いいたします。",
+     "失礼了。那么，首先请允许我做自我介绍。……不，反了。请您来。",
+     "I beg your pardon. First, then, let me introduce myself. … No, that's the wrong way round too. Please."
+    ],
+    [
+     "男",
+     "はい。大学二年です。一人暮らしなので、毎日自炊しています。よろしければ、続けて志望動機もお話ししましょうか。次は、たいていそれなので。",
+     "好的。我上大二，因为一个人住，每天都自己做饭。可以的话，我接着说说应聘动机吧？接下来一般都会问这个。",
+     "Yes. I'm in my second year at university. I live alone, so I cook for myself every day. Shall I go on to why I'm applying? That usually comes next."
+    ],
+    [
+     "女",
+     "助かります。……ずいぶん、慣れていらっしゃいますね。",
+     "那太好了。……您很熟练啊。",
+     "That's a great help. … You're very used to this."
+    ],
+    [
+     "男",
+     "今月、これで六社目です。五社は、落ちました。「慣れすぎていて、熱意が感じられない」と。",
+     "这个月这是第六家了。前五家都没要我，说我「太老练了，感受不到热情」。",
+     "This is my sixth this month. The other five turned me down. \"Too practised. We don't sense any enthusiasm.\""
+    ],
+    [
+     "",
+     "陳さんは、先輩が作ってくれた質問表に目を落とした。一番下に、「熱意を確かめること」とある。だが、どう確かめるのかは、どこにも書いていない。",
+     "小陈低头看了看前辈给她做的问题表。最下面写着「确认其热情」。可是怎么确认，哪儿都没写。",
+     "Ms. Chen looked down at the list of questions a senior colleague had made for her. The last line said, \"Check for enthusiasm.\" How to check, it didn't say anywhere."
+    ],
+    [
+     "女",
+     "……一人で食べるご飯は、寂しいですか。",
+     "……一个人吃饭，寂寞吗？",
+     "… Is it lonely, eating by yourself?"
+    ],
+    [
+     "男",
+     "え？ それは、聞かれたことが、ないです。",
+     "啊？这个，没人问过我。",
+     "Sorry? Nobody's … ever asked me that."
+    ],
+    [
+     "女",
+     "私も、予定にない質問をしております。",
+     "我问的也是计划外的问题。",
+     "I hadn't planned to ask it either."
+    ],
+    [
+     "男",
+     "……寂しいです。鍋なんか、作ると余るから、三日間、同じ味で。ほんとは冬、鍋、すごく好きなのに。だから、募集を見て、これ、おれが一番欲しいやつだって……あ、すみません。",
+     "……寂寞。像火锅，一做就剩，连着三天都是一个味儿。其实冬天我特别喜欢吃火锅。所以看到招聘，就觉得，这不就是我最想要的吗……啊，对不起。",
+     "… It is. If I make a hot pot there's always too much, and it's the same taste for three days. And I really love hot pot in winter. So when I saw your ad I thought, that's exactly the thing I want most … Oh, sorry."
+    ],
+    [
+     "女",
+     "どうして、謝るんですか。",
+     "为什么要道歉呢？",
+     "Why are you apologising?"
+    ],
+    [
+     "男",
+     "話が、全然、まとまっていなくて。",
+     "我说得完全没有条理。",
+     "Because that was all over the place."
+    ],
+    [
+     "女",
+     "今日うかがったお話の中で、一番よくわかりました。では、結果は、その……。何と言えばいいんでしたっけ。",
+     "今天听到的话里，这段我听得最明白。那么，结果，那个……该怎么说来着？",
+     "Of all you've said today, that was the clearest. So, as for the result, er … How does one put it again?"
+    ],
+    [
+     "男",
+     "「後日、ご連絡いたします」です。",
+     "是「结果改日通知您」。",
+     "\"We'll contact you at a later date.\""
+    ],
+    [
+     "女",
+     "そう、それです。では、後日……。いえ、後日は、やめます。来週から、来ていただけますか。",
+     "对，就是这个。那么，改日……不，不改日了。您下周开始能来吗？",
+     "Yes, that's it. Well then, at a later … No, forget the later date. Could you start next week?"
+    ],
+    [
+     "男",
+     "はい！ ……あの、その場で決めると、会社が慌てているように見えますよ。",
+     "能！……那个，当场决定的话，会显得公司很着急哦。",
+     "Yes! … Um, if you decide on the spot, it makes the company look desperate."
+    ],
+    [
+     "女",
+     "慌てております。七社目に、取られたくありませんから。",
+     "是很着急。我可不想让第七家把您抢走。",
+     "I am desperate. I don't want number seven to get you."
+    ]
+   ],
+   "q": [
+    {
+     "q": "学生は、これまで、なぜ面接に落ちていたか。",
+     "o": [
+      "自己紹介が、長すぎたから",
+      "料理の経験が、なかったから",
+      "慣れすぎて、熱意が伝わらなかったから",
+      "話が、まとまっていなかったから"
+     ],
+     "a": 3,
+     "x": "前五家公司说他「慣れすぎていて、熱意が感じられない」。说得没条理是这次的事，反而打动了小陈。",
+     "xe": "The other firms told him 「慣れすぎていて、熱意が感じられない」. Rambling is what he does this time, and it wins her over."
+    },
+    {
+     "q": "陳さんが、すぐに採用を決めたのは、なぜか。",
+     "o": [
+      "学生の、飾らない言葉に心を動かされたから",
+      "質問表の質問に、全部正しく答えたから",
+      "アルバイトの人数が、足りなくて困っていたから",
+      "先輩に、早く決めるように言われていたから"
+     ],
+     "a": 1,
+     "x": "听了他说寂寞、说最想要这口锅之后，她说「一番よくわかりました」。那个问题并不在问题表上。",
+     "xe": "After his unpolished answer she says 「一番よくわかりました」. That question wasn't on the list at all."
+    }
+   ],
+   "v": [
+    [
+     "弊社",
+     "弊社",
+     "へいしゃ",
+     "敝公司",
+     "our company (humble)"
+    ],
+    [
+     "光栄",
+     "光栄",
+     "こうえい",
+     "荣幸",
+     "honour"
+    ],
+    [
+     "面接官",
+     "面接官",
+     "めんせつかん",
+     "面试官",
+     "interviewer"
+    ],
+    [
+     "自炊",
+     "自炊",
+     "じすい",
+     "自己做饭",
+     "cooking for oneself"
+    ],
+    [
+     "志望動機",
+     "志望動機",
+     "しぼうどうき",
+     "应聘动机",
+     "reason for applying"
+    ],
+    [
+     "熱意",
+     "熱意",
+     "ねつい",
+     "热情",
+     "enthusiasm"
+    ],
+    [
+     "募集",
+     "募集",
+     "ぼしゅう",
+     "招募",
+     "recruitment"
+    ],
+    [
+     "まとまって",
+     "まとまる",
+     "まとまる",
+     "有条理，成形",
+     "be well organised"
+    ],
+    [
+     "後日",
+     "後日",
+     "ごじつ",
+     "改日",
+     "at a later date"
+    ]
+   ],
+   "g": [
+    [
+     "〜っけ",
+     "lesson43#4",
+     "「何と言えばいいんでしたっけ」＝该怎么说来着？确认忘了的事。",
+     "「何と言えばいいんでしたっけ」: how does one put it again? For something you've forgotten."
+    ],
+    [
+     "お越しくださる",
+     "lesson27#5",
+     "「お越しくださいまして」＝承蒙光临。「来る」的尊敬说法。",
+     "「お越しくださいまして」: thank you for coming. Honorific of 来る."
+    ],
+    [
+     "〜なんか",
+     "lesson47#6",
+     "「鍋なんか、作ると余る」＝像火锅什么的，一做就剩。这里是举例。",
+     "「鍋なんか、作ると余る」: hot pot, for instance. Here it gives an example."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "六百一個目の卵",
+   "tz": "第六百零一个鸡蛋",
+   "te": "Egg number six hundred and one",
+   "s": [
+    [
+     "",
+     "月曜の午後四時五十分。駅前のサンドイッチ店の裏口で、今日が初出勤だという高校二年生に会った。約束は二回。仕事の前と、後である。",
+     "星期一下午四点五十分。在车站前一家三明治店的后门，我见到一位今天第一次上班的高二学生。我们约了两次：上班前和下班后。",
+     "Ten to five on Monday afternoon. At the back door of a sandwich shop by the station I met a second-year high-school boy about to start his first shift. We had arranged to talk twice: before work, and after."
+    ],
+    [
+     "女",
+     "緊張していますか。",
+     "紧张吗？",
+     "Are you nervous?"
+    ],
+    [
+     "男",
+     "全然です。接客、自信あるんで。僕、どんな人とも五秒で仲良くなれるんですよ。面接でも、そう言いました。",
+     "完全不紧张。接待客人我有信心。我不管跟谁，五秒钟就能混熟。面试时我也这么说的。",
+     "Not at all. I'm good with customers. I can make friends with anyone in five seconds. I said so at the interview, too."
+    ],
+    [
+     "女",
+     "お店の{方|かた}は、何と。",
+     "店里的人怎么说？",
+     "And what did they say?"
+    ],
+    [
+     "男",
+     "「頼もしいね」って。あと、「そんなに話す仕事じゃないけど」とも言ってたかな。謙遜ですよね。",
+     "说「真可靠啊」。好像还说了句「不过这活儿没那么多话可说」。那是谦虚吧。",
+     "\"That's encouraging.\" Oh, and I think they said, \"There isn't that much talking in this job, though.\" Just being modest, right?"
+    ],
+    [
+     "女",
+     "目標は、ありますか。",
+     "有什么目标吗？",
+     "Do you have a goal?"
+    ],
+    [
+     "男",
+     "一か月でリーダー、三か月で伝説です。",
+     "一个月当上组长，三个月成为传说。",
+     "Shift leader in a month, legend in three."
+    ],
+    [
+     "",
+     "夜九時。さぞ話が弾むかと思いきや、出てきた彼は、しばらく黙って、自分の親指を見つめていた。",
+     "晚上九点。我本以为他会滔滔不绝，谁知走出来的他好一阵没说话，只盯着自己的大拇指。",
+     "Nine at night. I had expected him to be bursting with talk. Instead, when he came out he said nothing for a while and just stared at his thumbs."
+    ],
+    [
+     "女",
+     "お疲れさまでした。……いかがでしたか。",
+     "辛苦了。……怎么样？",
+     "Well done. … How was it?"
+    ],
+    [
+     "男",
+     "卵を、むいてました。",
+     "我剥鸡蛋来着。",
+     "I shelled eggs."
+    ],
+    [
+     "女",
+     "卵を。",
+     "鸡蛋？",
+     "Eggs."
+    ],
+    [
+     "男",
+     "ゆで卵です。明日のサンドイッチの。むくそばから、次のが来るんですよ。六百個。お客さんには、一人も会ってません。",
+     "煮鸡蛋。明天做三明治用的。刚剥完，下一批就来了。六百个。客人一个都没见着。",
+     "Boiled ones. For tomorrow's sandwiches. As fast as you shell them, more come. Six hundred. I never saw one customer."
+    ],
+    [
+     "女",
+     "……それは、大変でしたね。",
+     "……那可真够受的。",
+     "… That must have been hard."
+    ],
+    [
+     "男",
+     "最初の百個は、ぼこぼこでした。隣の先輩は、一回でつるんとむくんです。話しかけたら、「口より親指」って。でも、三百個目くらいで、わかってきて。とがってないほうに、すき間があるんですよ。そこから薄い膜ごとつかむと、殻のほうから離れてくれる。",
+     "开头那一百个，剥得坑坑洼洼。旁边的前辈一下就能剥得光溜溜。我搭话，前辈说「少动嘴，多动拇指」。不过剥到三百个左右，我开窍了。圆的那头有个空隙，从那儿连薄膜一起捏住，壳自己就松开了。",
+     "The first hundred came out all pitted. The person next to me did each one in a single go, smooth as anything. I tried to chat, and got, \"Less mouth, more thumb.\" But around number three hundred I started to get it. There's a gap at the round end. Get hold of the thin skin there as well, and the shell lets go by itself."
+    ],
+    [
+     "女",
+     "卵のほうから。",
+     "是蛋自己松开。",
+     "By itself."
+    ],
+    [
+     "男",
+     "はい。五秒じゃ無理です。卵にも、人見知りみたいなのが、あるんで。",
+     "对。五秒钟不行。鸡蛋也有那种，像认生一样的脾气。",
+     "Yeah. Five seconds won't do it. Eggs are kind of shy, too, you know."
+    ],
+    [
+     "女",
+     "明日からも、続けられそうですか。",
+     "以后还能坚持下去吗？",
+     "Do you think you'll keep it up?"
+    ],
+    [
+     "男",
+     "はい。明日、もう一回むかせてくださいって、言ってきました。……あ、これ、どうぞ。先輩が、余ったから持ってけって。",
+     "能。我去说了，明天请让我再剥一回。……啊，这个给您。前辈说多出来的，让我带走。",
+     "Yes. I told them, please let me shell them again tomorrow. … Oh, here, this is for you. It was left over, and they said to take it."
+    ],
+    [
+     "",
+     "手渡された六百一個目を、帰りの電車を待つホームでむいてみた。とがっていないほうから、薄い膜ごと、教わったとおりに。ぼこぼこになった。",
+     "他递给我的第六百零一个，我在等回程电车的站台上剥了。从圆的那头，连着薄膜，完全照他教的来。结果，坑坑洼洼。",
+     "He handed me number six hundred and one. On the platform, waiting for my train home, I shelled it. From the round end, thin skin and all, just as I'd been taught. It came out all pitted."
+    ]
+   ],
+   "q": [
+    {
+     "q": "仕事の後、高校生の様子はどう変わったか。",
+     "o": [
+      "客に叱られて、すっかり自信をなくした",
+      "疲れて、もう辞めたいと言い出した",
+      "口数は減ったが、仕事に手応えを感じている",
+      "大勢の客と話せて、上機嫌になった"
+     ],
+     "a": 3,
+     "x": "话变少了，却讲起剥蛋的窍门，还说「明日、もう一回むかせてください」。他一个客人也没见到。",
+     "xe": "He talks less, but explains how it's done and has asked 「明日、もう一回むかせてください」. He met no customers at all."
+    },
+    {
+     "q": "「卵にも、人見知りみたいなのがある」とは、どういうことか。",
+     "o": [
+      "時間をかけて扱わないと、うまくむけない",
+      "一つずつ形が違うので、見分けにくい",
+      "人が話しかけると、殻が割れてしまう",
+      "ほかの人がむいた卵は、触りにくい"
+     ],
+     "a": 1,
+     "x": "与「どんな人とも五秒で仲良くなれる」相对：「五秒じゃ無理です」。对鸡蛋也得慢慢来。",
+     "xe": "It answers his boast 「どんな人とも五秒で仲良くなれる」: 「五秒じゃ無理です」. Eggs take time and care."
+    }
+   ],
+   "v": [
+    [
+     "初出勤",
+     "初出勤",
+     "はつしゅっきん",
+     "第一天上班",
+     "first day at work"
+    ],
+    [
+     "接客",
+     "接客",
+     "せっきゃく",
+     "接待顾客",
+     "serving customers"
+    ],
+    [
+     "頼もしい",
+     "頼もしい",
+     "たのもしい",
+     "可靠，让人有信心",
+     "promising, reassuring"
+    ],
+    [
+     "謙遜",
+     "謙遜",
+     "けんそん",
+     "谦虚",
+     "modesty"
+    ],
+    [
+     "話が弾む",
+     "話が弾む",
+     "はなしがはずむ",
+     "谈得起劲",
+     "the talk flows"
+    ],
+    [
+     "つるんと",
+     "つるんと",
+     "つるんと",
+     "光滑地，一下子滑出来",
+     "smoothly, in one slip"
+    ],
+    [
+     "膜",
+     "膜",
+     "まく",
+     "薄膜",
+     "membrane"
+    ],
+    [
+     "殻",
+     "殻",
+     "から",
+     "壳",
+     "shell"
+    ],
+    [
+     "人見知り",
+     "人見知り",
+     "ひとみしり",
+     "认生",
+     "shyness with strangers"
+    ]
+   ],
+   "g": [
+    [
+     "〜かと思いきや",
+     "lesson80#10",
+     "「話が弾むかと思いきや」＝本以为会说个不停，没想到……",
+     "「話が弾むかと思いきや」: I expected him to talk away, but no."
+    ],
+    [
+     "〜そばから",
+     "lesson76#4",
+     "「むくそばから、次のが来る」＝刚剥完就又来，没完没了。",
+     "「むくそばから、次のが来る」: no sooner shelled than more arrive, again and again."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{高校生|こうこうせい}"
+   }
+  }
+ ]
+}

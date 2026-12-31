@@ -1,0 +1,1098 @@
+{
+ "slug": "uturn",
+ "ja": "{帰|かえ}りの{電車|でんしゃ}",
+ "zh": "返程的电车",
+ "en": "The train back after the holidays",
+ "nz": "年假最后几天，从老家回城的人挤满新干线，叫「Uターンラッシュ」。没订到座位的人，就站在车门边的「デッキ」。",
+ "ne": "In the last days of the New Year holiday the trains fill with people going back to the cities. It is called the Uターンラッシュ, the U-turn rush. People without a seat stand by the doors.",
+ "pic": "A Japanese long-distance train seen from inside: a window seat, a paper bag of mandarin oranges and a wrapped lunch box on the small table, snowy mountains outside, suitcases on the rack",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{母|はは}の お{米|こめ}",
+   "tz": "妈妈给的大米",
+   "te": "Rice from Mother",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}の {夕方|ゆうがた}、{駅|えき}は {人|ひと}で いっぱいです。けんさんが {両親|りょうしん}の {家|いえ}から {帰|かえ}って きました。とても {大|おお}きい かばんを {持|も}って います。",
+     "星期天的傍晚，车站里全是人。阿健从父母家回来了，提着一个很大的包。",
+     "It is Sunday evening and the station is full of people. Ken is back from his parents' house, with a very big bag."
+    ],
+    [
+     "女",
+     "お{帰|かえ}りなさい。{電車|でんしゃ}では {座|すわ}れましたか。",
+     "回来啦。电车上有座位坐吗？",
+     "Welcome back. Did you get a seat on the train?"
+    ],
+    [
+     "男",
+     "いいえ。{二時間|にじかん} {立|た}って いました。{足|あし}が {痛|いた}いです。",
+     "没有，站了两个小时。脚好疼。",
+     "No. I stood for two hours. My feet hurt."
+    ],
+    [
+     "女",
+     "{大変|たいへん}でしたね。かばんを {持|も}ちましょうか。……わっ、{重|おも}い！ {石|いし}ですか。",
+     "辛苦了。包我来拿吧？……哇，好重！是石头吗？",
+     "Poor you. Shall I take the bag? … Oh, it's heavy! Is it stones?"
+    ],
+    [
+     "男",
+     "お{米|こめ}です。{十|じゅっ}キロ あります。",
+     "是大米，有十公斤。",
+     "It's rice. Ten kilos."
+    ],
+    [
+     "女",
+     "{十|じゅっ}キロ！ どうしてですか。",
+     "十公斤！为什么？",
+     "Ten kilos! Why?"
+    ],
+    [
+     "男",
+     "{母|はは}に「{今年|ことし}は {料理|りょうり}を します」と {言|い}いました。{母|はは}は とても {喜|よろこ}びました。",
+     "我跟妈妈说「今年要做菜」，她高兴极了。",
+     "I told my mother, \"I'm going to cook this year.\" She was so happy."
+    ],
+    [
+     "女",
+     "いい お{母|かあ}さんですね。",
+     "你妈妈真好。",
+     "What a nice mother."
+    ],
+    [
+     "男",
+     "はい。だから、「{重|おも}い」と {言|い}う ことが できませんでした。",
+     "是啊。所以我没能说出「太重了」。",
+     "Yes. That's why I couldn't say, \"It's too heavy.\""
+    ],
+    [
+     "",
+     "リンさんは かばんの {中|なか}を {見|み}ました。そして、{小|ちい}さい {声|こえ}で {言|い}いました。",
+     "小琳看了看包里，然后小声说：",
+     "Lin looked into the bag. Then she said in a low voice:"
+    ],
+    [
+     "女",
+     "けんさん、{私|わたし}は この お{米|こめ}を {知|し}って います。",
+     "阿健，这个米我见过。",
+     "Ken, I know this rice."
+    ],
+    [
+     "男",
+     "えっ？",
+     "啊？",
+     "What?"
+    ],
+    [
+     "女",
+     "けんさんの {家|いえ}の となりに スーパーが ありますね。そこに {同|おな}じ お{米|こめ}が あります。",
+     "你家隔壁有个超市吧。那里就有一样的米。",
+     "There's a supermarket next to your place, right? They have the same rice."
+    ],
+    [
+     "男",
+     "……リンさん、{母|はは}には {言|い}わないで ください。",
+     "……小琳，别告诉我妈。",
+     "… Lin, please don't tell my mother."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんの かばんは どうして {重|おも}いですか。",
+     "o": [
+      "{石|いし}が ありますから",
+      "{本|ほん}が ありますから",
+      "お{米|こめ}が ありますから",
+      "エプロンが ありますから"
+     ],
+     "a": 3,
+     "x": "「お米です。十キロあります」。石头是小琳开玩笑问的。",
+     "xe": "「お米です。十キロあります」. The stones are only Lin's joke."
+    },
+    {
+     "q": "リンさんは、けんさんに {何|なに}を {教|おし}えましたか。",
+     "o": [
+      "お{米|こめ}は {近|ちか}くの {店|みせ}にも ある こと",
+      "お{米|こめ}は おいしくない こと",
+      "お{米|こめ}の {作|つく}り{方|かた}",
+      "{安|やす}い スーパーの {名前|なまえ}"
+     ],
+     "a": 1,
+     "x": "「けんさんの家のとなりにスーパーがありますね。そこに同じお米があります」：根本不用从父母家背回来。",
+     "xe": "「けんさんの家のとなりにスーパーがありますね。そこに同じお米があります」: he needn't have carried it all the way."
+    }
+   ],
+   "v": [
+    [
+     "夕方",
+     "夕方",
+     "ゆうがた",
+     "傍晚",
+     "evening, late afternoon"
+    ],
+    [
+     "両親",
+     "両親",
+     "りょうしん",
+     "父母",
+     "parents"
+    ],
+    [
+     "立って",
+     "立つ",
+     "たつ",
+     "站",
+     "to stand"
+    ],
+    [
+     "痛い",
+     "痛い",
+     "いたい",
+     "疼",
+     "to hurt, painful"
+    ],
+    [
+     "重い",
+     "重い",
+     "おもい",
+     "重",
+     "heavy"
+    ],
+    [
+     "喜びました",
+     "喜ぶ",
+     "よろこぶ",
+     "高兴",
+     "to be glad"
+    ],
+    [
+     "となり",
+     "となり",
+     "となり",
+     "隔壁，旁边",
+     "next door, next to"
+    ],
+    [
+     "同じ",
+     "同じ",
+     "おなじ",
+     "同样的",
+     "the same"
+    ]
+   ],
+   "g": [
+    [
+     "〜ましょうか",
+     "lesson12#5",
+     "「かばんを持ちましょうか」＝包我来拿吧？主动提出帮忙。",
+     "「かばんを持ちましょうか」: shall I carry your bag? Offers help."
+    ],
+    [
+     "〜ないでください",
+     "lesson05#2",
+     "「言わないでください」＝请不要说。",
+     "「言わないでください」: please don't tell."
+    ],
+    [
+     "〜ことができる",
+     "lesson15#1",
+     "「言うことができませんでした」＝没能说出口。",
+     "「言うことができませんでした」: I couldn't say it."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{長|なが}い「さようなら」",
+   "tz": "好长的「再见」",
+   "te": "A Long Goodbye",
+   "who": {
+    "女": "さくら",
+    "男": "おじさん"
+   },
+   "s": [
+    [
+     "",
+     "{正月|しょうがつ}に{遊|あそ}びに{来|き}ていたおじさんが、{新幹線|しんかんせん}で{帰|かえ}る{日|ひ}でした。さくらさんは、ホームまで{送|おく}りに{行|い}きました。",
+     "过年来玩的叔叔要坐新干线回去了。小樱到站台上送他。",
+     "Sakura's uncle, who had come for New Year, was going home by Shinkansen. Sakura went to the platform to see him off."
+    ],
+    [
+     "女",
+     "おじさん、また{来|き}てね。",
+     "叔叔，下次再来哦。",
+     "Come again, Uncle."
+    ],
+    [
+     "男",
+     "うん。さくらちゃんも、{元気|げんき}で。",
+     "嗯。小樱你也多保重。",
+     "I will. You take care, Sakura."
+    ],
+    [
+     "",
+     "ドアが{閉|し}まりました。{二人|ふたり}は、{窓|まど}の{両側|りょうがわ}から、{大|おお}きく{手|て}を{振|ふ}りました。{一分|いっぷん}。{二分|にふん}。……{新幹線|しんかんせん}は、{動|うご}きません。「{前|まえ}の{電車|でんしゃ}が{遅|おく}れているので、あと{五分|ごふん}ほどお{待|ま}ちください」という{放送|ほうそう}がありました。",
+     "车门关上了。两人隔着车窗使劲挥手。一分钟，两分钟……新干线没有动。广播说：「由于前车晚点，请再等五分钟左右。」",
+     "The door closed. From both sides of the window they waved and waved. One minute. Two minutes. The train didn't move. \"The train ahead is late. Please wait about five more minutes,\" said the loudspeaker."
+    ],
+    [
+     "",
+     "さくらさんの{手|て}が、{疲|つか}れてきました。すると、スマホが{鳴|な}りました。{窓|まど}の{向|む}こうのおじさんでした。",
+     "小樱的手挥累了。这时手机响了，是车窗那边的叔叔。",
+     "Sakura's arm was getting tired. Then her phone rang. It was her uncle, behind the window."
+    ],
+    [
+     "男",
+     "もしもし。……まだ、いるね。",
+     "喂。……还在呢。",
+     "Hello. … Still here, aren't we?"
+    ],
+    [
+     "女",
+     "うん、いるね。もう{帰|かえ}ってもいい？",
+     "嗯，还在呢。我可以回去了吗？",
+     "Yes, we are. Can I go home now?"
+    ],
+    [
+     "男",
+     "それは{寂|さび}しいよ。でも、「{元気|げんき}で」は、もう{言|い}ったしなあ。",
+     "那多冷清啊。可是「保重」我已经说过了。",
+     "That would be sad. But I've already said \"take care\"."
+    ],
+    [
+     "女",
+     "じゃあ、{何|なに}か{話|はな}して。",
+     "那你说点什么吧。",
+     "Then tell me something."
+    ],
+    [
+     "男",
+     "……{言|い}わないで{帰|かえ}るつもりだったんだけど。{昨日|きのう}、{冷蔵庫|れいぞうこ}のプリンを{食|た}べたのは、{僕|ぼく}なんだ。",
+     "……本来打算不说就回去的。昨天吃了冰箱里那个布丁的，是我。",
+     "… I was going to leave without telling you. It was me who ate the pudding in the fridge yesterday."
+    ],
+    [
+     "女",
+     "えっ！ お{父|とう}さんだと{思|おも}って、{昨日|きのう}から{全然|ぜんぜん}{話|はな}してないよ！",
+     "什么！我以为是爸爸，从昨天起就没跟他说过话！",
+     "What? I thought it was Dad! I haven't spoken to him since!"
+    ],
+    [
+     "男",
+     "ごめん。……{早|はや}く{動|うご}かないかな、この{新幹線|しんかんせん}。",
+     "对不起。……这趟新干线怎么还不开啊。",
+     "Sorry. … I wish this train would move."
+    ],
+    [
+     "",
+     "そのとき、{新幹線|しんかんせん}がゆっくり{動|うご}き{始|はじ}めました。おじさんは、{窓|まど}の{中|なか}で、{深|ふか}く{頭|あたま}を{下|さ}げました。",
+     "就在这时，新干线慢慢开动了。叔叔在车窗里深深地低下了头。",
+     "Just then the train slowly began to move. Behind the window her uncle bowed deeply."
+    ],
+    [
+     "女",
+     "おじさん！ プリン、{二|ふた}つ{送|おく}ってね！",
+     "叔叔！要寄两个布丁来哦！",
+     "Uncle! Send me two puddings!"
+    ],
+    [
+     "男",
+     "えっ、{何|なに}？ {聞|き}こえない！",
+     "啊？什么？听不见！",
+     "What? I can't hear you!"
+    ],
+    [
+     "女",
+     "{電話|でんわ}だから、{聞|き}こえてるでしょう！",
+     "这是电话，你明明听得见！",
+     "This is a phone! Of course you can!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、{誰|だれ}がプリンを{食|た}べたと{思|おも}っていましたか。",
+     "o": [
+      "おじさん",
+      "{自分|じぶん}",
+      "お{父|とう}さん",
+      "{誰|だれ}も{食|た}べていない"
+     ],
+     "a": 3,
+     "x": "「お父さんだと思って、昨日から全然話してないよ」：她错怪了爸爸，其实是叔叔。",
+     "xe": "「お父さんだと思って、昨日から全然話してないよ」: she blamed her father, but it was her uncle."
+    },
+    {
+     "q": "おじさんは、どうして「{早|はや}く{動|うご}かないかな」と{言|い}いましたか。",
+     "o": [
+      "プリンのことを{話|はな}して、{恥|は}ずかしくなったから",
+      "{家|いえ}で{大事|だいじ}な{用事|ようじ}があるから",
+      "{席|せき}がなくて、{疲|つか}れてしまったから",
+      "さくらさんが{帰|かえ}ってしまったから"
+     ],
+     "a": 1,
+     "x": "坦白了偷吃布丁，车却不开，两人还面对面站着，他想快点逃走。没说席位的事，小樱也还在。",
+     "xe": "He has confessed, and the train still stands there with her at the window. Seats are never mentioned, and Sakura is still there."
+    }
+   ],
+   "v": [
+    [
+     "送り",
+     "送る",
+     "おくる",
+     "送行；寄送",
+     "to see off; to send"
+    ],
+    [
+     "両側",
+     "両側",
+     "りょうがわ",
+     "两侧",
+     "both sides"
+    ],
+    [
+     "手を振りました",
+     "手を振る",
+     "てをふる",
+     "挥手",
+     "to wave"
+    ],
+    [
+     "動きません",
+     "動く",
+     "うごく",
+     "动",
+     "to move"
+    ],
+    [
+     "放送",
+     "放送",
+     "ほうそう",
+     "广播",
+     "announcement"
+    ],
+    [
+     "寂しい",
+     "寂しい",
+     "さびしい",
+     "寂寞，冷清",
+     "lonely, sad"
+    ],
+    [
+     "冷蔵庫",
+     "冷蔵庫",
+     "れいぞうこ",
+     "冰箱",
+     "fridge"
+    ],
+    [
+     "頭を下げました",
+     "頭を下げる",
+     "あたまをさげる",
+     "低头，鞠躬",
+     "to bow"
+    ]
+   ],
+   "g": [
+    [
+     "〜つもりだ",
+     "lesson12#2",
+     "「言わないで帰るつもりだった」＝本来打算不说就回去。",
+     "「帰るつもりだった」: I had meant to leave (without telling you)."
+    ],
+    [
+     "〜始める",
+     "lesson31#5",
+     "「動き始めました」＝开始动了。",
+     "「動き始めました」: it began to move."
+    ],
+    [
+     "〜てくる",
+     "lesson30#3",
+     "「手が疲れてきました」＝手渐渐累了。状态一点点变成这样。",
+     "「疲れてきました」: her arm was getting tired. A gradual change."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{一番|いちばん}{長|なが}いメール",
+   "tz": "最长的一封邮件",
+   "te": "The longest mail",
+   "who": {
+    "女": "お{母|かあ}さん",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{正月|しょうがつ}{休|やす}みの{最後|さいご}の{日|ひ}。{一晩|ひとばん}だけ{実家|じっか}に{帰|かえ}った{健太|けんた}さんを、お{母|かあ}さんが{新幹線|しんかんせん}のホームまで{送|おく}りに{来|き}た。{両手|りょうて}に、{大|おお}きな{紙袋|かみぶくろ}を{持|も}っている。",
+     "新年假期的最后一天。健太只回老家住了一晚，妈妈把他送到新干线站台，两手提着大纸袋。",
+     "The last day of the New Year holiday. Kenta had gone home for just one night, and his mother had come to see him off on the bullet train platform, a big paper bag in each hand."
+    ],
+    [
+     "男",
+     "そんなに{持|も}てないよ。{来|き}たときは、かばん{一|ひと}つだったのに。",
+     "我拿不了那么多。来的时候只有一个包啊。",
+     "I can't carry all that. I came with one bag."
+    ],
+    [
+     "女",
+     "お{餅|もち}と、みかんと、{大根|だいこん}。{重|おも}いものから{食|た}べれば、{軽|かる}くなるでしょう。",
+     "年糕、橘子，还有萝卜。先吃重的，不就轻了吗？",
+     "Rice cakes, mandarins and a daikon. Eat the heavy things first and it'll get lighter."
+    ],
+    [
+     "男",
+     "{新幹線|しんかんせん}の{中|なか}で{大根|だいこん}は{食|た}べないよ。",
+     "我不会在新干线上啃萝卜的。",
+     "I'm not eating a daikon on the bullet train."
+    ],
+    [
+     "女",
+     "それから、この{箱|はこ}は{社長|しゃちょう}さんに。お{菓子|かし}よ。",
+     "还有，这盒是给社长的，点心。",
+     "And this box is for the president. Sweets."
+    ],
+    [
+     "男",
+     "えっ、{渡|わた}せないよ！ どうして{社長|しゃちょう}に？",
+     "啊？我可没法给！为什么要给社长？",
+     "What? I can't give him that! Why the president?"
+    ],
+    [
+     "女",
+     "だって、{去年|きょねん}、{社長|しゃちょう}さんに{送|おく}るはずのメール、{私|わたし}に{届|とど}いたでしょう。お{待|ま}ちだったんじゃない？",
+     "因为去年本来该发给社长的邮件，发到我这儿了呀。人家一直在等吧？",
+     "Well, last year the mail meant for him came to me, didn't it? He must have been waiting."
+    ],
+    [
+     "男",
+     "もうちゃんと{謝|あやま}ったから。お{願|ねが}いだから、{早|はや}く{忘|わす}れて。",
+     "我已经好好道过歉了。求你了，快忘掉吧。",
+     "I've apologised properly. Please, just forget about it."
+    ],
+    [
+     "女",
+     "{忘|わす}れるもんですか。{印刷|いんさつ}して、{大事|だいじ}にしまってあるんだから。",
+     "怎么会忘呢。我打印出来，好好收着呢。",
+     "Forget it? Never. I printed it out and I'm keeping it safe."
+    ],
+    [
+     "男",
+     "{会社|かいしゃ}のメールを？ {難|むずか}しくて、わからなかったんだろう？",
+     "公司的邮件？你不是说太难，看不懂吗？",
+     "A work mail? But you said you couldn't understand it."
+    ],
+    [
+     "女",
+     "{全然|ぜんぜん}。でもね、あなたがくれたメールの{中|なか}で、あれが{一番|いちばん}{長|なが}かったのよ。",
+     "完全不懂。不过啊，你给我发的邮件里，那封是最长的。",
+     "Not a word. But you know, of all the mails you've ever sent me, that was the longest."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、{何|なに}も{言|い}えなくなった。いつもの{返事|へんじ}は、「うん」か「{元気|げんき}」だけだったのだ。",
+     "健太说不出话来。他平时的回信，只有「嗯」或者「挺好」。",
+     "Kenta had no answer to that. His replies were always just \"Yes\" or \"I'm fine\"."
+    ],
+    [
+     "男",
+     "……でもあれ、{八月|はちがつ}の{売|う}り{上|あ}げの{話|はなし}だよ。",
+     "……可那写的是八月的销售额啊。",
+     "… But it was about the sales figures for August."
+    ],
+    [
+     "女",
+     "そうなの？ 「ご{心配|しんぱい}をおかけしております」っていうところ、よかったわよ。",
+     "是吗？「让您担心了」那一句，写得真好。",
+     "Was it? I did like the part that said \"I am sorry to have caused you concern.\""
+    ],
+    [
+     "",
+     "{健太|けんた}さんが{乗|の}ると、ベルが{鳴|な}り、ドアが{閉|し}まった。お{母|かあ}さんは、{見|み}えなくなるまで{手|て}を{振|ふ}っていた。",
+     "健太一上车，铃声就响了，车门关上了。妈妈一直挥手，直到看不见。",
+     "Kenta got on, the bell rang and the doors closed. His mother went on waving until she was out of sight."
+    ],
+    [
+     "",
+     "{走|はし}り{出|だ}した{新幹線|しんかんせん}の{中|なか}で、{健太|けんた}さんはメールを{書|か}き{始|はじ}めた。{仕事|しごと}のこと、{友達|ともだち}のこと、{大根|だいこん}の{食|た}べ{方|かた}の{質問|しつもん}。{書|か}いているうちに、どんどん{長|なが}くなった。",
+     "列车开动后，健太开始写邮件：工作的事，朋友的事，还问了萝卜怎么吃。写着写着，越写越长。",
+     "As the train pulled away, Kenta began to write a mail: about work, about his friends, a question about how to eat a daikon. The more he wrote, the longer it grew."
+    ],
+    [
+     "",
+     "{送|おく}る{前|まえ}に、{宛先|あてさき}を{三回|さんかい}{確|たし}かめた。{社長|しゃちょう}に{送|おく}ってしまったら、{大変|たいへん}だから。",
+     "发送之前，他把收件人确认了三遍。要是发给社长，可就糟了。",
+     "Before sending it he checked the address three times. It would be a disaster if it went to the president."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{母|かあ}さんは、どうして{間違|まちが}いのメールを{大事|だいじ}にしているのですか。",
+     "o": [
+      "{健太|けんた}さんからの、{一番|いちばん}{長|なが}いメールだったから",
+      "{健太|けんた}さんの{仕事|しごと}が、よくわかったから",
+      "{社長|しゃちょう}さんに、あとで{渡|わた}すつもりだから",
+      "{健太|けんた}さんに、{謝|あやま}ってほしいから"
+     ],
+     "a": 1,
+     "x": "「あなたがくれたメールの中で、あれが一番長かったのよ」。内容她「全然」没看懂，所以 2 不对。",
+     "xe": "「あなたがくれたメールの中で、あれが一番長かったのよ」. She understood nothing of it (「全然」), so not 2."
+    },
+    {
+     "q": "{新幹線|しんかんせん}の{中|なか}で、{健太|けんた}さんは{何|なに}をしましたか。",
+     "o": [
+      "{社長|しゃちょう}に、{謝|あやま}るメールを{送|おく}った",
+      "お{母|かあ}さんに、{長|なが}いメールを{書|か}いた",
+      "{八月|はちがつ}の{売|う}り{上|あ}げを、もう{一度|いちど}{調|しら}べた",
+      "{重|おも}いものから、{順番|じゅんばん}に{食|た}べた"
+     ],
+     "a": 2,
+     "x": "他写了工作、朋友和萝卜的吃法，还怕误发给「社長」，说明收件人是妈妈。",
+     "xe": "He wrote about work, friends and how to eat the daikon, and made sure it did not go to 「社長」: it was for his mother."
+    }
+   ],
+   "v": [
+    [
+     "実家",
+     "実家",
+     "じっか",
+     "老家，父母家",
+     "one's parents' home"
+    ],
+    [
+     "両手",
+     "両手",
+     "りょうて",
+     "双手",
+     "both hands"
+    ],
+    [
+     "届いた",
+     "届く",
+     "とどく",
+     "送到，收到",
+     "to arrive, reach"
+    ],
+    [
+     "謝った",
+     "謝る",
+     "あやまる",
+     "道歉",
+     "to apologise"
+    ],
+    [
+     "印刷",
+     "印刷",
+     "いんさつ",
+     "打印，印刷",
+     "printing"
+    ],
+    [
+     "しまって",
+     "しまう",
+     "しまう",
+     "收好，放好",
+     "to put away, keep"
+    ],
+    [
+     "売り上げ",
+     "売り上げ",
+     "うりあげ",
+     "销售额",
+     "sales, turnover"
+    ],
+    [
+     "手を振って",
+     "手を振る",
+     "てをふる",
+     "挥手",
+     "to wave"
+    ],
+    [
+     "宛先",
+     "宛先",
+     "あてさき",
+     "收件人，收件地址",
+     "address, recipient"
+    ],
+    [
+     "確かめた",
+     "確かめる",
+     "たしかめる",
+     "确认",
+     "to make sure, check"
+    ]
+   ],
+   "g": [
+    [
+     "〜ものか / 〜もんか",
+     "lesson43#5",
+     "「忘れるもんですか」＝怎么会忘！强烈否定，这里是礼貌一点的说法。",
+     "「忘れるもんですか」: as if I'd forget! A strong no, here in its more polite form."
+    ],
+    [
+     "〜はずだ",
+     "lesson22#5",
+     "「社長さんに送るはずのメール」＝本来该发给社长的邮件。",
+     "「社長さんに送るはずのメール」: the mail that should have gone to the president."
+    ],
+    [
+     "〜うちに",
+     "lesson48#3",
+     "「書いているうちに、どんどん長くなった」＝写着写着，（不知不觉）越写越长。",
+     "「書いているうちに、どんどん長くなった」: as he wrote, it grew longer without his meaning it to."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "七番のE",
+   "tz": "7 排 E 座",
+   "te": "Seat 7E",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{乗客|じょうきゃく}"
+   },
+   "s": [
+    [
+     "",
+     "三日の夕方、東京へ向かう新幹線は、デッキまで混み合っていた。大きな荷物を抱えた陳さんがようやく「七番のE」にたどり着くと、そこにはもう男の人が座っていた。",
+     "3 日傍晚，开往东京的新干线连车厢连接处都挤满了人。小陈抱着大件行李，好不容易走到「7 排 E 座」，那里却已经坐了一位男士。",
+     "On the evening of the third, the bullet train to Tokyo was packed right out to the doors. When Ms. Chen, arms full of luggage, finally reached \"7E\", a man was already sitting there."
+    ],
+    [
+     "女",
+     "恐れ入りますが、そちらは、私のお席でいらっしゃいます。",
+     "不好意思，那位是我的座位。",
+     "I beg your pardon, but that honourable seat is mine."
+    ],
+    [
+     "男",
+     "お席で、いらっしゃる……。あ、これは失礼しました。すぐどきます。",
+     "「那位」……座位？啊，失礼了，我马上让开。",
+     "That honourable … Oh, I'm so sorry. I'll move at once."
+    ],
+    [
+     "女",
+     "おくつろぎのところ、申し訳ございません。",
+     "打扰您休息了，非常抱歉。",
+     "I'm terribly sorry to disturb you."
+    ],
+    [
+     "",
+     "男の人は荷物を下ろし、人をかき分けてデッキへ出ていった。陳さんはほっとして座り、念のため切符を見直した。七番のE。合っている。ただし、十一号車の。ここは、十二号車だった。",
+     "男士取下行李，拨开人群去了连接处。小陈松了口气坐下，为保险起见又看了看车票。7 排 E 座，没错。不过，是 11 号车厢的。而这里是 12 号车厢。",
+     "The man took down his luggage and pushed his way out to the doors. Ms. Chen sat down with relief and, just to be sure, looked at her ticket again. 7E. Correct. But in carriage eleven. This was carriage twelve."
+    ],
+    [
+     "女",
+     "申し訳ございません！ 間違えていたのは、私のほうでした！",
+     "非常抱歉！搞错的是我！",
+     "I'm so sorry! I was the one who got it wrong!"
+    ],
+    [
+     "男",
+     "え？ じゃあ、あそこは私の席だったんですか。",
+     "啊？那，那里原来是我的座位？",
+     "What? So that was my seat after all?"
+    ],
+    [
+     "女",
+     "切符、お確かめにならなかったんですか。",
+     "您没有确认车票吗？",
+     "Didn't you check your ticket?"
+    ],
+    [
+     "男",
+     "いや、あんまり丁寧に言われたものだから、悪いのは自分だと思い込んでしまって。",
+     "没有，您说得太客气了，我就认定是自己不对了。",
+     "No. You asked so very politely that I just assumed it was my fault."
+    ],
+    [
+     "女",
+     "どうぞお戻りください。私は、十一号車へ参りますので。",
+     "您请回座吧，我去 11 号车厢。",
+     "Please go back to it. I'll go along to carriage eleven."
+    ],
+    [
+     "男",
+     "その荷物で？ 一つ持ちましょう。通路、人だらけですよ。",
+     "带着那么多行李？我帮您拿一件吧，过道上全是人。",
+     "With all that? Let me take one. The aisle's full of people."
+    ],
+    [
+     "",
+     "二人は、今度こそ正しい「七番のE」に着いた。ところが、そこでは小さな男の子が、口を開けて眠っていた。隣のお母さんも、赤ちゃんを抱いたまま眠っている。",
+     "这回，两人终于到了正确的「7 排 E 座」。可是那里有个小男孩，正张着嘴熟睡。旁边的妈妈也抱着婴儿睡着了。",
+     "This time they reached the right 7E. But there a small boy lay asleep with his mouth open. Beside him his mother, a baby in her arms, was asleep too."
+    ],
+    [
+     "男",
+     "……声、かけますか。丁寧に。",
+     "……要叫醒他吗？客客气气地。",
+     "… Shall we say something? Politely?"
+    ],
+    [
+     "女",
+     "いえ。どんなに丁寧に申し上げても、起きてしまいますから。",
+     "不了。说得再客气，也会把他吵醒。",
+     "No. However politely I put it, he'd wake up."
+    ],
+    [
+     "男",
+     "じゃあ、私の席に座ってください。私は次で降りますから。",
+     "那您坐我的座位吧，我下一站就下车了。",
+     "Then take my seat. I'm getting off at the next stop."
+    ],
+    [
+     "女",
+     "次は、終点の東京ですが……。",
+     "下一站是终点东京……",
+     "The next stop is Tokyo, the end of the line …"
+    ],
+    [
+     "男",
+     "……ばれましたか。",
+     "……被您发现了。",
+     "… You've caught me."
+    ],
+    [
+     "",
+     "結局、譲り合っているうちに、どちらも座りそびれてしまった。二人はデッキで、陳さんが友人の実家でもらったみかんをむいた。",
+     "结果，让来让去，谁也没坐成。两人在车厢连接处剥起了橘子，那是小陈从朋友老家带回来的。",
+     "In the end they went on offering each other the seat until neither had sat down at all. Standing by the doors, they peeled the mandarins Ms. Chen had been given at her friend's family home."
+    ],
+    [
+     "男",
+     "今ごろ、十二号車の私の席、誰か座っているでしょうね。",
+     "这会儿，12 号车厢我那个座位，大概有人坐了吧。",
+     "I expect someone's sitting in my seat in carriage twelve by now."
+    ],
+    [
+     "女",
+     "はい。きっと、どなたかがお座りでいらっしゃいます。……今のは、正しいですよね？",
+     "是的，想必有哪位正坐着呢。……这句敬语用对了吧？",
+     "Yes. No doubt some honourable person is. … That was correct this time, wasn't it?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "男の人が最初に席を立ったのは、なぜか。",
+     "o": [
+      "陳さんの荷物が大きくて、気の毒に思ったから",
+      "自分が車両を間違えたことに、前から気づいていたから",
+      "次の駅で降りるつもりだったから",
+      "丁寧に言われて、自分が悪いと思い込んだから"
+     ],
+     "a": 4,
+     "x": "「あんまり丁寧に言われたものだから、悪いのは自分だと思い込んでしまって」。其实弄错车厢的是小陈。",
+     "xe": "「あんまり丁寧に言われたものだから、悪いのは自分だと思い込んでしまって」. It was Ms. Chen who had the wrong carriage."
+    },
+    {
+     "q": "男の人が「次で降ります」と言ったのは、なぜだと考えられるか。",
+     "o": [
+      "陳さんに遠慮なく座ってもらうため",
+      "降りる駅を勘違いしていたため",
+      "眠っている男の子を起こさないため",
+      "早くデッキに戻って休みたかったため"
+     ],
+     "a": 1,
+     "x": "下一站是终点「東京」，大家都要下车。被点破后他说「ばれましたか」，可见是为了让她安心坐下。",
+     "xe": "The next stop is the last one, where everybody gets off. 「ばれましたか」 shows it was a white lie so that she would sit down."
+    }
+   ],
+   "v": [
+    [
+     "混み合って",
+     "混み合う",
+     "こみあう",
+     "拥挤",
+     "be crowded"
+    ],
+    [
+     "たどり着く",
+     "たどり着く",
+     "たどりつく",
+     "好不容易走到",
+     "finally reach"
+    ],
+    [
+     "おくつろぎ",
+     "くつろぐ",
+     "くつろぐ",
+     "放松休息",
+     "relax"
+    ],
+    [
+     "かき分けて",
+     "かき分ける",
+     "かきわける",
+     "拨开（人群）",
+     "push one's way through"
+    ],
+    [
+     "念のため",
+     "念のため",
+     "ねんのため",
+     "为保险起见",
+     "just to be sure"
+    ],
+    [
+     "思い込んで",
+     "思い込む",
+     "おもいこむ",
+     "认定，深信（往往是错的）",
+     "be convinced (often wrongly)"
+    ],
+    [
+     "譲り合って",
+     "譲り合う",
+     "ゆずりあう",
+     "互相谦让",
+     "give way to each other"
+    ],
+    [
+     "座りそびれて",
+     "座りそびれる",
+     "すわりそびれる",
+     "错过机会没坐成",
+     "miss the chance to sit"
+    ]
+   ],
+   "g": [
+    [
+     "〜ものだから",
+     "lesson60#5",
+     "「丁寧に言われたものだから」＝因为说得太客气了，所以……。带辩解的语气。",
+     "「丁寧に言われたものだから」: because it was put so politely. An explanation that excuses oneself."
+    ],
+    [
+     "〜だらけ",
+     "lesson49#2",
+     "「人だらけ」＝到处都是人。",
+     "「人だらけ」: nothing but people."
+    ],
+    [
+     "お〜です",
+     "lesson27#6",
+     "「お座りでいらっしゃいます」＝正坐着，敬的是人。开头的「お席でいらっしゃいます」敬的是座位，所以好笑。",
+     "「お座りでいらっしゃいます」 honours the person sitting. Her first 「お席でいらっしゃいます」 honoured the seat, which is the joke."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "大根、お預かりします",
+   "tz": "代为保管萝卜",
+   "te": "One radish, kept for collection",
+   "s": [
+    [
+     "",
+     "三日の昼下がり、帰省客で混み合う駅のホームに、間口二メートルほどの小さな売店がある。店を預かる男性によると、この日いちばん売れるのは、土産物ではないという。",
+     "三号午后，挤满返程旅客的站台上，有一间宽两米左右的小卖店。看店的男士说，这一天卖得最好的并不是土特产。",
+     "Early in the afternoon of the third, on a platform packed with people heading back, stands a kiosk some two metres wide. What sells best today, says the man who runs it, isn't souvenirs."
+    ],
+    [
+     "男",
+     "紙袋なんです。皆さん、実家で持たされるでしょう。{米|こめ}だの餅だの漬物だの。で、階段を上がったあたりで、袋の底が抜ける。",
+     "是纸袋。大家都会被老家的人塞东西吧，什么米啦、年糕啦、腌菜啦。结果刚爬上楼梯，袋底就破了。",
+     "It's paper bags. People get loaded up at their parents', don't they? Rice, rice cakes, pickles, you name it. Then about the top of the stairs, the bottom falls out."
+    ],
+    [
+     "女",
+     "持ちきれずに、置いていく{方|かた}もいるんでしょうか。",
+     "也有拿不了，干脆丢下的人吗？",
+     "Do some people leave things behind because they can't carry them?"
+    ],
+    [
+     "男",
+     "いますとも。おととしは大根でした。若い男の人が、ベルが鳴るなり、ここへ一本どんと置いて、「もらってください」と飛び乗っていった。",
+     "当然有。前年是根萝卜。一个小伙子，铃一响，就把一根萝卜往这儿咚地一放，说「您收下吧」，跳上车就走了。",
+     "Oh yes. The year before last it was a daikon radish. The moment the bell rang, a young man thumped one down here, said \"Please have it\", and leapt aboard."
+    ],
+    [
+     "女",
+     "{丸|まる}ごと一本。",
+     "整整一根？",
+     "A whole one."
+    ],
+    [
+     "男",
+     "葉っぱつきで。ところが五分後、ホームの{端|はし}で手を振っていたお母さんが、お茶を買いに寄られたんです。で、台の上の大根を、じいっと見て。",
+     "还带着叶子。谁知五分钟后，刚才在站台那头挥手送他的母亲过来买茶。她就盯着台子上的萝卜，一直看。",
+     "Leaves and all. But five minutes later, his mother, who had been waving from the far end of the platform, stopped by for some tea. And she stared, and stared, at the radish on my counter."
+    ],
+    [
+     "女",
+     "それは……気まずいですね。",
+     "那可……真尴尬。",
+     "That's … awkward."
+    ],
+    [
+     "男",
+     "とっさに、「お預かりしているんです」と言ってしまいました。「次に帰省なさるときに、取りにいらっしゃるそうで」と。",
+     "我脱口就说：「这是代为保管的，他说下次回来时来取。」",
+     "\"We're keeping it for him,\" I blurted out. \"He says he'll collect it next time he's home.\""
+    ],
+    [
+     "女",
+     "信じてもらえましたか。",
+     "她信了吗？",
+     "Did she believe you?"
+    ],
+    [
+     "男",
+     "「では、よろしくお願いします」と、深々とお辞儀をされてしまって。そうなると、腐らせるわけにもいかないでしょう。樽を買って、漬けましたよ。",
+     "她说「那就拜托您了」，还深深鞠了一躬。这么一来，总不能让它烂掉吧。我就买了木桶，把它腌了。",
+     "\"Then I leave it in your hands,\" she said, with a deep bow. After that I couldn't very well let it rot. I bought a barrel and pickled it."
+    ],
+    [
+     "女",
+     "息子さんは、取りに来たんですか。",
+     "那儿子来取了吗？",
+     "Did the son come for it?"
+    ],
+    [
+     "男",
+     "去年の今日、偶然お茶を買いに。「お預かりしていた大根です」と、たくあんを出したら、しばらく眺めて、「……縮みましたね」と。",
+     "去年的今天，他碰巧来买茶。我把腌萝卜拿出来说：「这是您寄存的萝卜。」他端详了半天，说：「……缩水了呢。」",
+     "A year ago today, by chance, for tea. I brought out the pickle: \"The radish we've been keeping for you, sir.\" He gazed at it for a while and said, \"… It's shrunk.\""
+    ],
+    [
+     "",
+     "発車のベルが鳴った。そのとき、階段を駆け上がってきた若い男性が、葉のついた大根を二本、売店の台に置いた。「母からです。一本は、おじさんに」。言い終えるが早いか、閉まりかけたドアへ飛び込んでいく。",
+     "发车铃响了。这时，一个年轻人冲上楼梯，把两根带叶的萝卜放在小卖店的台子上。「我妈让我带来的。有一根是给您的。」话音刚落，他就冲进了正要关上的车门。",
+     "The departure bell rang. Just then a young man came running up the stairs and set two leafy radishes on the counter. \"From my mother. One of them's for you.\" No sooner had he said it than he dived through the closing doors."
+    ],
+    [
+     "男",
+     "……もう一本は、また預かれということですかね。",
+     "……另一根，是让我接着保管的意思吧。",
+     "… So the other one, I suppose, I'm to keep again."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が大根を漬けたのは、なぜか。",
+     "o": [
+      "若い男の人に、漬けてほしいと頼まれたから",
+      "母親に、預かっていると言ってしまったから",
+      "売店で、たくあんを売ろうと思ったから",
+      "大根が大きすぎて、家で食べきれなかったから"
+     ],
+     "a": 2,
+     "x": "他脱口说「お預かりしているんです」，母亲又郑重拜托，「腐らせるわけにもいかない」。",
+     "xe": "He had blurted out 「お預かりしているんです」 and the mother bowed to him, so he 「腐らせるわけにもいかない」."
+    },
+    {
+     "q": "最後に、若い男性が大根を二本置いたのは、なぜか。",
+     "o": [
+      "二本とも、重くて持って帰れなかったから",
+      "二本とも、母に返してほしかったから",
+      "一本は男性へ、一本は預けるつもりだったから",
+      "一本はお茶の代金の代わりだったから"
+     ],
+     "a": 3,
+     "x": "「一本は、おじさんに」，另一根店员理解为「また預かれということ」。",
+     "xe": "「一本は、おじさんに」; the other, as the man understands it, is 「また預かれということ」."
+    }
+   ],
+   "v": [
+    [
+     "昼下がり",
+     "昼下がり",
+     "ひるさがり",
+     "午后",
+     "early afternoon"
+    ],
+    [
+     "帰省客",
+     "帰省客",
+     "きせいきゃく",
+     "返乡旅客",
+     "people visiting their home town"
+    ],
+    [
+     "間口",
+     "間口",
+     "まぐち",
+     "门面宽度",
+     "frontage"
+    ],
+    [
+     "底が抜ける",
+     "底が抜ける",
+     "そこがぬける",
+     "底部脱落、破掉",
+     "the bottom falls out"
+    ],
+    [
+     "気まずい",
+     "気まずい",
+     "きまずい",
+     "尴尬",
+     "awkward"
+    ],
+    [
+     "とっさに",
+     "とっさに",
+     "とっさに",
+     "一瞬间，下意识地",
+     "on the spur of the moment"
+    ],
+    [
+     "深々と",
+     "深々と",
+     "ふかぶかと",
+     "深深地",
+     "deeply"
+    ],
+    [
+     "樽",
+     "樽",
+     "たる",
+     "木桶",
+     "barrel"
+    ],
+    [
+     "縮みました",
+     "縮む",
+     "ちぢむ",
+     "缩小，缩水",
+     "to shrink"
+    ]
+   ],
+   "g": [
+    [
+     "〜なり",
+     "lesson76#3",
+     "「ベルが鳴るなり」＝铃刚一响就（做出意外的举动）。",
+     "「ベルが鳴るなり」: the moment the bell rang."
+    ],
+    [
+     "〜だの〜だの",
+     "lesson78#5",
+     "「米だの餅だの漬物だの」＝什么米啦年糕啦腌菜啦，带点「多得受不了」的语气。",
+     "「米だの餅だの漬物だの」: rice and rice cakes and pickles and what not."
+    ],
+    [
+     "〜が早いか",
+     "lesson76#1",
+     "「言い終えるが早いか」＝话刚说完就。",
+     "「言い終えるが早いか」: no sooner had he finished speaking."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{売店|ばいてん}の{人|ひと}"
+   }
+  }
+ ]
+}

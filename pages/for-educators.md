@@ -15,7 +15,7 @@ jpnotes.dev is a free website for learning Japanese, organised by JLPT level (N5
 - **[模拟题](/mock-test/)**：每个级别 3 套，计时，含听力。
 - **[听力](/listening/)**：每个级别 140 道以上，答完可以看原文。
 - **[语法课](/grammar/)**：93 课，500 多个语法点，例句带假名和朗读。
-- **[简易新闻](/n5-news/)**：用简单日语写的短文，带假名、翻译和朗读，适合泛读。
+- **[每日日语](/n5-news/)**：每天一篇日语小短文，写在日本生活的一件事，N5 到 N1 各有一篇，带假名、译文和录音，适合泛读。
 - **可以打印或下载**：[五十音图](/lesson00/)（PDF）、[Anki 卡组](/anki/)。
 :::
 
@@ -24,7 +24,7 @@ jpnotes.dev is a free website for learning Japanese, organised by JLPT level (N5
 - **[Mock tests](/mock-test/)**: three per level, timed, with listening.
 - **[Listening](/listening/)**: 140 or more questions per level, with a transcript after answering.
 - **[Grammar lessons](/grammar/)**: 93 lessons and over 500 grammar points; example sentences have furigana and audio.
-- **[Easy news stories](/n5-news/)**: short texts in simple Japanese with furigana, a translation and audio, for extensive reading.
+- **[Daily Japanese](/n5-news/)**: a short story from life in Japan every day, one for each level from N5 to N1, with furigana, a translation and audio, for extensive reading.
 - **To print or download**: a [kana chart](/lesson00/) (PDF) and [Anki decks](/anki/).
 :::
 

@@ -8,6 +8,16 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2027-01-01 · 每日日语||2027-01-01 · Daily Japanese
+
+:::zh
+每天一篇新的日语小短文，写在日本生活的一件事：初诣、福袋、便利店、看病、垃圾分类……[N5](/n5-news/)、[N4](/n4-news/)、[N3](/n3-news/)、[N2](/n2-news/)、[N1](/n1-news/) 各有一篇，每个级别有自己的固定人物。打开就是原文和译文，有录音，可以隐藏文字先听；点一个词看意思，文末有生词、语法和两道小题。它代替了原来的「听新闻」「读新闻」，想听真实的新闻，可以听[我们的播客](https://podcast.jpnotes.dev/zh/)。
+:::
+
+:::en
+A new short story in Japanese every day, about one thing in life in Japan: the first shrine visit, lucky bags, the convenience store, seeing a doctor, sorting the rubbish … One for each level, with characters of its own: [N5](/n5-news/), [N4](/n4-news/), [N3](/n3-news/), [N2](/n2-news/) and [N1](/n1-news/). Text and translation are open from the start, there is a recording, and you can hide the text to listen first. Tap a word for its meaning; words, grammar and two short questions follow the story. It takes the place of the news stories; for real news, listen to [our podcast](https://podcast.jpnotes.dev/).
+:::
+
 ## 2026-12-31 · 我的 2026 日语小结||2026-12-31 · My Japanese, 2026
 
 :::zh
@@ -203,13 +213,13 @@ Readers who have practised before now open the home page to what to go on with, 
 ## 2026-12-17 · 阅读和听力新增「新闻」||2026-12-17 · News to read and listen to
 
 :::zh
-每个级别的阅读和听力页多了「新闻」标签，内容来自本站的播客，每天更新。[N5](/n5-news/) 和 [N4](/n4-news/) 是用简单日语写的新闻；[N3](/n3-news/) 以上是全日语版，新闻后面有日语解说和三道问答。汉字标假名，每句都有翻译和朗读，生词点一下能查、能加入生词本。听力那边（例如 [N5 听新闻](/n5-news-audio/)）先盖住文字，听完再对照。
+每个级别的阅读和听力页多了「新闻」标签，内容来自本站的播客，每天更新。[N5](/n5-news/) 和 [N4](/n4-news/) 是用简单日语写的新闻；[N3](/n3-news/) 以上是全日语版，新闻后面有日语解说和三道问答。汉字标假名，每句都有翻译和朗读，生词点一下能查、能加入生词本。听力那边先盖住文字，听完再对照。
 
 词汇、语法、听力、阅读的练习页统一了样式：开始前能看到这一组有几题、大约几分钟。
 :::
 
 :::en
-The reading and listening pages of every level have a News tab, with stories from our podcast, updated daily. [N5](/n5-news/) and [N4](/n4-news/) are written in easy Japanese; from [N3](/n3-news/) up the stories are all in Japanese, with a talk about the news and three questions. Kanji carry furigana, every sentence has a translation and audio, and a tap on a word shows its meaning and saves it. On the listening side ([N5 news listening](/n5-news-audio/), for example) the text stays covered until you want it.
+The reading and listening pages of every level have a News tab, with stories from our podcast, updated daily. [N5](/n5-news/) and [N4](/n4-news/) are written in easy Japanese; from [N3](/n3-news/) up the stories are all in Japanese, with a talk about the news and three questions. Kanji carry furigana, every sentence has a translation and audio, and a tap on a word shows its meaning and saves it. On the listening side ([N5 news listening](/n5-news/), for example) the text stays covered until you want it.
 
 The vocabulary, grammar, listening and reading practice pages now look the same, and show how many questions a set has and about how long it takes.
 :::

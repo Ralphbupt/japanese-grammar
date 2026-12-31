@@ -1,0 +1,1183 @@
+{
+ "slug": "nabe",
+ "ja": "{鍋|なべ}を{囲|かこ}む",
+ "zh": "一起吃火锅",
+ "en": "A hot pot together",
+ "nz": "冬天请朋友来家里，常吃「鍋」：大家各带一样材料。最后把米饭或面放进汤里，叫「シメ」。",
+ "ne": "In winter friends meet over a nabe, a hot pot, and everybody brings something. Rice or noodles go into the soup at the end: the シメ.",
+ "pic": "A big clay hot pot steaming on a portable stove in the middle of a low table: cabbage, tofu, mushrooms, leeks, small bowls and chopsticks around it, cushions on the floor, warm lamp",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{鍋|なべ}が {三|みっ}つ",
+   "tz": "三口锅",
+   "te": "Three pots",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "けんさんは リンさんと {田中|たなか}さんに「{日曜日|にちようび}、{鍋|なべ}を しましょう。{鍋|なべ}は ありますか」と {聞|き}きました。{日曜日|にちようび}の {夜|よる}、リンさんが {来|き}ました。",
+     "阿健问小琳和田中：「星期天来吃火锅吧。你有锅吗？」星期天晚上，小琳来了。",
+     "\"Let's have a hot pot on Sunday. Do you have a pot?\" Ken asked Lin and Tanaka. On Sunday evening Lin arrived."
+    ],
+    [
+     "女",
+     "こんばんは。{大|おお}きい {鍋|なべ}を {買|か}って きました！",
+     "晚上好。我买了口大锅来！",
+     "Good evening. I bought a big pot!"
+    ],
+    [
+     "男",
+     "えっ、{鍋|なべ}は この {部屋|へや}にも ありますよ。",
+     "咦，我这儿也有锅啊。",
+     "Oh? I have one here, too."
+    ],
+    [
+     "女",
+     "じゃあ、{肉|にく}と {野菜|やさい}は？",
+     "那肉和菜呢？",
+     "Then what about the meat and vegetables?"
+    ],
+    [
+     "男",
+     "リンさんが {持|も}って {来|く}ると {思|おも}いました。",
+     "我以为你会带来。",
+     "I thought you were bringing them."
+    ],
+    [
+     "女",
+     "「{鍋|なべ}は ありますか」と {聞|き}きましたね。だから、{鍋|なべ}です。",
+     "你问的是「有锅吗」，所以我带了锅。",
+     "You asked, \"Do you have a pot?\" So I brought a pot."
+    ],
+    [
+     "男",
+     "……{田中|たなか}さんを {待|ま}ちましょう。きっと {肉|にく}を {持|も}って {来|き}ます。",
+     "……等田中吧。田中肯定会带肉来。",
+     "… Let's wait for Tanaka. I'm sure there'll be meat."
+    ],
+    [
+     "",
+     "ドアが {開|あ}きました。{田中|たなか}さんは {笑|わら}って、{大|おお}きい {鍋|なべ}を {見|み}せました。",
+     "门开了。田中笑着亮出一口大锅。",
+     "The door opened. Tanaka smiled and held up a big pot."
+    ],
+    [
+     "女",
+     "{三|みっ}つ……。けんさん、{鍋|なべ}に {入|い}れる ものは ありませんか。",
+     "三口了……阿健，有没有能放进锅里的东西？",
+     "Three … Ken, isn't there anything to put in a pot?"
+    ],
+    [
+     "男",
+     "ラーメンなら あります。しょうゆと、みそと、しおです。",
+     "拉面倒是有。酱油味、味噌味、盐味。",
+     "There's ramen. Soy sauce, miso and salt."
+    ],
+    [
+     "女",
+     "{三|みっ}つ！ {鍋|なべ}も {三|みっ}つ ありますね。",
+     "三种！锅也正好有三口。",
+     "Three! And we have three pots."
+    ],
+    [
+     "",
+     "{三人|さんにん}は {三|みっ}つの {鍋|なべ}で ラーメンを {作|つく}りました。",
+     "三个人用三口锅煮了拉面。",
+     "The three of them made ramen in three pots."
+    ],
+    [
+     "女",
+     "おいしいです！ {料理|りょうり}が {上手|じょうず}に なりましたね。",
+     "好吃！你厨艺进步了。",
+     "It's good! Your cooking is getting better."
+    ],
+    [
+     "男",
+     "はい。でも、{鍋|なべ}より ラーメンの ほうが {好|す}きです。",
+     "嗯。不过，比起火锅，我更喜欢拉面。",
+     "Yes. But I like ramen better than hot pot."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {肉|にく}を {持|も}って {来|き}ませんでしたか。",
+     "o": [
+      "{肉|にく}が {好|す}きじゃないですから",
+      "スーパーが {休|やす}みでしたから",
+      "けんさんは {鍋|なべ}の ことだけ {聞|き}きましたから",
+      "{田中|たなか}さんが {肉|にく}を {買|か}いましたから"
+     ],
+     "a": 3,
+     "x": "「『鍋はありますか』と聞きましたね。だから、鍋です」。「鍋」既是锅，也是火锅。",
+     "xe": "「『鍋はありますか』と聞きましたね。だから、鍋です」. 鍋 is both the pot and the dish."
+    },
+    {
+     "q": "{三人|さんにん}は {何|なに}を {食|た}べましたか。",
+     "o": [
+      "{三|みっ}つの {味|あじ}の ラーメン",
+      "{肉|にく}と {野菜|やさい}の {鍋|なべ}",
+      "{田中|たなか}さんの {料理|りょうり}",
+      "しおの ラーメンだけ"
+     ],
+     "a": 1,
+     "x": "酱油、味噌、盐味各一锅：「三つの鍋でラーメンを作りました」。",
+     "xe": "Soy sauce, miso and salt, one in each: 「三つの鍋でラーメンを作りました」."
+    }
+   ],
+   "v": [
+    [
+     "鍋",
+     "鍋",
+     "なべ",
+     "锅；火锅",
+     "pot; hot pot dish"
+    ],
+    [
+     "肉",
+     "肉",
+     "にく",
+     "肉",
+     "meat"
+    ],
+    [
+     "笑って",
+     "笑う",
+     "わらう",
+     "笑",
+     "to laugh, to smile"
+    ],
+    [
+     "きっと",
+     "きっと",
+     "きっと",
+     "一定，肯定",
+     "surely"
+    ],
+    [
+     "三人",
+     "三人",
+     "さんにん",
+     "三个人",
+     "three people"
+    ],
+    [
+     "野菜",
+     "野菜",
+     "やさい",
+     "蔬菜",
+     "vegetables"
+    ],
+    [
+     "上手",
+     "上手",
+     "じょうず",
+     "做得好，拿手",
+     "good at"
+    ]
+   ],
+   "g": [
+    [
+     "〜より〜のほうが",
+     "lesson08#3",
+     "「鍋よりラーメンのほうが好きです」＝比起火锅，更喜欢拉面。",
+     "「鍋よりラーメンのほうが好きです」: I like ramen better than hot pot."
+    ],
+    [
+     "〜なら",
+     "lesson10#2",
+     "「ラーメンならあります」＝要说拉面的话，有。",
+     "「ラーメンならあります」: if it's ramen you want, there is some."
+    ],
+    [
+     "と（列举）",
+     "lesson02#8",
+     "「しょうゆと、みそと、しおです」：用「と」把全部东西一一列出来。",
+     "「しょうゆと、みそと、しおです」: と gives the complete list."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{秘密|ひみつ}の{味|あじ}",
+   "tz": "秘密的味道",
+   "te": "The Secret Taste",
+   "s": [
+    [
+     "",
+     "テーブルの{真|ま}ん{中|なか}で、{鍋|なべ}がぐつぐつと{音|おと}を{立|た}てています。{日曜日|にちようび}の{夜|よる}です。お{父|とう}さんは、{正月|しょうがつ}から、おばあちゃんの{鍋|なべ}の{味|あじ}を{研究|けんきゅう}していました。",
+     "桌子正中间，火锅咕嘟咕嘟地冒着热气。这是星期天的晚上。从过年起，爸爸就在研究奶奶火锅的味道。",
+     "In the middle of the table the hot pot was bubbling. It was Sunday evening. Since New Year, Dad had been studying the taste of Grandma's hot pot."
+    ],
+    [
+     "男",
+     "どう？",
+     "怎么样？",
+     "Well?"
+    ],
+    [
+     "女",
+     "おいしい。でも、おばあちゃんの{味|あじ}とは、ちょっと{違|ちが}う。",
+     "好吃。不过和奶奶的味道有点不一样。",
+     "It's good. But it's not quite Grandma's."
+    ],
+    [
+     "男",
+     "やっぱり。しょうゆを{変|か}えても、みそを{入|い}れても、あの{味|あじ}にならないんだ。",
+     "果然。换酱油也好，加味噌也好，就是做不出那个味道。",
+     "I thought so. I change the soy sauce, I add miso, and it still isn't that taste."
+    ],
+    [
+     "女",
+     "{作|つく}り{方|かた}、{聞|き}かなかったの？",
+     "你没问过做法吗？",
+     "Didn't you ask her how she made it?"
+    ],
+    [
+     "男",
+     "{聞|き}いたよ。でも、「{秘密|ひみつ}」と{言|い}って、{台所|だいどころ}に{入|はい}らせてくれなかった。",
+     "问过啊。可她说「秘密」，都不让我进厨房。",
+     "I did. But she said, \"It's a secret,\" and wouldn't let me into the kitchen."
+    ],
+    [
+     "女",
+     "{魚|さかな}の{骨|ほね}で、スープを{作|つく}ってたのかな。",
+     "是用鱼骨头熬的汤吗？",
+     "Maybe she made the stock from fish bones."
+    ],
+    [
+     "男",
+     "{朝|あさ}{早|はや}く{起|お}きて、{何時間|なんじかん}も{煮|に}ていたはずだ。",
+     "肯定是一大早起来，熬了好几个小时。",
+     "She must have got up early and cooked it for hours."
+    ],
+    [
+     "",
+     "さくらさんは、スマホで{昔|むかし}の{写真|しゃしん}を{探|さが}し{始|はじ}めました。{五年前|ごねんまえ}の{冬|ふゆ}、この{鍋|なべ}を{食|た}べている{写真|しゃしん}がありました。",
+     "小樱开始在手机里翻以前的照片。有一张五年前冬天吃这个火锅时的照片。",
+     "Sakura began to look through old photos on her phone. There was one from a winter five years ago, of them eating this hot pot."
+    ],
+    [
+     "女",
+     "あれ？ お{父|とう}さん、{後|うし}ろを{見|み}て。{台所|だいどころ}のごみ{箱|ばこ}。",
+     "咦？爸，你看后面，厨房的垃圾桶。",
+     "Huh? Dad, look at the back. The bin in the kitchen."
+    ],
+    [
+     "男",
+     "{袋|ふくろ}があるね。……「{鍋|なべ}のスープ」。スーパーで{売|う}っている{物|もの}だ。",
+     "有个袋子……「火锅汤底」。是超市里卖的那种。",
+     "There's a packet... \"Hot pot soup.\" They sell it at the supermarket."
+    ],
+    [
+     "女",
+     "「お{湯|ゆ}に{入|い}れるだけ」。",
+     "「倒进开水即可。」",
+     "\"Just add to hot water.\""
+    ],
+    [
+     "男",
+     "……{秘密|ひみつ}って、これか。",
+     "……秘密就是这个啊。",
+     "...So that was the secret."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{大|おお}きい{声|こえ}で{笑|わら}いました。それから、お{父|とう}さんは{立|た}って、コートを{着|き}ました。",
+     "两人放声大笑。然后爸爸站起来，穿上了大衣。",
+     "They both laughed out loud. Then Dad stood up and put on his coat."
+    ],
+    [
+     "女",
+     "どこに{行|い}くの？",
+     "你去哪儿？",
+     "Where are you going?"
+    ],
+    [
+     "男",
+     "スーパー。まだ{開|あ}いているから。……さくら、これは{誰|だれ}にも{言|い}わないように。",
+     "超市。还开着呢……小樱，这事可不许告诉别人。",
+     "The supermarket. It's still open... Sakura, don't tell anyone about this."
+    ],
+    [
+     "女",
+     "どうして？",
+     "为什么？",
+     "Why not?"
+    ],
+    [
+     "男",
+     "{来週|らいしゅう}、おじさんが{食|た}べに{来|く}るんだ。「おばあちゃんの{味|あじ}ができた」と、もう{言|い}っちゃった。",
+     "下星期你叔叔要来吃。我已经跟他说「奶奶的味道做出来了」。",
+     "Your uncle's coming to eat it next week. I've already told him, \"I've got Mother's taste.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "おばあちゃんは、どうやってスープを{作|つく}っていましたか。",
+     "o": [
+      "スーパーで{買|か}ったスープを{使|つか}っていた",
+      "{魚|さかな}の{骨|ほね}を{何時間|なんじかん}も{煮|に}ていた",
+      "しょうゆとみそを{入|い}れていた",
+      "{朝|あさ}{早|はや}く{起|お}きて{作|つく}っていた"
+     ],
+     "a": 1,
+     "x": "照片里拍到了「鍋のスープ」的袋子，「スーパーで売っている物だ」。鱼骨头、早起都只是两人的想象。",
+     "xe": "The photo shows a packet of 「鍋のスープ」, 「スーパーで売っている物だ」. The fish bones and the early morning were only guesses."
+    },
+    {
+     "q": "お{父|とう}さんは、どうして{誰|だれ}にも{言|い}ってほしくないのですか。",
+     "o": [
+      "スープを{売|う}りたいから",
+      "おばあちゃんに{怒|おこ}られるから",
+      "スーパーがもう{閉|し}まっているから",
+      "おじさんに{自分|じぶん}で{作|つく}ったと{思|おも}ってほしいから"
+     ],
+     "a": 4,
+     "x": "他已经跟叔叔说「おばあちゃんの味ができた」，要是知道是买来的汤就没面子了。",
+     "xe": "He has already told her uncle 「おばあちゃんの味ができた」, and doesn't want him to hear that it comes from a packet."
+    }
+   ],
+   "v": [
+    [
+     "鍋",
+     "鍋",
+     "なべ",
+     "火锅；锅",
+     "hot pot; pot"
+    ],
+    [
+     "味",
+     "味",
+     "あじ",
+     "味道",
+     "taste"
+    ],
+    [
+     "研究して",
+     "研究する",
+     "けんきゅうする",
+     "研究",
+     "to study, to research"
+    ],
+    [
+     "変えて",
+     "変える",
+     "かえる",
+     "改变，换",
+     "to change"
+    ],
+    [
+     "秘密",
+     "秘密",
+     "ひみつ",
+     "秘密",
+     "secret"
+    ],
+    [
+     "骨",
+     "骨",
+     "ほね",
+     "骨头",
+     "bone"
+    ],
+    [
+     "煮て",
+     "煮る",
+     "にる",
+     "煮，炖",
+     "to boil, to simmer"
+    ],
+    [
+     "昔",
+     "昔",
+     "むかし",
+     "从前",
+     "the past, long ago"
+    ],
+    [
+     "お湯",
+     "お湯",
+     "おゆ",
+     "热水",
+     "hot water"
+    ]
+   ],
+   "g": [
+    [
+     "〜ても",
+     "lesson30#1",
+     "「しょうゆを変えても、あの味にならない」＝就算换了酱油，也不是那个味道。",
+     "「しょうゆを変えても」: even if I change the soy sauce, it isn't right."
+    ],
+    [
+     "使役＋てくれる",
+     "lesson18#2",
+     "「入らせてくれなかった」＝不让我进去。得不到允许。",
+     "「入らせてくれなかった」: she wouldn't let me in."
+    ],
+    [
+     "〜始める",
+     "lesson31#5",
+     "「探し始めました」＝开始找。",
+     "「探し始めました」: she began to look for it."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{六人用|ろくにんよう}の{鍋|なべ}",
+   "tz": "六人用的锅",
+   "te": "A pot for six",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}の{夕方|ゆうがた}。{健太|けんた}さんの{部屋|へや}に、{六人用|ろくにんよう}の{大|おお}きな{鍋|なべ}が{置|お}いてあった。{正月|しょうがつ}の{福袋|ふくぶくろ}に{入|はい}っていた{鍋|なべ}だ。しかし、{座|すわ}っているのは、{健太|けんた}さんと{美咲|みさき}さんだけだった。",
+     "星期天傍晚。健太的房间里摆着一口六人用的大锅，是新年福袋里的那口。可是，坐在那儿的只有健太和美咲。",
+     "Early Sunday evening. In Kenta's flat stood a big pot for six, the one from the New Year lucky bag. But only Kenta and Misaki were sitting there."
+    ],
+    [
+     "女",
+     "みんな、{遅|おそ}いね。{約束|やくそく}、{六時|ろくじ}だったっけ？",
+     "大家好慢啊。约的是六点来着？",
+     "They're late. It was six o'clock, wasn't it?"
+    ],
+    [
+     "男",
+     "うん。だれが{何|なに}を{持|も}ってくるかも、{全部|ぜんぶ}{表|ひょう}にしたんだ。ほら、{完璧|かんぺき}だろう？",
+     "嗯。谁带什么，我也全列成了表。看，完美吧？",
+     "Yes. I even made a table of who brings what. Look, isn't it perfect?"
+    ],
+    [
+     "女",
+     "{肉|にく}が{先輩|せんぱい}、{魚|さかな}が{田中|たなか}くん、{豆腐|とうふ}が{山本|やまもと}さん。{私|わたし}がねぎで、{健太|けんた}がしらたき。",
+     "前辈带肉，田中带鱼，山本带豆腐。我带葱，你带魔芋丝。",
+     "Meat from your senior colleague, fish from Tanaka, tofu from Yamamoto. Leeks from me and konjac noodles from you."
+    ],
+    [
+     "男",
+     "これなら、{同|おな}じ{物|もの}ばかりにならないからね。",
+     "这样就不会全是同一样东西了。",
+     "That way we don't end up with six of the same thing."
+    ],
+    [
+     "女",
+     "よく{考|かんが}えたね。それで、みんなの{返事|へんじ}は？",
+     "想得真周到。那大家怎么回复的？",
+     "Good thinking. And what did they all reply?"
+    ],
+    [
+     "男",
+     "それが、だれからも{来|こ}ないんだ。{冷|つめ}たいよなあ。",
+     "可是，谁都没回。真冷淡啊。",
+     "Well, nobody has. Pretty cold of them."
+    ],
+    [
+     "女",
+     "……{私|わたし}にも、メールは{来|き}てないよ。",
+     "……我也没收到邮件哦。",
+     "… I didn't get a mail either."
+    ],
+    [
+     "男",
+     "えっ？ でも、{美咲|みさき}は{来|き}たじゃないか。",
+     "啊？可你不是来了吗？",
+     "What? But you came."
+    ],
+    [
+     "女",
+     "カフェで、{直接|ちょくせつ}{聞|き}いたからね。",
+     "因为你在咖啡馆当面跟我说了。",
+     "Because you told me yourself, at the café."
+    ],
+    [
+     "",
+     "{健太|けんた}さんはスマホを{調|しら}べ、それから、ゆっくりテーブルに{置|お}いた。",
+     "健太查了查手机，然后慢慢把它放到桌上。",
+     "Kenta checked his phone, then slowly laid it on the table."
+    ],
+    [
+     "男",
+     "……{書|か}いただけで、{送|おく}ってなかった。",
+     "……光写了，没发出去。",
+     "… I wrote it, but I never sent it."
+    ],
+    [
+     "女",
+     "つまり、お{肉|にく}は{来|こ}ないんだね。",
+     "也就是说，肉不会来了。",
+     "So the meat isn't coming."
+    ],
+    [
+     "男",
+     "{肉|にく}も、{魚|さかな}も、{豆腐|とうふ}も{来|こ}ない。",
+     "肉、鱼、豆腐，都不会来了。",
+     "Not the meat, not the fish, not the tofu."
+    ],
+    [
+     "女",
+     "ねぎとしらたきだけの{鍋|なべ}か。……{体|からだ}が{軽|かる}くなりそう。",
+     "只有葱和魔芋丝的火锅啊。……感觉身体会变轻。",
+     "A hot pot of nothing but leeks and konjac. … I feel lighter already."
+    ],
+    [
+     "",
+     "{大|おお}きな{鍋|なべ}の{底|そこ}で、ねぎとしらたきが{静|しず}かに{煮|に}えた。{窓|まど}が{白|しろ}くなって、{部屋|へや}は{暖|あたた}かかった。",
+     "大锅的锅底，葱和魔芋丝静静地煮着。窗户蒙上了白雾，屋里很暖和。",
+     "At the bottom of the big pot the leeks and the konjac simmered quietly. The window turned white with steam and the room was warm."
+    ],
+    [
+     "男",
+     "ごめん。{来週|らいしゅう}、もう{一度|いちど}みんなを{誘|さそ}い{直|なお}すよ。{今度|こんど}は、ちゃんと{送|おく}るから。",
+     "对不起。下周我重新约大家一次。这次一定好好发出去。",
+     "Sorry. I'll invite them all again next week. And this time I'll really send it."
+    ],
+    [
+     "女",
+     "うん。……でも、そんなに{急|いそ}がなくてもいいんじゃない？",
+     "嗯。……不过，也不用那么急吧？",
+     "Yes. … But there's no need to hurry, is there?"
+    ],
+    [
+     "男",
+     "え？",
+     "咦？",
+     "Huh?"
+    ],
+    [
+     "女",
+     "{六人|ろくにん}だと、しらたきが、すぐなくなるから。",
+     "六个人的话，魔芋丝一下子就没了。",
+     "With six people the konjac would be gone in no time."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、しばらく{鍋|なべ}の{湯気|ゆげ}を{見|み}ていた。",
+     "健太看了一会儿锅里冒出的热气。",
+     "For a while Kenta watched the steam rising from the pot."
+    ],
+    [
+     "男",
+     "……じゃあ、{再来週|さらいしゅう}にしようかな。",
+     "……那，就下下周吧。",
+     "… Then maybe the week after next."
+    ],
+    [
+     "女",
+     "{来月|らいげつ}でもいいよ。",
+     "下个月也行。",
+     "Next month is fine too."
+    ]
+   ],
+   "q": [
+    {
+     "q": "どうして、ほかの{人|ひと}は{来|こ}なかったのですか。",
+     "o": [
+      "{鍋|なべ}に{入|い}れる{物|もの}が、{買|か}えなかったから",
+      "{誘|さそ}いのメールが、{送|おく}られていなかったから",
+      "{六時|ろくじ}という{時間|じかん}が、{早|はや}すぎたから",
+      "{健太|けんた}さんに、{冷|つめ}たくされたから"
+     ],
+     "a": 2,
+     "x": "「書いただけで、送ってなかった」。「冷たい」是健太没查手机之前的抱怨。",
+     "xe": "「書いただけで、送ってなかった」. 「冷たい」 was Kenta's complaint before he checked."
+    },
+    {
+     "q": "{美咲|みさき}さんは、みんなを{誘|さそ}い{直|なお}すことを、どう{思|おも}っていますか。",
+     "o": [
+      "{来週|らいしゅう}、{必|かなら}ずやるべきだと{思|おも}っている",
+      "{自分|じぶん}がメールを{送|おく}りたいと{思|おも}っている",
+      "{肉|にく}と{魚|さかな}があれば、いつでもいいと{思|おも}っている",
+      "そんなに{急|いそ}がなくてもいいと{思|おも}っている"
+     ],
+     "a": 4,
+     "x": "「そんなに急がなくてもいいんじゃない？」「来月でもいいよ」。看来两个人吃也不错。",
+     "xe": "「そんなに急がなくてもいいんじゃない？」「来月でもいいよ」. Two at the table seems to suit her well enough."
+    }
+   ],
+   "v": [
+    [
+     "鍋",
+     "鍋",
+     "なべ",
+     "锅，火锅",
+     "pot, hot pot"
+    ],
+    [
+     "表",
+     "表",
+     "ひょう",
+     "表格",
+     "table, chart"
+    ],
+    [
+     "完璧",
+     "完璧",
+     "かんぺき",
+     "完美",
+     "perfect"
+    ],
+    [
+     "豆腐",
+     "豆腐",
+     "とうふ",
+     "豆腐",
+     "tofu"
+    ],
+    [
+     "しらたき",
+     "しらたき",
+     "しらたき",
+     "魔芋丝",
+     "thin konjac noodles"
+    ],
+    [
+     "直接",
+     "直接",
+     "ちょくせつ",
+     "直接，当面",
+     "directly, in person"
+    ],
+    [
+     "煮えた",
+     "煮える",
+     "にえる",
+     "煮熟",
+     "to boil, be cooked"
+    ],
+    [
+     "誘い",
+     "誘う",
+     "さそう",
+     "邀请",
+     "to invite"
+    ],
+    [
+     "湯気",
+     "湯気",
+     "ゆげ",
+     "热气",
+     "steam"
+    ]
+   ],
+   "g": [
+    [
+     "〜ばかり",
+     "lesson23#1",
+     "「同じ物ばかり」＝净是同样的东西。",
+     "「同じ物ばかり」: nothing but the same thing."
+    ],
+    [
+     "〜直す",
+     "lesson54#8",
+     "「誘い直す」＝重新邀请一次。",
+     "「誘い直す」: invite them over again."
+    ],
+    [
+     "〜っけ",
+     "lesson43#4",
+     "「六時だったっけ？」＝是六点来着？确认记不太准的事。",
+     "「六時だったっけ？」: it was six, wasn't it? For checking something you half remember."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "仕事のない鍋奉行",
+   "tz": "失业的火锅总管",
+   "te": "The hot-pot commander out of work",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{先輩|せんぱい}"
+   },
+   "s": [
+    [
+     "",
+     "日曜日の夜、陳さんの部屋に同僚が集まった。新しい企画の試食会である。食卓には、小さなこんろと土鍋が、一人に一つずつ並んでいる。その前で、先輩だけが、落ち着かない顔をしていた。",
+     "星期天晚上，同事们聚到了小陈家。这是新企划的试吃会。餐桌上每人面前摆着一个小炉子和一口小砂锅。只有前辈一个人，坐立不安。",
+     "On Sunday evening some colleagues gathered in Ms. Chen's flat to try out the new project over dinner. On the table stood a small burner and a small pot for each person. Only one of them, a senior colleague, looked ill at ease."
+    ],
+    [
+     "男",
+     "陳さん。それで、俺の役目は？",
+     "小陈，那我的任务是什么？",
+     "Ms. Chen. So what's my job?"
+    ],
+    [
+     "女",
+     "役目、とおっしゃいますと？",
+     "您说的任务是指？",
+     "Your job?"
+    ],
+    [
+     "男",
+     "鍋奉行だよ。うちの課の鍋は、毎年、この俺が仕切ってきたんだ。肉の順番も、火加減も。",
+     "火锅总管啊。咱们科的火锅，每年都是我来掌管的，下肉的顺序也好，火候也好。",
+     "Commander of the pot! I've run our section's hot pot every year. The order of the meat, the heat, everything."
+    ],
+    [
+     "女",
+     "今日は一人に一つですから、皆さん、お好きなように召し上がっていただければ。",
+     "今天是一人一口，大家随自己喜欢吃就好。",
+     "Tonight there's one each, so everybody can eat just as they like."
+    ],
+    [
+     "男",
+     "お好きなように……。",
+     "随自己喜欢……",
+     "As they like …"
+    ],
+    [
+     "",
+     "向かいの人は、肉と白菜をいっぺんに入れた。隣の人は、豆腐ばかり煮ている。それでも、誰にも叱られない。先輩の菜箸だけが、宙で止まっていた。",
+     "对面的人把肉和白菜一股脑儿放了进去。旁边的人净煮豆腐。可谁也不会挨说。只有前辈的长筷子停在半空中。",
+     "The person opposite put in meat and cabbage all at once. The one next to him was boiling nothing but tofu. And nobody told them off. Only his cooking chopsticks hung motionless in mid-air."
+    ],
+    [
+     "男",
+     "見ろ、あいつ、春菊を最初から煮てるぞ。あれじゃ苦くなる。",
+     "你看，那家伙一开始就煮茼蒿，那样会变苦的。",
+     "Look at that. Chrysanthemum leaves in right from the start! They'll go bitter."
+    ],
+    [
+     "女",
+     "ご本人は、おいしそうに召し上がっていますよ。",
+     "人家自己吃得可香了。",
+     "But look how much they're enjoying it."
+    ],
+    [
+     "男",
+     "陳さん。この商品には、重大な欠陥がある。",
+     "小陈，这个商品有重大缺陷。",
+     "Ms. Chen. This product has a serious defect."
+    ],
+    [
+     "女",
+     "えっ、どこでしょうか！ すぐに直します。",
+     "啊？在哪里？我马上改。",
+     "Oh! Where? I'll put it right at once."
+    ],
+    [
+     "男",
+     "俺の出番がない。",
+     "没有我出场的份儿。",
+     "There's nothing in it for me to do."
+    ],
+    [
+     "女",
+     "……それは、そういう商品でございます。",
+     "……这个商品就是这样的。",
+     "… That is how the product is meant to be."
+    ],
+    [
+     "",
+     "先輩は肩を落とし、自分の土鍋のふたを開けた。湯が沸いているだけで、中には何も入っていない。人の鍋を気にするあまり、自分の分を忘れていたのだ。",
+     "前辈垂头丧气地打开了自己那口砂锅的盖子。里面只有水在沸腾，什么都没有。他太操心别人的锅，把自己的忘了。",
+     "His shoulders drooped, and he lifted the lid of his own pot. The water was boiling, and there was nothing in it. He had been so worried about everyone else's that he had forgotten his own."
+    ],
+    [
+     "女",
+     "あの、よろしかったら、私の白菜をどうぞ。",
+     "那个，不嫌弃的话，请吃我的白菜。",
+     "Do have some of my cabbage, if you like."
+    ],
+    [
+     "",
+     "すると、隣から豆腐が、向かいから肉が、次々と先輩の鍋に引っ越してきた。順番も何も、あったものではない。",
+     "于是，旁边的豆腐、对面的肉，纷纷搬进了前辈的锅里。根本谈不上什么顺序。",
+     "At that, tofu from one side and meat from across the table came moving into his pot, one after another, in no order whatever."
+    ],
+    [
+     "男",
+     "おい、肉はまだ早い……いや、いい。……うまいな、これ。",
+     "喂，肉还太早……算了，行吧。……真好吃，这个。",
+     "Hey, it's too early for the m— … No, never mind. … This is good."
+    ],
+    [
+     "女",
+     "どんなお味ですか。",
+     "是什么味道？",
+     "What does it taste of?"
+    ],
+    [
+     "男",
+     "全員の味がする。一人に一つでも、ちゃんと、みんなの鍋になるもんだな。",
+     "有大家的味道。就算一人一口，也照样能变成大家的火锅呢。",
+     "It tastes of everybody. One each, and it still turns into everyone's hot pot."
+    ],
+    [
+     "女",
+     "そのお言葉、資料に使わせていただいてもよろしいですか。",
+     "您这句话，能让我用在资料里吗？",
+     "May I use those words in my papers?"
+    ],
+    [
+     "男",
+     "いいとも。よし、元気が出た。ちょっと、回診に行ってくる。",
+     "当然可以。好，有精神了。我去查个房。",
+     "By all means. Right, I feel better. I'm off to do my ward round."
+    ],
+    [
+     "",
+     "先輩は菜箸を手に、隣の鍋を、医者のようにのぞき込んだ。",
+     "前辈手持长筷子，像医生似的往旁边的锅里瞧。",
+     "Chopsticks in hand, he bent over the next pot like a doctor."
+    ],
+    [
+     "男",
+     "どれどれ。……うん、火を弱めて、あと二分。お大事に。",
+     "我看看。……嗯，把火调小，再煮两分钟。多保重。",
+     "Let's see. … Yes. Lower the heat, two more minutes. Take care of yourself."
+    ]
+   ],
+   "q": [
+    {
+     "q": "先輩の言う「重大な欠陥」とは、何のことか。",
+     "o": [
+      "自分が仕切る機会がないこと",
+      "春菊が苦くなってしまうこと",
+      "鍋が小さくて、肉が入らないこと",
+      "こんろの火が、弱すぎること"
+     ],
+     "a": 1,
+     "x": "紧接着他自己说「俺の出番がない」：一人一口锅，就用不着「鍋奉行」了。茼蒿变苦是他对别人的不满。",
+     "xe": "He says so himself: 「俺の出番がない」. With a pot each, nobody needs a 「鍋奉行」."
+    },
+    {
+     "q": "先輩の鍋が「全員の味がする」のは、なぜか。",
+     "o": [
+      "先輩が、全員の鍋の味を見て回ったから",
+      "先輩が、全員分の材料を買ってきたから",
+      "同じだしを、全員の鍋に入れたから",
+      "みんなが、自分の具を分けてくれたから"
+     ],
+     "a": 4,
+     "x": "白菜、豆腐、肉「次々と先輩の鍋に引っ越してきた」，都是大家分给他的。巡视是在那之后。",
+     "xe": "Cabbage, tofu and meat 「次々と先輩の鍋に引っ越してきた」: everyone gave him some. His rounds come after that."
+    }
+   ],
+   "v": [
+    [
+     "同僚",
+     "同僚",
+     "どうりょう",
+     "同事",
+     "colleague"
+    ],
+    [
+     "鍋奉行",
+     "鍋奉行",
+     "なべぶぎょう",
+     "吃火锅时爱指挥的人",
+     "the one who bosses everyone about at a hot pot"
+    ],
+    [
+     "仕切って",
+     "仕切る",
+     "しきる",
+     "掌管，主持",
+     "run, be in command"
+    ],
+    [
+     "火加減",
+     "火加減",
+     "ひかげん",
+     "火候",
+     "the level of the heat"
+    ],
+    [
+     "いっぺんに",
+     "いっぺんに",
+     "いっぺんに",
+     "一下子，一起",
+     "all at once"
+    ],
+    [
+     "欠陥",
+     "欠陥",
+     "けっかん",
+     "缺陷",
+     "defect"
+    ],
+    [
+     "出番",
+     "出番",
+     "でばん",
+     "出场的机会",
+     "one's turn to appear"
+    ],
+    [
+     "肩を落とし",
+     "肩を落とす",
+     "かたをおとす",
+     "垂头丧气",
+     "let one's shoulders droop"
+    ],
+    [
+     "回診",
+     "回診",
+     "かいしん",
+     "（医生）查房",
+     "a doctor's round"
+    ]
+   ],
+   "g": [
+    [
+     "〜あまり",
+     "lesson60#1",
+     "「人の鍋を気にするあまり」＝由于过分操心别人的锅。",
+     "「人の鍋を気にするあまり」: from worrying too much about other people's pots."
+    ],
+    [
+     "〜だけ",
+     "lesson41#1",
+     "「湯が沸いているだけで」＝只有水在沸腾，别的什么都没有。",
+     "「湯が沸いているだけで」: only boiling water, nothing else."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "まずい鍋の作り{方|かた}",
+   "tz": "难吃火锅的做法",
+   "te": "How to make a terrible hot pot",
+   "s": [
+    [
+     "",
+     "山のふもとの{集会所|しゅうかいじょ}で、八人が鍋を囲んでいる。さっきから味見をしては首を振っているのは、この山で小屋を営む主人だ。",
+     "山脚下的活动室里，八个人围着一口火锅。尝一口、摇一下头的，是在这山上经营山间小屋的主人。",
+     "In a hall at the foot of a mountain, eight people sit round a hot pot. The one who keeps tasting and shaking his head runs a hut up on the mountain."
+    ],
+    [
+     "女",
+     "お口に合いませんか。",
+     "不合口味吗？",
+     "Is it not to your taste?"
+    ],
+    [
+     "男",
+     "うまいんですよ。それで困っているんです。",
+     "好吃着呢。所以才发愁。",
+     "It's good. That's the trouble."
+    ],
+    [
+     "女",
+     "……おいしいと、困る。",
+     "……好吃，所以发愁？",
+     "… It's a problem that it's good?"
+    ],
+    [
+     "男",
+     "十年前の冬、吹雪で、七人の登山客と小屋に閉じ込められましてね。食料が心もとないので、持っているものを全部、一つの鍋に入れた。さば缶、梅干し、カレー粉、板チョコ、飲みかけのココア。",
+     "十年前的冬天，暴风雪把我和七个登山客困在了小屋里。食物不太够，就把大家手上的东西全倒进一口锅。鲭鱼罐头、梅干、咖喱粉、巧克力板、喝剩的可可。",
+     "Ten winters ago a blizzard shut me in the hut with seven climbers. We were short of food, so everything anyone had went into one pot. Tinned mackerel, pickled plums, curry powder, a bar of chocolate, somebody's half-drunk cocoa."
+    ],
+    [
+     "女",
+     "それは……。",
+     "那可真是……",
+     "That's …"
+    ],
+    [
+     "男",
+     "まずいといったらなかった。でも、誰かが「まずい」と言うたびに、どっと笑うんです。外はごうごう鳴っていて、怖いはずなのに。朝になって晴れたら、帰るのが惜しくなりましてね。",
+     "难吃得没法形容。可每当有人说「真难吃」，大家就哄堂大笑。外面狂风呼啸，本该害怕才对。到了早上天晴了，倒舍不得走了。",
+     "I can't tell you how bad it was. But every time someone said \"This is awful\", we roared. The storm was howling outside, and we ought to have been frightened. When morning came and it cleared, we were sorry to leave."
+    ],
+    [
+     "女",
+     "それで毎年、集まっていらっしゃるんですね。",
+     "所以每年都聚。",
+     "And so you meet every year."
+    ],
+    [
+     "男",
+     "あの味を、もう一度と思いまして。ところが、だめなんです。材料も分量も同じにしているのに、年々うまくなる。魚屋の彼は、つい臭みを抜く。こちらの奥さんは、こっそり隠し味を入れる。",
+     "想再尝一次那个味道。可就是不行。材料、分量都一样，却一年比一年好吃。那位开鱼店的，忍不住去腥。这位太太，又偷偷加提味的东西。",
+     "We want that taste once more. But it's no good. Same ingredients, same amounts, and every year it gets better. Our fishmonger can't help taking out the fishy smell. This lady slips in a secret seasoning."
+    ],
+    [
+     "女",
+     "今年は、どうですか。",
+     "今年怎么样？",
+     "And this year?"
+    ],
+    [
+     "男",
+     "最悪です。お代わりをした人が、三人もいる。",
+     "糟透了。居然有三个人又添了一碗。",
+     "A disaster. Three people have had seconds."
+    ],
+    [
+     "",
+     "八人の目が、一斉に私に向いた。何か持っていませんか、と主人が言う。鞄を探ると、のど飴が三粒出てきた。声の仕事に欠かせない、{薄荷|はっか}のきついものである。",
+     "八双眼睛一齐转向我。主人问我身上有没有什么东西。我翻了翻包，摸出三颗润喉糖。是靠嗓子吃饭的人离不开的那种，薄荷味很冲。",
+     "Eight pairs of eyes turned to me at once. You wouldn't have anything on you, would you? asked the hut keeper. I searched my bag and came up with three throat sweets: indispensable in my line of work, and fierce with menthol."
+    ],
+    [
+     "女",
+     "本当に、入れますよ。",
+     "我真的放了哦。",
+     "I really am putting them in."
+    ],
+    [
+     "男",
+     "どうぞ。遠慮には及びません。",
+     "请。不必客气。",
+     "Please do. No need to hold back."
+    ],
+    [
+     "",
+     "飴が溶けるのを待って、全員が匙を口に運んだ。沈黙。一人がむせ、一人が天を仰いだ。主人が、震える声で言った。",
+     "等糖化开，所有人都把勺子送进嘴里。一片沉默。一个人呛住了，一个人仰面朝天。主人声音颤抖地说：",
+     "When the sweets had melted, everyone raised a spoon to their lips. Silence. One of them choked, one gazed up to heaven. In a trembling voice the hut keeper spoke."
+    ],
+    [
+     "男",
+     "……まずい。これだ。これですよ！",
+     "……难吃。就是它。就是这个味！",
+     "… It's awful. This is it. This is the one!"
+    ],
+    [
+     "",
+     "歓声が上がった。いつもなら、話の終わりに十秒の静けさを録る。この日は、録れなかった。誰ひとり、黙っていられなかったのである。",
+     "欢呼声响了起来。平时我会在谈话最后录十秒的寂静。这天没录成，因为没有一个人安静得下来。",
+     "A cheer went up. At the end of a talk I always record ten seconds of silence. That day I couldn't. Not one of them was able to keep quiet."
+    ]
+   ],
+   "q": [
+    {
+     "q": "主人が「うまい」のに困っているのは、なぜか。",
+     "o": [
+      "食べる人が増えて、鍋が足りなくなるから",
+      "山小屋の料理だと、信じてもらえないから",
+      "十年前の、ひどい味を再現したいから",
+      "材料の値段が、年々高くなっているから"
+     ],
+     "a": 3,
+     "x": "「あの味を、もう一度と思いまして」。那时的味道是「まずいといったらなかった」。",
+     "xe": "「あの味を、もう一度と思いまして」, and that taste was 「まずいといったらなかった」."
+    },
+    {
+     "q": "あの味に近づいたのは、何をしたからか。",
+     "o": [
+      "魚屋が、さばの臭みを抜くのをやめたから",
+      "「私」が持っていた飴を、鍋に入れたから",
+      "材料と分量を、十年前と同じにしたから",
+      "小屋の奥さんが、隠し味を加えたから"
+     ],
+     "a": 2,
+     "x": "放了「薄荷のきつい」润喉糖之后，主人才说「これだ」。材料和分量每年都一样，却一直做不出来。",
+     "xe": "Only after the menthol sweets went in did he say 「これだ」. The ingredients and amounts were the same every year, without success."
+    }
+   ],
+   "v": [
+    [
+     "ふもと",
+     "ふもと",
+     "ふもと",
+     "山脚",
+     "the foot of a mountain"
+    ],
+    [
+     "営む",
+     "営む",
+     "いとなむ",
+     "经营",
+     "to run (a business)"
+    ],
+    [
+     "吹雪",
+     "吹雪",
+     "ふぶき",
+     "暴风雪",
+     "blizzard"
+    ],
+    [
+     "閉じ込められ",
+     "閉じ込める",
+     "とじこめる",
+     "困住，关在里面",
+     "to shut in"
+    ],
+    [
+     "心もとない",
+     "心もとない",
+     "こころもとない",
+     "不太够，让人不放心",
+     "uncertain, not quite enough"
+    ],
+    [
+     "臭み",
+     "臭み",
+     "くさみ",
+     "腥味",
+     "a (fishy) smell"
+    ],
+    [
+     "隠し味",
+     "隠し味",
+     "かくしあじ",
+     "提味的秘方",
+     "a hidden seasoning"
+    ],
+    [
+     "薄荷",
+     "薄荷",
+     "はっか",
+     "薄荷",
+     "mint, menthol"
+    ],
+    [
+     "むせ",
+     "むせる",
+     "むせる",
+     "呛",
+     "to choke"
+    ],
+    [
+     "天を仰いだ",
+     "天を仰ぐ",
+     "てんをあおぐ",
+     "仰面朝天",
+     "to look up to heaven"
+    ]
+   ],
+   "g": [
+    [
+     "〜といったらない",
+     "lesson87#3",
+     "「まずいといったらなかった」＝难吃得没法形容。",
+     "「まずいといったらなかった」: indescribably bad."
+    ],
+    [
+     "〜には及ばない",
+     "lesson85#3",
+     "「遠慮には及びません」＝不必客气。",
+     "「遠慮には及びません」: there is no need to hold back."
+    ],
+    [
+     "〜たびに",
+     "lesson50#5",
+     "「『まずい』と言うたびに」＝每次说「难吃」都。",
+     "「言うたびに」: every time someone says it."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{山小屋|やまごや}の{主人|しゅじん}"
+   }
+  }
+ ]
+}

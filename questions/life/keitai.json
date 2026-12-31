@@ -1,0 +1,1159 @@
+{
+ "slug": "keitai",
+ "ja": "スマホが{動|うご}かない",
+ "zh": "手机坏了",
+ "en": "The phone won't work",
+ "nz": "手机快没电，说「充電がない」；完全没电了，说「電池が切れた」。",
+ "ne": "When your phone is running low you say 「充電がない」; when it is dead, 「電池が切れた」.",
+ "pic": "A smartphone with a dark cracked screen on a wooden table, a tangled white cable, a paper notebook and a pencil, an old red telephone in the background",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "スマホの {朝|あさ}ご{飯|はん}",
+   "tz": "手机的早饭",
+   "te": "Breakfast for a phone",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{昨日|きのう}の {夜|よる}、けんさんの スマホが ラーメンの {中|なか}に {落|お}ちました。{月曜日|げつようび}の {朝|あさ}、リンさんが けんさんの {部屋|へや}に {来|き}ました。",
+     "昨天晚上，阿健的手机掉进了拉面里。星期一早上，小琳来到阿健的房间。",
+     "Last night Ken's phone fell into his ramen. On Monday morning Lin came to his room."
+    ],
+    [
+     "女",
+     "おはようございます。スマホは どうですか。",
+     "早上好。手机怎么样了？",
+     "Good morning. How's the phone?"
+    ],
+    [
+     "男",
+     "{昨日|きのう}から お{米|こめ}の {中|なか}です。「お{米|こめ}は {水|みず}を {取|と}ります」と ネットで {見|み}ました。……あ、つきました！",
+     "从昨天开始一直埋在米里，因为网上写着「米能吸水」。……啊，亮了！",
+     "It's been in the rice since yesterday. I read on the internet, \"Rice takes the water out.\" … Oh, it's on!"
+    ],
+    [
+     "女",
+     "よかったですね！ でも、お{米|こめ}は {大丈夫|だいじょうぶ}ですか。",
+     "太好了！不过，放在米里没关系吗？",
+     "That's great! But is rice all right for a phone?"
+    ],
+    [
+     "男",
+     "あれ？ {充電|じゅうでん}が できません。ケーブルが {入|はい}りません。ラーメンで {壊|こわ}れましたね……。{新|あたら}しい スマホは {高|たか}いです。",
+     "咦？充不了电。线插不进去。被拉面弄坏了……新手机好贵。",
+     "Huh? I can't charge it. The cable won't go in. The ramen broke it … And a new phone is expensive."
+    ],
+    [
+     "",
+     "リンさんは {小|ちい}さい ライトで、スマホの {穴|あな}の {中|なか}を {見|み}ました。",
+     "小琳用小手电照着看了看手机的插孔。",
+     "With a small light Lin looked into the hole in the phone."
+    ],
+    [
+     "女",
+     "{中|なか}に {何|なに}か ありますよ。",
+     "里面有东西。",
+     "There's something in there."
+    ],
+    [
+     "男",
+     "ラーメンですか。",
+     "是拉面吗？",
+     "Is it ramen?"
+    ],
+    [
+     "女",
+     "いいえ。{小|ちい}さくて、{白|しろ}いです。……お{米|こめ}です。",
+     "不是。小小的，白白的。……是米。",
+     "No. It's small and white. … It's rice."
+    ],
+    [
+     "",
+     "リンさんは お{米|こめ}を {出|だ}しました。ケーブルが {入|はい}りました。",
+     "小琳把米粒弄了出来。线插进去了。",
+     "Lin got the grain of rice out. The cable went in."
+    ],
+    [
+     "男",
+     "よかった！ リンさん、ありがとうございます！ もう お{米|こめ}に {入|い}れません。",
+     "太好了！小琳，谢谢你！我再也不把手机放进米里了。",
+     "Hooray! Thank you, Lin! I'll never put a phone in rice again."
+    ],
+    [
+     "女",
+     "けんさん。スマホは もう {朝|あさ}ご{飯|はん}を {食|た}べましたね。",
+     "阿健，手机已经吃过早饭了呢。",
+     "Ken, your phone has had its breakfast already."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは どうして スマホを お{米|こめ}の {中|なか}に {入|い}れましたか。",
+     "o": [
+      "スマホを きれいに したかったですから",
+      "お{母|かあ}さんが そう {言|い}いましたから",
+      "スマホの {水|みず}を {取|と}りたかったですから",
+      "いい においに したかったですから"
+     ],
+     "a": 3,
+     "x": "「お米は水を取ります」：手机掉进拉面里湿了，他照网上说的做了。（其实手机厂家不建议放进米里，米粒会卡进插孔，就像这个故事里一样。）",
+     "xe": "「お米は水を取ります」: it was wet from the ramen, and he did what the internet said. (Phone makers advise against rice: a grain may get stuck, just as it does here.)"
+    },
+    {
+     "q": "{充電|じゅうでん}が できませんでした。どうしてですか。",
+     "o": [
+      "{穴|あな}に お{米|こめ}が ありましたから",
+      "ラーメンで {壊|こわ}れましたから",
+      "ケーブルが {古|ふる}かったですから",
+      "{電話|でんわ}を たくさん しましたから"
+     ],
+     "a": 1,
+     "x": "「小さくて、白いです。……お米です」。拿出米粒以后「ケーブルが入りました」，并不是被拉面弄坏的。",
+     "xe": "「小さくて、白いです。……お米です」. Once the grain was out, 「ケーブルが入りました」; the ramen hadn't broken it."
+    }
+   ],
+   "v": [
+    [
+     "落ちました",
+     "落ちる",
+     "おちる",
+     "掉下",
+     "to fall"
+    ],
+    [
+     "お米",
+     "お米",
+     "おこめ",
+     "大米",
+     "rice (uncooked)"
+    ],
+    [
+     "充電",
+     "充電",
+     "じゅうでん",
+     "充电",
+     "charging"
+    ],
+    [
+     "壊れました",
+     "壊れる",
+     "こわれる",
+     "坏",
+     "to break"
+    ],
+    [
+     "高い",
+     "高い",
+     "たかい",
+     "贵；高",
+     "expensive; high"
+    ],
+    [
+     "穴",
+     "穴",
+     "あな",
+     "洞，孔",
+     "hole"
+    ],
+    [
+     "白い",
+     "白い",
+     "しろい",
+     "白",
+     "white"
+    ],
+    [
+     "朝ご飯",
+     "朝ご飯",
+     "あさごはん",
+     "早饭",
+     "breakfast"
+    ]
+   ],
+   "g": [
+    [
+     "疑问词 + か",
+     "lesson16#1",
+     "「中に何かありますよ」＝里面有什么东西。「何か」是不知道具体是什么的「某物」。",
+     "「何かあります」: there's something there."
+    ],
+    [
+     "い形容词（て形）",
+     "lesson08#1",
+     "「小さくて、白いです」＝又小又白。「小さい」变成「小さくて」连起来。",
+     "「小さくて、白いです」: small and white. 小さい becomes 小さくて to join the two."
+    ],
+    [
+     "で（原因）",
+     "lesson02#3",
+     "「ラーメンで壊れました」＝因为拉面坏掉了。「で」在这里表示原因。",
+     "「ラーメンで壊れました」: it broke because of the ramen. で gives the cause."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{覚|おぼ}えている{番号|ばんごう}",
+   "tz": "记得的号码",
+   "te": "The Number She Remembers",
+   "s": [
+    [
+     "",
+     "{月曜日|げつようび}の{夕方|ゆうがた}、{駅|えき}を{出|で}ると、{雨|あめ}が{降|ふ}っていました。さくらさんは、{傘|かさ}を{持|も}っていません。スマホも、{電池|でんち}が{切|き}れて{動|うご}きません。{駅|えき}の{隅|すみ}に、{緑|みどり}の{公衆電話|こうしゅうでんわ}がありました。",
+     "星期一傍晚，小樱走出车站，外面下着雨。她没带伞，手机也没电了。车站角落里，有一部绿色的公用电话。",
+     "It was raining when Sakura came out of the station on Monday evening. She had no umbrella, and her phone battery was dead. In a corner of the station stood a green public phone."
+    ],
+    [
+     "女",
+     "お{父|とう}さんの{番号|ばんごう}……ゼロ、{八|はち}、ゼロ……だめだ。{覚|おぼ}えてない。",
+     "爸爸的号码……零、八、零……不行，记不得。",
+     "Dad's number... zero, eight, zero... It's no use. I don't remember."
+    ],
+    [
+     "",
+     "さくらさんが{覚|おぼ}えている{番号|ばんごう}は、{一|ひと}つだけでした。{昔|むかし}、{何度|なんど}もかけた、おばあちゃんの{家|いえ}です。{今|いま}は、{誰|だれ}も{住|す}んでいません。でも、{指|ゆび}が{動|うご}きました。",
+     "小樱记得的号码只有一个，就是小时候打过无数次的奶奶家的号码。那里现在没有人住。可是，手指自己动了起来。",
+     "There was only one number she remembered: her grandmother's, which she had called so often as a child. Nobody lived there now. But her finger moved."
+    ],
+    [
+     "男",
+     "はい、もしもし。",
+     "喂，你好。",
+     "Hello?"
+    ],
+    [
+     "女",
+     "えっ！ ……どなたですか。",
+     "啊！……请问您是哪位？",
+     "Oh! ...Who is this?"
+    ],
+    [
+     "男",
+     "そちらこそ、どなたですか。……あれ、さくら？",
+     "您才是哪位呢……咦，小樱？",
+     "Who are you?... Wait, Sakura?"
+    ],
+    [
+     "女",
+     "お{父|とう}さん！ どうして、そこにいるの？",
+     "爸！你怎么在那儿？",
+     "Dad! What are you doing there?"
+    ],
+    [
+     "男",
+     "{大|おお}きい{鍋|なべ}を{取|と}りに{来|き}たんだ。うちのは、{小|ちい}さすぎるから。",
+     "我来拿大锅。家里的太小了。",
+     "I came to get the big pot. Ours is too small."
+    ],
+    [
+     "女",
+     "{電話|でんわ}、まだつながるんだね。",
+     "这电话还能打通啊。",
+     "So the phone still works."
+    ],
+    [
+     "男",
+     "うん。{止|と}めようと{思|おも}いながら、{三年|さんねん}たっちゃった。……どうして、スマホにかけないの？",
+     "嗯。老想着要停掉，一晃就三年了……你怎么不打我手机？",
+     "Yes. I keep meaning to stop it, and three years have gone by... Why didn't you call my mobile?"
+    ],
+    [
+     "女",
+     "{電池|でんち}が{切|き}れたの。{番号|ばんごう}も、{覚|おぼ}えてなくて。",
+     "没电了。号码我也记不得。",
+     "My battery's dead. And I don't remember the number."
+    ],
+    [
+     "男",
+     "ここの{番号|ばんごう}は、{覚|おぼ}えているのに？",
+     "这里的号码你倒记得？",
+     "But you remember this one?"
+    ],
+    [
+     "女",
+     "……うん。ここだけ。",
+     "……嗯。只记得这个。",
+     "...Yes. Only this one."
+    ],
+    [
+     "",
+     "しばらく、{雨|あめ}の{音|おと}だけが{聞|き}こえました。",
+     "好一会儿，只听得见雨声。",
+     "For a while there was only the sound of the rain."
+    ],
+    [
+     "男",
+     "じゃあ、{電話|でんわ}は、このままにしておこう。……{今|いま}から{迎|むか}えに{行|い}くよ。",
+     "那，电话就这么留着吧……我现在来接你。",
+     "Then let's leave the phone as it is... I'll come and pick you up now."
+    ],
+    [
+     "女",
+     "ありがとう。あ、お{父|とう}さんの{番号|ばんごう}も{教|おし}えて。{今度|こんど}は、{覚|おぼ}えるから。",
+     "谢谢。啊，把你的号码也告诉我。这回我会记住的。",
+     "Thanks. Oh, tell me your number too. I'll learn it this time."
+    ],
+    [
+     "男",
+     "いいよ。ゼロ、{八|はち}、ゼロ……あれ？ {何番|なんばん}だったかな。",
+     "好啊。零、八、零……咦？是多少来着？",
+     "Sure. Zero, eight, zero... Huh? What was it?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうしておばあちゃんの{家|いえ}にいましたか。",
+     "o": [
+      "さくらさんの{電話|でんわ}を{待|ま}っていたから",
+      "{大|おお}きい{鍋|なべ}が{必要|ひつよう}だったから",
+      "{傘|かさ}を{取|と}りに{行|い}ったから",
+      "{電話|でんわ}を{止|と}めに{行|い}ったから"
+     ],
+     "a": 2,
+     "x": "「大きい鍋を取りに来たんだ」。小樱会打来，他完全没想到。",
+     "xe": "「大きい鍋を取りに来たんだ」. He had no idea that Sakura would call."
+    },
+    {
+     "q": "おばあちゃんの{家|いえ}の{電話|でんわ}は、これからどうなりますか。",
+     "o": [
+      "{新|あたら}しい{番号|ばんごう}に{変|か}わる",
+      "{雨|あめ}の{日|ひ}だけ{使|つか}う",
+      "{止|と}めないで、{残|のこ}しておく",
+      "さくらさんの{家|いえ}に{持|も}っていく"
+     ],
+     "a": 3,
+     "x": "「電話は、このままにしておこう」：本来想停掉，听到小樱只记得这个号码，就决定留着。",
+     "xe": "「電話は、このままにしておこう」: he had meant to stop it, but he keeps it when he hears that it's the only number she knows."
+    }
+   ],
+   "v": [
+    [
+     "番号",
+     "番号",
+     "ばんごう",
+     "号码",
+     "number"
+    ],
+    [
+     "覚えて",
+     "覚える",
+     "おぼえる",
+     "记住",
+     "to remember, to learn by heart"
+    ],
+    [
+     "傘",
+     "傘",
+     "かさ",
+     "伞",
+     "umbrella"
+    ],
+    [
+     "電池が切れて",
+     "電池が切れる",
+     "でんちがきれる",
+     "没电",
+     "the battery runs out"
+    ],
+    [
+     "隅",
+     "隅",
+     "すみ",
+     "角落",
+     "corner"
+    ],
+    [
+     "公衆電話",
+     "公衆電話",
+     "こうしゅうでんわ",
+     "公用电话",
+     "public phone"
+    ],
+    [
+     "つながる",
+     "つながる",
+     "つながる",
+     "接通",
+     "to get through, to be connected"
+    ],
+    [
+     "迎えに",
+     "迎える",
+     "むかえる",
+     "迎接，接",
+     "to pick up, to meet"
+    ],
+    [
+     "教えて",
+     "教える",
+     "おしえる",
+     "告诉，教",
+     "to tell, to teach"
+    ]
+   ],
+   "g": [
+    [
+     "〜すぎる",
+     "lesson31#1",
+     "「小さすぎるから」＝因为太小了。形容词去掉「い」再加「すぎる」。",
+     "「小さすぎる」: too small. Drop い and add すぎる."
+    ],
+    [
+     "〜のに",
+     "lesson15#4",
+     "「ここの番号は、覚えているのに？」＝这里的号码明明记得？",
+     "「覚えているのに？」: although you remember this one?"
+    ],
+    [
+     "〜だけ",
+     "lesson17#6",
+     "「一つだけ」「ここだけ」＝只有一个，只有这里。",
+     "「一つだけ」, 「ここだけ」: only one, only this one."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{柱|はしら}の{向|む}こう{側|がわ}",
+   "tz": "柱子的另一边",
+   "te": "The other side of the pillar",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{昨日|きのう}、{美咲|みさき}さんのスマホが{壊|こわ}れた。それで{二人|ふたり}は、{昔|むかし}の{人|ひと}のように、{時間|じかん}と{場所|ばしょ}だけを{決|き}めて{会|あ}うことにした。{月曜日|げつようび}の{六時|ろくじ}、{駅前|えきまえ}の{時計|とけい}の{柱|はしら}のところ。そして{今|いま}は、{六時半|ろくじはん}だ。",
+     "昨天，美咲的手机坏了。于是两人决定像从前的人那样，只约好时间和地点见面：星期一六点，车站前的钟柱旁。而现在，已经六点半了。",
+     "The day before, Misaki's phone had broken. So the two of them decided to meet as people used to, fixing only a time and a place: Monday, six o'clock, by the clock pillar in front of the station. And now it was half past six."
+    ],
+    [
+     "女",
+     "{遅|おそ}いよ。{六時|ろくじ}って{言|い}ったよね。",
+     "太慢了。说好六点的吧。",
+     "You're late. We said six."
+    ],
+    [
+     "男",
+     "{僕|ぼく}は{六時|ろくじ}からいたよ！ {美咲|みさき}こそ、どこにいたの？",
+     "我六点就在了！你才是，跑哪儿去了？",
+     "I've been here since six! Where were you?"
+    ],
+    [
+     "女",
+     "ここ。{五時|ごじ}{五十五分|ごじゅうごふん}から。",
+     "这儿。五点五十五分就在了。",
+     "Here. Since five to six."
+    ],
+    [
+     "男",
+     "ここって、どこ？",
+     "「这儿」是哪儿？",
+     "Where's \"here\"?"
+    ],
+    [
+     "女",
+     "この{柱|はしら}の、こっち{側|がわ}。",
+     "这根柱子的，这一边。",
+     "This side of the pillar."
+    ],
+    [
+     "男",
+     "……{僕|ぼく}は、そっち{側|がわ}。",
+     "……我在那一边。",
+     "… I was on that side."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{太|ふと}い{柱|はしら}を{見上|みあ}げた。ぐるっと{回|まわ}っても、{十歩|じゅっぽ}もかからない。",
+     "两人抬头看了看粗粗的柱子。绕一圈也用不了十步。",
+     "They looked up at the thick pillar. Walking all the way round it would take less than ten steps."
+    ],
+    [
+     "女",
+     "つまり、{三十分間|さんじゅっぷんかん}、{背中|せなか}を{合|あ}わせて{立|た}っていたわけだね。",
+     "也就是说，我们背对背站了三十分钟。",
+     "In other words, we stood back to back for thirty minutes."
+    ],
+    [
+     "男",
+     "どうして、こっちを{見|み}に{来|こ}なかったの？",
+     "你怎么不过来这边看看？",
+     "Why didn't you come and look round this side?"
+    ],
+    [
+     "女",
+     "{動|うご}いたら、{会|あ}えなくなると{思|おも}って。{健太|けんた}は？",
+     "我怕一动就见不着了。你呢？",
+     "I thought that if I moved, we'd miss each other. What about you?"
+    ],
+    [
+     "男",
+     "{僕|ぼく}も、{同|おな}じことを{考|かんが}えてた。",
+     "我也是这么想的。",
+     "I was thinking the same thing."
+    ],
+    [
+     "女",
+     "{昔|むかし}の{人|ひと}は、よく{会|あ}えたね。",
+     "从前的人，居然还能见上面。",
+     "It's a wonder people ever met in the old days."
+    ],
+    [
+     "男",
+     "きっと、もっと{細|ほそ}い{柱|はしら}で{待|ま}ってたんだよ。",
+     "他们一定是在更细的柱子旁边等的。",
+     "They must have waited by thinner pillars."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{温|あたた}かい{飲|の}み{物|もの}を{買|か}って、{駅|えき}の{中|なか}のベンチに{座|すわ}った。",
+     "两人买了热饮，坐到车站里的长椅上。",
+     "They bought hot drinks and sat down on a bench inside the station."
+    ],
+    [
+     "女",
+     "{待|ま}っている{間|あいだ}、{何|なに}をしてたの？",
+     "等的时候，你在干什么？",
+     "What did you do while you were waiting?"
+    ],
+    [
+     "男",
+     "{心配|しんぱい}してたよ。{事故|じこ}にあったのかもしれないと{思|おも}って、{何度|なんど}も{電話|でんわ}した。",
+     "担心你啊。我想你会不会出了事故，打了好多次电话。",
+     "I was worried. I thought you might have had an accident, so I phoned again and again."
+    ],
+    [
+     "女",
+     "だれに？",
+     "打给谁？",
+     "Who?"
+    ],
+    [
+     "男",
+     "もちろん、{美咲|みさき}に。",
+     "当然是打给你。",
+     "You, of course."
+    ],
+    [
+     "女",
+     "{私|わたし}のスマホ、{壊|こわ}れてるよね。",
+     "我的手机，坏了吧。",
+     "My phone is broken, isn't it?"
+    ],
+    [
+     "男",
+     "……うん。{十二回|じゅうにかい}かけた。{留守番|るすばん}{電話|でんわ}にも、{入|い}れておいた。",
+     "……嗯。打了十二次。还留了言。",
+     "… Yes. I rang twelve times. I left messages too."
+    ],
+    [
+     "女",
+     "じゃあ、{直|なお}ったら、{全部|ぜんぶ}{聞|き}くね。",
+     "那等修好了，我全部听一遍。",
+     "Then I'll listen to them all when it's repaired."
+    ],
+    [
+     "男",
+     "あ、{十回|じゅっかい}{目|め}からは、{聞|き}かなくてもいいよ。",
+     "啊，从第十条开始，不听也行。",
+     "Oh, you needn't listen from number ten on."
+    ],
+    [
+     "女",
+     "どうして？",
+     "为什么？",
+     "Why not?"
+    ],
+    [
+     "男",
+     "……ちょっと、{泣|な}いてるから。",
+     "……因为，有点哭了。",
+     "… I'm crying a little."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{二人|ふたり}は、どうして{三十分|さんじゅっぷん}も{会|あ}えなかったのですか。",
+     "o": [
+      "{健太|けんた}さんが、{三十分|さんじゅっぷん}{遅|おく}れて{来|き}たから",
+      "{美咲|みさき}さんが、{違|ちが}う{駅|えき}で{待|ま}っていたから",
+      "{同|おな}じ{柱|はしら}の{反対|はんたい}{側|がわ}に{立|た}っていたから",
+      "{二人|ふたり}とも、{時間|じかん}を{間違|まちが}えていたから"
+     ],
+     "a": 3,
+     "x": "「この柱の、こっち側」「僕は、そっち側」。两人六点前后都已经到了。",
+     "xe": "「この柱の、こっち側」「僕は、そっち側」. Both were there by six."
+    },
+    {
+     "q": "{健太|けんた}さんは、{待|ま}っている{間|あいだ}、{何|なに}をしましたか。",
+     "o": [
+      "{壊|こわ}れたスマホに、{何度|なんど}も{電話|でんわ}した",
+      "{柱|はしら}の{周|まわ}りを、ぐるっと{回|まわ}ってみた",
+      "{温|あたた}かい{飲|の}み{物|もの}を、{二人分|ふたりぶん}{買|か}った",
+      "{美咲|みさき}さんのスマホを、{直|なお}しに{行|い}った"
+     ],
+     "a": 1,
+     "x": "「十二回かけた」，打的正是美咲坏掉的手机。两人都没绕过去看，饮料是见面以后买的。",
+     "xe": "「十二回かけた」: to Misaki's broken phone. Neither of them walked round, and the drinks came after they met."
+    }
+   ],
+   "v": [
+    [
+     "柱",
+     "柱",
+     "はしら",
+     "柱子",
+     "pillar"
+    ],
+    [
+     "側",
+     "側",
+     "がわ",
+     "（某一）侧，边",
+     "side"
+    ],
+    [
+     "見上げた",
+     "見上げる",
+     "みあげる",
+     "抬头看",
+     "to look up at"
+    ],
+    [
+     "ぐるっと",
+     "ぐるっと",
+     "ぐるっと",
+     "绕一圈",
+     "all the way round"
+    ],
+    [
+     "背中",
+     "背中",
+     "せなか",
+     "后背",
+     "back"
+    ],
+    [
+     "細い",
+     "細い",
+     "ほそい",
+     "细",
+     "thin"
+    ],
+    [
+     "事故",
+     "事故",
+     "じこ",
+     "事故",
+     "accident"
+    ],
+    [
+     "直ったら",
+     "直る",
+     "なおる",
+     "修好",
+     "to be repaired"
+    ],
+    [
+     "泣いてる",
+     "泣く",
+     "なく",
+     "哭",
+     "to cry"
+    ]
+   ],
+   "g": [
+    [
+     "〜わけだ",
+     "lesson26#1",
+     "「立っていたわけだね」＝也就是说，我们一直站着。从事实得出的结论。",
+     "「立っていたわけだね」: so that means we were standing there. A conclusion from the facts."
+    ],
+    [
+     "〜こそ",
+     "lesson52#2",
+     "「美咲こそ、どこにいたの？」＝该问的是你：你在哪儿？",
+     "「美咲こそ、どこにいたの？」: you are the one who should explain."
+    ],
+    [
+     "〜ことにする",
+     "lesson22#1",
+     "「会うことにした」＝（两人自己）决定这样见面。",
+     "「会うことにした」: they decided to meet that way."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "鳴らない電話",
+   "tz": "不响的电话",
+   "te": "The phone that wouldn't ring",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{店員|てんいん}"
+   },
+   "s": [
+    [
+     "女",
+     "この電話、壊れています。まったく鳴らないんです。",
+     "这个手机坏了，完全不响。",
+     "This phone is broken. It doesn't ring at all."
+    ],
+    [
+     "",
+     "月曜日の昼休み、携帯電話の店。陳さんは、三日間、怖くて画面も{開|ひら}けないまま握りしめていたスマホを、そっとカウンターに置いた。",
+     "星期一午休，手机店里。小陈把攥了三天、怕得连屏幕都不敢打开的手机，轻轻放在了柜台上。",
+     "Monday lunch break, in a mobile phone shop. Ms. Chen laid on the counter the phone she had been clutching for three days, too afraid even to open the screen."
+    ],
+    [
+     "男",
+     "拝見いたします。いつごろから、鳴らなくなりましたか。",
+     "我看一下。大概从什么时候开始不响的？",
+     "Let me take a look. When did it stop ringing?"
+    ],
+    [
+     "女",
+     "金曜日です。「会議の結果が出たら、すぐ電話する」と課長に言われたのに、それきり、何も。しかも課長は、今日から出張で。",
+     "星期五。科长说「会议有结果就马上给你打电话」，可从那以后就没了音信。而且科长今天起出差了。",
+     "On Friday. My section chief said, \"I'll call you as soon as we have the result of the meeting\", and since then, nothing. And from today he's away on business."
+    ],
+    [
+     "男",
+     "それは、ご心配ですね。",
+     "那真让人担心。",
+     "That must be worrying."
+    ],
+    [
+     "女",
+     "言いにくい結果だから、かけてこないのかもしれません。でも、電話さえ直れば、いい知らせが入っているような気がして。",
+     "也许是结果不好开口，所以才不打来。可我又觉得，只要手机修好了，里面就会有好消息。",
+     "Perhaps he hasn't rung because it's hard to tell me. But I can't help feeling that if only the phone were mended, there'd be good news in it."
+    ],
+    [
+     "男",
+     "……お客様。誠に申し上げにくいのですが。",
+     "……这位顾客，实在难以启齿……",
+     "… Madam. This is really very hard to say."
+    ],
+    [
+     "女",
+     "直らないんですか。",
+     "修不好了吗？",
+     "It can't be mended?"
+    ],
+    [
+     "男",
+     "いえ、壊れておりません。音も通知も止める設定になっております。金曜日の、朝九時二十八分から。",
+     "不，没有坏。是设成了关闭声音和通知的模式，从星期五早上九点二十八分开始。",
+     "No, it isn't broken. It's set to stop all sounds and notifications. Since twenty-eight minutes past nine on Friday morning."
+    ],
+    [
+     "女",
+     "九時二十八分……。発表の、直前です。自分で、しました。",
+     "九点二十八分……。就在发表前一刻，是我自己设的。",
+     "Nine twenty-eight … Just before my presentation. I did it myself."
+    ],
+    [
+     "男",
+     "では、元に戻しますね。",
+     "那我给您改回来。",
+     "I'll set it back, then."
+    ],
+    [
+     "",
+     "店員が画面に触れると、たまっていた知らせが一度に現れた。着信、課長、七件。伝言、課長、三件。",
+     "店员一碰屏幕，积攒的通知一下子全冒了出来。未接来电，科长，七个。留言，科长，三条。",
+     "He touched the screen, and everything that had been waiting appeared at once. Missed calls, section chief, seven. Voice messages, section chief, three."
+    ],
+    [
+     "男",
+     "ずいぶん、おかけになっていますね。",
+     "他打了好多次啊。",
+     "He's been ringing you quite a lot."
+    ],
+    [
+     "女",
+     "聞きます。……ここで聞いても、いいですか。",
+     "我听一下。……可以在这儿听吗？",
+     "I'm going to listen. … May I do it here?"
+    ],
+    [
+     "男",
+     "どうぞ。私まで、緊張してまいりました。",
+     "请。连我都紧张起来了。",
+     "Please do. I'm getting nervous myself."
+    ],
+    [
+     "",
+     "陳さんは、スマホを耳に当て、目を閉じた。そして次の瞬間、店じゅうに響く声で叫んだ。",
+     "小陈把手机贴到耳边，闭上了眼睛。下一秒，她喊出了响彻全店的一声。",
+     "Ms. Chen held the phone to her ear and closed her eyes. The next moment she gave a shout that rang through the whole shop."
+    ],
+    [
+     "女",
+     "通りました！ 通りました！",
+     "通过了！通过了！",
+     "It's been approved! It's been approved!"
+    ],
+    [
+     "男",
+     "え？ まだ、何もお申し込みいただいておりませんが。",
+     "啊？您还什么都没申请呢。",
+     "Pardon? You haven't applied for anything yet."
+    ],
+    [
+     "",
+     "分割払いの審査に通ったのだと、店の誰もが思ったらしい。奥から「おめでとうございます！」と声が飛び、隣の客まで手をたたいた。",
+     "店里的人似乎都以为是分期付款的审核通过了。里面有人喊「恭喜您！」，连旁边的顾客都鼓起掌来。",
+     "Everyone in the shop seemed to think she had passed the credit check for paying in instalments. \"Congratulations!\" came a voice from the back, and even the customer next to her clapped."
+    ],
+    [
+     "女",
+     "ありがとうございます！ 土鍋です！ 一人で食べる、土鍋なんです！",
+     "谢谢！是砂锅！一个人吃的砂锅！",
+     "Thank you! It's a pot! It's an earthenware pot for eating by yourself!"
+    ],
+    [
+     "男",
+     "土鍋を、分割で……。それで、残りの伝言は、お聞きにならなくてよろしいんですか。",
+     "砂锅，分期付款……。那，剩下的留言，您不听吗？",
+     "A pot, in instalments … And the other messages? Won't you listen to them?"
+    ],
+    [
+     "女",
+     "あ、はい。……「陳さん、頼むから出てくれ。何か、怒ってるのか」。",
+     "啊，听。……「小陈，求你接电话吧。你是在生什么气吗？」",
+     "Oh, yes. … \"Ms. Chen, please, pick up. Are you angry about something?\""
+    ],
+    [
+     "男",
+     "……お客様。それは、当店では直せません。",
+     "……这位顾客，这个本店可修不了。",
+     "… Madam. That is something we can't mend here."
+    ]
+   ],
+   "q": [
+    {
+     "q": "電話が鳴らなかった本当の原因は、何か。",
+     "o": [
+      "三日前に落として、壊れていたから",
+      "課長が、電話をかけていなかったから",
+      "陳さんが、音の鳴らない設定にしたから",
+      "料金の支払いが、遅れていたから"
+     ],
+     "a": 3,
+     "x": "「音も通知も止める設定になっております」「自分で、しました」。科长其实打了七次。",
+     "xe": "「音も通知も止める設定になっております」 … 「自分で、しました」. The section chief had in fact rung seven times."
+    },
+    {
+     "q": "店の人たちが「おめでとうございます」と言ったのは、なぜか。",
+     "o": [
+      "支払いの審査に通ったと、勘違いしたから",
+      "電話が無事に直ったと聞いたから",
+      "土鍋の企画が決まったと知ったから",
+      "陳さんが、新しい電話を買ったから"
+     ],
+     "a": 1,
+     "x": "「分割払いの審査に通ったのだと、店の誰もが思ったらしい」。其实通过的是她的企划。",
+     "xe": "「分割払いの審査に通ったのだと、店の誰もが思ったらしい」. What had really been approved was her project."
+    }
+   ],
+   "v": [
+    [
+     "握りしめて",
+     "握りしめる",
+     "にぎりしめる",
+     "紧握，攥住",
+     "clutch"
+    ],
+    [
+     "出張",
+     "出張",
+     "しゅっちょう",
+     "出差",
+     "business trip"
+    ],
+    [
+     "誠に",
+     "誠に",
+     "まことに",
+     "实在，诚然（郑重）",
+     "truly (formal)"
+    ],
+    [
+     "通知",
+     "通知",
+     "つうち",
+     "通知",
+     "notification"
+    ],
+    [
+     "設定",
+     "設定",
+     "せってい",
+     "设置",
+     "setting"
+    ],
+    [
+     "通りました",
+     "通る",
+     "とおる",
+     "（提案、审查）通过",
+     "be approved, pass"
+    ],
+    [
+     "分割払い",
+     "分割払い",
+     "ぶんかつばらい",
+     "分期付款",
+     "payment in instalments"
+    ],
+    [
+     "審査",
+     "審査",
+     "しんさ",
+     "审核",
+     "screening, check"
+    ]
+   ],
+   "g": [
+    [
+     "〜さえ〜ば",
+     "lesson40#4",
+     "「電話さえ直れば」＝只要手机修好。",
+     "「電話さえ直れば」: if only the phone were mended."
+    ],
+    [
+     "〜ような気がする",
+     "lesson55#4",
+     "「入っているような気がして」＝总觉得里面有。",
+     "「入っているような気がして」: I have a feeling it's there."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "異常なし",
+   "tz": "无异常",
+   "te": "Nothing to report",
+   "s": [
+    [
+     "",
+     "公衆電話の点検を三十年続け、一昨年退職した男性の家を訪ねた。座卓の上に、買ったばかりの携帯電話が、叱られた子どものように伏せてある。",
+     "我拜访了一位检修了三十年公用电话、前年退休的男士。矮桌上，刚买的手机像挨了骂的孩子一样趴着。",
+     "I visited a man who had inspected public telephones for thirty years until he retired the year before last. On the low table his brand-new mobile lay face down, like a child who has been told off."
+    ],
+    [
+     "男",
+     "これが、妻に評判が悪くて。",
+     "这玩意儿，我老伴嫌弃得很。",
+     "My wife can't stand it."
+    ],
+    [
+     "女",
+     "奥さまに、ですか。",
+     "是您太太嫌弃？",
+     "Your wife can't?"
+    ],
+    [
+     "男",
+     "現役のころは、昼休みになると、その日いる町の電話ボックスから、うちにかけていたんです。十円玉一枚で、「異常なし」。向こうも「はい、異常なし」。三十年、それだけです。",
+     "上班那会儿，一到午休，我就从当天所在那个镇的电话亭往家里打。投一枚十日元，「无异常」。那头也说「好，无异常」。三十年，就这么一句。",
+     "When I was working, every lunch break I'd ring home from a phone box in whatever town I was in that day. One ten-yen coin. \"Nothing to report.\" And she'd say, \"Right, nothing to report.\" Thirty years of just that."
+    ],
+    [
+     "女",
+     "それだけで、足りたんですね。",
+     "这一句就够了。",
+     "And that was enough."
+    ],
+    [
+     "男",
+     "と、私は思っていました。ところが妻は、台所に居ながらにして、私の居場所を全部、当てていたんです。踏切が鳴れば隣町、波なら岬、チャイムなら坂の上の学校前。地図に印までつけて。",
+     "我是这么以为的。谁知我老伴人在厨房，却把我在哪儿全猜中了。有道口的铃声就是邻镇，有海浪声就是海角，有打铃声就是坡上的学校门口。还在地图上做了记号。",
+     "So I thought. But it turned out that without ever leaving the kitchen she had known exactly where I was. A level crossing meant the next town, waves meant the cape, a school bell meant the top of the hill. She even marked them on a map."
+    ],
+    [
+     "女",
+     "後ろの、音で。",
+     "凭背景声。",
+     "By the sounds behind you."
+    ],
+    [
+     "男",
+     "一度、午後の休みに、黙って釣り堀へ行きましてね。いつもの調子で「異常なし」とかけたら、ひと呼吸置いて、「で、何匹釣れたの」と。",
+     "有一次下午休假，我瞒着她去了钓鱼池。照老样子打电话说「无异常」，她顿了一下，说：「那，钓了几条？」",
+     "Once I had an afternoon off and went to a fishing pond without telling her. I rang as usual. \"Nothing to report.\" There was a pause. \"So how many have you caught?\""
+    ],
+    [
+     "女",
+     "……聞こえていたんですか。",
+     "……她听见了？",
+     "… She could hear?"
+    ],
+    [
+     "男",
+     "誰かが後ろで、「引いてる、引いてる！」と叫んでいたらしい。",
+     "好像有人在后面喊：「上钩了，上钩了！」",
+     "Apparently somebody behind me was shouting, \"You've got a bite! You've got a bite!\""
+    ],
+    [
+     "女",
+     "では、携帯電話が不評なのは。",
+     "那手机不受待见，是因为……",
+     "And so the mobile …"
+    ],
+    [
+     "男",
+     "最近のは、周りの雑音を消してくれるんだそうですね。私の声だけが、きれいに届く。「どこにいるのか、さっぱりわからない。気味が悪い」と、切られてしまいました。",
+     "听说现在的手机能消掉周围的杂音。只有我的声音清清楚楚地传过去。她说：「根本听不出你在哪儿，怪瘆人的。」就给挂了。",
+     "These new ones cut out the noise around you, I gather. Only my voice gets through, perfectly clear. \"I've no idea where you are. It's creepy,\" she said, and hung up."
+    ],
+    [
+     "女",
+     "……それで、伏せてあるんですね。",
+     "……所以才扣着放。",
+     "… Hence face down."
+    ],
+    [
+     "男",
+     "ええ。今は散歩がてら、駅前まで行ってかけています。あそこに一つ、まだ残っているんで。",
+     "是啊。现在我趁散步走到车站前去打。那儿还剩一个电话亭。",
+     "Yes. These days I take a walk to the station and ring from there. There's still one box left."
+    ],
+    [
+     "",
+     "帰り道、そのボックスはすぐに見つかった。十円玉を入れると、呼び出し音が五回鳴って、父が出た。用があったわけではない。言葉を探していると、外をバスが一台、通り過ぎた。「……駅前か」と、父が言った。",
+     "回去的路上，我很快找到了那个电话亭。投进十日元，铃响了五声，父亲接了。我并没有什么事。正想着该说什么，外面开过一辆公交车。「……在车站前吧。」父亲说。",
+     "On my way back I soon found the box. I put in a ten-yen coin. It rang five times and my father answered. I had no particular reason for calling. While I was searching for words, a bus went by outside. \"… At the station, are you,\" said my father."
+    ]
+   ],
+   "q": [
+    {
+     "q": "妻が、男性の携帯電話を嫌うのは、なぜか。",
+     "o": [
+      "声が小さくて、言葉が聞き取れないから",
+      "散歩に出たまま、帰ってこなくなるから",
+      "周りの音が消えて、居場所がわからないから",
+      "電話のたびに、高い料金がかかるから"
+     ],
+     "a": 3,
+     "x": "手机「周りの雑音を消してくれる」，结果「どこにいるのか、さっぱりわからない」。",
+     "xe": "It 「周りの雑音を消してくれる」, so 「どこにいるのか、さっぱりわからない」."
+    },
+    {
+     "q": "最後に、父が「駅前か」と言えたのは、なぜか。",
+     "o": [
+      "電話の後ろの音を聞いて、わかったから",
+      "「私」が、行き先を先に伝えていたから",
+      "男性から、父に連絡が入っていたから",
+      "電話の画面に、場所が出ていたから"
+     ],
+     "a": 1,
+     "x": "她还没开口，「外をバスが一台、通り過ぎた」，父亲就从声音里听出来了，和那位妻子一样。",
+     "xe": "She hadn't spoken yet; 「外をバスが一台、通り過ぎた」, and her father knew from the sound, just like the wife in the story."
+    }
+   ],
+   "v": [
+    [
+     "点検",
+     "点検",
+     "てんけん",
+     "检修",
+     "inspection"
+    ],
+    [
+     "伏せて",
+     "伏せる",
+     "ふせる",
+     "扣着放",
+     "to lay face down"
+    ],
+    [
+     "現役",
+     "現役",
+     "げんえき",
+     "在职，现役",
+     "in active service"
+    ],
+    [
+     "踏切",
+     "踏切",
+     "ふみきり",
+     "铁路道口",
+     "level crossing"
+    ],
+    [
+     "岬",
+     "岬",
+     "みさき",
+     "海角",
+     "cape"
+    ],
+    [
+     "釣り堀",
+     "釣り堀",
+     "つりぼり",
+     "钓鱼池",
+     "fishing pond"
+    ],
+    [
+     "ひと呼吸置いて",
+     "ひと呼吸置く",
+     "ひとこきゅうおく",
+     "停顿一下",
+     "to pause for a breath"
+    ],
+    [
+     "不評",
+     "不評",
+     "ふひょう",
+     "评价不好",
+     "unpopularity"
+    ],
+    [
+     "雑音",
+     "雑音",
+     "ざつおん",
+     "杂音",
+     "background noise"
+    ],
+    [
+     "気味が悪い",
+     "気味が悪い",
+     "きみがわるい",
+     "瘆人，让人发毛",
+     "creepy"
+    ]
+   ],
+   "g": [
+    [
+     "〜ながらにして",
+     "lesson88#6",
+     "「居ながらにして」＝人待在原地就能。固定说法。",
+     "「居ながらにして」: without leaving where one is. A set phrase."
+    ],
+    [
+     "〜がてら",
+     "lesson89#2",
+     "「散歩がてら」＝趁散步顺便。",
+     "「散歩がてら」: while out for a walk."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{元|もと}{点検員|てんけんいん}"
+   }
+  }
+ ]
+}

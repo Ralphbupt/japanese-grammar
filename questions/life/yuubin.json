@@ -1,0 +1,1141 @@
+{
+ "slug": "yuubin",
+ "ja": "{荷物|にもつ}が{来|こ}ない",
+ "zh": "包裹没送到",
+ "en": "The parcel that didn't come",
+ "nz": "送包裹时没人在家，邮递员会留一张「不在票」（未投递通知单）。按上面的号码或网址，可以约时间重送。",
+ "ne": "If nobody is home, the delivery person leaves a 不在票. With its number or web address you can choose a time for a new delivery.",
+ "pic": "The front door of a Japanese flat seen from the corridor, a small blank slip of paper sticking out of the letter slot, a cardboard parcel on the floor beside it, evening light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{三枚|さんまい}の {紙|かみ}",
+   "tz": "三张纸",
+   "te": "Three slips of paper",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "けんさんの テーブルに {紙|かみ}が {三枚|さんまい} あります。{郵便局|ゆうびんきょく}の {紙|かみ}です。「{荷物|にもつ}を {持|も}って {来|き}ました。でも、お{留守|るす}でした」。",
+     "阿健的桌上有三张纸，是邮局留的：「送包裹来过，您不在家」。",
+     "There are three slips of paper on Ken's table. They are from the post office. \"We came with a parcel, but you were out.\""
+    ],
+    [
+     "女",
+     "けんさん、{郵便局|ゆうびんきょく}の {人|ひと}が {三回|さんかい}も {来|き}ましたよ。どこへ {行|い}って いましたか。",
+     "阿健，邮局的人来了三次呢。你去哪儿了？",
+     "Ken, the post office came three times. Where were you?"
+    ],
+    [
+     "男",
+     "どこへも {行|い}きませんでした。ずっと {家|いえ}に いました。",
+     "哪儿也没去，一直在家。",
+     "Nowhere. I was at home the whole time."
+    ],
+    [
+     "女",
+     "ピンポンは {鳴|な}りませんでしたか。",
+     "门铃没响吗？",
+     "Didn't the doorbell ring?"
+    ],
+    [
+     "男",
+     "{聞|き}こえませんでした。{変|へん}ですね。",
+     "没听见。真奇怪。",
+     "I didn't hear it. Strange, isn't it?"
+    ],
+    [
+     "女",
+     "{紙|かみ}を {見|み}せて ください。……{土曜日|どようび}の {朝|あさ} {九時|くじ}。{日曜日|にちようび}の {朝|あさ} {九時|くじ}。{昨日|きのう}も {朝|あさ} {九時|くじ}。{何|なに}を して いましたか。",
+     "给我看看。……星期六早上九点，星期天早上九点，昨天也是早上九点。你在干什么？",
+     "Let me see. … Saturday, nine in the morning. Sunday, nine in the morning. Yesterday, nine in the morning, too. What were you doing?"
+    ],
+    [
+     "男",
+     "……{寝|ね}て いました。",
+     "……在睡觉。",
+     "… Sleeping."
+    ],
+    [
+     "女",
+     "{三日|みっか}とも？",
+     "三天都是？",
+     "All three days?"
+    ],
+    [
+     "男",
+     "はい。{昨日|きのう}は ごみを {出|だ}して、それから もう {一度|いちど} {寝|ね}ました。",
+     "对。昨天是扔了垃圾，然后又睡了。",
+     "Yes. Yesterday I took the rubbish out and then went back to bed."
+    ],
+    [
+     "女",
+     "じゃあ、どうして また {朝|あさ}に お{願|ねが}いしましたか。",
+     "那你为什么又约了早上？",
+     "Then why did you ask for the morning again?"
+    ],
+    [
+     "男",
+     "{朝|あさ}、{早|はや}く {起|お}きたいですから……。",
+     "因为我想早上早点起来……",
+     "Because I want to get up early …"
+    ],
+    [
+     "女",
+     "……{今晩|こんばん} {七時|しちじ}に しましょう。",
+     "……改成今晚七点吧。",
+     "… Let's make it seven this evening."
+    ],
+    [
+     "男",
+     "はい。{夜|よる}は {元気|げんき}です。",
+     "好。我晚上很精神。",
+     "OK. I'm wide awake at night."
+    ],
+    [
+     "女",
+     "{荷物|にもつ}は {何|なん}ですか。",
+     "包裹里是什么？",
+     "What's in the parcel?"
+    ],
+    [
+     "男",
+     "{時計|とけい}です。{朝|あさ}、とても {大|おお}きい {音|おと}で {鳴|な}ります。",
+     "闹钟。早上会响得特别大声。",
+     "A clock. In the morning it makes a very loud noise."
+    ],
+    [
+     "女",
+     "……その {時計|とけい}は {土曜日|どようび}に ほしかったですね。",
+     "……这个钟要是星期六就到手该多好。",
+     "… You needed that clock on Saturday."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは どうして {荷物|にもつ}を もらう ことが できませんでしたか。",
+     "o": [
+      "{家|いえ}に いませんでしたから",
+      "{寝|ね}て いましたから",
+      "{紙|かみ}を {見|み}ませんでしたから",
+      "ピンポンが ありませんから"
+     ],
+     "a": 2,
+     "x": "三次都是早上九点，他「寝ていました」，没听见门铃。纸上写的「お留守」其实不对。",
+     "xe": "All three times it was nine in the morning and he 「寝ていました」. The slips say 「お留守」, but he was at home."
+    },
+    {
+     "q": "{郵便局|ゆうびんきょく}の {人|ひと}は {次|つぎ}に いつ {来|き}ますか。",
+     "o": [
+      "{明日|あした}の {朝|あさ} {九時|くじ}",
+      "{土曜日|どようび}の {朝|あさ}",
+      "{今晩|こんばん} {七時|しちじ}",
+      "{来週|らいしゅう}の {夜|よる}"
+     ],
+     "a": 3,
+     "x": "小琳说「今晩七時にしましょう」，他答应了：「夜は元気です」。早上九点是前三次的时间。",
+     "xe": "Lin says 「今晩七時にしましょう」, and he agrees: 「夜は元気です」. Nine in the morning was the time of the three earlier visits."
+    }
+   ],
+   "v": [
+    [
+     "荷物",
+     "荷物",
+     "にもつ",
+     "包裹，行李",
+     "parcel, luggage"
+    ],
+    [
+     "留守",
+     "留守",
+     "るす",
+     "不在家",
+     "not at home"
+    ],
+    [
+     "郵便局",
+     "郵便局",
+     "ゆうびんきょく",
+     "邮局",
+     "post office"
+    ],
+    [
+     "変",
+     "変",
+     "へん",
+     "奇怪",
+     "strange"
+    ],
+    [
+     "今晩",
+     "今晩",
+     "こんばん",
+     "今晚",
+     "this evening"
+    ],
+    [
+     "時計",
+     "時計",
+     "とけい",
+     "钟，表",
+     "clock, watch"
+    ],
+    [
+     "ほしかった",
+     "ほしい",
+     "ほしい",
+     "想要",
+     "to want (a thing)"
+    ],
+    [
+     "三枚",
+     "〜枚",
+     "まい",
+     "……张（薄的东西）",
+     "counter for flat things"
+    ]
+   ],
+   "g": [
+    [
+     "疑问词 + も + 否定",
+     "lesson16#1",
+     "「どこへも行きませんでした」＝哪儿也没去。",
+     "「どこへも行きませんでした」: I didn't go anywhere."
+    ],
+    [
+     "〜てから / それから",
+     "lesson04#2",
+     "「ごみを出して、それから寝ました」＝扔了垃圾，然后睡了。",
+     "「ごみを出して、それから寝ました」: I took out the rubbish and then slept."
+    ],
+    [
+     "〜ほしい",
+     "lesson12#6",
+     "「その時計は土曜日にほしかったですね」：想要的是东西时用「ほしい」，过去是「ほしかった」。",
+     "「その時計は土曜日にほしかったですね」: for wanting a thing use ほしい, in the past ほしかった."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "ゼロを{押|お}してください",
+   "tz": "请按零",
+   "te": "Please Press Zero",
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の{夕方|ゆうがた}、さくらさんが{帰|かえ}ると、ポストに{不在票|ふざいひょう}が{入|はい}っていました。おじさんが{送|おく}ってくれたプリンが、{届|とど}かなかったのです。",
+     "星期三傍晚，小樱回到家，看到信箱里有一张「不在票」。叔叔寄来的布丁没能送到。",
+     "When Sakura came home on Wednesday evening there was a slip in the letter box. The puddings from her uncle had come while nobody was in."
+    ],
+    [
+     "女",
+     "{電話|でんわ}をしたら、{今日|きょう}の{夜|よる}、また{来|き}てくれるって。",
+     "上面说打个电话，今晚就能再送一次。",
+     "It says they'll come again tonight if we phone."
+    ],
+    [
+     "男",
+     "よし、お{父|とう}さんがかけるよ。……もしもし、いつもお{世話|せわ}になっております。",
+     "好，我来打。……喂，承蒙您一直关照。",
+     "Right, I'll do it. … Hello, thank you for your continued support."
+    ],
+    [
+     "",
+     "スマホから、「{届|とど}けてほしい{日|ひ}を、{数字|すうじ}で{押|お}してください」と、{女|おんな}の{人|ひと}の{声|こえ}が{聞|き}こえました。",
+     "手机里传来女人的声音：「请用数字键输入您希望送达的日期。」",
+     "\"Please press the number of the day you would like your delivery,\" said a woman's voice from the phone."
+    ],
+    [
+     "男",
+     "{今日|きょう}の{夜|よる}をお{願|ねが}いしたいんですが。",
+     "我想麻烦您今天晚上送。",
+     "Tonight, if I may."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、それ、{機械|きかい}だよ。{話|はな}さないで、{押|お}すの。",
+     "爸，那是机器。不用说话，按键就行。",
+     "Dad, that's a machine. Don't talk. Press."
+    ],
+    [
+     "",
+     "「もう{一度|いちど}、お{願|ねが}いします」",
+     "「请再来一次。」",
+     "\"Once more, please.\""
+    ],
+    [
+     "男",
+     "あ、すみません。{今日|きょう}の{夜|よる}です。……{厳|きび}しい{人|ひと}だな。",
+     "啊，不好意思，是今天晚上。……这人真严厉。",
+     "Oh, sorry. Tonight. … She's strict."
+    ],
+    [
+     "女",
+     "{人|ひと}じゃないってば。{私|わたし}がやろうか。",
+     "都说了不是人。要不我来吧。",
+     "It's not a person, I tell you. Shall I do it?"
+    ],
+    [
+     "男",
+     "{大丈夫|だいじょうぶ}、{一人|ひとり}でできる。……あ、{間違|まちが}えた。",
+     "没事，我一个人能行。……啊，按错了。",
+     "It's all right, I can do it myself. … Oh, wrong one."
+    ],
+    [
+     "",
+     "「もう{一度|いちど}、お{願|ねが}いします」。{五回|ごかい}{目|め}でした。お{父|とう}さんは、{困|こま}って、ゼロを{押|お}しました。{電話|でんわ}の{向|む}こうが、{静|しず}かになりました。",
+     "「请再来一次。」这已经是第五次了。爸爸没办法，按了零。电话那头安静了下来。",
+     "\"Once more, please.\" It was the fifth time. At a loss, Dad pressed zero. The phone went quiet."
+    ],
+    [
+     "男",
+     "ああ、{機械|きかい}は{冷|つめ}たいなあ。{何|なに}を{言|い}っても{聞|き}いてくれない。うちの{娘|むすめ}みたいだ。",
+     "唉，机器真冷淡。说什么都不听，跟我女儿一样。",
+     "Oh, machines are cold. Whatever I say, it won't listen. Just like my daughter."
+    ],
+    [
+     "",
+     "「……お{待|ま}たせいたしました。{係|かかり}の{者|もの}です」。{今度|こんど}は、{本当|ほんとう}の{人|ひと}でした。",
+     "「……让您久等了，我是工作人员。」这次是真人。",
+     "\"… Thank you for waiting. This is the service desk.\" This time it was a real person."
+    ],
+    [
+     "男",
+     "えっ！ あ、いえ、{今|いま}のは、その……。",
+     "啊！呃，不是，刚才那个是……",
+     "What? Oh, no, that was, er …"
+    ],
+    [
+     "",
+     "「お{嬢|じょう}{様|さま}は、お{近|ちか}くにいらっしゃいますか」",
+     "「请问您女儿在旁边吗？」",
+     "\"Is your daughter there with you, sir?\""
+    ],
+    [
+     "女",
+     "はい、います。{冷|つめ}たい{娘|むすめ}です。{今日|きょう}の{七時|しちじ}にお{願|ねが}いします。",
+     "在的。我就是那个冷淡的女儿。请今天七点送来。",
+     "Yes, I'm here. I'm the cold daughter. Seven o'clock tonight, please."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうして{何度|なんど}もやり{直|なお}しましたか。",
+     "o": [
+      "{電話|でんわ}が{壊|こわ}れていたから",
+      "{数字|すうじ}を{押|お}さないで、{話|はな}していたから",
+      "{不在票|ふざいひょう}をなくしてしまったから",
+      "{届|とど}けてほしい{日|ひ}が{決|き}まらなかったから"
+     ],
+     "a": 2,
+     "x": "「話さないで、押すの」：对方是语音机器，要按数字，他却一直说话，后来又按错了。",
+     "xe": "「話さないで、押すの」: it was a machine and wanted numbers, but he talked to it, and then pressed the wrong key."
+    },
+    {
+     "q": "「うちの{娘|むすめ}みたいだ」と{言|い}ったとき、{電話|でんわ}の{向|む}こうには{誰|だれ}がいましたか。",
+     "o": [
+      "{機械|きかい}",
+      "おじさん",
+      "さくらさん",
+      "{係|かかり}の{人|ひと}"
+     ],
+     "a": 4,
+     "x": "他以为还是机器，其实按了零以后接通的是「係の者」。",
+     "xe": "He thought it was still the machine, but after zero there was a real person: 「係の者です」."
+    }
+   ],
+   "v": [
+    [
+     "届かなかった",
+     "届く",
+     "とどく",
+     "送到",
+     "to be delivered, to arrive"
+    ],
+    [
+     "届けて",
+     "届ける",
+     "とどける",
+     "送去",
+     "to deliver"
+    ],
+    [
+     "数字",
+     "数字",
+     "すうじ",
+     "数字",
+     "number, digit"
+    ],
+    [
+     "押して",
+     "押す",
+     "おす",
+     "按",
+     "to press"
+    ],
+    [
+     "機械",
+     "機械",
+     "きかい",
+     "机器",
+     "machine"
+    ],
+    [
+     "厳しい",
+     "厳しい",
+     "きびしい",
+     "严厉",
+     "strict"
+    ],
+    [
+     "冷たい",
+     "冷たい",
+     "つめたい",
+     "冷淡；冰凉",
+     "cold"
+    ],
+    [
+     "娘",
+     "娘",
+     "むすめ",
+     "女儿",
+     "daughter"
+    ],
+    [
+     "係",
+     "係",
+     "かかり",
+     "负责人员",
+     "person in charge"
+    ]
+   ],
+   "g": [
+    [
+     "〜てほしい",
+     "lesson30#2",
+     "「届けてほしい日」＝希望送达的日子。希望别人做某事。",
+     "「届けてほしい日」: the day you want them to deliver."
+    ],
+    [
+     "电话用语",
+     "lesson29#2",
+     "「いつもお世話になっております」「お待たせいたしました」＝打电话、接电话时的固定说法。",
+     "「いつもお世話になっております」 and 「お待たせいたしました」: set phrases on the phone."
+    ],
+    [
+     "〜ても",
+     "lesson30#1",
+     "「何を言っても聞いてくれない」＝不管说什么都不听。",
+     "「何を言っても」: whatever I say."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{三人|さんにん}で{座|すわ}れるソファー",
+   "tz": "能坐三个人的沙发",
+   "te": "A sofa for three",
+   "who": {
+    "女": "{配達員|はいたついん}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{水曜日|すいようび}の{夜|よる}。{健太|けんた}さんは、{部屋|へや}の{真|ま}ん{中|なか}を{広|ひろ}く{空|あ}けて{待|ま}っていた。インターネットで{注文|ちゅうもん}したソファーが、やっと{届|とど}くのだ。{昨日|きのう}もその{前|まえ}の{日|ひ}も{留守|るす}にしていて、{不在票|ふざいひょう}が{二枚|にまい}もたまっていた。",
+     "星期三晚上。健太把房间中央腾出一大块空地等着。网上订的沙发终于要送到了。昨天和前天他都不在家，「不在票」已经攒了两张。",
+     "Wednesday evening. Kenta had cleared the middle of his room and was waiting. The sofa he had ordered online was coming at last. He had been out yesterday and the day before, and already had two slips."
+    ],
+    [
+     "女",
+     "こんばんは。お{荷物|にもつ}です。",
+     "晚上好，您的包裹。",
+     "Good evening. Your parcel."
+    ],
+    [
+     "男",
+     "{待|ま}ってました！ {二回|にかい}も{来|き}てもらって、すみません。{重|おも}かったでしょう。",
+     "就等您呢！让您白跑了两趟，真不好意思。很重吧？",
+     "I've been waiting for you! I'm sorry you had to come twice for nothing. It must have been heavy."
+    ],
+    [
+     "女",
+     "いえ、{全然|ぜんぜん}。",
+     "没有，一点也不重。",
+     "Not at all."
+    ],
+    [
+     "男",
+     "さすがですね。{僕|ぼく}も{手伝|てつだ}います。ドアも{外|はず}しておきましょうか。",
+     "真不愧是专业的。我也来帮忙。要不要把门也卸下来？",
+     "You really are a professional. I'll help. Shall I take the door off, too?"
+    ],
+    [
+     "女",
+     "ドアを……{外|はず}すんですか？",
+     "卸……卸门？",
+     "Take the door … off?"
+    ],
+    [
+     "男",
+     "ソファーですから。{三人|さんにん}で{座|すわ}れる、{大|おお}きいのなんです。",
+     "因为是沙发嘛。能坐三个人的大沙发。",
+     "Well, it's a sofa. A big one. Three people can sit on it."
+    ],
+    [
+     "",
+     "{配達員|はいたついん}は{困|こま}ったような{顔|かお}をして、{片手|かたて}を{前|まえ}に{出|だ}した。その{上|うえ}に、ティッシュの{箱|はこ}くらいの、{小|ちい}さな{箱|はこ}がのっていた。",
+     "送货员一脸为难，伸出一只手。手上放着一个纸巾盒大小的小箱子。",
+     "The delivery woman looked troubled and held out one hand. On it lay a small box, about as big as a box of tissues."
+    ],
+    [
+     "女",
+     "こちらです。",
+     "就是这个。",
+     "Here it is."
+    ],
+    [
+     "男",
+     "……これは、ねじか{何|なに}かですね。{残|のこ}りはトラックですか。",
+     "……这是螺丝什么的吧。剩下的在卡车上？",
+     "… These will be the screws or something. Is the rest in the truck?"
+    ],
+    [
+     "女",
+     "いえ、これで{全部|ぜんぶ}です。",
+     "不，这就是全部了。",
+     "No, that's everything."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは{箱|はこ}を{開|あ}けた。{写真|しゃしん}のとおりの、すてきな{赤|あか}いソファーが{入|はい}っていた。{高|たか}さは、{八|はち}センチだった。",
+     "健太打开箱子。里面是一个和照片上一模一样的漂亮红沙发，高八厘米。",
+     "Kenta opened the box. In it was a lovely red sofa, exactly as in the photo. It was eight centimetres high."
+    ],
+    [
+     "男",
+     "……{確|たし}かに、{三人|さんにん}、{座|すわ}れますね。{小|ちい}さい{人|ひと}なら。",
+     "……确实能坐三个人。小人儿的话。",
+     "… Yes, three people can sit on it. If they're small."
+    ],
+    [
+     "女",
+     "あの、これは、お{人形|にんぎょう}の……。",
+     "那个，这是给娃娃用的……",
+     "Um, I think it's for dolls …"
+    ],
+    [
+     "男",
+     "{三千円|さんぜんえん}なんて、{安|やす}すぎると{思|おも}ったんです。「{高|たか}さ{八|はち}」と{書|か}いてあったから、{八十|はちじゅう}センチの{間違|まちが}いだろうと……。",
+     "我就觉得三千日元太便宜了。上面写着「高 8」，我还以为是把八十厘米写错了……",
+     "Three thousand yen did seem too cheap. It said \"height 8\", and I thought they meant eighty centimetres …"
+    ],
+    [
+     "女",
+     "でも、とてもいい{色|いろ}ですよ。",
+     "不过颜色真的很好看。",
+     "It's a very nice colour, though."
+    ],
+    [
+     "男",
+     "そうでしょう！ ……ありがとうございます。",
+     "对吧！……谢谢您。",
+     "Isn't it! … Thank you."
+    ],
+    [
+     "",
+     "{配達員|はいたついん}が{帰|かえ}ると、{健太|けんた}さんは、{広|ひろ}く{空|あ}けた{部屋|へや}の{真|ま}ん{中|なか}に、ソファーをそっと{置|お}いた。そして、その{隣|となり}の{床|ゆか}に{座|すわ}った。",
+     "送货员走后，健太把沙发轻轻放在腾空的房间正中央，然后坐在了旁边的地板上。",
+     "When she had gone, Kenta gently placed the sofa in the middle of the empty space. Then he sat down on the floor beside it."
+    ],
+    [
+     "男",
+     "……うん。{部屋|へや}が{広|ひろ}く{見|み}える。",
+     "……嗯，房间显得真大。",
+     "… Yes. It makes the room look bigger."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{健太|けんた}さんは、どうして{部屋|へや}の{真|ま}ん{中|なか}を{空|あ}けて{待|ま}っていましたか。",
+     "o": [
+      "{大|おお}きいソファーが{届|とど}くと{思|おも}っていたから",
+      "{三人|さんにん}の{友達|ともだち}が{遊|あそ}びに{来|く}るから",
+      "{配達員|はいたついん}に{休|やす}んでもらうつもりだったから",
+      "{新|あたら}しい{部屋|へや}に{引|ひ}っ{越|こ}すから"
+     ],
+     "a": 1,
+     "x": "「三人で座れる、大きいのなんです」：他以为送来的是真的大沙发。三个人是说沙发的大小。",
+     "xe": "「三人で座れる、大きいのなんです」: he thought a real sofa was coming. The three people are only its size."
+    },
+    {
+     "q": "{健太|けんた}さんは、{注文|ちゅうもん}するとき、{何|なに}を{間違|まちが}えましたか。",
+     "o": [
+      "ソファーの{色|いろ}",
+      "{届|とど}ける{日|ひ}にち",
+      "ソファーの{大|おお}きさ",
+      "{払|はら}うお{金|かね}"
+     ],
+     "a": 3,
+     "x": "「高さ八」他当成了「八十センチの間違い」。颜色他很满意，价钱也没弄错。",
+     "xe": "He read 「高さ八」 as 「八十センチの間違い」. The colour is just right, and so was the price."
+    }
+   ],
+   "v": [
+    [
+     "空けて",
+     "空ける",
+     "あける",
+     "腾出，空出",
+     "to clear, leave empty"
+    ],
+    [
+     "注文した",
+     "注文する",
+     "ちゅうもんする",
+     "订购",
+     "to order"
+    ],
+    [
+     "届く",
+     "届く",
+     "とどく",
+     "送到",
+     "to be delivered"
+    ],
+    [
+     "留守",
+     "留守",
+     "るす",
+     "不在家",
+     "being out"
+    ],
+    [
+     "たまって",
+     "たまる",
+     "たまる",
+     "积攒",
+     "to pile up"
+    ],
+    [
+     "外して",
+     "外す",
+     "はずす",
+     "卸下，取下",
+     "to take off, remove"
+    ],
+    [
+     "ねじ",
+     "ねじ",
+     "ねじ",
+     "螺丝",
+     "screw"
+    ],
+    [
+     "残り",
+     "残り",
+     "のこり",
+     "剩下的",
+     "the rest"
+    ],
+    [
+     "人形",
+     "人形",
+     "にんぎょう",
+     "娃娃，人偶",
+     "doll"
+    ],
+    [
+     "床",
+     "床",
+     "ゆか",
+     "地板",
+     "floor"
+    ]
+   ],
+   "g": [
+    [
+     "〜なんて",
+     "lesson47#6",
+     "「三千円なんて、安すぎる」＝才三千日元，太便宜了。表示意外。",
+     "「三千円なんて」: only 3,000 yen! It shows surprise."
+    ],
+    [
+     "〜か何か",
+     "lesson47#7",
+     "「ねじか何か」＝螺丝之类的东西。",
+     "「ねじか何か」: screws or something like that."
+    ],
+    [
+     "〜とおりの",
+     "lesson51#4",
+     "「写真のとおりの」＝和照片一样的。",
+     "「写真のとおりの」: exactly as in the photo."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "三階で会いましょう",
+   "tz": "三楼见",
+   "te": "Meet you on the third floor",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{配達員|はいたついん}"
+   },
+   "s": [
+    [
+     "",
+     "水曜日の昼休み。会社に戻った陳さんの机に、不在票が置いてあった。窯元から届くはずの、大切な荷物だ。陳さんは、すぐに配達員に電話をかけた。",
+     "星期三午休。小陈回到公司，桌上放着一张投递未遇通知单。是窑厂寄来的重要包裹。小陈马上给快递员打了电话。",
+     "Wednesday lunch break. When Ms. Chen got back to the office, a missed-delivery slip lay on her desk. It was the important parcel she was expecting from the pottery. She phoned the courier at once."
+    ],
+    [
+     "男",
+     "申し訳ありません、お留守でしたので。まだ近くにおりますから、すぐ伺います。",
+     "不好意思，刚才您不在。我还在附近，马上过去。",
+     "I'm sorry, there was no one in. I'm still nearby, so I'll come straight back."
+    ],
+    [
+     "女",
+     "ありがとうございます。では、一階でお待ちしますね。",
+     "谢谢。那我在一楼等您。",
+     "Thank you. I'll wait for you on the ground floor, then."
+    ],
+    [
+     "男",
+     "いえいえ、重いですから、五階までお持ちします。",
+     "不不，东西很重，我给您送到五楼。",
+     "No, no, it's heavy. I'll bring it up to the fifth."
+    ],
+    [
+     "",
+     "それでも陳さんは、気をきかせて、階段で一階へ下りた。同じころ、配達員は、エレベーターで五階へ上がっていった。",
+     "尽管如此，小陈还是很体贴地走楼梯下到了一楼。与此同时，快递员坐电梯上了五楼。",
+     "All the same, Ms. Chen thoughtfully went down the stairs to the ground floor. At the same time the courier was going up to the fifth in the lift."
+    ],
+    [
+     "女",
+     "もしもし、今、一階におりますが。",
+     "喂，我现在在一楼。",
+     "Hello, I'm on the ground floor now."
+    ],
+    [
+     "男",
+     "えっ。私、五階におります。今、下ります！",
+     "啊？我在五楼，我这就下去！",
+     "What? I'm on the fifth. I'm coming down!"
+    ],
+    [
+     "女",
+     "いえ、私が上がります！",
+     "不，我上去！",
+     "No, I'll come up!"
+    ],
+    [
+     "",
+     "陳さんはエレベーターに飛び乗った。配達員は、荷物を揺らさないように、階段を一段ずつ下りた。二人は、壁一枚を隔てて、三階あたりですれ違った。",
+     "小陈跳进了电梯。快递员怕晃到包裹，一级一级地走下楼梯。两人隔着一堵墙，在三楼附近擦身而过。",
+     "Ms. Chen jumped into the lift. The courier, so as not to shake the parcel, went down the stairs one step at a time. Around the third floor they passed each other, with one wall between them."
+    ],
+    [
+     "女",
+     "もしもし……五階です。",
+     "喂……我在五楼。",
+     "Hello … I'm on the fifth."
+    ],
+    [
+     "男",
+     "一階です……。お客様、どちらかが、動かないことにしませんか。",
+     "我在一楼……。这位顾客，咱们其中一个人别动，怎么样？",
+     "I'm on the ground floor … Shall we agree that one of us stays put?"
+    ],
+    [
+     "女",
+     "名案です。では、そういたしましょう。",
+     "好主意，那就这么办。",
+     "Excellent idea. Let's do that."
+    ],
+    [
+     "",
+     "五分たった。階段も、エレベーターも、静まり返っている。",
+     "过了五分钟。楼梯和电梯都静悄悄的。",
+     "Five minutes passed. The stairs and the lift were perfectly silent."
+    ],
+    [
+     "女",
+     "もしもし。私、一歩も動いておりませんが。",
+     "喂，我可是一步都没动。",
+     "Hello. I haven't moved an inch."
+    ],
+    [
+     "男",
+     "はい。私も、動かずにお待ちしております。",
+     "是的，我也没动，一直在等您。",
+     "Yes. I'm waiting here without moving either."
+    ],
+    [
+     "女",
+     "……「どちらか」がどちらなのか、決めていませんでしたね。",
+     "……我们没有定下「其中一个」到底是哪一个。",
+     "… We never settled which one was \"one of us\"."
+    ],
+    [
+     "男",
+     "では、{間|あいだ}を取って、三階でお会いしましょう。",
+     "那就取中间，三楼见吧。",
+     "Then let's split the difference and meet on the third."
+    ],
+    [
+     "",
+     "三階の廊下で、二人はとうとう顔を合わせた。どちらも肩で息をしている。",
+     "在三楼的走廊里，两人终于见了面，都气喘吁吁的。",
+     "In the corridor of the third floor they met at last. Both were panting."
+    ],
+    [
+     "男",
+     "はじめまして。……という気が、まったくしませんね。",
+     "初次见面。……可一点儿也没有初次的感觉。",
+     "Pleased to meet you. … Though it doesn't feel like the first time at all."
+    ],
+    [
+     "女",
+     "本当に。大事に運んでくださって、ありがとうございました。",
+     "真的。谢谢您这么小心地搬运。",
+     "It really doesn't. Thank you for carrying it so carefully."
+    ],
+    [
+     "男",
+     "とんでもない。では、こちらにサインを。……あ。",
+     "哪里哪里。那请在这里签个字。……啊。",
+     "Not at all. If you'd sign here … Oh."
+    ],
+    [
+     "",
+     "二人の目が、箱の横に貼られた赤い紙に止まった。「割れ物です。できるだけ、動かさないでください」。",
+     "两人的目光落在了箱子侧面贴着的红纸上：「易碎物品，请尽量不要移动。」",
+     "Their eyes had come to rest on a red label on the side of the box. \"Fragile. Please move as little as possible.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "二人がなかなか会えなかったのは、なぜか。",
+     "o": [
+      "お互いに相手のためを思って、同時に動いたから",
+      "配達員が、会社の場所を間違えたから",
+      "エレベーターが、途中で止まっていたから",
+      "陳さんが、昼休みで出かけていたから"
+     ],
+     "a": 1,
+     "x": "一个体贴地下楼，一个体贴地上楼，后来又「今、下ります」「私が上がります」，每次都同时行动。",
+     "xe": "Each kindly goes to meet the other at the same moment: 「今、下ります」 … 「私が上がります」."
+    },
+    {
+     "q": "五分間、何も起こらなかったのは、なぜか。",
+     "o": [
+      "配達員が、荷物を置いて帰ったから",
+      "二人とも、電話を切ってしまったから",
+      "どちらが待つかを、決めていなかったから",
+      "陳さんが、階段で休んでいたから"
+     ],
+     "a": 3,
+     "x": "只说了「どちらかが、動かないことに」，没定是谁，结果两人都在等：「どちらなのか、決めていませんでした」。",
+     "xe": "They only agreed 「どちらかが、動かないことに」, not which of them, so both stood and waited."
+    }
+   ],
+   "v": [
+    [
+     "不在票",
+     "不在票",
+     "ふざいひょう",
+     "投递未遇通知单",
+     "missed-delivery slip"
+    ],
+    [
+     "窯元",
+     "窯元",
+     "かまもと",
+     "窑厂，陶器作坊",
+     "pottery (the workshop)"
+    ],
+    [
+     "気をきかせて",
+     "気をきかせる",
+     "きをきかせる",
+     "体贴地主动去做",
+     "do something thoughtful unasked"
+    ],
+    [
+     "隔てて",
+     "隔てる",
+     "へだてる",
+     "隔着",
+     "separate, have between"
+    ],
+    [
+     "すれ違った",
+     "すれ違う",
+     "すれちがう",
+     "擦身而过",
+     "pass each other"
+    ],
+    [
+     "名案",
+     "名案",
+     "めいあん",
+     "好主意",
+     "excellent idea"
+    ],
+    [
+     "間を取って",
+     "間を取る",
+     "あいだをとる",
+     "取中间",
+     "split the difference"
+    ],
+    [
+     "割れ物",
+     "割れ物",
+     "われもの",
+     "易碎品",
+     "fragile article"
+    ]
+   ],
+   "g": [
+    [
+     "謙譲語（特殊动词）",
+     "lesson28#1",
+     "「すぐ伺います」「五階におります」：「行く」「いる」的谦让语。",
+     "「すぐ伺います」「五階におります」: the humble forms of 行く and いる."
+    ],
+    [
+     "〜ずに",
+     "lesson49#4",
+     "「動かずにお待ちしております」＝不动，一直等着。",
+     "「動かずにお待ちしております」: waiting without moving."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "ご不在でしたので",
+   "tz": "因您不在家",
+   "te": "Sorry we missed you",
+   "s": [
+    [
+     "",
+     "留守の家に荷物を届けると、配達員は、一枚の不在票を残していく。ある配達員が見せてくれた菓子の缶には、反対に、客のほうから彼に宛てたメモが、ぎっしり詰まっていた。",
+     "送货时家里没人，快递员会留下一张未投递通知单。可有位快递员给我看的点心盒里，却塞满了客人反过来写给他的便条。",
+     "When nobody is in, a delivery man leaves a slip to say he called. The biscuit tin one of them showed me was crammed with notes going the other way: from a customer, to him."
+    ],
+    [
+     "女",
+     "どうして始まったんですか、このやり取りは。",
+     "你们这种往来，是怎么开始的？",
+     "How did this start?"
+    ],
+    [
+     "男",
+     "お帰りの遅いお仕事らしくて、昼間はまず、いらっしゃらない。あるとき、不在票の隅に「冷蔵です。お早めに」と書いたんです。次に行くと、ドアに「いつもすみません」と貼ってあった。",
+     "那位好像下班很晚，白天基本不在。有一次，我在通知单角落写了句「冷藏品，请尽早」。下次去，门上贴着一张：「总是麻烦您。」",
+     "The person seems to get home late from work and is hardly ever in when I call. Once I wrote in the corner of the slip, \"Chilled. Best be quick.\" Next time there was a note on the door: \"Sorry for the trouble, as always.\""
+    ],
+    [
+     "女",
+     "それで、お返事を。",
+     "于是您就回了。",
+     "And you answered."
+    ],
+    [
+     "男",
+     "箱に柿とあったので、「甘いといいですね」と。そうしたら次は、「渋かったです」。そんなことを、二年です。声すら知らないのに、柿の好みは知っている。",
+     "箱子上写着柿子，我就写：「希望是甜的。」下次的回复是：「是涩的。」就这样写了两年。连声音都没听过，却知道对方爱吃什么样的柿子。",
+     "The box said persimmons, so I wrote, \"Hope they're sweet.\" The next one said, \"They were bitter.\" It went on like that for two years. I'd never even heard the voice, but I knew what persimmons the person liked."
+    ],
+    [
+     "女",
+     "会ってみたいとは、思いませんでしたか。",
+     "没想过见一面吗？",
+     "Didn't you want to meet?"
+    ],
+    [
+     "男",
+     "思いましたよ。それが去年の春、いつものようにベルを押したら、中から「はい」と聞こえまして。私、思わず、「いらっしゃるんですか」と言ってしまった。",
+     "想啊。结果去年春天，我照常按了门铃，里面传来一声「来了」。我不由得脱口而出：「您在家啊？」",
+     "I did. And then last spring I rang the bell as usual and heard \"Yes?\" from inside. Before I knew it I'd said, \"You're in?\""
+    ],
+    [
+     "女",
+     "向こうも、驚いたでしょうね。",
+     "对方也吓了一跳吧。",
+     "That must have been a surprise on the other side, too."
+    ],
+    [
+     "男",
+     "ドアが開いて、「お荷物です」「どうも」「サインを」「どうも」。それきりです。二年の付き合いとはいうものの、顔を見ると、何ひとつ言葉が出てこない。四十秒でしたかね。",
+     "门开了，「您的包裹。」「谢谢。」「请签字。」「谢谢。」就没了。虽说来往了两年，可一见面，一句话都说不出来。大概四十秒吧。",
+     "The door opened. \"Parcel for you.\" \"Thanks.\" \"Sign here, please.\" \"Thanks.\" And that was that. Two years we'd known each other, and yet face to face, not a word would come. Forty seconds, perhaps."
+    ],
+    [
+     "女",
+     "……それで、終わってしまったんですか。",
+     "……然后，就这么结束了？",
+     "… And that was the end of it?"
+    ],
+    [
+     "男",
+     "翌週行ったら、またお留守で。情けない話ですが、ほっとしました。ドアには、ちゃんとメモが貼ってありました。",
+     "下一周再去，又没人在。说来惭愧，我松了口气。门上好好地贴着便条。",
+     "When I went the week after, nobody was in. I'm ashamed to say I was relieved. And there on the door was a note, as always."
+    ],
+    [
+     "",
+     "缶のいちばん上の一枚を、配達員は読み上げた。「先日は失礼しました。本物は、緊張しますね」。",
+     "快递员读出了盒子最上面的那张：「前几天失礼了。见到真人，还是会紧张呢。」",
+     "He read out the one on top. \"Sorry about the other day. The real thing makes one nervous, doesn't it?\""
+    ],
+    [
+     "女",
+     "その{方|かた}とは、今も。",
+     "和那位现在还……",
+     "And are you two still …"
+    ],
+    [
+     "男",
+     "ええ。おかげさまで、ずっとご不在です。",
+     "是的。托您的福，一直都不在家。",
+     "Oh yes. Never in, I'm happy to say."
+    ],
+    [
+     "",
+     "その夜、家に帰ると、私の部屋のドアにも不在票が挟まっていた。隅に、小さな字で「来週は雪だそうです」とある。私は荷物のことも忘れ、メモ用紙を探し始めた。",
+     "那天晚上回到家，我的房门上也夹着一张通知单。角落里有一行小字：「听说下周要下雪。」我连包裹都忘了，开始找便条纸。",
+     "When I got home that night there was a slip in my own door, too. In the corner, in small letters: \"They say it'll snow next week.\" I forgot all about the parcel and began looking for some notepaper."
+    ]
+   ],
+   "q": [
+    {
+     "q": "配達員がほっとしたのは、なぜか。",
+     "o": [
+      "冷蔵の荷物を、無事に渡せたから",
+      "客が、怒っていないとわかったから",
+      "また、文字でやり取りできるから",
+      "四十秒より長く、話ができたから"
+     ],
+     "a": 3,
+     "x": "见面时「何ひとつ言葉が出てこない」，对方不在家，就又能靠便条说话了。",
+     "xe": "Face to face 「何ひとつ言葉が出てこない」; with the customer out again, they could go back to notes."
+    },
+    {
+     "q": "最後に「私」がメモ用紙を探したのは、何のためか。",
+     "o": [
+      "荷物の再配達を、頼み忘れないため",
+      "取材した話を、書き留めておくため",
+      "来週の雪の予定を、確かめるため",
+      "不在票の言葉に、返事を書くため"
+     ],
+     "a": 4,
+     "x": "通知单角落写着「来週は雪だそうです」，她「荷物のことも忘れ」，想和故事里的客人一样回一张便条。",
+     "xe": "The slip said 「来週は雪だそうです」. 「荷物のことも忘れ」, she wants to answer, like the customer in the story."
+    }
+   ],
+   "v": [
+    [
+     "不在票",
+     "不在票",
+     "ふざいひょう",
+     "未投递通知单",
+     "missed-delivery slip"
+    ],
+    [
+     "宛てた",
+     "宛てる",
+     "あてる",
+     "写给，寄给",
+     "to address to"
+    ],
+    [
+     "ぎっしり",
+     "ぎっしり",
+     "ぎっしり",
+     "满满地",
+     "tightly packed"
+    ],
+    [
+     "やり取り",
+     "やり取り",
+     "やりとり",
+     "往来，交流",
+     "exchange"
+    ],
+    [
+     "隅",
+     "隅",
+     "すみ",
+     "角落",
+     "corner"
+    ],
+    [
+     "渋かった",
+     "渋い",
+     "しぶい",
+     "涩",
+     "bitter, astringent"
+    ],
+    [
+     "付き合い",
+     "付き合い",
+     "つきあい",
+     "交往",
+     "acquaintance"
+    ],
+    [
+     "情けない",
+     "情けない",
+     "なさけない",
+     "丢人，没出息",
+     "shameful, pathetic"
+    ],
+    [
+     "挟まって",
+     "挟まる",
+     "はさまる",
+     "夹着",
+     "to be stuck between"
+    ]
+   ],
+   "g": [
+    [
+     "〜すら",
+     "lesson79#2",
+     "「声すら知らない」＝连声音都不知道。",
+     "「声すら知らない」: not even the voice."
+    ],
+    [
+     "〜とはいうものの",
+     "lesson80#5",
+     "「二年の付き合いとはいうものの」＝虽说来往了两年，可是……",
+     "「二年の付き合いとはいうものの」: although we'd known each other two years."
+    ],
+    [
+     "〜きり",
+     "lesson74#4",
+     "「それきりです」＝就到此为止，再没下文。",
+     "「それきりです」: that was all."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{配達員|はいたついん}"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1152 @@
+{
+ "slug": "otoshimono",
+ "ja": "{落|お}とし{物|もの}",
+ "zh": "丢东西了",
+ "en": "Lost and found",
+ "nz": "在路上捡到东西，可以交给「交番」（派出所）。在车站或车里丢了东西，去问「お忘れ物取扱所」。",
+ "ne": "Things found in the street can be taken to a 交番, a police box. For things lost on a train, ask at the station's lost property office.",
+ "pic": "A small Japanese police box at a street corner at dusk with a soft red lamp above the door, one child's glove and one umbrella lying on the counter inside, wet pavement",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{赤|あか}い {靴下|くつした}が {一|ひと}つ",
+   "tz": "一只红袜子",
+   "te": "One red sock",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の {昼|ひる}、リンさんは けんさんの {家|いえ}の {前|まえ}で {赤|あか}い {靴下|くつした}を {見|み}つけました。{一|ひと}つだけです。",
+     "星期二中午，小琳在阿健家门口捡到了一只红袜子，只有一只。",
+     "Tuesday noon. In front of Ken's building Lin found a red sock. Just one."
+    ],
+    [
+     "女",
+     "けんさん、{落|お}とし{物|もの}ですよ。はい、{靴下|くつした}です。",
+     "阿健，你掉东西了。给，袜子。",
+     "Ken, you dropped something. Here, a sock."
+    ],
+    [
+     "男",
+     "あ、{赤|あか}い {靴下|くつした}。きっと {私|わたし}のです。{福袋|ふくぶくろ}で {十足|じゅっそく} {買|か}いましたから。",
+     "啊，红袜子。一定是我的，我在福袋里买了十双。",
+     "Oh, a red sock. It must be mine. I got ten pairs in that lucky bag."
+    ],
+    [
+     "女",
+     "ほかの {靴下|くつした}は いくつ ありますか。",
+     "别的袜子有几只？",
+     "How many of the others are there?"
+    ],
+    [
+     "",
+     "{二人|ふたり}は {赤|あか}い {靴下|くつした}を ぜんぶ テーブルに {置|お}きました。{十七|じゅうなな}、{十八|じゅうはち}、{十九|じゅうきゅう}……。",
+     "两人把红袜子全都放到桌上。十七，十八，十九……",
+     "They put all the red socks on the table. Seventeen, eighteen, nineteen …"
+    ],
+    [
+     "男",
+     "{十九|じゅうきゅう}です。これで {二十|にじゅう}。ぜんぶ ありますね！",
+     "十九只。加上这只二十。全齐了！",
+     "Nineteen. And this one makes twenty. They're all here!"
+    ],
+    [
+     "女",
+     "よかったですね！ ……けんさん、{足|あし}を {見|み}て ください。",
+     "太好了！……阿健，看看你的脚。",
+     "That's good! … Ken, look at your feet."
+    ],
+    [
+     "",
+     "けんさんは {自分|じぶん}の {足|あし}を {見|み}ました。{右|みぎ}の {足|あし}に {赤|あか}い {靴下|くつした}が ありました。{左|ひだり}の {足|あし}には ありませんでした。",
+     "阿健看了看自己的脚。右脚穿着红袜子，左脚没穿。",
+     "Ken looked at his feet. There was a red sock on the right one, and nothing on the left."
+    ],
+    [
+     "男",
+     "あ。{朝|あさ}、{眠|ねむ}かったですから……。",
+     "啊。早上太困了，所以……",
+     "Oh. I was sleepy this morning …"
+    ],
+    [
+     "女",
+     "テーブルに {二十|にじゅう}、{足|あし}に {一|ひと}つ。……{二十一|にじゅういち}ですよ。",
+     "桌上二十只，脚上一只。……二十一只哦。",
+     "Twenty on the table and one on your foot. … That's twenty-one."
+    ],
+    [
+     "男",
+     "えっ。じゃあ、これは だれの {靴下|くつした}ですか。",
+     "啊？那这是谁的袜子？",
+     "What? Then whose sock is this?"
+    ],
+    [
+     "女",
+     "けんさん。この {町|まち}に もう {一人|ひとり}、あの {福袋|ふくぶくろ}を {買|か}った {人|ひと}が いますね。",
+     "阿健，这个镇上还有一个人买了那种福袋。",
+     "Ken, somebody else in this town bought that lucky bag."
+    ],
+    [
+     "男",
+     "……いい {人|ひと}ですね、きっと。{会|あ}いたいです。",
+     "……一定是个好人。真想见见。",
+     "… A good person, I'm sure. I want to meet them."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんの {靴下|くつした}は、ぜんぶで いくつですか。",
+     "o": [
+      "{十|じゅう}",
+      "{十九|じゅうきゅう}",
+      "{二十|にじゅう}",
+      "{二十一|にじゅういち}"
+     ],
+     "a": 3,
+     "x": "「福袋で十足買いました」，十双就是二十只：桌上原来的十九只，加上右脚穿着的一只。二十一是连捡来的那只也算进去了。",
+     "xe": "「福袋で十足買いました」: ten pairs are twenty socks, nineteen on the table and one on his foot. Twenty-one counts the one Lin found."
+    },
+    {
+     "q": "リンさんが {見|み}つけた {靴下|くつした}は、だれのですか。",
+     "o": [
+      "けんさんの",
+      "{同|おな}じ {福袋|ふくぶくろ}を {買|か}った {人|ひと}の",
+      "リンさんの",
+      "{交番|こうばん}の おまわりさんの"
+     ],
+     "a": 2,
+     "x": "阿健的已经齐了，所以「もう一人、あの福袋を買った人がいますね」。",
+     "xe": "Ken's are all there, so 「もう一人、あの福袋を買った人がいますね」."
+    }
+   ],
+   "v": [
+    [
+     "靴下",
+     "靴下",
+     "くつした",
+     "袜子",
+     "sock"
+    ],
+    [
+     "見つけました",
+     "見つける",
+     "みつける",
+     "找到，发现",
+     "to find"
+    ],
+    [
+     "落とし物",
+     "落とし物",
+     "おとしもの",
+     "失物",
+     "lost thing"
+    ],
+    [
+     "足",
+     "足",
+     "あし",
+     "脚",
+     "foot, leg"
+    ],
+    [
+     "右",
+     "右",
+     "みぎ",
+     "右",
+     "right"
+    ],
+    [
+     "左",
+     "左",
+     "ひだり",
+     "左",
+     "left"
+    ],
+    [
+     "眠かった",
+     "眠い",
+     "ねむい",
+     "困",
+     "sleepy"
+    ]
+   ],
+   "g": [
+    [
+     "の（省略名词）",
+     "lesson02#4",
+     "「私のです」＝是我的（袜子）。知道说的是什么，后面的名词可以省掉。",
+     "「私のです」: it's mine. The noun is left out because both know it."
+    ],
+    [
+     "〜だけ",
+     "lesson17#6",
+     "「一つだけです」＝只有一只。",
+     "「一つだけです」: just one."
+    ],
+    [
+     "た形 + 名词",
+     "lesson07#1",
+     "「福袋を買った人」＝买了福袋的人。简体的た形可以直接放在名词前面。",
+     "「福袋を買った人」: the person who bought the bag. The plain た form goes right before the noun."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "もう{少|すこ}し{大|おお}きい{声|こえ}で",
+   "tz": "请再大声一点",
+   "te": "A Little Louder, Please",
+   "s": [
+    [
+     "",
+     "{駅|えき}の{忘|わす}れ{物|もの}の{窓口|まどぐち}で、さくらさんは、{弁当|べんとう}の{袋|ふくろ}を{探|さが}してもらっていました。{火曜日|かようび}の{夕方|ゆうがた}で、{後|うし}ろには、{五人|ごにん}も{並|なら}んでいました。",
+     "在车站的失物招领处，小樱请人帮忙找便当袋。这是星期二傍晚，身后还排着五个人。",
+     "At the station's lost property desk Sakura was asking about her lunch bag. It was Tuesday evening, and there were five people behind her."
+    ],
+    [
+     "女",
+     "{今朝|けさ}、{電車|でんしゃ}に{忘|わす}れたんです。{青|あお}い{布|ぬの}の{袋|ふくろ}です。",
+     "我今天早上落在电车上了，是个蓝布袋。",
+     "I left it on the train this morning. It's a blue cloth bag."
+    ],
+    [
+     "男",
+     "{青|あお}い{布|ぬの}の{袋|ふくろ}は、{今日|きょう}は{三|みっ}つ{届|とど}いています。{中|なか}に、{何|なに}が{入|はい}っていますか。",
+     "蓝布袋今天送来了三个。里面装着什么呢？",
+     "We've had three blue cloth bags today. What is in it?"
+    ],
+    [
+     "女",
+     "{弁当|べんとう}とお{箸|はし}です。……それだけです。",
+     "便当和筷子……就这些。",
+     "My lunch and chopsticks... That's all."
+    ],
+    [
+     "男",
+     "ほかに、{紙|かみ}などは{入|はい}っていませんか。",
+     "还有没有别的，比如纸条之类的？",
+     "Is there anything else? A piece of paper, perhaps?"
+    ],
+    [
+     "女",
+     "……{入|はい}っています。{父|ちち}のメモが。",
+     "……有。我爸写的纸条。",
+     "...Yes. A note from my father."
+    ],
+    [
+     "男",
+     "{確認|かくにん}のために、{何|なん}と{書|か}いてあるか、{教|おし}えていただけますか。",
+     "为了确认，能告诉我上面写了什么吗？",
+     "To make sure, could you tell me what it says?"
+    ],
+    [
+     "女",
+     "えっ。……{言|い}わなければいけませんか。",
+     "啊……一定要说吗？",
+     "Oh... Do I have to say it?"
+    ],
+    [
+     "男",
+     "{申|もう}し{訳|わけ}ありません。{決|き}まりですから。",
+     "非常抱歉，这是规定。",
+     "I'm very sorry. Those are the rules."
+    ],
+    [
+     "",
+     "さくらさんは、{後|うし}ろを{見|み}てから、{小|ちい}さい{声|こえ}で{言|い}いました。",
+     "小樱看了看身后，然后小声说了出来。",
+     "Sakura looked behind her. Then she said it in a small voice."
+    ],
+    [
+     "女",
+     "「{今日|きょう}のおかずは、いかです。いかがですか」。",
+     "「今天的菜是『いか』（墨鱼），『いかがですか』（味道如何）？」",
+     "\"Today it's ika, squid. Ikaga desu ka? How do you like it?\""
+    ],
+    [
+     "男",
+     "すみません、もう{少|すこ}し{大|おお}きい{声|こえ}でお{願|ねが}いします。",
+     "不好意思，请再大声一点。",
+     "I'm sorry, a little louder, please."
+    ],
+    [
+     "女",
+     "「いかです！ いかがですか！」",
+     "「是『いか』！『いかがですか』！」",
+     "\"It's ika! Ikaga desu ka!\""
+    ],
+    [
+     "",
+     "{後|うし}ろの{五人|ごにん}が、{下|した}を{向|む}きました。{駅員|えきいん}さんは、まじめな{顔|かお}で、{袋|ふくろ}を{一|ひと}つ{持|も}ってきました。",
+     "后面的五个人都低下了头。站务员一脸严肃地拿来了一个袋子。",
+     "The five people behind her looked at the floor. With a serious face, the clerk brought out one of the bags."
+    ],
+    [
+     "男",
+     "はい、こちらですね。",
+     "好的，是这个吧。",
+     "Yes, this is the one."
+    ],
+    [
+     "女",
+     "ありがとうございます。……あの、{笑|わら}ってもいいですよ。",
+     "谢谢……那个，您可以笑的。",
+     "Thank you... You can laugh, you know."
+    ],
+    [
+     "男",
+     "いえ、{仕事中|しごとちゅう}ですから。……{裏|うら}は、もうお{読|よ}みになりましたか。",
+     "不，我在上班……背面您看过了吗？",
+     "No, I'm at work... Have you read the back yet?"
+    ],
+    [
+     "女",
+     "{裏|うら}？",
+     "背面？",
+     "The back?"
+    ],
+    [
+     "",
+     "メモの{裏|うら}には、「{残|のこ}したら、いかんよ」と{書|か}いてありました。{駅員|えきいん}さんは、{急|きゅう}に{後|うし}ろを{向|む}きました。",
+     "纸条背面写着「残したら、いかんよ」（剩下可不行，「いかん」）。站务员突然转过身去。",
+     "On the back it said, \"If you leave any, that's ikan, not allowed.\" The clerk suddenly turned his back."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どうしてメモのことをすぐに{言|い}いませんでしたか。",
+     "o": [
+      "メモを{読|よ}んでいなかったから",
+      "メモをなくしたと{思|おも}ったから",
+      "{駅員|えきいん}さんが{急|いそ}いでいたから",
+      "だじゃれのメモで、{恥|は}ずかしかったから"
+     ],
+     "a": 4,
+     "x": "问里面有什么，她先说「それだけです」，被追问才承认；要念的时候也「小さい声で」。",
+     "xe": "She first says 「それだけです」, admits it only when asked, and then reads it 「小さい声で」."
+    },
+    {
+     "q": "{駅員|えきいん}さんは、どうして{最後|さいご}に{後|うし}ろを{向|む}きましたか。",
+     "o": [
+      "{笑|わら}っている{顔|かお}を{見|み}せたくなかったから",
+      "{次|つぎ}の{人|ひと}を{呼|よ}びたかったから",
+      "ほかの{袋|ふくろ}を{探|さが}したかったから",
+      "さくらさんに{怒|おこ}られたから"
+     ],
+     "a": 1,
+     "x": "他说「仕事中ですから」不能笑，可是看到背面那句又忍不住了。",
+     "xe": "He mustn't laugh, 「仕事中ですから」, but the joke on the back is too much for him."
+    }
+   ],
+   "v": [
+    [
+     "窓口",
+     "窓口",
+     "まどぐち",
+     "窗口，服务台",
+     "counter, window"
+    ],
+    [
+     "届いて",
+     "届く",
+     "とどく",
+     "送到",
+     "to arrive, to be handed in"
+    ],
+    [
+     "紙",
+     "紙",
+     "かみ",
+     "纸",
+     "paper"
+    ],
+    [
+     "確認",
+     "確認",
+     "かくにん",
+     "确认",
+     "check, confirmation"
+    ],
+    [
+     "決まり",
+     "決まり",
+     "きまり",
+     "规定",
+     "rule"
+    ],
+    [
+     "おかず",
+     "おかず",
+     "おかず",
+     "菜（配饭的）",
+     "dish eaten with rice"
+    ],
+    [
+     "いか",
+     "いか",
+     "いか",
+     "墨鱼，鱿鱼",
+     "squid"
+    ],
+    [
+     "裏",
+     "裏",
+     "うら",
+     "背面",
+     "the back, the other side"
+    ],
+    [
+     "いかん",
+     "いかん",
+     "いかん",
+     "不行（「いけない」的说法，多为年长男性用）",
+     "mustn't (= いけない, said mostly by older men)"
+    ]
+   ],
+   "g": [
+    [
+     "〜ていただけますか",
+     "lesson20#4",
+     "「教えていただけますか」＝能请您告诉我吗？很客气的请求。",
+     "「教えていただけますか」: could you please tell me? A very polite request."
+    ],
+    [
+     "お〜になる",
+     "lesson27#3",
+     "「お読みになりましたか」是「読みましたか」的尊敬说法。",
+     "「お読みになりましたか」 is the respectful form of 読みましたか."
+    ],
+    [
+     "〜中（ちゅう）",
+     "lesson33#9",
+     "「仕事中」＝正在工作。",
+     "「仕事中」: at work, in the middle of working."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{駅員|えきいん}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{落|お}とし{主|ぬし}を{探|さが}して",
+   "tz": "寻找失主",
+   "te": "Looking for the owner",
+   "who": {
+    "女": "{警察官|けいさつかん}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の{夜|よる}。{健太|けんた}さんは、{茶色|ちゃいろ}い{財布|さいふ}を{持|も}って、{得意|とくい}そうに{交番|こうばん}に{入|はい}った。",
+     "星期二晚上。健太拿着一个棕色钱包，得意地走进派出所。",
+     "Tuesday evening. Kenta walked proudly into a police box with a brown wallet in his hand."
+    ],
+    [
+     "男",
+     "すみません。{財布|さいふ}を{拾|ひろ}いました。",
+     "您好，我捡到一个钱包。",
+     "Excuse me. I've found a wallet."
+    ],
+    [
+     "女",
+     "ありがとうございます。どこで{拾|ひろ}いましたか。",
+     "谢谢您。在哪儿捡到的？",
+     "Thank you very much. Where did you find it?"
+    ],
+    [
+     "男",
+     "そこのバス{停|てい}のベンチです。{落|お}とした{人|ひと}が{困|こま}っているに{違|ちが}いないと{思|おも}って、{走|はし}ってきました。",
+     "就在那边公交站的长椅上。我想失主肯定很着急，就跑来了。",
+     "On the bench at the bus stop over there. I was sure the owner must be worried, so I ran."
+    ],
+    [
+     "女",
+     "{助|たす}かります。では、{一緒|いっしょ}に{中|なか}を{確認|かくにん}しますね。{現金|げんきん}が、{四百十二円|よんひゃくじゅうにえん}。",
+     "太感谢了。那我们一起确认一下里面的东西。现金，四百一十二日元。",
+     "That's very helpful. Let's check what's in it together. Cash, 412 yen."
+    ],
+    [
+     "男",
+     "それだけですか。かわいそうに。{給料|きゅうりょう}{日|び}の{前|まえ}なんですね。",
+     "就这么点？真可怜。是还没到发工资的日子吧。",
+     "Is that all? Poor thing. It must be just before payday."
+    ],
+    [
+     "女",
+     "カフェのカード。あと{一回|いっかい}で、コーヒーが{無料|むりょう}になります。",
+     "咖啡馆的积点卡。再来一次就能免费喝一杯咖啡。",
+     "A café card. One more visit and they get a free coffee."
+    ],
+    [
+     "男",
+     "あ、{僕|ぼく}も{同|おな}じ{店|みせ}に{行|い}きますよ。あと{一回|いっかい}か。{惜|お}しいなあ。",
+     "啊，我也去这家店。就差一次啊，真可惜。",
+     "Oh, I go to the same café. Just one more. What a shame."
+    ],
+    [
+     "女",
+     "おみくじが{一枚|いちまい}。「お{金|かね}、{思|おも}わぬ{出費|しゅっぴ}に{注意|ちゅうい}」。",
+     "神签一张。「财运：小心意外支出。」",
+     "One fortune slip. \"Money: beware of unexpected spending.\""
+    ],
+    [
+     "男",
+     "ちゃんと{書|か}いてあるのに。どうして{気|き}をつけなかったんでしょうね。",
+     "明明写得清清楚楚。怎么就不小心一点呢。",
+     "It's written right there. Why on earth weren't they more careful?"
+    ],
+    [
+     "女",
+     "それから、{紙|かみ}が{一枚|いちまい}。「{社長|しゃちょう}と{話|はな}すこと。{一|いち}、{天気|てんき}。{二|に}、{犬|いぬ}」。",
+     "还有一张纸：「和社长聊的话题。一、天气。二、狗。」",
+     "And a piece of paper. \"Things to talk about with the president. One: weather. Two: dogs.\""
+    ],
+    [
+     "",
+     "{健太|けんた}さんの{顔|かお}から、だんだん{笑|わら}いが{消|き}えていった。",
+     "健太脸上的笑容渐渐消失了。",
+     "Little by little the smile left Kenta's face."
+    ],
+    [
+     "女",
+     "あ、{免許|めんきょ}{証|しょう}がありました。{健太|けんた}さんという{方|かた}です。",
+     "啊，有驾照。是一位叫健太的先生。",
+     "Ah, here's a driving licence. The name is Kenta."
+    ],
+    [
+     "男",
+     "……いい{名前|なまえ}ですね。",
+     "……名字不错。",
+     "… Nice name."
+    ],
+    [
+     "女",
+     "お{写真|しゃしん}も、あなたによく{似|に}ていらっしゃいます。",
+     "照片也和您很像。",
+     "And the photo looks very much like you."
+    ],
+    [
+     "男",
+     "……{似|に}ている{人|ひと}が、いるものですね。",
+     "……世上还真有长得像的人啊。",
+     "… Some people do look alike, don't they?"
+    ],
+    [
+     "女",
+     "ご{自分|じぶん}のお{財布|さいふ}で、{間違|まちが}いありませんか。",
+     "这是您自己的钱包，没错吧？",
+     "This is your own wallet, isn't it?"
+    ],
+    [
+     "男",
+     "……はい。バスを{待|ま}っているときに、ベンチに{置|お}いたんだと{思|おも}います。",
+     "……是的。大概是等公交车的时候，放在长椅上了。",
+     "… Yes. I think I put it on the bench while I was waiting for the bus."
+    ],
+    [
+     "女",
+     "では、ここにお{名前|なまえ}をお{願|ねが}いします。「{拾|ひろ}った{人|ひと}」と「{落|お}とした{人|ひと}」がありますが。",
+     "那请在这里写上名字。有「拾到者」和「遗失者」两栏。",
+     "Then please write your name here. There's a line for the finder and one for the owner."
+    ],
+    [
+     "男",
+     "{両方|りょうほう}、{僕|ぼく}です。",
+     "两个都是我。",
+     "I'm both."
+    ],
+    [
+     "女",
+     "{拾|ひろ}った{方|かた}に、お{礼|れい}をなさいますか。",
+     "您要给拾到者谢礼吗？",
+     "Would you like to give the finder a reward?"
+    ],
+    [
+     "男",
+     "{四百十二円|よんひゃくじゅうにえん}しかないので、{今回|こんかい}は、{気持|きも}ちだけにしておきます。",
+     "只有四百一十二日元，这次就只表示一下心意吧。",
+     "I've only got 412 yen, so this time I'll just say thank you."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{財布|さいふ}は、だれの{物|もの}でしたか。",
+     "o": [
+      "バスを{待|ま}っていた{知|し}らない{人|ひと}",
+      "{健太|けんた}さんの{会社|かいしゃ}の{社長|しゃちょう}",
+      "{交番|こうばん}の{警察官|けいさつかん}",
+      "{健太|けんた}さん{自身|じしん}"
+     ],
+     "a": 4,
+     "x": "「ご自分のお財布で、間違いありませんか」「はい」。驾照的名字和照片都是他自己。",
+     "xe": "「ご自分のお財布で、間違いありませんか」「はい」. The name and photo on the licence are his own."
+    },
+    {
+     "q": "{健太|けんた}さんは、いつ{気|き}がつき{始|はじ}めましたか。",
+     "o": [
+      "「{社長|しゃちょう}と{話|はな}すこと」の{紙|かみ}が{出|で}てきたとき",
+      "{交番|こうばん}に{入|はい}って、{財布|さいふ}を{渡|わた}したとき",
+      "お{金|かね}が{少|すこ}ししかないとわかったとき",
+      "カフェのカードを{見|み}たとき"
+     ],
+     "a": 1,
+     "x": "听到那张纸的内容后，「だんだん笑いが消えていった」。听到现金和卡片时，他还在同情别人。",
+     "xe": "After hearing what was on the paper, 「だんだん笑いが消えていった」. At the cash and the café card he was still feeling sorry for somebody else."
+    }
+   ],
+   "v": [
+    [
+     "交番",
+     "交番",
+     "こうばん",
+     "派出所",
+     "police box"
+    ],
+    [
+     "拾いました",
+     "拾う",
+     "ひろう",
+     "捡，拾",
+     "to pick up"
+    ],
+    [
+     "現金",
+     "現金",
+     "げんきん",
+     "现金",
+     "cash"
+    ],
+    [
+     "給料日",
+     "給料日",
+     "きゅうりょうび",
+     "发工资的日子",
+     "payday"
+    ],
+    [
+     "無料",
+     "無料",
+     "むりょう",
+     "免费",
+     "free of charge"
+    ],
+    [
+     "惜しい",
+     "惜しい",
+     "おしい",
+     "可惜",
+     "so close, a pity"
+    ],
+    [
+     "免許証",
+     "免許証",
+     "めんきょしょう",
+     "驾照，执照",
+     "(driving) licence"
+    ],
+    [
+     "両方",
+     "両方",
+     "りょうほう",
+     "两个都，双方",
+     "both"
+    ],
+    [
+     "お礼",
+     "お礼",
+     "おれい",
+     "谢礼，道谢",
+     "reward, thanks"
+    ]
+   ],
+   "g": [
+    [
+     "〜ものだ",
+     "lesson56#5",
+     "「似ている人が、いるものですね」＝世上还真有长得像的人。感叹一般的道理。",
+     "「似ている人が、いるものですね」: there really are people who look alike. A remark on how things are."
+    ],
+    [
+     "〜に違いない",
+     "lesson43#1",
+     "「困っているに違いない」＝肯定很着急。有把握的推测。",
+     "「困っているに違いない」: must be worried. A guess he feels sure of."
+    ],
+    [
+     "〜てある",
+     "lesson24#2",
+     "「ちゃんと書いてある」＝清清楚楚地写着。",
+     "「ちゃんと書いてある」: it is written there quite clearly."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "二つの土鍋",
+   "tz": "两口砂锅",
+   "te": "Two pots",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{係員|かかりいん}"
+   },
+   "s": [
+    [
+     "",
+     "終電に近い時間の、駅の忘れ物取扱所。肩で息をしている陳さんに、係員は慣れた手つきで用紙を差し出した。",
+     "临近末班车的时间，车站的失物招领处。面对气喘吁吁的小陈，工作人员熟练地递上了一张表格。",
+     "The lost property office of a station, not long before the last train. To Ms. Chen, who was out of breath, the man on duty held out a form with a practised hand."
+    ],
+    [
+     "男",
+     "お忘れ物は、どういったものでしょうか。",
+     "您丢失的是什么物品？",
+     "What is it you've lost?"
+    ],
+    [
+     "女",
+     "土鍋です。",
+     "砂锅。",
+     "An earthenware pot."
+    ],
+    [
+     "男",
+     "……土鍋。",
+     "……砂锅。",
+     "… An earthenware pot."
+    ],
+    [
+     "女",
+     "はい、一人分の、小さいものです。職人さんからお借りした大切な品なのに、電車の網棚に置いたまま降りてしまって。",
+     "是的，一人份的小锅。是向匠人借的珍贵东西，我却把它落在电车行李架上就下车了。",
+     "Yes, a small one, for one person. It's precious, I borrowed it from the craftsman, and I got off leaving it on the luggage rack."
+    ],
+    [
+     "男",
+     "土鍋でしたら、本日、二点届いております。",
+     "砂锅的话，今天送来了两件。",
+     "If it's pots, we've had two handed in today."
+    ],
+    [
+     "女",
+     "二点も！",
+     "有两件！",
+     "Two!"
+    ],
+    [
+     "男",
+     "冬場は、こういう日もございます。……こちらと、こちら。お客様のは、どちらでしょう。",
+     "冬天嘛，也有这样的日子。……这个，和这个。您的是哪一个？",
+     "It happens in winter. … This one, and this one. Which is yours?"
+    ],
+    [
+     "",
+     "台に並んだ鍋は、どちらも茶色で、丸くて、双子のようにそっくりだった。陳さんは、右を見て、左を見て、また右を見た。",
+     "台子上摆着的两口锅，都是棕色，都是圆的，像双胞胎一样一模一样。小陈看看右边，看看左边，又看看右边。",
+     "The pots on the counter were both brown, both round, as alike as twins. Ms. Chen looked at the right one, looked at the left one, and looked at the right one again."
+    ],
+    [
+     "女",
+     "左、でしょうか。",
+     "是左边……吧？",
+     "The left one … perhaps?"
+    ],
+    [
+     "男",
+     "「でしょうか」では、お渡しいたしかねます。何か、持ち主しか知らない特徴はございませんか。",
+     "「……吧」的话，我不便交给您。有没有什么只有失主才知道的特征？",
+     "\"Perhaps\" won't do, I'm afraid. Isn't there something about it that only its owner would know?"
+    ],
+    [
+     "女",
+     "特徴……。あの、目を閉じて、触ってもよろしいですか。",
+     "特征……。那个，我可以闭上眼睛摸一摸吗？",
+     "Something only I would know … May I close my eyes and touch them?"
+    ],
+    [
+     "男",
+     "目を、閉じて？",
+     "闭上眼睛？",
+     "Close your eyes?"
+    ],
+    [
+     "",
+     "陳さんは目を閉じ、一つずつ両手で包んだ。右の鍋は、少しして台に戻した。左の鍋を持ち上げたとき、底に回した親指が、小さなくぼみにすっと収まった。",
+     "小陈闭上眼睛，用双手依次捧起它们。右边那口，过了一会儿放回了台上。捧起左边那口时，伸到锅底的大拇指，正好嵌进一个小小的凹处。",
+     "Ms. Chen closed her eyes and took each of them in both hands. The right one, after a moment, she put back on the counter. When she lifted the left one, her thumb, reaching underneath, slipped neatly into a small hollow."
+    ],
+    [
+     "女",
+     "こちらです。底に、親指の跡があります。",
+     "是这个。底部有大拇指的印子。",
+     "This one. There's a thumb mark underneath."
+    ],
+    [
+     "男",
+     "……本当だ。傷かと思っていましたが、ここに指を置くと、滑りませんね。",
+     "……真的。我还以为是伤痕，不过手指放在这儿，就不会打滑了。",
+     "… So there is. I took it for a flaw. But if you put your thumb here, it doesn't slip."
+    ],
+    [
+     "女",
+     "何日も使っていたのに、今、初めて気がつきました。わざと付けてあるんですね。一言も、おっしゃいませんでしたけど。",
+     "我用了好几天，现在才第一次发现。是特意留的吧。可他一个字都没提过。",
+     "I've used it for days and only now noticed. He must have put it there on purpose. He never said a word about it."
+    ],
+    [
+     "男",
+     "おかげで、証明できました。では、こちらにご署名を。……もう一つのほうも、早く迎えが来るといいんですがね。",
+     "多亏了它，才能证明。那请在这里签名。……另一口，要是也早点有人来接就好了。",
+     "And thanks to it you could prove it's yours. Sign here, please. … I hope somebody comes for the other one soon."
+    ],
+    [
+     "女",
+     "来ますよ。きっと今ごろ、夕飯に困っています。本当に、ありがとうございました！",
+     "会来的，这会儿肯定正为晚饭发愁呢。真的太谢谢您了！",
+     "They will. They'll be at a loss for their supper by now. Thank you so much!"
+    ],
+    [
+     "",
+     "陳さんは終電に間に合うように、勢いよく駆け出していった。係員は微笑んで、残った鍋を棚に戻そうとした。残った鍋は、二つあった。",
+     "为了赶上末班车，小陈一阵风似的跑了出去。工作人员微笑着，正要把剩下的锅放回架子上。剩下的锅，有两口。",
+     "Ms. Chen dashed off to catch the last train. With a smile, the man turned to put the remaining pot back on the shelf. There were two remaining pots."
+    ],
+    [
+     "男",
+     "お客様！ お忘れ物です！",
+     "这位顾客！您忘东西了！",
+     "Madam! You've left something behind!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんは、どうやって自分の借りた鍋を見分けたか。",
+     "o": [
+      "色と形を、よく見比べた",
+      "底にある、指のくぼみに気づいた",
+      "職人に、電話で特徴を聞いた",
+      "ふたの傷を、覚えていた"
+     ],
+     "a": 2,
+     "x": "两口锅颜色形状都一样，她闭眼用手摸，「底に回した親指が、小さなくぼみにすっと収まった」。",
+     "xe": "They look the same, so she closes her eyes and feels: 「底に回した親指が、小さなくぼみにすっと収まった」."
+    },
+    {
+     "q": "最後に係員が大声を出したのは、なぜか。",
+     "o": [
+      "もう一つの鍋の持ち主が、現れたから",
+      "陳さんが、署名を忘れていったから",
+      "陳さんが、鍋を置いて帰ろうとしたから",
+      "終電の時間が、過ぎてしまったから"
+     ],
+     "a": 3,
+     "x": "剩下的锅本该只有一口，却「二つあった」，说明她把刚找回的锅又忘在台上了。",
+     "xe": "There should have been one pot left, but 「二つあった」: she had forgotten hers again."
+    }
+   ],
+   "v": [
+    [
+     "終電",
+     "終電",
+     "しゅうでん",
+     "末班车",
+     "last train"
+    ],
+    [
+     "網棚",
+     "網棚",
+     "あみだな",
+     "（车上的）行李架",
+     "luggage rack"
+    ],
+    [
+     "双子",
+     "双子",
+     "ふたご",
+     "双胞胎",
+     "twins"
+    ],
+    [
+     "特徴",
+     "特徴",
+     "とくちょう",
+     "特征",
+     "distinguishing feature"
+    ],
+    [
+     "くぼみ",
+     "くぼみ",
+     "くぼみ",
+     "凹处",
+     "hollow"
+    ],
+    [
+     "収まった",
+     "収まる",
+     "おさまる",
+     "正好放进，纳入",
+     "fit into"
+    ],
+    [
+     "証明",
+     "証明",
+     "しょうめい",
+     "证明",
+     "proof"
+    ],
+    [
+     "署名",
+     "署名",
+     "しょめい",
+     "签名",
+     "signature"
+    ],
+    [
+     "駆け出して",
+     "駆け出す",
+     "かけだす",
+     "跑出去",
+     "dash off"
+    ]
+   ],
+   "g": [
+    [
+     "〜かねる",
+     "lesson44#4",
+     "「お渡しいたしかねます」＝不便交给您。客气的拒绝，形式是肯定的，意思是否定的。",
+     "「お渡しいたしかねます」: I'm unable to hand it over. A polite refusal, affirmative in form."
+    ],
+    [
+     "〜しか〜ない",
+     "lesson41#2",
+     "「持ち主しか知らない」＝只有失主知道。",
+     "「持ち主しか知らない」: that only the owner knows."
+    ],
+    [
+     "〜まま",
+     "lesson49#1",
+     "「網棚に置いたまま降りてしまって」＝放在行李架上就下车了。",
+     "「網棚に置いたまま降りてしまって」: got off leaving it on the rack."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "特徴の欄",
+   "tz": "特征栏",
+   "te": "Distinguishing features",
+   "s": [
+    [
+     "",
+     "その朝、質問をされる側にいたのは、私のほうだった。前の晩、電車に録音機を置き忘れたのである。終点の駅の窓口で、遺失物係は眼鏡を押し上げ、書類を一枚取り出した。",
+     "那天早上，被提问的一方是我。前一天晚上，我把录音机落在了电车上。终点站的窗口里，失物招领员推了推眼镜，抽出一张表格。",
+     "That morning I was the one being asked the questions. The night before, I had left my recorder on a train. At the counter of the last station, the lost-property clerk pushed up his glasses and took out a form."
+    ],
+    [
+     "男",
+     "色と形を、お願いします。",
+     "请说一下颜色和形状。",
+     "Colour and shape, please."
+    ],
+    [
+     "女",
+     "黒くて、手のひらに載るくらいです。ごく普通の。",
+     "黑色的，手掌大小。很普通的那种。",
+     "Black. It fits in the palm of my hand. Quite ordinary."
+    ],
+    [
+     "男",
+     "似たものが、三台届いております。傷や目印は、ございませんか。",
+     "类似的送来了三台。有没有划痕或记号？",
+     "We have three like that. Any scratches or marks?"
+    ],
+    [
+     "女",
+     "……思い出せません。毎日、使っているのに。",
+     "……想不起来。明明每天都在用。",
+     "… I can't remember. And I use it every day."
+    ],
+    [
+     "男",
+     "皆さん、そうですよ。傘でも手袋でも、毎日使うものほど、ご覧になっていない。では、中身を伺えますか。",
+     "大家都这样。伞也好手套也好，越是天天用的东西，越不去看它。那么，能说说里面的内容吗？",
+     "It's the same with everyone. Umbrellas, gloves: the things we use daily are the ones we never look at. May I ask what's on it, then?"
+    ],
+    [
+     "女",
+     "十九人分の、話です。大根を一年漬けた{方|かた}、カラスと戦っている{方|かた}、三十年、向かいと口をきかない床屋さん。",
+     "十九个人讲的话。有把萝卜腌了一年的，有跟乌鸦作战的，还有和对门三十年不说话的理发师。",
+     "Nineteen people talking. A man who pickled a radish for a year, a man at war with a crow, a barber who hasn't spoken to his neighbour in thirty years."
+    ],
+    [
+     "男",
+     "……にぎやかですね。立ち入ったことを伺いますが、その中で、これだけはなくせない、というのは、どの{方|かた}の声ですか。",
+     "……真热闹。恕我冒昧，这里面您说什么也不能丢的，是哪一位的声音？",
+     "… Quite a crowd. Forgive me for prying, but which of those voices could you least bear to lose?"
+    ],
+    [
+     "",
+     "聞くのが仕事の私が、答えに詰まった。係の人は、急かしもせずに待っている。いい聞き手だ、と思った。こうなると、答えずにはすまない。",
+     "以提问为业的我，竟答不上来。他也不催，静静等着。我心想，真是个好听众。这样一来，不答就过不去了。",
+     "Asking is my trade, and I was at a loss for an answer. The clerk waited and did not hurry me. A good listener, I thought. There was no getting out of it now."
+    ],
+    [
+     "女",
+     "声では、ないんです。話が終わったあとに、黙って、十秒ずつ録ってあるんです。同じ静けさは、二度と録れませんので。",
+     "不是声音。每次谈话结束后，我都会不出声地录十秒。因为同样的寂静，再也录不到第二次。",
+     "It isn't a voice. After each talk I record ten seconds with nobody speaking. You can't get the same silence twice."
+    ],
+    [
+     "男",
+     "静けさを。それは、どなたが聞いても、違いがおわかりになりますか。",
+     "寂静。那种东西，谁听了都能分得出来吗？",
+     "Silence. And could just anyone tell one from another?"
+    ],
+    [
+     "女",
+     "一つだけなら。……七秒目に、おなかが鳴ります。私の、ですが。",
+     "有一段可以。……第七秒，会有肚子叫的声音。是我的。",
+     "One of them. … At second seven, a stomach rumbles. Mine, I'm afraid."
+    ],
+    [
+     "男",
+     "少々、お待ちください。",
+     "请稍等。",
+     "One moment, please."
+    ],
+    [
+     "",
+     "奥の机で、録音機を一台ずつ耳に当てる背中が見えた。二台目で、その背中が、小さく揺れた。",
+     "我看见他坐在里面的桌前，把录音机一台一台贴到耳边。到第二台时，那背影轻轻抖了一下。",
+     "At a desk in the back I could see him, holding the recorders to his ear one after another. At the second, his shoulders shook a little."
+    ],
+    [
+     "男",
+     "お待たせいたしました。七秒目、確認いたしました。",
+     "让您久等了。第七秒，已确认。",
+     "Thank you for waiting. Second seven: confirmed."
+    ],
+    [
+     "",
+     "受け取りの書類には、几帳面な字で、こう書き込まれていた。「特徴。ところどころ、静か」。",
+     "领取单上，用一丝不苟的字迹写着：「特征：时有寂静。」",
+     "On the receipt, in a neat hand, he had written: \"Distinguishing features: silent in places.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "係の人は、何によって持ち主を確かめたか。",
+     "o": [
+      "録音に入っていた、おなかの音",
+      "三十年口をきかない、床屋の声",
+      "録音機についていた、小さな傷",
+      "「私」が覚えていた、機械の番号"
+     ],
+     "a": 1,
+     "x": "「七秒目に、おなかが鳴ります」→「七秒目、確認いたしました」。划痕和记号她都想不起来。",
+     "xe": "「七秒目に、おなかが鳴ります」, then 「七秒目、確認いたしました」. She couldn't remember any scratch or mark."
+    },
+    {
+     "q": "「私」が、いちばんなくしたくないものは何か。",
+     "o": [
+      "いちばん長く話してくれた人の声",
+      "話のあとに録った、二度とない静けさ",
+      "十九人の名前を書き留めた書類",
+      "毎日使ってきた、録音機そのもの"
+     ],
+     "a": 2,
+     "x": "「声では、ないんです」「同じ静けさは、二度と録れません」。",
+     "xe": "「声では、ないんです」; 「同じ静けさは、二度と録れません」."
+    }
+   ],
+   "v": [
+    [
+     "置き忘れた",
+     "置き忘れる",
+     "おきわすれる",
+     "落下，忘在某处",
+     "to leave behind"
+    ],
+    [
+     "遺失物",
+     "遺失物",
+     "いしつぶつ",
+     "失物",
+     "lost property"
+    ],
+    [
+     "目印",
+     "目印",
+     "めじるし",
+     "记号",
+     "a mark"
+    ],
+    [
+     "立ち入った",
+     "立ち入る",
+     "たちいる",
+     "涉入（私事），冒昧",
+     "to pry, to go into private matters"
+    ],
+    [
+     "詰まった",
+     "答えに詰まる",
+     "こたえにつまる",
+     "答不上来",
+     "to be at a loss for an answer"
+    ],
+    [
+     "急かし",
+     "急かす",
+     "せかす",
+     "催促",
+     "to hurry (someone)"
+    ],
+    [
+     "几帳面な",
+     "几帳面",
+     "きちょうめん",
+     "一丝不苟",
+     "meticulous"
+    ],
+    [
+     "特徴",
+     "特徴",
+     "とくちょう",
+     "特征",
+     "distinguishing feature"
+    ],
+    [
+     "ところどころ",
+     "ところどころ",
+     "ところどころ",
+     "有些地方，时不时",
+     "here and there"
+    ]
+   ],
+   "g": [
+    [
+     "〜ずにはすまない",
+     "lesson84#4",
+     "「答えずにはすまない」＝不回答就过不去。",
+     "「答えずにはすまない」: I can't get by without answering."
+    ],
+    [
+     "尊敬語（ご覧になる）",
+     "lesson27#2",
+     "「ご覧になっていない」＝（您）没有去看。「見る」的尊敬语。",
+     "「ご覧になっていない」: honorific of 見る."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{遺失物係|いしつぶつがかり}"
+   }
+  }
+ ]
+}

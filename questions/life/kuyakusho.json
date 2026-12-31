@@ -1,0 +1,1122 @@
+{
+ "slug": "kuyakusho",
+ "ja": "{区役所|くやくしょ}",
+ "zh": "区役所：办手续",
+ "en": "The ward office",
+ "nz": "搬家后要在 14 天以内去区役所或市役所办「転入届」。进门先拿号码，等叫号。",
+ "ne": "After you move in you have 14 days to report it at the ward or city office. Take a number at the entrance and wait until it is called.",
+ "pic": "The hall of a Japanese ward office: a row of counters with clear screens, a few people on benches seen from behind, one hand holding a small blank paper ticket, a pen on a cord, a potted plant",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "リンさんの {仕事|しごと}",
+   "tz": "小琳的工作",
+   "te": "Lin's job",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の {午後|ごご}、{区役所|くやくしょ}です。リンさんの {番号|ばんごう}は {五十二番|ごじゅうにばん}、{今|いま}は {四十番|よんじゅうばん}です。けんさんは {飲|の}み{物|もの}を {買|か}いに {行|い}って、{十分後|じゅっぷんご}に {帰|かえ}って きました。リンさんの {前|まえ}に {人|ひと}が {五人|ごにん} います。",
+     "星期四下午，在区政府。小琳是 52 号，现在叫到 40 号。阿健去买饮料，十分钟后回来，看见小琳面前站着五个人。",
+     "It is Thursday afternoon at the ward office. Lin has number fifty-two, and now it is number forty's turn. Ken went to buy something to drink and came back ten minutes later. There were five people standing in front of Lin."
+    ],
+    [
+     "男",
+     "リンさん、この {人|ひと}たちは だれですか。",
+     "小琳，这些人是谁？",
+     "Lin, who are these people?"
+    ],
+    [
+     "女",
+     "わかりません。{最初|さいしょ}に、おばあさんが「トイレは どこですか」と {聞|き}きました。{次|つぎ}に、おじいさんと いっしょに {紙|かみ}を {書|か}きました。それから、みんな {私|わたし}に {聞|き}きます。",
+     "不知道。一开始有位老奶奶问我：「厕所在哪儿？」接着我陪一位老爷爷填了表。然后大家就都来问我了。",
+     "I don't know. First an old lady asked me, \"Where is the toilet?\" Then I helped an old man with his form. And now everybody asks me."
+    ],
+    [
+     "男",
+     "{番号|ばんごう}の {機械|きかい}の {隣|となり}に {立|た}って いますから。みんな、{区役所|くやくしょ}の {人|ひと}だと {思|おも}って いますよ。",
+     "因为你站在取号机旁边啊。大家都以为你是区政府的人。",
+     "You're standing next to the number machine. They all think you work here."
+    ],
+    [
+     "女",
+     "えっ。……うれしいです。",
+     "咦？……好开心。",
+     "What? … That makes me happy."
+    ],
+    [
+     "男",
+     "リンさんの {番号|ばんごう}は？",
+     "你的号呢？",
+     "What about your number?"
+    ],
+    [
+     "女",
+     "{五十二番|ごじゅうにばん}です。……{今|いま}、{六十番|ろくじゅうばん}です！",
+     "52 号。……已经叫到 60 号了！",
+     "Fifty-two. … They're at sixty now!"
+    ],
+    [
+     "",
+     "リンさんは {新|あたら}しい {番号|ばんごう}を もらいました。{七十一番|ななじゅういちばん}です。",
+     "小琳重新取了号，是 71 号。",
+     "Lin took a new number. It was seventy-one."
+    ],
+    [
+     "男",
+     "また {待|ま}ちますね。お{茶|ちゃ}を どうぞ。",
+     "又得等了。给，喝茶吧。",
+     "Another wait, then. Here, have some tea."
+    ],
+    [
+     "女",
+     "すみません、{飲|の}む {時間|じかん}が ありません。",
+     "不好意思，我没时间喝。",
+     "Sorry, I have no time to drink it."
+    ],
+    [
+     "男",
+     "どうしてですか。",
+     "为什么？",
+     "Why not?"
+    ],
+    [
+     "女",
+     "{仕事|しごと}が ありますから。はい、{次|つぎ}の {方|かた}、どうぞ！",
+     "因为我有工作啊。好，下一位，请！",
+     "I have work to do. Next, please!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "みんなは どうして リンさんに {聞|き}きますか。",
+     "o": [
+      "リンさんを {前|まえ}から {知|し}って いますから",
+      "リンさんの {番号|ばんごう}が {五十二番|ごじゅうにばん}ですから",
+      "けんさんが {教|おし}えましたから",
+      "{区役所|くやくしょ}の {人|ひと}だと {思|おも}って いますから"
+     ],
+     "a": 4,
+     "x": "她站在取号机旁边，「みんな、区役所の人だと思っていますよ」。",
+     "xe": "She is standing by the number machine, and 「みんな、区役所の人だと思っていますよ」."
+    },
+    {
+     "q": "リンさんは どうして {新|あたら}しい {番号|ばんごう}を もらいましたか。",
+     "o": [
+      "{番号|ばんごう}の {紙|かみ}を おばあさんに あげましたから",
+      "{自分|じぶん}の {番|ばん}が {終|お}わりましたから",
+      "{番号|ばんごう}が とても {大|おお}きかったですから",
+      "けんさんも {番号|ばんごう}が ほしかったですから"
+     ],
+     "a": 2,
+     "x": "她是「五十二番」，可是帮着帮着，「今、六十番です」，已经过号了。",
+     "xe": "She had 「五十二番」, but while she was helping people it became 「今、六十番です」: her turn had passed."
+    }
+   ],
+   "v": [
+    [
+     "区役所",
+     "区役所",
+     "くやくしょ",
+     "区政府",
+     "ward office"
+    ],
+    [
+     "飲み物",
+     "飲み物",
+     "のみもの",
+     "饮料",
+     "drink"
+    ],
+    [
+     "機械",
+     "機械",
+     "きかい",
+     "机器",
+     "machine"
+    ],
+    [
+     "立って",
+     "立つ",
+     "たつ",
+     "站",
+     "to stand"
+    ],
+    [
+     "うれしい",
+     "うれしい",
+     "うれしい",
+     "开心",
+     "happy, glad"
+    ],
+    [
+     "仕事",
+     "仕事",
+     "しごと",
+     "工作",
+     "work, job"
+    ],
+    [
+     "次",
+     "次",
+     "つぎ",
+     "下一个",
+     "next"
+    ]
+   ],
+   "g": [
+    [
+     "〜に行く",
+     "lesson17#2",
+     "「飲み物を買いに行きました」＝去买饮料了。",
+     "「飲み物を買いに行きました」: he went to buy drinks."
+    ],
+    [
+     "の（连接）",
+     "lesson02#4",
+     "「番号の機械の隣」：几个名词用「の」一层层连起来。",
+     "「番号の機械の隣」: の links one noun after another: next to the number machine."
+    ],
+    [
+     "に（对象）",
+     "lesson02#2",
+     "「私に聞きます」＝问我。问谁，用「に」。",
+     "「私に聞きます」: they ask me. に marks the person asked."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{八十八番|はちじゅうはちばん}",
+   "tz": "八十八号",
+   "te": "Number Eighty-Eight",
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の{四時|よじ}、{区役所|くやくしょ}は{混|こ}んでいました。さくらさんの{番号|ばんごう}は、{八十八番|はちじゅうはちばん}。{今|いま}、{呼|よ}ばれたのは、{六十一番|ろくじゅういちばん}です。さくらさんは、おじいさんの{隣|となり}に{座|すわ}りました。",
+     "星期四下午四点，区政府里人很多。小樱的号码是八十八号，现在才叫到六十一号。小樱在一位老爷爷旁边坐了下来。",
+     "At four on Thursday the ward office was crowded. Sakura's number was eighty-eight. They had just called sixty-one. She sat down next to an old man."
+    ],
+    [
+     "男",
+     "ずいぶん{待|ま}ちますね。",
+     "要等好久啊。",
+     "It's a long wait, isn't it?"
+    ],
+    [
+     "女",
+     "はい。もう{三十分|さんじゅっぷん}です。この{椅子|いす}、{硬|かた}いですね。",
+     "是啊，已经三十分钟了。这椅子真硬。",
+     "Yes. It's been thirty minutes. These chairs are hard."
+    ],
+    [
+     "男",
+     "{硬|かた}いですか。",
+     "硬吗？",
+     "Are they?"
+    ],
+    [
+     "女",
+     "{長|なが}く{座|すわ}ると、{腰|こし}が{痛|いた}くなります。それに、この{紙|かみ}は{字|じ}が{小|ちい}さくて、{読|よ}みにくいです。",
+     "坐久了腰疼。还有，这张表的字太小，不好认。",
+     "If you sit for long, your back hurts. And the writing on this form is so small, it's hard to read."
+    ],
+    [
+     "男",
+     "なるほど。ほかには？",
+     "原来如此。还有呢？",
+     "I see. Anything else?"
+    ],
+    [
+     "女",
+     "{窓口|まどぐち}の{名前|なまえ}も{難|むずか}しいです。「{住民異動|じゅうみんいどう}」じゃなくて、「{引|ひ}っ{越|こ}し」のほうがわかりやすいですよね。",
+     "窗口的名字也难懂。比起「住民異動」（住民变更），写「引っ越し」（搬家）更好懂吧。",
+     "The names of the windows are difficult too. \"Moving house\" would be easier than \"Change of Residence\"."
+    ],
+    [
+     "",
+     "おじいさんは、{小|ちい}さいノートに、{全部|ぜんぶ}{書|か}いていました。",
+     "老爷爷把这些全都写在了一个小本子上。",
+     "The old man was writing it all down in a small notebook."
+    ],
+    [
+     "女",
+     "あの、どうして{書|か}いているんですか。",
+     "那个，您为什么要写下来呢？",
+     "Um, why are you writing it down?"
+    ],
+    [
+     "男",
+     "{忘|わす}れやすいのでね。{今日|きょう}は、{何|なん}のご{用|よう}ですか。",
+     "我记性不好嘛。你今天来办什么事？",
+     "I forget things easily. What brings you here today?"
+    ],
+    [
+     "女",
+     "{住民票|じゅうみんひょう}です。アルバイトを{始|はじ}めるかもしれないので。",
+     "来开住民票。我可能要开始打工了。",
+     "I need my residence certificate. I may be starting a part-time job."
+    ],
+    [
+     "男",
+     "それはいい。{僕|ぼく}は{六十三番|ろくじゅうさんばん}です。よかったら、{番号|ばんごう}を{交換|こうかん}しましょう。",
+     "那挺好。我是六十三号。不介意的话，咱们换一下号吧。",
+     "That's good. I'm number sixty-three. Let's swap, if you like."
+    ],
+    [
+     "女",
+     "えっ、でも、{遅|おそ}くなりますよ。",
+     "咦，可是您就要等很久了。",
+     "Oh, but then you'll have to wait much longer."
+    ],
+    [
+     "男",
+     "いいんです。{僕|ぼく}は、{毎週|まいしゅう}ここに{座|すわ}っているだけですから。",
+     "没关系。我只是每星期来这儿坐坐。",
+     "That's all right. I just come and sit here every week."
+    ],
+    [
+     "",
+     "そのとき、{係|かかり}の{人|ひと}が{走|はし}ってきました。「{区長|くちょう}、{会議|かいぎ}の{時間|じかん}です！」おじいさんは、この{区|く}で{一番|いちばん}{偉|えら}い{人|ひと}だったのです。",
+     "就在这时，一名工作人员跑了过来：「区长，开会的时间到了！」原来，老爷爷是这个区最大的官。",
+     "Just then a member of staff came running. \"Mayor, it's time for your meeting!\" The old man was the head of the whole ward."
+    ],
+    [
+     "女",
+     "すみません。{私|わたし}、いろいろ{言|い}ってしまって。",
+     "对不起，我说了好多有的没的。",
+     "I'm so sorry. I said all those things."
+    ],
+    [
+     "男",
+     "いえ、{今日|きょう}の{会議|かいぎ}で{話|はな}しますよ。その{椅子|いす}からね。",
+     "不，我会在今天的会上讲的。先从这椅子开始吧。",
+     "No, no. I'll bring it all up at the meeting. Starting with that chair."
+    ]
+   ],
+   "q": [
+    {
+     "q": "おじいさんは、どうしてノートに{書|か}いていましたか。",
+     "o": [
+      "{番号|ばんごう}を{忘|わす}れやすいから",
+      "{字|じ}の{練習|れんしゅう}をしていたから",
+      "{窓口|まどぐち}の{名前|なまえ}を{覚|おぼ}えたかったから",
+      "{区役所|くやくしょ}をよくするためだったから"
+     ],
+     "a": 4,
+     "x": "他是区长，最后说「今日の会議で話しますよ」。「忘れやすいのでね」只是当时搪塞的话。",
+     "xe": "He is the mayor of the ward, and says 「今日の会議で話しますよ」. 「忘れやすいのでね」 was only a way of not telling her."
+    },
+    {
+     "q": "さくらさんは、{何|なに}が{大変|たいへん}だと{言|い}いましたか。",
+     "o": [
+      "{紙|かみ}の{字|じ}が{小|ちい}さいこと",
+      "{部屋|へや}が{寒|さむ}いこと",
+      "{係|かかり}の{人|ひと}が{厳|きび}しいこと",
+      "{番号|ばんごう}が{呼|よ}ばれないこと"
+     ],
+     "a": 1,
+     "x": "她抱怨了三件事：椅子硬、「字が小さくて、読みにくい」、窗口名字难懂。没有提到冷，也没有抱怨工作人员。",
+     "xe": "She names three things: the hard chair, 「字が小さくて、読みにくい」, and the difficult names of the windows."
+    }
+   ],
+   "v": [
+    [
+     "区役所",
+     "区役所",
+     "くやくしょ",
+     "区政府",
+     "ward office"
+    ],
+    [
+     "混んで",
+     "混む",
+     "こむ",
+     "拥挤，人多",
+     "to be crowded"
+    ],
+    [
+     "硬い",
+     "硬い",
+     "かたい",
+     "硬",
+     "hard"
+    ],
+    [
+     "腰",
+     "腰",
+     "こし",
+     "腰",
+     "lower back"
+    ],
+    [
+     "引っ越し",
+     "引っ越し",
+     "ひっこし",
+     "搬家",
+     "moving house"
+    ],
+    [
+     "ご用",
+     "用",
+     "よう",
+     "事情，要办的事",
+     "business, something to do"
+    ],
+    [
+     "住民票",
+     "住民票",
+     "じゅうみんひょう",
+     "住民票（居住证明）",
+     "residence certificate"
+    ],
+    [
+     "係の人",
+     "係の人",
+     "かかりのひと",
+     "负责的工作人员",
+     "person in charge, staff"
+    ],
+    [
+     "偉い",
+     "偉い",
+     "えらい",
+     "地位高，了不起",
+     "important, high in rank"
+    ]
+   ],
+   "g": [
+    [
+     "〜やすい・〜にくい",
+     "lesson31#2",
+     "「読みにくい」＝难读；「わかりやすい」＝好懂；「忘れやすい」＝容易忘。",
+     "「読みにくい」 hard to read, 「わかりやすい」 easy to understand, 「忘れやすい」 apt to forget."
+    ],
+    [
+     "〜のほうが（比较）",
+     "lesson08#3",
+     "「『引っ越し』のほうがわかりやすい」＝还是「引っ越し」更好懂。",
+     "「『引っ越し』のほうが」: 引っ越し is the easier of the two."
+    ],
+    [
+     "〜てしまう",
+     "lesson23#3",
+     "「いろいろ言ってしまって」＝不小心说了好多，带着后悔。",
+     "「言ってしまって」: I said things I shouldn't have."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "おじいさん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "「いつか」の{窓口|まどぐち}",
+   "tz": "「总有一天」的窗口",
+   "te": "The counter for \"some day\"",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{職員|しょくいん}"
+   },
+   "s": [
+    [
+     "",
+     "{木曜日|もくようび}の{午後|ごご}。{美咲|みさき}さんは{区役所|くやくしょ}で{番号|ばんごう}の{紙|かみ}を{取|と}り、いすに{座|すわ}った。{呼|よ}ばれるまでに、{三回|さんかい}も「やっぱり{帰|かえ}ろうかな」と{思|おも}った。",
+     "星期四下午。美咲在区政府取了号，坐在椅子上。叫到她之前，她想了三次「还是回去吧」。",
+     "Thursday afternoon. At the ward office Misaki took a number and sat down. Before it was called she thought three times, \"Maybe I should just go home.\""
+    ],
+    [
+     "男",
+     "{二十四番|にじゅうよんばん}の{方|かた}。{今日|きょう}は、お{引|ひ}っ{越|こ}しの{手続|てつづ}きですか。",
+     "二十四号。您今天是来办搬家手续的吗？",
+     "Number twenty-four, please. Are you here about a change of address?"
+    ],
+    [
+     "女",
+     "いえ。……あの、お{店|みせ}を{開|ひら}きたいんです。",
+     "不是。……那个，我想开一家店。",
+     "No. … Um, I'd like to open a shop."
+    ],
+    [
+     "男",
+     "お{店|みせ}ですね。いつごろのご{予定|よてい}ですか。",
+     "开店啊。打算什么时候开？",
+     "A shop. And when are you planning to open?"
+    ],
+    [
+     "女",
+     "……いつか、です。",
+     "……总有一天。",
+     "… Some day."
+    ],
+    [
+     "男",
+     "いつか。",
+     "总有一天。",
+     "Some day."
+    ],
+    [
+     "女",
+     "すみません。「いつか」の{窓口|まどぐち}なんて、ありませんよね。",
+     "对不起。哪有什么「总有一天」的窗口啊。",
+     "I'm sorry. I don't suppose there's a counter for \"some day\"."
+    ],
+    [
+     "男",
+     "ここは{住所|じゅうしょ}の{窓口|まどぐち}ですが、{三階|さんがい}に、お{店|みせ}を{始|はじ}めたい{方|かた}の{相談|そうだん}{窓口|まどぐち}がありますよ。",
+     "这里是办住址的窗口，不过三楼有面向想开店的人的咨询窗口。",
+     "This one is for addresses, but there's an advice counter on the third floor for people who want to start a business."
+    ],
+    [
+     "女",
+     "でも、{場所|ばしょ}もお{金|かね}も、まだ{何|なに}も{決|き}まっていないんです。",
+     "可是，地点、资金，我什么都还没定。",
+     "But I haven't settled anything yet, neither a place nor the money."
+    ],
+    [
+     "男",
+     "だからこそ、{相談|そうだん}するんですよ。{私|わたし}も{三階|さんがい}に{用|よう}がありますから、ご{案内|あんない}します。",
+     "正因为这样才要咨询啊。我也正好要去三楼，我带您去。",
+     "That's exactly why you ask for advice. I'm going up there myself, so I'll show you the way."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{階段|かいだん}を{上|あ}がっていった。{途中|とちゅう}で、{職員|しょくいん}が{小|ちい}さな{声|こえ}で{聞|き}いた。",
+     "两人上了楼梯。走到一半，工作人员小声问道。",
+     "They climbed the stairs. Halfway up, the official asked in a low voice:"
+    ],
+    [
+     "男",
+     "どんなお{店|みせ}なんですか。",
+     "是家什么样的店呢？",
+     "What kind of shop is it?"
+    ],
+    [
+     "女",
+     "{小|ちい}さいカフェです。{席|せき}は{十|じゅう}もなくて、ドアに{鈴|すず}がついていて、{一月|いちがつ}{七日|なのか}だけ、おかゆを{出|だ}すんです。",
+     "小小的咖啡馆。座位不到十个，门上挂着铃铛，只在 1 月 7 日那天卖粥。",
+     "A small café. Fewer than ten seats, a bell on the door, and on January 7, just that one day, we serve rice porridge."
+    ],
+    [
+     "男",
+     "……ずいぶん、{決|き}まっているじゃないですか。",
+     "……这不是定了很多吗？",
+     "… It sounds to me as if a great deal is settled."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは{足|あし}を{止|と}めた。{言|い}われてみると、そのとおりだった。",
+     "美咲停下了脚步。被他这么一说，还真是。",
+     "Misaki stopped. Now that he said it, it was true."
+    ],
+    [
+     "",
+     "{三階|さんがい}で、{相談|そうだん}の{紙|かみ}を{渡|わた}された。{名前|なまえ}、{住所|じゅうしょ}。そして{最後|さいご}に、「お{店|みせ}を{始|はじ}める{予定|よてい}の{日|ひ}」。",
+     "在三楼，她领到一张咨询表。姓名，住址。最后一栏是「预定开店日期」。",
+     "On the third floor she was given a form. Name, address. And at the bottom: \"Date you plan to open\"."
+    ],
+    [
+     "女",
+     "これは、{書|か}かないとだめですか。",
+     "这个必须填吗？",
+     "Do I have to fill this in?"
+    ],
+    [
+     "男",
+     "{書|か}かなくてもかまいませんよ。{鉛筆|えんぴつ}で{書|か}いて、あとで{消|け}す{方|かた}も{多|おお}いです。",
+     "不填也没关系。很多人先用铅笔写，以后再擦掉。",
+     "You can leave it blank. Lots of people write it in pencil and rub it out later."
+    ],
+    [
+     "女",
+     "じゃあ、{鉛筆|えんぴつ}をお{借|か}りします。",
+     "那，我借支铅笔。",
+     "Then I'll borrow a pencil."
+    ],
+    [
+     "",
+     "{美咲|みさき}さんは{鉛筆|えんぴつ}を{持|も}ったまま、{長|なが}い{間|あいだ}{考|かんが}えていた。それから、{鉛筆|えんぴつ}をそっと{机|つくえ}に{戻|もど}した。",
+     "美咲握着铅笔，想了很久。然后，她把铅笔轻轻放回了桌上。",
+     "Misaki held the pencil and thought for a long time. Then she laid it gently back on the desk."
+    ],
+    [
+     "女",
+     "すみません。ボールペンのほうを、{貸|か}してください。",
+     "不好意思，请借我圆珠笔。",
+     "Excuse me. Could I have the pen instead?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{職員|しょくいん}は、どうして「ずいぶん、{決|き}まっている」と{言|い}いましたか。",
+     "o": [
+      "{美咲|みさき}さんが、もう{場所|ばしょ}を{借|か}りていたから",
+      "{美咲|みさき}さんが、お{金|かね}を{準備|じゅんび}していたから",
+      "{美咲|みさき}さんが、{店|みせ}の{様子|ようす}を{詳|くわ}しく{話|はな}したから",
+      "{美咲|みさき}さんが、{始|はじ}める{日|ひ}を{書|か}いていたから"
+     ],
+     "a": 3,
+     "x": "座位、铃铛、1 月 7 日的粥，她都说得出来。地点和资金「まだ何も決まっていない」。",
+     "xe": "The seats, the bell, the porridge on January 7: she could describe it all. As for place and money, 「まだ何も決まっていない」."
+    },
+    {
+     "q": "{美咲|みさき}さんがボールペンを{借|か}りたのは、なぜだと{考|かんが}えられますか。",
+     "o": [
+      "{消|け}すつもりがないから",
+      "{鉛筆|えんぴつ}が{使|つか}いにくかったから",
+      "{住所|じゅうしょ}を{間違|まちが}えたから",
+      "{職員|しょくいん}に{鉛筆|えんぴつ}を{返|かえ}すように{言|い}われたから"
+     ],
+     "a": 1,
+     "x": "铅笔是给「あとで消す」的人用的。她放下铅笔，要了擦不掉的圆珠笔：她是认真的。",
+     "xe": "Pencil is for those who 「あとで消す」. She puts it down and asks for a pen, which can't be rubbed out: she means it."
+    }
+   ],
+   "v": [
+    [
+     "区役所",
+     "区役所",
+     "くやくしょ",
+     "区政府",
+     "ward office"
+    ],
+    [
+     "手続き",
+     "手続き",
+     "てつづき",
+     "手续",
+     "procedure, formalities"
+    ],
+    [
+     "窓口",
+     "窓口",
+     "まどぐち",
+     "（办事的）窗口",
+     "counter, window"
+    ],
+    [
+     "相談",
+     "相談",
+     "そうだん",
+     "咨询，商量",
+     "advice, consultation"
+    ],
+    [
+     "用",
+     "用",
+     "よう",
+     "事情；「用がある」有事",
+     "business, something to do"
+    ],
+    [
+     "案内",
+     "案内",
+     "あんない",
+     "带路，介绍",
+     "showing the way"
+    ],
+    [
+     "ずいぶん",
+     "ずいぶん",
+     "ずいぶん",
+     "相当，很",
+     "quite a lot"
+    ],
+    [
+     "鉛筆",
+     "鉛筆",
+     "えんぴつ",
+     "铅笔",
+     "pencil"
+    ],
+    [
+     "消す",
+     "消す",
+     "けす",
+     "擦掉，关掉",
+     "to erase, turn off"
+    ]
+   ],
+   "g": [
+    [
+     "〜からこそ",
+     "lesson55#1",
+     "「だからこそ、相談するんですよ」＝正因为这样，才要咨询。",
+     "「だからこそ、相談するんですよ」: that is the very reason to ask."
+    ],
+    [
+     "〜てもかまわない",
+     "lesson57#4",
+     "「書かなくてもかまいません」＝不写也没关系。",
+     "「書かなくてもかまいません」: you don't have to write it."
+    ],
+    [
+     "〜てみると / 〜てみたら",
+     "lesson54#7",
+     "「言われてみると」＝被这么一说，（发现）确实。",
+     "「言われてみると」: now that he said it."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "区役所花子様",
+   "tz": "区役所花子女士",
+   "te": "Ms. Hanako Ward-Office",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{職員|しょくいん}"
+   },
+   "s": [
+    [
+     "",
+     "木曜日の昼前、区役所。陳さんは記入台の見本と一字ずつ見比べながら、住民票の申請書を書いていた。書き終えると三回見直し、自信を持って窓口に出した。",
+     "星期四上午，区政府。小陈对照着填写台上的样本，一个字一个字地填写住民票申请表。写完又检查了三遍，自信满满地交到窗口。",
+     "Late on Thursday morning, at the ward office. Checking every character against the sample on the desk, Ms. Chen was filling in the form for a certificate of residence. She looked it over three times and handed it in with confidence."
+    ],
+    [
+     "女",
+     "お願いいたします。",
+     "麻烦您了。",
+     "Here you are."
+    ],
+    [
+     "男",
+     "お預かりします。……失礼ですが、お名前は、区役所{花子|はなこ}様で、よろしいですか。",
+     "好的，收下了。……冒昧问一下，您的姓名是「区役所花子」，对吗？",
+     "Thank you. … Excuse me, but your name is Hanako Ward-Office, is that right?"
+    ],
+    [
+     "女",
+     "はい。……はい？",
+     "是的。……啊？",
+     "Yes. … What?"
+    ],
+    [
+     "男",
+     "こちらに、そのようにお書きになっています。",
+     "您在这里是这么写的。",
+     "That is what you've written here."
+    ],
+    [
+     "女",
+     "あっ！ 見本のお名前を、そのまま写してしまいました！",
+     "啊！我把样本上的名字原样抄下来了！",
+     "Oh! I've copied the name on the sample!"
+    ],
+    [
+     "男",
+     "ご住所も、生年月日も、すべて{花子|はなこ}様のものですね。一字も間違えることなく、写していらっしゃいます。",
+     "住址、出生日期，也全都是花子女士的。您抄得一字不差。",
+     "The address and the date of birth are all Hanako's too. You've copied them without a single mistake."
+    ],
+    [
+     "女",
+     "間違えないことばかり考えておりまして……。お恥ずかしい限りです。",
+     "我光想着不要写错了……。真是太丢人了。",
+     "All I could think of was not making mistakes … I'm so ashamed."
+    ],
+    [
+     "男",
+     "いえいえ。{花子|はなこ}様は、毎月、お一人はお見えになります。先週は、区役所{太郎|たろう}様も。",
+     "没事没事，花子女士每个月都会来一位。上周，区役所太郎先生也来过。",
+     "Not at all. We get a Hanako at least once a month. Last week we even had a Taro Ward-Office."
+    ],
+    [
+     "女",
+     "ご夫婦でしょうか。",
+     "是一对夫妻吗？",
+     "Are they married?"
+    ],
+    [
+     "男",
+     "さあ、お二人が顔を合わせたことは、まだ一度もございません。",
+     "这个嘛，两位还从来没有碰过面。",
+     "I couldn't say. The two of them have never yet met."
+    ],
+    [
+     "",
+     "陳さんは新しい用紙をもらい、記入台へ戻った。そして今度は、見本を裏返しにしてから、自分の名前をゆっくり書いた。",
+     "小陈要了一张新表格，回到填写台。这一次，她先把样本翻了过去，然后慢慢地写下了自己的名字。",
+     "Ms. Chen took a new form and went back to the desk. This time she turned the sample face down first, and slowly wrote her own name."
+    ],
+    [
+     "女",
+     "お待たせいたしました。今度は、本物です。",
+     "让您久等了。这回是真的了。",
+     "Sorry to keep you waiting. This one is the real me."
+    ],
+    [
+     "男",
+     "はい、確かに陳様ですね。では、お掛けになってお待ちください。できましたら、お呼びします。",
+     "好的，确实是陈女士。那请坐着稍等，办好了叫您。",
+     "Yes, Ms. Chen it is. Please take a seat. I'll call you when it's ready."
+    ],
+    [
+     "",
+     "{十分|じゅっぷん}後。待合室に、はっきりとした声が響いた。",
+     "十分钟后，等候室里响起了清晰的声音。",
+     "Ten minutes later a clear voice rang out in the waiting area."
+    ],
+    [
+     "男",
+     "区役所{花子|はなこ}様。区役所{花子|はなこ}様。三番の窓口へお越しください。",
+     "区役所花子女士，区役所花子女士，请到三号窗口。",
+     "Ms. Hanako Ward-Office. Ms. Hanako Ward-Office. Please come to window three."
+    ],
+    [
+     "女",
+     "……本名は、もうお伝えしましたよね？",
+     "……我的真名，已经告诉您了吧？",
+     "… I did give you my real name, didn't I?"
+    ],
+    [
+     "男",
+     "皆様の前でご本名をお呼びするのは、控えておりまして。お客様には、もう一つお名前がありましたので。",
+     "我们一般避免当着大家的面叫真名。而您正好还有另一个名字。",
+     "We try not to call out people's real names in front of everyone. And you happened to have another one."
+    ],
+    [
+     "女",
+     "……お気遣い、恐れ入ります。",
+     "……谢谢您的体贴。",
+     "… How very considerate of you."
+    ],
+    [
+     "",
+     "そのとき、記入台で書いていた男の人が、ふと手を止め、自分の用紙を見て「あっ」と声を上げた。",
+     "这时，正在填写台写字的一位男士忽然停下手，看着自己的表格，「啊」地叫了一声。",
+     "Just then a man who had been writing at the desk stopped, looked at his own form, and cried, \"Oh!\""
+    ],
+    [
+     "男",
+     "お客様、よかったですね。{太郎|たろう}様が、いらしたようです。",
+     "太好了，太郎先生好像来了。",
+     "How nice for you, madam. I believe Taro has arrived."
+    ]
+   ],
+   "q": [
+    {
+     "q": "陳さんの最初の申請書は、どこがよくなかったか。",
+     "o": [
+      "見本の字を、いくつか間違えて写したところ",
+      "自分のではなく、見本の内容を書いたところ",
+      "三回も見直して、時間をかけ過ぎたところ",
+      "名前を書く欄を、空けたまま出したところ"
+     ],
+     "a": 2,
+     "x": "「見本のお名前を、そのまま写してしまいました」，住址和生日也是样本上的。她抄得「一字も間違えることなく」，所以 1 不对。",
+     "xe": "「見本のお名前を、そのまま写してしまいました」. She copied it 「一字も間違えることなく」, so option 1 is wrong."
+    },
+    {
+     "q": "最後に「あっ」と言った男の人は、何に気づいたと考えられるか。",
+     "o": [
+      "陳さんが、昔の知り合いだったこと",
+      "自分の番号が、もう呼ばれていたこと",
+      "自分の用紙に、見本の名前を書いたこと",
+      "三番の窓口が、もう閉まっていたこと"
+     ],
+     "a": 3,
+     "x": "他看着「自分の用紙」叫出声，职员便说「太郎様が、いらしたようです」：他也抄了样本的名字。",
+     "xe": "He looks at 「自分の用紙」, and the clerk says 「太郎様が、いらしたようです」: he too has copied the sample's name."
+    }
+   ],
+   "v": [
+    [
+     "見本",
+     "見本",
+     "みほん",
+     "样本",
+     "sample"
+    ],
+    [
+     "申請書",
+     "申請書",
+     "しんせいしょ",
+     "申请表",
+     "application form"
+    ],
+    [
+     "住民票",
+     "住民票",
+     "じゅうみんひょう",
+     "住民票（居住证明）",
+     "certificate of residence"
+    ],
+    [
+     "写して",
+     "写す",
+     "うつす",
+     "抄写",
+     "copy"
+    ],
+    [
+     "裏返し",
+     "裏返し",
+     "うらがえし",
+     "翻过来，反面朝上",
+     "upside down, inside out"
+    ],
+    [
+     "本名",
+     "本名",
+     "ほんみょう",
+     "真名",
+     "real name"
+    ],
+    [
+     "控えて",
+     "控える",
+     "ひかえる",
+     "避免，克制",
+     "refrain from"
+    ],
+    [
+     "お気遣い",
+     "気遣い",
+     "きづかい",
+     "关怀，体贴",
+     "consideration"
+    ]
+   ],
+   "g": [
+    [
+     "〜ことなく",
+     "lesson71#4",
+     "「一字も間違えることなく」＝一个字也没有写错地。",
+     "「一字も間違えることなく」: without getting a single character wrong."
+    ],
+    [
+     "お越しくださる・お見えになる",
+     "lesson27#5",
+     "「お見えになります」「お越しください」都是「来る」的尊敬说法。",
+     "「お見えになります」「お越しください」: honorific ways to say 来る."
+    ],
+    [
+     "〜限りだ",
+     "lesson87#4",
+     "「お恥ずかしい限りです」＝惭愧之至。这是 N1 的语法，先认识就行。",
+     "「お恥ずかしい限りです」: I'm thoroughly ashamed. An N1 pattern; just recognise it."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "証人その二",
+   "tz": "证人之二",
+   "te": "Witness number two",
+   "s": [
+    [
+     "",
+     "区役所の窓口は夕方に閉まる。だが、この区では、婚姻届なら夜中でも受け取ってもらえる。木曜の夜九時、通用口の小窓の奥に、夜間受付の男性が一人、座っていた。",
+     "区役所的窗口傍晚就关了。不过在这个区，结婚登记申请半夜也收。星期四晚上九点，侧门的小窗后面，独自坐着一位夜间接待员。",
+     "The ward office counters close in the late afternoon, but in this ward a marriage registration is accepted even in the middle of the night. At nine on Thursday evening a man sat alone behind the little window at the side entrance: night reception."
+    ],
+    [
+     "男",
+     "十年前の、やっぱり寒い晩でした。十一時四十分に、男女がタクシーで駆け込んできましてね。二人が出会った日だから、どうしても今日の日付で出したいと。",
+     "那是十年前，也是个寒冷的夜晚。十一点四十分，一男一女坐出租车冲了进来。说今天是两人相识的日子，无论如何要用今天的日期登记。",
+     "It was ten years ago, a cold night like this. At eleven-forty a couple came rushing in from a taxi. It was the day they'd first met, and they had to hand it in with that date."
+    ],
+    [
+     "女",
+     "間に合ったんですね。",
+     "赶上了呢。",
+     "So they made it."
+    ],
+    [
+     "男",
+     "ところが、証人の欄が{空|あ}いていた。大人が二人、署名しないといけないんです。知り合いに電話しても、誰も出ない。花嫁さんは泣き出す。時計は進む。",
+     "谁知证人栏空着。得有两个成年人签名才行。给熟人打电话，谁也不接。新娘子哭了起来。时间一分一秒地过去。",
+     "Except the space for witnesses was blank. Two adults have to sign. They rang everyone they knew, and nobody picked up. The bride burst into tears. The clock ticked on."
+    ],
+    [
+     "女",
+     "それで、どうされたんですか。",
+     "那怎么办了？",
+     "What did you do?"
+    ],
+    [
+     "男",
+     "私、規則を三度読みました。夜間受付の者は不可、とは、どこにも書いていない。それで、規則に則って、書きました。私が。",
+     "我把规定读了三遍。哪儿也没写着夜间接待员不行。于是，我就依照规定签了。我自己签的。",
+     "I read the rules three times. Nowhere did they say that night reception may not. So, in accordance with the rules, I signed. Myself."
+    ],
+    [
+     "女",
+     "では、もう一人は。",
+     "那另一位呢？",
+     "And the other one?"
+    ],
+    [
+     "男",
+     "外で待っていた、タクシーの運転手さんです。「俺、先月別れたばかりですけど、縁起が悪くないですか」と渋っていましたがね。最後はメーターを止めて、書いてくれました。",
+     "是在外面等着的出租车司机。他推辞说：「我上个月刚离的婚，不会不吉利吗？」最后还是停了计价器，签了。",
+     "The taxi driver waiting outside. \"I only got divorced last month,\" he said. \"Isn't that bad luck?\" He took some persuading. But in the end he stopped the meter and signed."
+    ],
+    [
+     "女",
+     "すてきなお話です。お二人は、今も。",
+     "真是美好的故事。那两位现在……",
+     "What a lovely story. And are the two of them still …"
+    ],
+    [
+     "男",
+     "三年で、お別れになりました。",
+     "三年就分开了。",
+     "They parted after three years."
+    ],
+    [
+     "女",
+     "……どうして、それをご存じなんですか。",
+     "……您是怎么知道的？",
+     "… How do you know?"
+    ],
+    [
+     "男",
+     "そちらの届も、夜にお持ちになったので。「その節は」と頭を下げられまして、私も「いえ、その節は」と。ほかに、言いようもないでしょう。",
+     "那份申请也是晚上送来的。对方低头说「那时承蒙关照」，我也说「哪里，那时承蒙关照」。除此之外，还能说什么呢。",
+     "Because that form, too, was brought in at night. \"Thank you for your help that time,\" they said, bowing. \"Not at all,\" said I, \"thank you for that time.\" What else is there to say?"
+    ],
+    [
+     "女",
+     "では、証人になられたことを、後悔は。",
+     "那您后悔当证人吗？",
+     "Do you regret having signed?"
+    ],
+    [
+     "男",
+     "それが、していないんです。別れたのは、結婚した二人だけでしてね。",
+     "倒是不后悔。分开的，只是结婚的那两位。",
+     "Not in the least. You see, the only ones who parted were the two who got married."
+    ],
+    [
+     "",
+     "九時半、交代の職員がやって来た。男性はいそいそと帽子を脱ぎ、通用口を開ける。寒空の下に、{一升瓶|いっしょうびん}を提げた年配の男性が立っていた。「毎年、この日はこれなんですよ」と、その人は瓶を持ち上げ、私に名乗った。「証人その二です」。",
+     "九点半，换班的职员来了。他兴冲冲地摘下帽子，打开侧门。寒空下，站着一位手提一大瓶清酒的老先生。那位举起酒瓶说：「每年的今天，我们都要喝这个。」然后向我自报家门：「我是证人之二。」",
+     "At half past nine his relief arrived. He took off his cap with some eagerness and opened the side door. Under the cold sky stood an elderly man with a big bottle of sake. \"Same thing every year on this day,\" he said, raising the bottle, and introduced himself to me: \"Witness number two.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "夜間受付の男性が証人になったのは、なぜか。",
+     "o": [
+      "夫婦になる二人と、昔からの知り合いだったから",
+      "規則に、受付の者が署名すると書いてあったから",
+      "時間がなく、ほかに頼める人が見つからなかったから",
+      "タクシーの運転手に、代わりを頼まれたから"
+     ],
+     "a": 3,
+     "x": "给熟人打电话「誰も出ない」，而日期马上就要过了。规则只是没写「不可」，并不是写着由他签。",
+     "xe": "They rang and 「誰も出ない」, with midnight close. The rules merely didn't forbid it; they didn't say he should sign."
+    },
+    {
+     "q": "「別れたのは、結婚した二人だけ」とは、どういう意味か。",
+     "o": [
+      "証人どうしの付き合いは、今も続いている",
+      "運転手の夫婦は、その後よりを戻した",
+      "二人は別れても、毎年ここへ来ている",
+      "ほかの夫婦は、誰も別れていない"
+     ],
+     "a": 1,
+     "x": "结尾登场的「証人その二」就是当年的司机，「毎年、この日」都来和他喝酒。",
+     "xe": "The 「証人その二」 at the end is the taxi driver, who comes to drink with him 「毎年、この日」."
+    }
+   ],
+   "v": [
+    [
+     "通用口",
+     "通用口",
+     "つうようぐち",
+     "侧门，便门",
+     "side (staff) entrance"
+    ],
+    [
+     "婚姻届",
+     "婚姻届",
+     "こんいんとどけ",
+     "结婚登记申请",
+     "marriage registration"
+    ],
+    [
+     "駆け込んで",
+     "駆け込む",
+     "かけこむ",
+     "跑进来，冲进来",
+     "to rush in"
+    ],
+    [
+     "署名",
+     "署名",
+     "しょめい",
+     "签名",
+     "signature"
+    ],
+    [
+     "縁起",
+     "縁起が悪い",
+     "えんぎがわるい",
+     "不吉利",
+     "bad luck, a bad omen"
+    ],
+    [
+     "渋って",
+     "渋る",
+     "しぶる",
+     "不情愿，推辞",
+     "to be reluctant"
+    ],
+    [
+     "その節は",
+     "その節は",
+     "そのせつは",
+     "那时候（承蒙关照）",
+     "on that occasion (polite thanks)"
+    ],
+    [
+     "いそいそと",
+     "いそいそと",
+     "いそいそと",
+     "兴冲冲地",
+     "eagerly, cheerfully"
+    ],
+    [
+     "一升瓶",
+     "一升瓶",
+     "いっしょうびん",
+     "一升装的大酒瓶",
+     "a 1.8-litre bottle"
+    ],
+    [
+     "名乗った",
+     "名乗る",
+     "なのる",
+     "自报姓名、身份",
+     "to introduce oneself"
+    ]
+   ],
+   "g": [
+    [
+     "〜に則って",
+     "lesson91#6",
+     "「規則に則って」＝依照规定。",
+     "「規則に則って」: in accordance with the rules."
+    ],
+    [
+     "〜ようもない",
+     "lesson44#2",
+     "「言いようもない」＝没有别的话可说。",
+     "「言いようもない」: there is no (other) way to put it."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{夜間受付|やかんうけつけ}"
+   }
+  }
+ ]
+}

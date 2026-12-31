@@ -75,7 +75,7 @@ async function run(site) {
     if (files.size) console.log(`  Copied ${files.size} listening pictures.`);
   }
   const partSrc = {};   // { N2: { moji | bunpou | dokkai | choukai: { en, zh } } }: the data file of one part of a level (错题本 loads only those it needs)
-  const quizPageIds = [], newsDate = {};   // newsDate: date of the newest story on a 新闻 page
+  const quizPageIds = [], storyDate = {};   // storyDate: the day of the story a 每日日语 page opens with
   fs.mkdirSync(path.join(ROOT, "dist", "quiz"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "dist", "quiz.js"), QUIZ_JS_SRC, "utf-8");
   fs.writeFileSync(path.join(ROOT, "dist", "sync.js"), SYNC_JS_SRC, "utf-8");
@@ -91,7 +91,7 @@ async function run(site) {
     return [L, { q, rev, m: b.mocks.map((m) => m.test.id) }];
   })));
 
-  Object.assign(site, { pgSrc, ckLevels, quizBundles, partSrc, quizPageIds, newsDate });
+  Object.assign(site, { pgSrc, ckLevels, quizBundles, partSrc, quizPageIds, storyDate });
 }
 
 module.exports = { writeQuizDataByLang, writeQuizData, run };

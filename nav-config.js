@@ -28,8 +28,7 @@ module.exports = {
     { k: "word", href: "{l}-words/", zh: "单词学习", en: "Learn words", own: "{l}-vocabulary-list {l}-kanji" },
     { k: "grammar", href: "{L}/", zh: "语法学习", en: "Learn grammar", lessons: true,
       own: "{L}_grammar_list {l}-cards {l}-grammar-audio jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar grammar grammar-audio" },
-    { k: "hear", href: "{l}-news-audio/", zh: "听力材料", en: "Listening: news" },
-    { k: "read", href: "{l}-news/", zh: "阅读材料", en: "Reading: news" },
+    { k: "daily", href: "{l}-news/", zh: "每日日语", en: "Daily Japanese" },   // one topic a day, listening and reading (owner, 2026-12-31)
   ],
   // 专项练习: questions.
   drill: [

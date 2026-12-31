@@ -1,0 +1,1177 @@
+{
+ "slug": "nanakusa",
+ "ja": "{七草|ななくさ}がゆ",
+ "zh": "七草粥",
+ "en": "Seven-herb porridge",
+ "nz": "1 月 7 日早上喝「七草がゆ」：放了七种嫩菜的白粥。过年吃多了，让肠胃歇一歇。",
+ "ne": "On January 7 people eat nanakusa-gayu, rice porridge with seven young greens. It gives the stomach a rest after the New Year food.",
+ "pic": "A small clay pot of white rice porridge with chopped green herbs, steam rising, a wooden spoon, a bundle of fresh wild greens and a white radish beside it, morning light on a wooden table",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{七|なな}つの {野菜|やさい}",
+   "tz": "七样菜",
+   "te": "Seven vegetables",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{七日|なのか}は、{七草|ななくさ}がゆの {日|ひ}です。お{米|こめ}と {七|なな}つの {野菜|やさい}で おかゆを {作|つく}ります。けんさんは {初|はじ}めて {作|つく}ります。",
+     "1 月 7 日是吃七草粥的日子，用大米和七种菜煮粥。阿健今天第一次做。",
+     "January 7 is the day for nanakusa-gayu, a rice porridge with seven greens. Today Ken is making it for the first time."
+    ],
+    [
+     "女",
+     "けんさん、{野菜|やさい}を {買|か}って きましたよ。",
+     "阿健，菜买来了。",
+     "Ken, I've bought the vegetables."
+    ],
+    [
+     "男",
+     "ええと……にんじん、トマト、じゃがいも？",
+     "呃……胡萝卜、番茄、土豆？",
+     "Er … carrots, tomatoes, potatoes?"
+    ],
+    [
+     "女",
+     "はい。きゅうりも あります。{七|なな}つですよ。",
+     "对，还有黄瓜。正好七样。",
+     "Yes. And cucumbers. There are seven."
+    ],
+    [
+     "男",
+     "リンさん、{七草|ななくさ}は {春|はる}の {草|くさ}です。{小|ちい}さくて、{緑|みどり}です。",
+     "小琳，七草是春天的草，小小的，绿色的。",
+     "Lin, the seven are spring herbs. They're small and green."
+    ],
+    [
+     "女",
+     "{草|くさ}？ {名前|なまえ}を {教|おし}えて ください。",
+     "草？告诉我名字吧。",
+     "Herbs? Please tell me their names."
+    ],
+    [
+     "男",
+     "せり、なずな……。すみません、あとは わかりません。",
+     "水芹、荠菜……对不起，剩下的不知道了。",
+     "Seri, nazuna … Sorry, I don't know the rest."
+    ],
+    [
+     "女",
+     "じゃあ、{今日|きょう}は この {野菜|やさい}で {作|つく}りましょう。",
+     "那今天就用这些菜做吧。",
+     "Then let's make it with these today."
+    ],
+    [
+     "",
+     "けんさんは お{米|こめ}を {洗|あら}って、{野菜|やさい}を {切|き}りました。{一時間後|いちじかんご}、おかゆが できました。",
+     "阿健洗了米，切了菜。一个小时后，粥做好了。",
+     "Ken washed the rice and cut the vegetables. An hour later the porridge was ready."
+    ],
+    [
+     "男",
+     "どうですか。",
+     "怎么样？",
+     "How is it?"
+    ],
+    [
+     "女",
+     "おいしいです！ やさしい {味|あじ}ですね。",
+     "好吃！味道很温和。",
+     "It's good! It tastes gentle."
+    ],
+    [
+     "男",
+     "よかった。まだ たくさん ありますよ。",
+     "太好了。还有很多呢。",
+     "I'm glad. There's a lot more."
+    ],
+    [
+     "女",
+     "{大|おお}きい {鍋|なべ}ですね。お{米|こめ}は どのくらい {入|い}れましたか。",
+     "好大一锅啊。你放了多少米？",
+     "That's a big pot. How much rice did you put in?"
+    ],
+    [
+     "男",
+     "{五|ご}カップです。{二人|ふたり}ですから。",
+     "五杯。因为有两个人嘛。",
+     "Five cups. There are two of us, after all."
+    ],
+    [
+     "女",
+     "……けんさん、わかりました。{七日|なのか} {食|た}べますから、{七草|ななくさ}がゆですね。",
+     "……阿健，我懂了。因为要吃七天，所以叫七草粥吧。",
+     "… I see now, Ken. It's called seven-herb porridge because you eat it for seven days."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どんな {野菜|やさい}を {買|か}いましたか。",
+     "o": [
+      "{春|はる}の {緑|みどり}の {草|くさ}を {七|なな}つ",
+      "にんじんや トマトなど",
+      "せりと なずなだけ",
+      "お{米|こめ}と じゃがいもだけ"
+     ],
+     "a": 2,
+     "x": "「にんじん、トマト、じゃがいも」，还有黄瓜。春天的绿草是真正的七草，小琳没买。",
+     "xe": "「にんじん、トマト、じゃがいも」, and cucumbers. The green spring herbs are the real seven, which she didn't buy."
+    },
+    {
+     "q": "リンさんは どうして「{七日|なのか} {食|た}べます」と {言|い}いましたか。",
+     "o": [
+      "おかゆが とても {多|おお}いですから",
+      "{一月|いちがつ}{七日|なのか}に {作|つく}りましたから",
+      "{野菜|やさい}が {七|なな}つ ありますから",
+      "けんさんが {七日|なのか} {作|つく}りますから"
+     ],
+     "a": 1,
+     "x": "锅很大，两个人却放了「五カップ」米，怎么也吃不完，所以她开玩笑。",
+     "xe": "The pot is big, with 「五カップ」 of rice for two people. They'll be eating it for days: that is her joke."
+    }
+   ],
+   "v": [
+    [
+     "野菜",
+     "野菜",
+     "やさい",
+     "蔬菜",
+     "vegetables"
+    ],
+    [
+     "草",
+     "草",
+     "くさ",
+     "草",
+     "grass, herb"
+    ],
+    [
+     "緑",
+     "緑",
+     "みどり",
+     "绿色",
+     "green"
+    ],
+    [
+     "春",
+     "春",
+     "はる",
+     "春天",
+     "spring"
+    ],
+    [
+     "洗って",
+     "洗う",
+     "あらう",
+     "洗",
+     "to wash"
+    ],
+    [
+     "切りました",
+     "切る",
+     "きる",
+     "切",
+     "to cut"
+    ],
+    [
+     "味",
+     "味",
+     "あじ",
+     "味道",
+     "taste"
+    ],
+    [
+     "鍋",
+     "鍋",
+     "なべ",
+     "锅",
+     "pot"
+    ]
+   ],
+   "g": [
+    [
+     "で（手段・材料）",
+     "lesson02#3",
+     "「この野菜で作りましょう」＝用这些菜做吧。「で」表示用什么。",
+     "「この野菜で作りましょう」: let's make it with these vegetables. で shows what you use."
+    ],
+    [
+     "い形容词（て形）",
+     "lesson08#1",
+     "「小さくて、緑です」＝又小又绿。去掉「い」加「くて」，连接下一个说法。",
+     "「小さくて、緑です」: small and green. Drop い, add くて to go on."
+    ],
+    [
+     "〜ましょう",
+     "lesson12#5",
+     "「作りましょう」＝一起做吧。",
+     "「作りましょう」: let's make it."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{七草|ななくさ}の{歌|うた}",
+   "tz": "七草之歌",
+   "te": "The Song of the Seven Herbs",
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{七日|なのか}の{朝|あさ}{六時|ろくじ}、{台所|だいどころ}から、{変|へん}な{音|おと}が{聞|き}こえました。とんとん、とんとん。{誰|だれ}かが、{小|ちい}さい{声|こえ}で{歌|うた}っています。さくらさんは、{見|み}に{行|い}きました。",
+     "1 月 7 日早上六点，厨房里传来奇怪的声音。咚咚，咚咚。有人在小声唱歌。小樱过去看。",
+     "At six in the morning on January 7 strange sounds came from the kitchen. Tap-tap, tap-tap. Someone was singing in a low voice. Sakura went to look."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、{何|なに}してるの？",
+     "爸，你在干什么？",
+     "What are you doing, Dad?"
+    ],
+    [
+     "男",
+     "{七草|ななくさ}がゆだよ。{草|くさ}は、{歌|うた}いながら{切|き}るんだ。おばあちゃんが、{毎年|まいとし}やっていただろう？",
+     "做七草粥啊。这些草要边唱边切。奶奶以前每年都这么做，对吧？",
+     "Seven-herb porridge. You sing while you cut the herbs. Grandma did it every year, remember?"
+    ],
+    [
+     "女",
+     "{私|わたし}はパンでいい。おかゆ、あまり{好|す}きじゃないし。",
+     "我吃面包就行。我又不怎么喜欢粥。",
+     "Bread is fine for me. I don't like porridge much."
+    ],
+    [
+     "男",
+     "「{七草|ななくさ}なずな……」。ええと、{次|つぎ}は{何|なん}だったかな。",
+     "「七草荠菜……」呃，下一句是什么来着？",
+     "\"Seven herbs, nazuna …\" Er, what came next?"
+    ],
+    [
+     "女",
+     "{知|し}らない。",
+     "不知道。",
+     "No idea."
+    ],
+    [
+     "男",
+     "「{七草|ななくさ}なずな、{七草|ななくさ}なずな……」。{先|さき}に{進|すす}まない。",
+     "「七草荠菜，七草荠菜……」唱不下去了。",
+     "\"Seven herbs, nazuna, seven herbs, nazuna …\" I'm stuck."
+    ],
+    [
+     "",
+     "さくらさんは、パンを{持|も}ったまま、しばらく{黙|だま}っていました。",
+     "小樱拿着面包，沉默了一会儿。",
+     "Sakura stood silent for a while, the bread still in her hand."
+    ],
+    [
+     "女",
+     "……{次|つぎ}は、{鳥|とり}でしょう。{鳥|とり}が{日本|にほん}に{来|く}る{前|まえ}に、って。",
+     "……接下来是鸟吧。就是在鸟飞来日本之前，那一段。",
+     "… It's the birds next. The bit about before the birds come to Japan."
+    ],
+    [
+     "男",
+     "それだ！ よく{覚|おぼ}えているね。",
+     "就是这句！你记得真清楚。",
+     "That's it! You remember it well."
+    ],
+    [
+     "女",
+     "{毎年|まいとし}、{隣|となり}で{聞|き}いていたから。……もっとゆっくり。おばあちゃんは、もっとゆっくり{切|き}ってた。",
+     "因为每年都在旁边听着啊。……再慢一点。奶奶切得更慢。",
+     "I stood next to her every year. … Slower. Grandma cut them slower than that."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{三回|さんかい}も{歌|うた}いました。{七|なな}つの{草|くさ}は、{小|ちい}さくなりました。",
+     "两人唱了整整三遍。七种草被切得碎碎的。",
+     "They sang it three times over. The seven herbs were in very small pieces."
+    ],
+    [
+     "男",
+     "あとは、おかゆに{入|い}れるだけだ。",
+     "接下来只要放进粥里就行了。",
+     "Now they only have to go into the porridge."
+    ],
+    [
+     "",
+     "お{父|とう}さんは、{鍋|なべ}のふたを{開|あ}けて、{動|うご}かなくなりました。{中|なか}には、{冷|つめ}たい{水|みず}とお{米|こめ}がありました。",
+     "爸爸打开锅盖，僵住了。里面是冷水和生米。",
+     "Dad lifted the lid of the pot and froze. Inside were cold water and rice."
+    ],
+    [
+     "女",
+     "……{火|ひ}、ついてないね。",
+     "……火没开呢。",
+     "… You haven't lit the stove."
+    ],
+    [
+     "男",
+     "{歌|うた}のことばかり{考|かんが}えていた……。",
+     "我光想着唱歌了……",
+     "I was only thinking about the song …"
+    ],
+    [
+     "女",
+     "だから、パンでいいって{言|い}ったでしょう。お{父|とう}さんの{分|ぶん}。",
+     "所以我不是说吃面包就行吗。给，这是你的。",
+     "That's why I said bread was fine. Here, this one's yours."
+    ],
+    [
+     "男",
+     "……{上|うえ}に、{草|くさ}をのせてもいい？",
+     "……上面能放点草吗？",
+     "… May I put herbs on it?"
+    ],
+    [
+     "女",
+     "{歌|うた}わないならね。",
+     "不唱歌的话就行。",
+     "If you don't sing."
+    ]
+   ],
+   "q": [
+    {
+     "q": "さくらさんは、どうして{歌|うた}の{続|つづ}きを{知|し}っていましたか。",
+     "o": [
+      "お{父|とう}さんに{教|おし}えてもらったから",
+      "{学校|がっこう}で{習|なら}ったから",
+      "スマホで{調|しら}べたから",
+      "おばあちゃんのそばで{聞|き}いていたから"
+     ],
+     "a": 4,
+     "x": "「毎年、隣で聞いていたから」。爸爸自己想不起下一句。",
+     "xe": "「毎年、隣で聞いていたから」. Her father couldn't remember the next line himself."
+    },
+    {
+     "q": "おかゆは、どうしてできていませんでしたか。",
+     "o": [
+      "お{米|こめ}を{買|か}うのを{忘|わす}れたから",
+      "{火|ひ}をつけるのを{忘|わす}れたから",
+      "{草|くさ}を{小|ちい}さく{切|き}りすぎたから",
+      "{鍋|なべ}のふたが{開|あ}かなかったから"
+     ],
+     "a": 2,
+     "x": "「火、ついてないね」：爸爸光想着唱歌。米是在锅里的。",
+     "xe": "「火、ついてないね」: he only thought about the song. The rice was in the pot."
+    }
+   ],
+   "v": [
+    [
+     "台所",
+     "台所",
+     "だいどころ",
+     "厨房",
+     "kitchen"
+    ],
+    [
+     "変な",
+     "変",
+     "へん",
+     "奇怪",
+     "strange"
+    ],
+    [
+     "覚えている",
+     "覚える",
+     "おぼえる",
+     "记住",
+     "to remember"
+    ],
+    [
+     "隣",
+     "隣",
+     "となり",
+     "旁边，隔壁",
+     "next to, next door"
+    ],
+    [
+     "進まない",
+     "進む",
+     "すすむ",
+     "前进",
+     "to go on"
+    ],
+    [
+     "ふた",
+     "ふた",
+     "ふた",
+     "盖子",
+     "lid"
+    ],
+    [
+     "火",
+     "火",
+     "ひ",
+     "火",
+     "fire, flame"
+    ],
+    [
+     "のせても",
+     "のせる",
+     "のせる",
+     "放在……上",
+     "to put on top"
+    ]
+   ],
+   "g": [
+    [
+     "〜ばかり",
+     "lesson23#1",
+     "「歌のことばかり考えていた」＝光想着歌的事。",
+     "「歌のことばかり考えていた」: I thought of nothing but the song."
+    ],
+    [
+     "〜ながら",
+     "lesson16#4",
+     "「歌いながら切る」＝边唱边切。",
+     "「歌いながら切る」: to cut while singing."
+    ],
+    [
+     "〜たまま",
+     "lesson24#7",
+     "「パンを持ったまま」＝手里还拿着面包。",
+     "「パンを持ったまま」: with the bread still in her hand."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{七|なな}つ{目|め}の{野菜|やさい}",
+   "tz": "第七种蔬菜",
+   "te": "The seventh vegetable",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{一月|いちがつ}{七日|なのか}の{夜|よる}。{美咲|みさき}さんは{健太|けんた}さんの{部屋|へや}で、{七草|ななくさ}がゆを{作|つく}ることにした。ところが、どのスーパーでも、{七草|ななくさ}はもう{売|う}り{切|き}れだった。",
+     "1 月 7 日晚上。美咲决定在健太的房间煮七草粥。可是，每家超市的七草都卖光了。",
+     "The evening of January 7. Misaki was going to make seven-herb porridge at Kenta's flat. But every supermarket had sold out of the seven herbs."
+    ],
+    [
+     "男",
+     "{大丈夫|だいじょうぶ}。{七種類|ななしゅるい}{入|い}れればいいんだろう？ うちの{冷蔵庫|れいぞうこ}にあるもので{作|つく}ろうよ。",
+     "没事。放七种就行了吧？就用我家冰箱里的东西做吧。",
+     "No problem. We just need seven kinds, right? Let's use what's in my fridge."
+    ],
+    [
+     "女",
+     "{健太|けんた}の{冷蔵庫|れいぞうこ}に、{野菜|やさい}が{七種類|ななしゅるい}もあるの？",
+     "你的冰箱里有七种蔬菜？",
+     "You have seven kinds of vegetables in your fridge?"
+    ],
+    [
+     "男",
+     "{母|はは}が{大根|だいこん}をくれたんだ。だから、まず{大根|だいこん}。それから、{大根|だいこん}の{葉|は}。",
+     "我妈给了我萝卜。所以，首先是萝卜，然后是萝卜叶。",
+     "My mother gave me a daikon. So, first, daikon. Then, daikon leaves."
+    ],
+    [
+     "女",
+     "{同|おな}じ{大根|だいこん}だよ。",
+     "那是同一根萝卜。",
+     "That's the same daikon."
+    ],
+    [
+     "男",
+     "でも、{名前|なまえ}が{違|ちが}うし、{味|あじ}も{違|ちが}う。",
+     "可是名字不一样，味道也不一样。",
+     "But the name's different, and so is the taste."
+    ],
+    [
+     "女",
+     "……まあ、いいか。{二|ふた}つね。",
+     "……好吧，算两种。",
+     "… Oh, all right. That's two."
+    ],
+    [
+     "男",
+     "ねぎの{白|しろ}いところと、ねぎの{緑|みどり}のところ。",
+     "葱白，还有葱绿。",
+     "The white part of a leek, and the green part of a leek."
+    ],
+    [
+     "女",
+     "……{四|よっ}つ。",
+     "……四种。",
+     "… Four."
+    ],
+    [
+     "男",
+     "にんじん。{冷凍|れいとう}のほうれん{草|そう}。ほら、もう{六|むっ}つだ！",
+     "胡萝卜。冷冻菠菜。看，已经六种了！",
+     "Carrot. Frozen spinach. See, that's six already!"
+    ],
+    [
+     "",
+     "しかし、{七|なな}つ{目|め}がなかなか{見|み}つからない。{冷蔵庫|れいぞうこ}に{残|のこ}っているのは、みかんとチョコレートだけだった。",
+     "可是，第七种怎么也找不到。冰箱里只剩下橘子和巧克力。",
+     "But the seventh was hard to find. All that was left in the fridge was mandarins and chocolate."
+    ],
+    [
+     "男",
+     "……みかんは？",
+     "……橘子呢？",
+     "… Mandarins?"
+    ],
+    [
+     "女",
+     "おかゆには{入|い}れない。",
+     "不放进粥里。",
+     "Not in porridge."
+    ],
+    [
+     "男",
+     "わかった。「{料理|りょうり}は{愛情|あいじょう}」って{言|い}うだろう？ {七|なな}つ{目|め}は、{愛情|あいじょう}にしよう。",
+     "我知道了。不是说「做菜靠的是爱」吗？第七种就放爱吧。",
+     "I know! They say \"cooking is love\", don't they? Let's make love number seven."
+    ],
+    [
+     "女",
+     "それ、いつの？ {古|ふる}くなってない？",
+     "那是什么时候的？没放坏吧？",
+     "How old is it? It hasn't gone off?"
+    ],
+    [
+     "男",
+     "……{冷蔵庫|れいぞうこ}には{入|い}れてなかったけど、たぶん{大丈夫|だいじょうぶ}。",
+     "……没放冰箱，不过应该没坏。",
+     "… I didn't keep it in the fridge, but it should be fine."
+    ],
+    [
+     "",
+     "できあがったおかゆは、{意外|いがい}においしかった。{美咲|みさき}さんはノートを{出|だ}して、{作|つく}り{方|かた}を{書|か}き{始|はじ}めた。",
+     "煮好的粥意外地好吃。美咲拿出本子，开始记做法。",
+     "The porridge turned out surprisingly good. Misaki took out a notebook and began to write down the recipe."
+    ],
+    [
+     "男",
+     "ただの{残|のこ}り{物|もの}なのに、{書|か}いておくの？",
+     "不过是些剩菜，还要记下来？",
+     "It's only leftovers. You're writing it down?"
+    ],
+    [
+     "女",
+     "いつか{店|みせ}を{出|だ}したら、{一月|いちがつ}{七日|なのか}だけのメニューにする。「{冷蔵庫|れいぞうこ}の{七草|ななくさ}がゆ」。",
+     "等哪天开了店，就做成 1 月 7 日限定的菜：「冰箱七草粥」。",
+     "If I ever open a shop, it'll be on the menu on January 7 only. \"Seven Herbs from the Fridge\"."
+    ],
+    [
+     "男",
+     "いいね。じゃあ、{七|なな}つ{目|め}もちゃんと{書|か}いておいてよ。",
+     "好啊。那第七种也要好好写上哦。",
+     "I like it. Then make sure you write down number seven too."
+    ],
+    [
+     "女",
+     "{書|か}いたよ。「{塩|しお}、{少|すこ}し」。",
+     "写了。「盐，少许。」",
+     "I have. \"Salt, a little.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "{二人|ふたり}は、どうして{冷蔵庫|れいぞうこ}の{野菜|やさい}を{使|つか}いましたか。",
+     "o": [
+      "{七草|ななくさ}が、もう{売|う}り{切|き}れていたから",
+      "{健太|けんた}さんが、{七草|ななくさ}を{好|す}きではないから",
+      "お{母|かあ}さんに、{使|つか}ってほしいと{言|い}われたから",
+      "いつもより、おいしくなると{思|おも}ったから"
+     ],
+     "a": 1,
+     "x": "「どのスーパーでも、七草はもう売り切れだった」。好吃是「意外に」，事先并没想到。",
+     "xe": "「どのスーパーでも、七草はもう売り切れだった」. That it tasted good was a surprise: 「意外に」."
+    },
+    {
+     "q": "{美咲|みさき}さんは、ノートに{七|なな}つ{目|め}を{何|なん}と{書|か}きましたか。",
+     "o": [
+      "みかん",
+      "{愛情|あいじょう}",
+      "ほうれん{草|そう}",
+      "{塩|しお}"
+     ],
+     "a": 4,
+     "x": "「書いたよ。『塩、少し』」。健太希望她写「愛情」，她却写了盐。",
+     "xe": "「書いたよ。『塩、少し』」. Kenta was hoping for 「愛情」."
+    }
+   ],
+   "v": [
+    [
+     "七草がゆ",
+     "七草がゆ",
+     "ななくさがゆ",
+     "七草粥（1 月 7 日喝）",
+     "rice porridge with seven herbs, eaten on January 7"
+    ],
+    [
+     "売り切れ",
+     "売り切れ",
+     "うりきれ",
+     "卖光，售罄",
+     "sold out"
+    ],
+    [
+     "種類",
+     "種類",
+     "しゅるい",
+     "种类",
+     "kind, type"
+    ],
+    [
+     "葉",
+     "葉",
+     "は",
+     "叶子",
+     "leaf"
+    ],
+    [
+     "冷凍",
+     "冷凍",
+     "れいとう",
+     "冷冻",
+     "frozen"
+    ],
+    [
+     "愛情",
+     "愛情",
+     "あいじょう",
+     "爱，感情",
+     "love, affection"
+    ],
+    [
+     "意外に",
+     "意外に",
+     "いがいに",
+     "意外地",
+     "surprisingly"
+    ],
+    [
+     "残り物",
+     "残り物",
+     "のこりもの",
+     "剩菜，剩下的东西",
+     "leftovers"
+    ],
+    [
+     "塩",
+     "塩",
+     "しお",
+     "盐",
+     "salt"
+    ]
+   ],
+   "g": [
+    [
+     "なかなか〜ない",
+     "lesson53#8",
+     "「なかなか見つからない」＝怎么也找不到。",
+     "「なかなか見つからない」: hard to find, not turning up."
+    ],
+    [
+     "〜だけ",
+     "lesson41#1",
+     "「みかんとチョコレートだけだった」＝只有橘子和巧克力。",
+     "「みかんとチョコレートだけだった」: nothing but mandarins and chocolate."
+    ],
+    [
+     "〜ておく",
+     "lesson24#1",
+     "「書いておくの？」＝先记下来（以后用）？",
+     "「書いておくの？」: writing it down, for later?"
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "七つ言えたら",
+   "tz": "七个都说得出来的话",
+   "te": "If you can name all seven",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{八百屋|やおや}の{主人|しゅじん}"
+   },
+   "s": [
+    [
+     "女",
+     "すみません！ 七草のパック、まだありますか！",
+     "不好意思！七草套装还有吗？",
+     "Excuse me! Do you still have the packs of seven herbs?"
+    ],
+    [
+     "",
+     "一月七日の夜七時過ぎ。店じまいをしていた八百屋の主人は、駆け込んできた陳さんを見て、気の毒そうに首を振った。",
+     "1 月 7 日晚上七点多。正在收摊的蔬菜店老板看着跑进来的小陈，同情地摇了摇头。",
+     "Past seven in the evening on January 7. The greengrocer, busy closing up, looked at Ms. Chen as she ran in and shook his head in sympathy."
+    ],
+    [
+     "男",
+     "昼には売り切れちゃったよ。七草がゆってのは、朝食べるものだからね。",
+     "中午就卖光了。七草粥嘛，本来是早上吃的。",
+     "Sold out by noon. You're meant to eat seven-herb porridge in the morning, you see."
+    ],
+    [
+     "女",
+     "朝！ では、もう半日以上遅刻ですね……。あの、棚の奥に、一つ見えるんですが。",
+     "早上！那我已经迟到大半天了……那个，我看见架子里面还有一盒。",
+     "In the morning! Then I'm more than half a day late … Um, I can see one at the back of the shelf."
+    ],
+    [
+     "男",
+     "ああ、これはだめだ。うちの晩飯だよ。",
+     "啊，这个不行。这是我家的晚饭。",
+     "Ah, not that one. That's our own supper."
+    ],
+    [
+     "女",
+     "そうでしたか。大変失礼いたしました。",
+     "原来如此。真是失礼了。",
+     "I see. I do beg your pardon."
+    ],
+    [
+     "",
+     "あまりに素直に謝られて、主人はかえって落ち着かなくなったらしい。",
+     "对方道歉道得这么干脆，老板反倒不自在了。",
+     "She apologised so readily that it seemed to make him uneasy."
+    ],
+    [
+     "男",
+     "……待ちな。じゃあ、こうしよう。七草の名前を、七つとも言えたら、譲ってやるよ。まず無理だろうけどね。近ごろは、誰も言えないんだ。",
+     "……等等。这样吧，七草的名字，你要是七个都说得出来，就让给你。不过多半不行，这年头谁都说不全。",
+     "… Hold on. Let's do it this way. If you can name the seven herbs, all seven of them, it's yours. You won't manage it, though. Nobody can these days."
+    ],
+    [
+     "女",
+     "せり、なずな、ごぎょう、はこべら、ほとけのざ。",
+     "水芹、荠菜、鼠曲草、繁缕、稻槎菜。",
+     "Seri, nazuna, gogyo, hakobera, hotokenoza."
+    ],
+    [
+     "男",
+     "お、おう。",
+     "哦、哦。",
+     "O-oh."
+    ],
+    [
+     "女",
+     "すずな、すずしろ。以上、{七種|ななしゅ}でございます。なお、すずなはかぶ、すずしろは大根の、昔の呼び名でございます。",
+     "芜菁、萝卜。以上七种。另外，「すずな」是芜菁、「すずしろ」是萝卜的旧称。",
+     "Suzuna, suzushiro. That makes seven. May I add that suzuna is an old name for turnip, and suzushiro for radish."
+    ],
+    [
+     "男",
+     "参ったな。……あんた、いつ覚えたんだい。",
+     "服了你了。……你什么时候背下来的？",
+     "I give up. … When did you learn all that?"
+    ],
+    [
+     "女",
+     "{昨夜|さくや}でございます。買い物の前に、念のため。",
+     "昨天晚上。买东西之前，以防万一。",
+     "Last night. Before going shopping, just in case."
+    ],
+    [
+     "",
+     "主人は指を折って、もう一度数え始めた。そして、三本目で、ぴたりと止まった。",
+     "老板掰着手指，又从头数了一遍。数到第三根，手指突然停住了。",
+     "He began to count them over on his fingers. At the third finger he stopped dead."
+    ],
+    [
+     "男",
+     "……ごぎょう。",
+     "……鼠曲草。",
+     "… Gogyo."
+    ],
+    [
+     "女",
+     "はい、三番目に。",
+     "是的，第三个。",
+     "Yes, the third one."
+    ],
+    [
+     "男",
+     "それだ！ どうしても、一つ足りなかったんだよ。三十年、六つしか言えなくてさ。そうか、ごぎょうか！",
+     "就是它！我怎么想都差一个。三十年了，我只说得出六个。原来是鼠曲草啊！",
+     "That's it! I was always one short, try as I might. For thirty years I could only name six. So it's gogyo!"
+    ],
+    [
+     "女",
+     "……ご存じないのに、問題になさったんですか。",
+     "……您自己都不知道，还拿来考人？",
+     "… You asked me without knowing it yourself?"
+    ],
+    [
+     "男",
+     "誰か、教えてくれるんじゃないかと思ってね。はい、約束だ。持っていきな。",
+     "我想着说不定有人能告诉我呢。来，说好的，拿去吧。",
+     "I hoped somebody might tell me. Here, a promise is a promise. Take it."
+    ],
+    [
+     "女",
+     "では、半分だけ頂戴します。かぶと大根は、うちにございますので。",
+     "那我只要一半。芜菁和萝卜，我家里有。",
+     "Then I'll take just half. I have turnip and radish at home."
+    ],
+    [
+     "男",
+     "いいのかい。じゃ、こっちにも、ごぎょうを頼むよ。",
+     "可以吗？那我这份里，也给我放点鼠曲草。",
+     "Are you sure? Then see that I get some of the gogyo."
+    ],
+    [
+     "女",
+     "もちろんです。三十年ぶりですから、多めにお入れしますね。",
+     "当然。都三十年没见了，给您多放点。",
+     "Of course. It's been thirty years, so I'll put in a little extra."
+    ]
+   ],
+   "q": [
+    {
+     "q": "主人は、なぜ客に七草の名前を言わせようとしたのか。",
+     "o": [
+      "売り物が、一つも残っていなかったから",
+      "自分が思い出せない一つを、知りたかったから",
+      "若い人に、昔の習慣を教えたかったから",
+      "陳さんが、試験を受けると聞いたから"
+     ],
+     "a": 2,
+     "x": "「三十年、六つしか言えなくて」「誰か、教えてくれるんじゃないかと思って」：他自己一直差一个「ごぎょう」。",
+     "xe": "「三十年、六つしか言えなくて」「誰か、教えてくれるんじゃないかと思って」: he himself had always been one short, ごぎょう."
+    },
+    {
+     "q": "最後に、七草のパックはどうなったか。",
+     "o": [
+      "陳さんが、全部もらって帰った",
+      "主人が、やはり売らないことにした",
+      "二人で、半分ずつ分けることになった",
+      "三十年前の物だとわかり、捨てられた"
+     ],
+     "a": 3,
+     "x": "「半分だけ頂戴します」，另一半留给老板，还特意多放了「ごぎょう」。",
+     "xe": "「半分だけ頂戴します」: the other half stays with him, with extra ごぎょう."
+    }
+   ],
+   "v": [
+    [
+     "店じまい",
+     "店じまい",
+     "みせじまい",
+     "收摊，打烊",
+     "closing up shop"
+    ],
+    [
+     "駆け込んで",
+     "駆け込む",
+     "かけこむ",
+     "跑进",
+     "to run in"
+    ],
+    [
+     "素直に",
+     "素直",
+     "すなお",
+     "坦率，老实",
+     "readily, without fuss"
+    ],
+    [
+     "かえって",
+     "かえって",
+     "かえって",
+     "反而",
+     "on the contrary, all the more"
+    ],
+    [
+     "譲って",
+     "譲る",
+     "ゆずる",
+     "让给",
+     "to let someone have"
+    ],
+    [
+     "参った",
+     "参る",
+     "まいる",
+     "服了，认输",
+     "to be beaten"
+    ],
+    [
+     "念のため",
+     "念のため",
+     "ねんのため",
+     "以防万一",
+     "just in case"
+    ],
+    [
+     "指を折って",
+     "指を折る",
+     "ゆびをおる",
+     "掰手指（数）",
+     "to count on one's fingers"
+    ],
+    [
+     "頂戴します",
+     "頂戴する",
+     "ちょうだいする",
+     "收下（谦让语）",
+     "to receive (humble)"
+    ]
+   ],
+   "g": [
+    [
+     "〜ぶりに",
+     "lesson74#5",
+     "「三十年ぶりです」＝时隔三十年。隔了很久才又遇上。",
+     "「三十年ぶり」: for the first time in thirty years."
+    ],
+    [
+     "どうしても〜ない",
+     "lesson53#9",
+     "「どうしても、一つ足りなかった」＝怎么想都差一个。",
+     "「どうしても、一つ足りなかった」: however hard he tried, one was missing."
+    ],
+    [
+     "謙譲語（頂戴する）",
+     "lesson28#1",
+     "「半分だけ頂戴します」＝我只收下一半。「もらう」的自谦说法。",
+     "「頂戴します」: the humble form of もらう."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "食べられない七草がゆ",
+   "tz": "不能吃的七草粥",
+   "te": "The porridge nobody can eat",
+   "s": [
+    [
+     "",
+     "飲食店の店先に飾る、料理の見本。それを作って三十八年の職人を訪ねたのは、一月七日の朝だった。仕事机の上では、手元に残した控えの七草がゆが一杯、湯気も立てずに、つやつやと光っている。",
+     "摆在餐馆门口的菜品模型，有位工匠做了三十八年。我去拜访他，是 1 月 7 日的早晨。工作台上，他留作备份的一碗七草粥，没有一丝热气，却油亮亮地闪着光。",
+     "The model dishes displayed outside restaurants: I went to see a craftsman who has made them for thirty-eight years. It was the morning of January 7. On his workbench his own spare copy of a bowl of seven-herb porridge gleamed, without a wisp of steam."
+    ],
+    [
+     "女",
+     "おいしそうですね。今朝は、本物のほうも召し上がりましたか。",
+     "看着真好吃。今天早上，真的您也吃了吧？",
+     "It looks delicious. Did you have the real thing this morning, too?"
+    ],
+    [
+     "男",
+     "いや、もう結構。これを作った冬は、毎日煮ては眺め、眺めては食べで、一生分いただきましたから。",
+     "不了，够了。做这个的那年冬天，我天天煮了看、看了吃，把一辈子的份都吃完了。",
+     "No, no more for me. The winter I made this I cooked it and stared at it, stared at it and ate it, every single day. I've had a lifetime's worth."
+    ],
+    [
+     "女",
+     "そんなに、難しいものなんですか。",
+     "有那么难吗？",
+     "Is it that hard to make?"
+    ],
+    [
+     "男",
+     "白くて、とろっとして、下手をすると糊にしか見えない。それに葉っぱです。図鑑を買い込んで、{縁|ふち}のぎざぎざに至るまで写しました。ところが、店に納めて三日目に、葉書が来ましてね。",
+     "又白又稠，弄不好看着就像浆糊。还有叶子。我买了一堆图鉴，连叶缘的锯齿都照着做了。谁知交货第三天，来了张明信片。",
+     "It's white and thick, and if you're not careful it looks like nothing but glue. And then the leaves. I bought plant guides and copied them right down to the jagged edges. But three days after I delivered it, a postcard came."
+    ],
+    [
+     "女",
+     "お店のお客さんからですか。",
+     "是店里的客人寄来的？",
+     "From a customer?"
+    ],
+    [
+     "男",
+     "差出人の名はなくて、ひと言だけ。「ホトケノザが違う」。",
+     "没写寄信人，只有一句话：「宝盖草不对。」",
+     "No sender's name. Just one line: \"The hotokenoza is wrong.\""
+    ],
+    [
+     "女",
+     "違う、というのは。",
+     "不对，是指……",
+     "Wrong in what way?"
+    ],
+    [
+     "男",
+     "調べたら、おっしゃるとおりでした。図鑑にホトケノザとある草は、七草のホトケノザとは別の植物なんです。七草のほうは、今はコオニタビラコという。小指の先ほどの葉、一枚の話ですよ。",
+     "一查，还真是。图鉴上叫宝盖草的，和七草里的那种是两种植物。七草里的，现在叫稻槎菜。不过是一片小指尖大的叶子啊。",
+     "I looked it up, and it was quite right. The plant the guides call hotokenoza isn't the one among the seven herbs. That one goes by another name today, ko-oni-tabirako. And all this over one leaf the size of a fingertip."
+    ],
+    [
+     "女",
+     "作り直されたんですか。",
+     "您重做了吗？",
+     "Did you remake it?"
+    ],
+    [
+     "男",
+     "その晩のうちに。通る人は、誰も気づきません。でも、一人は見ている。そう思うと、葉の一枚たりとも、いい加減にはできなくなりました。それ以来、毎年七日に、葉書が届くんです。",
+     "当晚就重做了。路过的人谁也看不出来。可是，有一个人在看。这么一想，哪怕一片叶子也不敢马虎了。从那以后，每年七号都有明信片来。",
+     "That same night. Nobody passing by can tell. But one person is looking. Once I knew that, I couldn't be careless with a single leaf. And ever since, a postcard has come on the seventh, every year."
+    ],
+    [
+     "",
+     "引き出しから出てきた葉書は九枚。最初の一枚を除けば、どれも同じ文面だった。「コオニタビラコ、今年も健在」。",
+     "他从抽屉里拿出九张明信片。除了最初那张，内容全都一样：「稻槎菜，今年依然健在。」",
+     "From a drawer he took nine postcards. Apart from the very first, they all read the same: \"Ko-oni-tabirako alive and well again this year.\""
+    ],
+    [
+     "女",
+     "どんな{方|かた}か、知りたくなりませんか。",
+     "您不想知道是什么样的人吗？",
+     "Don't you want to know who it is?"
+    ],
+    [
+     "男",
+     "なりますよ。だから先月、見本を塗り直したとき、隣の草の葉を一枚、わざと間違えておいたんです。気づくものなら、気づいてみろと。",
+     "想啊。所以上个月给模型重新上色时，我故意把旁边那种草的一片叶子做错了。有本事就看出来吧。",
+     "I do. So last month, when I repainted the model, I got one leaf of the next plant wrong on purpose. Spot that if you can."
+    ],
+    [
+     "女",
+     "それで、今年の葉書は。",
+     "那今年的明信片呢？",
+     "And this year's card?"
+    ],
+    [
+     "男",
+     "今朝届きました。……「ハコベに異状あり」。",
+     "今早到的。……「繁缕有异常。」",
+     "It came this morning. … \"Chickweed: something amiss.\""
+    ]
+   ],
+   "q": [
+    {
+     "q": "最初の葉書を受け取って、男性はどうしたか。",
+     "o": [
+      "図鑑の名前が正しいと、返事を書いた",
+      "指摘された葉を、その晩のうちに直した",
+      "誰も気づかないので、そのままにした",
+      "差出人を探すため、店の前で待っていた"
+     ],
+     "a": 2,
+     "x": "查证后发现对方说得对，「その晩のうちに」就重做了。没有寄信人姓名，无从回信。",
+     "xe": "He found the card was right and remade it 「その晩のうちに」. There was no sender to reply to."
+    },
+    {
+     "q": "男性が先月、葉を一枚わざと間違えたのは、なぜか。",
+     "o": [
+      "葉書がもう来ないようにしたかったから",
+      "七草がゆを作るのに飽きてしまったから",
+      "今年から草の種類を変えることにしたから",
+      "相手がそれに気づくか、試したかったから"
+     ],
+     "a": 4,
+     "x": "「気づくものなら、気づいてみろ」是下战书。果然今年来了「ハコベに異状あり」。",
+     "xe": "「気づくものなら、気づいてみろ」 is a challenge, and the answer came: 「ハコベに異状あり」."
+    }
+   ],
+   "v": [
+    [
+     "見本",
+     "見本",
+     "みほん",
+     "样品，模型",
+     "sample, model"
+    ],
+    [
+     "湯気",
+     "湯気",
+     "ゆげ",
+     "热气",
+     "steam"
+    ],
+    [
+     "糊",
+     "糊",
+     "のり",
+     "浆糊",
+     "glue, paste"
+    ],
+    [
+     "図鑑",
+     "図鑑",
+     "ずかん",
+     "图鉴",
+     "illustrated guide"
+    ],
+    [
+     "縁",
+     "縁",
+     "ふち",
+     "边缘",
+     "edge"
+    ],
+    [
+     "差出人",
+     "差出人",
+     "さしだしにん",
+     "寄信人",
+     "sender"
+    ],
+    [
+     "いい加減",
+     "いい加減",
+     "いいかげん",
+     "马虎，敷衍",
+     "careless, slapdash"
+    ],
+    [
+     "文面",
+     "文面",
+     "ぶんめん",
+     "（信件的）内容，措辞",
+     "wording (of a letter)"
+    ],
+    [
+     "健在",
+     "健在",
+     "けんざい",
+     "健在",
+     "alive and well"
+    ],
+    [
+     "異状",
+     "異状",
+     "いじょう",
+     "异常情况",
+     "something wrong"
+    ]
+   ],
+   "g": [
+    [
+     "〜に至るまで",
+     "lesson76#7",
+     "「縁のぎざぎざに至るまで」＝连叶缘的锯齿这样的细处都。",
+     "「縁のぎざぎざに至るまで」: right down to the jagged edges."
+    ],
+    [
+     "〜たりとも〜ない",
+     "lesson79#1",
+     "「一枚たりとも、いい加減にはできなく」＝哪怕一片也不能马虎。",
+     "「一枚たりとも」 with a negative: not even a single leaf."
+    ],
+    [
+     "〜ものなら",
+     "lesson70#1",
+     "「気づくものなら、気づいてみろ」＝有本事看出来就看出来吧，挑战的语气。",
+     "「気づくものなら、気づいてみろ」: notice it if you can. A challenge."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{職人|しょくにん}"
+   }
+  }
+ ]
+}

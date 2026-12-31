@@ -1,0 +1,1142 @@
+{
+ "slug": "kinjo",
+ "ja": "{隣|となり}の{人|ひと}",
+ "zh": "邻居",
+ "en": "The person next door",
+ "nz": "搬家后，有些人会带一份小礼物去跟左右邻居打招呼，常送毛巾或点心。现在不这么做的人也很多。",
+ "ne": "After moving in some people call on their neighbours with a small gift such as a towel or sweets. Many no longer do.",
+ "pic": "The corridor of an old Japanese apartment building in the evening: two doors side by side, a paper bag with mandarin oranges hanging on one door handle, a child's bicycle, a warm light",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{隣|となり}の {人|ひと}の {手紙|てがみ}",
+   "tz": "邻居的信",
+   "te": "A letter from next door",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "リンさんは {毎晩|まいばん} お{風呂|ふろ}で {歌|うた}います。{日曜日|にちようび}の {朝|あさ}、ドアの {下|した}に {手紙|てがみ}が ありました。",
+     "小琳每天晚上洗澡时都唱歌。星期天早上，门下面有一封信。",
+     "Lin sings in the bath every night. On Sunday morning there was a letter under her door."
+    ],
+    [
+     "女",
+     "もしもし、けんさん。{隣|となり}の {人|ひと}から {手紙|てがみ}が {来|き}ました。きっと {怒|おこ}って います。",
+     "喂，阿健。邻居给我写信了，肯定是生气了。",
+     "Hello, Ken? I have a letter from next door. They must be angry."
+    ],
+    [
+     "男",
+     "どうしてですか。",
+     "为什么？",
+     "Why?"
+    ],
+    [
+     "女",
+     "{毎晩|まいばん}、{歌|うた}って いますから。……{読|よ}みますね。「{毎晩|まいばん}、お{風呂|ふろ}の {歌|うた}を {聞|き}いて います」。",
+     "因为我每晚都唱歌。……我念啦。「每晚都在听您浴室里的歌声。」",
+     "Because I sing every night. … I'll read it. \"I hear your songs from the bath every night.\""
+    ],
+    [
+     "男",
+     "ああ……。",
+     "啊……",
+     "Oh dear …"
+    ],
+    [
+     "女",
+     "もう {歌|うた}いません。{引|ひ}っ{越|こ}しも します。",
+     "我再也不唱了，还要搬家。",
+     "I'll never sing again. I'll move out, too."
+    ],
+    [
+     "男",
+     "{待|ま}って ください。{手紙|てがみ}は それだけですか。",
+     "等等。信上就这一句吗？",
+     "Wait. Is that the whole letter?"
+    ],
+    [
+     "女",
+     "まだ あります。「{金曜日|きんようび}の {歌|うた}が {一番|いちばん} {好|す}きです」。……えっ？",
+     "还有。「我最喜欢星期五那首。」……咦？",
+     "There's more. \"I like Friday's song best.\" … What?"
+    ],
+    [
+     "男",
+     "{怒|おこ}って いませんね！",
+     "没生气嘛！",
+     "They aren't angry at all!"
+    ],
+    [
+     "女",
+     "「でも、{昨日|きのう}は {歌|うた}が ありませんでした。お{元気|げんき}ですか」。",
+     "「可是昨天没听到歌声。您还好吗？」",
+     "\"But there was no song yesterday. Are you well?\""
+    ],
+    [
+     "男",
+     "やさしい {人|ひと}ですね。{昨日|きのう}は どうしましたか。",
+     "真是个好人。你昨天怎么了？",
+     "What a kind person. What happened yesterday?"
+    ],
+    [
+     "女",
+     "{早|はや}く {寝|ね}ました。……{今晩|こんばん}は たくさん {歌|うた}います！",
+     "我睡得早。……今晚我要多唱几首！",
+     "I went to bed early. … Tonight I'll sing a lot!"
+    ],
+    [
+     "男",
+     "{手紙|てがみ}は {終|お}わりですか。",
+     "信到这里就完了？",
+     "And is that the end of the letter?"
+    ],
+    [
+     "女",
+     "いいえ、もう {一|ひと}つ。「{二番|にばん}の ことばが {少|すこ}し {違|ちが}います」。",
+     "不，还有一句。「第二段的歌词有点不对。」",
+     "No, one more thing. \"The words of the second verse are not quite right.\""
+    ],
+    [
+     "",
+     "{手紙|てがみ}の {裏|うら}に、{二番|にばん}の ことばが ありました。ぜんぶ、{大|おお}きい ひらがなでした。",
+     "信的背面写着第二段歌词，全是大大的平假名。",
+     "On the back of the letter were the words of the second verse, all in big hiragana."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{隣|となり}の {人|ひと}は どうして {手紙|てがみ}を {書|か}きましたか。",
+     "o": [
+      "{毎晩|まいばん} うるさくて、{怒|おこ}って いましたから",
+      "{自分|じぶん}も {歌|うた}を {歌|うた}いたかったですから",
+      "{来週|らいしゅう} {引|ひ}っ{越|こ}しを しますから",
+      "{昨日|きのう} {歌|うた}が なくて、{心配|しんぱい}でしたから"
+     ],
+     "a": 4,
+     "x": "「昨日は歌がありませんでした。お元気ですか」：没听到歌声，担心她。生气是小琳自己吓自己。",
+     "xe": "「昨日は歌がありませんでした。お元気ですか」: they missed her song. That they were angry was only Lin's fear."
+    },
+    {
+     "q": "{手紙|てがみ}の {裏|うら}には {何|なに}が ありましたか。",
+     "o": [
+      "{金曜日|きんようび}の {歌|うた}の {名前|なまえ}",
+      "{隣|となり}の {人|ひと}の {電話|でんわ}{番号|ばんごう}",
+      "ひらがなの {歌|うた}の ことば",
+      "リンさんの {絵|え}"
+     ],
+     "a": 3,
+     "x": "「二番のことばがありました。ぜんぶ、大きいひらがなでした」：写成小琳容易读的样子。",
+     "xe": "「二番のことばがありました。ぜんぶ、大きいひらがなでした」: written so that Lin could read it easily."
+    }
+   ],
+   "v": [
+    [
+     "手紙",
+     "手紙",
+     "てがみ",
+     "信",
+     "letter"
+    ],
+    [
+     "毎晩",
+     "毎晩",
+     "まいばん",
+     "每天晚上",
+     "every night"
+    ],
+    [
+     "歌います",
+     "歌う",
+     "うたう",
+     "唱歌",
+     "to sing"
+    ],
+    [
+     "怒って",
+     "怒る",
+     "おこる",
+     "生气",
+     "to get angry"
+    ],
+    [
+     "引っ越し",
+     "引っ越し",
+     "ひっこし",
+     "搬家",
+     "moving house"
+    ],
+    [
+     "違います",
+     "違う",
+     "ちがう",
+     "不对，不一样",
+     "to be wrong, to differ"
+    ],
+    [
+     "終わり",
+     "終わり",
+     "おわり",
+     "结束",
+     "the end"
+    ],
+    [
+     "昨日",
+     "昨日",
+     "きのう",
+     "昨天",
+     "yesterday"
+    ]
+   ],
+   "g": [
+    [
+     "〜ている（习惯）",
+     "lesson05#1",
+     "「毎晩、歌っています」：和「毎晩」一起用，说反复做的事。",
+     "「毎晩、歌っています」: with 毎晩, something done again and again."
+    ],
+    [
+     "〜の中で一番",
+     "lesson08#3",
+     "「金曜日の歌が一番好きです」＝最喜欢星期五的歌。",
+     "「金曜日の歌が一番好きです」: I like Friday's song best."
+    ],
+    [
+     "から（起点）",
+     "lesson02#6",
+     "「隣の人から手紙が来ました」＝邻居来信了。「から」表示从谁那里来。",
+     "「隣の人から手紙が来ました」: a letter came from the neighbour."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{六時|ろくじ}のピアノ",
+   "tz": "六点的钢琴",
+   "te": "The Six O'Clock Piano",
+   "s": [
+    [
+     "",
+     "{隣|となり}の{家|いえ}から、{毎日|まいにち}{夕方|ゆうがた}{六時|ろくじ}に、ピアノの{音|おと}が{聞|き}こえます。いつも{同|おな}じ{曲|きょく}で、いつも{同|おな}じところで{間違|まちが}えます。ところが、この{一週間|いっしゅうかん}、{音|おと}がしません。{日曜日|にちようび}、さくらさんは、{家|いえ}の{前|まえ}で{山本|やまもと}さんに{会|あ}いました。",
+     "隔壁家每天傍晚六点都会传来钢琴声。总是同一首曲子，总在同一个地方弹错。可是这一个星期，没有声音了。星期天，小樱在家门口遇到了邻居山本先生。",
+     "Every evening at six there was piano music from next door. It was always the same piece, with the same mistake in the same place. But for a week now there had been nothing. On Sunday Sakura met Mr. Yamamoto from next door outside the house."
+    ],
+    [
+     "女",
+     "こんにちは。{最近|さいきん}、ピアノが{聞|き}こえませんね。",
+     "您好。最近听不到钢琴声了呢。",
+     "Hello. We haven't heard the piano lately."
+    ],
+    [
+     "男",
+     "ああ……。うるさかったでしょう。{悪|わる}かったね。",
+     "啊……以前很吵吧，真对不住。",
+     "Ah... It must have been noisy all this time. I'm sorry."
+    ],
+    [
+     "女",
+     "えっ、{全然|ぜんぜん}。",
+     "咦，一点也不。",
+     "Oh, not at all."
+    ],
+    [
+     "男",
+     "{受験|じゅけん}なんだって？ お{父|とう}さんに{聞|き}いて、しばらく{弾|ひ}かないことにしたんだ。",
+     "听说你要考大学了？我听你爸说的，就决定先不弹了。",
+     "I hear you have entrance exams. Your father told me, so I decided not to play for a while."
+    ],
+    [
+     "女",
+     "{受験|じゅけん}は{来年|らいねん}です。……あの、{弾|ひ}いていたのは、ゆいさんじゃないんですか。",
+     "考试是明年……那个，弹琴的不是由衣吗？",
+     "That's next year... Um, wasn't it Yui who was playing?"
+    ],
+    [
+     "男",
+     "{娘|むすめ}は、{去年|きょねん}{家|いえ}を{出|で}たよ。ピアノだけ{残|のこ}ったから、{僕|ぼく}が{始|はじ}めたんだ。",
+     "女儿去年搬出去了，只剩下钢琴，我就学起来了。",
+     "She left home last year. Only the piano stayed, so I took it up."
+    ],
+    [
+     "女",
+     "すごいですね。",
+     "真了不起。",
+     "That's great."
+    ],
+    [
+     "男",
+     "でも、{三|さん}か{月|げつ}{練習|れんしゅう}しても、あそこが{弾|ひ}けない。",
+     "可是练了三个月，那个地方还是弹不好。",
+     "But after three months I still can't play that bit."
+    ],
+    [
+     "女",
+     "「タラララ」の、{次|つぎ}ですよね。",
+     "是「嗒啦啦啦」的下一句吧。",
+     "The bit after \"ta-la-la-la\"."
+    ],
+    [
+     "男",
+     "そう、そこ。……よく{知|し}ってるね。",
+     "对，就是那儿……你很清楚嘛。",
+     "Yes, that's the one... You know it well."
+    ],
+    [
+     "女",
+     "{毎日|まいにち}{聞|き}いていますから。ピアノが{始|はじ}まると、「{六時|ろくじ}だ、{休|やす}もう」と{思|おも}うんです。ないと、いつまでも{休|やす}めません。",
+     "我每天都听啊。钢琴一响，我就想「六点了，歇会儿吧」。没有琴声，我就一直没法休息。",
+     "I hear it every day. When the piano starts, I think, \"Six o'clock, time for a break.\" Without it I never get to rest."
+    ],
+    [
+     "男",
+     "それは、{困|こま}るね。",
+     "那可不行。",
+     "That's no good."
+    ],
+    [
+     "女",
+     "{困|こま}ります。{弾|ひ}いてください。",
+     "是不行。请您弹吧。",
+     "No, it isn't. Please play."
+    ],
+    [
+     "",
+     "{次|つぎ}の{日|ひ}の{六時|ろくじ}、また、あの{曲|きょく}が{聞|き}こえてきました。さくらさんは、{鉛筆|えんぴつ}を{置|お}きました。もうすぐ、いつものところです。",
+     "第二天六点，那首曲子又传来了。小樱放下铅笔。马上就到那个老地方了。",
+     "At six the next day the music came again. Sakura put down her pencil. The usual place was coming."
+    ],
+    [
+     "女",
+     "タラララ……。あ、できた！",
+     "嗒啦啦啦……啊，弹对了！",
+     "Ta-la-la-la... Oh, he did it!"
+    ],
+    [
+     "",
+     "その{次|つぎ}のところで、{山本|やまもと}さんは、{間違|まちが}えました。",
+     "就在下一句，山本先生弹错了。",
+     "In the very next bar Mr. Yamamoto made a mistake."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{山本|やまもと}さんは、どうしてピアノを{弾|ひ}きませんでしたか。",
+     "o": [
+      "さくらさんの{勉強|べんきょう}のじゃまをしたくなかったから",
+      "{娘|むすめ}がピアノを{持|も}っていったから",
+      "{三|さん}か{月|げつ}{練習|れんしゅう}して、{嫌|いや}になったから",
+      "{隣|となり}の{人|ひと}に「うるさい」と{言|い}われたから"
+     ],
+     "a": 1,
+     "x": "听说小樱要考试，「しばらく弾かないことにした」。没有人抱怨过吵，小樱也说「全然」。",
+     "xe": "He heard about her exams and 「しばらく弾かないことにした」. Nobody had complained, and Sakura says 「全然」."
+    },
+    {
+     "q": "さくらさんは、ピアノの{音|おと}をどう{思|おも}っていますか。",
+     "o": [
+      "いつも{同|おな}じ{曲|きょく}で、つまらない",
+      "{上手|じょうず}になるまで{聞|き}きたくない",
+      "{休|やす}む{時間|じかん}がわかるから、あったほうがいい",
+      "{自分|じぶん}も{一緒|いっしょ}に{弾|ひ}いてみたい"
+     ],
+     "a": 3,
+     "x": "「ピアノが始まると、『六時だ、休もう』と思うんです」：琴声对她来说是休息的信号。",
+     "xe": "「ピアノが始まると、『六時だ、休もう』と思うんです」: it tells her when to take a break."
+    }
+   ],
+   "v": [
+    [
+     "曲",
+     "曲",
+     "きょく",
+     "曲子",
+     "piece of music"
+    ],
+    [
+     "間違えます",
+     "間違える",
+     "まちがえる",
+     "弄错",
+     "to make a mistake"
+    ],
+    [
+     "うるさかった",
+     "うるさい",
+     "うるさい",
+     "吵",
+     "noisy"
+    ],
+    [
+     "受験",
+     "受験",
+     "じゅけん",
+     "参加（升学）考试",
+     "taking an entrance exam"
+    ],
+    [
+     "弾かない",
+     "弾く",
+     "ひく",
+     "弹（琴）",
+     "to play (the piano)"
+    ],
+    [
+     "残った",
+     "残る",
+     "のこる",
+     "留下，剩下",
+     "to be left, to remain"
+    ],
+    [
+     "休もう",
+     "休む",
+     "やすむ",
+     "休息",
+     "to rest"
+    ],
+    [
+     "鉛筆",
+     "鉛筆",
+     "えんぴつ",
+     "铅笔",
+     "pencil"
+    ]
+   ],
+   "g": [
+    [
+     "〜ことにする",
+     "lesson22#1",
+     "「弾かないことにした」＝决定不弹了。自己做的决定。",
+     "「弾かないことにした」: I decided not to play. One's own decision."
+    ],
+    [
+     "〜てくる",
+     "lesson30#3",
+     "「聞こえてきました」＝（声音）传了过来，朝说话人这边来。",
+     "「聞こえてきました」: the sound came to her."
+    ],
+    [
+     "〜ても",
+     "lesson30#1",
+     "「三か月練習しても、弾けない」＝练了三个月也还是弹不了。",
+     "「練習しても、弾けない」: even after practising I can't play it."
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "{山本|やまもと}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{五|ご}か{月|げつ}{前|まえ}のお{知|し}らせ",
+   "tz": "五个月前的通知",
+   "te": "A notice from five months ago",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{日曜日|にちようび}の{午後|ごご}。{健太|けんた}さんの{部屋|へや}で、{美咲|みさき}さんが{雑誌|ざっし}の{山|やま}の{下|した}から、{薄|うす}い{板|いた}のような{物|もの}を{見|み}つけた。{近所|きんじょ}の{人|ひと}が{順番|じゅんばん}に{読|よ}んで、{次|つぎ}の{家|いえ}に{渡|わた}すお{知|し}らせ、「{回覧板|かいらんばん}」だった。",
+     "星期天下午。在健太的房间，美咲从一堆杂志底下发现了一块薄板似的东西。那是「回覧板」：附近的人轮流看，看完传给下一家的通知。",
+     "Sunday afternoon. In Kenta's room Misaki found something like a thin board under a pile of magazines. It was a kairanban, a folder of notices that neighbours read in turn and hand on to the next house."
+    ],
+    [
+     "女",
+     "{健太|けんた}、これ、いつからここにあるの？",
+     "健太，这个是什么时候放在这儿的？",
+     "Kenta, how long has this been here?"
+    ],
+    [
+     "男",
+     "えーと、{最近|さいきん}だと{思|おも}うけど。",
+     "呃，应该是最近吧。",
+     "Er, not long, I think."
+    ],
+    [
+     "女",
+     "「{夏祭|なつまつ}りのお{知|し}らせ」って{書|か}いてある。",
+     "上面写着「夏日祭典通知」。",
+     "It says \"Summer festival\"."
+    ],
+    [
+     "男",
+     "……{八月|はちがつ}だ。",
+     "……是八月。",
+     "… That's August."
+    ],
+    [
+     "女",
+     "つまり、{健太|けんた}のところで、{五|ご}か{月|げつ}も{止|と}まってたんだね。",
+     "也就是说，在你这儿卡了五个月。",
+     "So it's been stuck here with you for five months."
+    ],
+    [
+     "男",
+     "どうしよう。{早|はや}く、{向|む}かいのおばあさんに{渡|わた}さなきゃ。{何|なん}て{言|い}えばいい？ 「{遅|おそ}くなりました」？",
+     "怎么办？得赶紧交给对面的老奶奶。我该说什么？「给您送晚了」？",
+     "What shall I do? I have to take it to the old lady across the hall. What do I say? \"Sorry it's a little late\"?"
+    ],
+    [
+     "女",
+     "それは、{一日|いちにち}か{二日|ふつか}のときに{使|つか}う{言葉|ことば}だよ。",
+     "那是晚了一两天的时候说的话。",
+     "That's for a day or two."
+    ],
+    [
+     "男",
+     "じゃあ、{夜中|よなか}に、ドアの{前|まえ}にそっと{置|お}いてくる。",
+     "那我半夜悄悄放到她门口。",
+     "Then I'll leave it at her door in the middle of the night."
+    ],
+    [
+     "女",
+     "もっと{悪|わる}い。{一緒|いっしょ}に{行|い}ってあげるから、ちゃんと{謝|あやま}ろう。",
+     "那更糟。我陪你去，好好道个歉吧。",
+     "That's worse. I'll go with you, and you'll apologise properly."
+    ],
+    [
+     "",
+     "{二人|ふたり}は、{向|む}かいの{部屋|へや}のベルを{鳴|な}らした。おばあさんが{出|で}てくると、{健太|けんた}さんは{深|ふか}く{頭|あたま}を{下|さ}げて、{回覧板|かいらんばん}を{差|さ}し{出|だ}した。",
+     "两人按了对面房间的门铃。老奶奶一出来，健太就深深鞠躬，递上了「回覧板」。",
+     "They rang the bell across the hall. When the old lady came out, Kenta bowed deeply and held out the board."
+    ],
+    [
+     "男",
+     "{本当|ほんとう}に、{申|もう}し{訳|わけ}ありませんでした！",
+     "真的非常对不起！",
+     "I am so very sorry!"
+    ],
+    [
+     "",
+     "おばあさんは、にっこり{笑|わら}った。「あら、{今年|ことし}は{早|はや}いのね。{去年|きょねん}は、{桜|さくら}が{咲|さ}いてから{来|き}たのに」",
+     "老奶奶笑眯眯地说：「哎呀，今年真早。去年可是樱花开了才来的呢。」",
+     "The old lady beamed. \"Oh, you're early this year. Last time it came after the cherry blossoms.\""
+    ],
+    [
+     "男",
+     "……え？",
+     "……啊？",
+     "… What?"
+    ],
+    [
+     "女",
+     "……{去年|きょねん}も、{止|と}めてたんだ。",
+     "……原来去年你也卡住了。",
+     "… So you did it last year, too."
+    ],
+    [
+     "男",
+     "{全然|ぜんぜん}、{覚|おぼ}えてない。",
+     "我完全不记得了。",
+     "I don't remember it at all."
+    ],
+    [
+     "",
+     "「{春|はる}に{夏祭|なつまつ}りの{写真|しゃしん}を{見|み}るのも、いいものよ」。おばあさんはそう{言|い}って、{部屋|へや}の{奥|おく}から{別|べつ}の{回覧板|かいらんばん}を{持|も}ってきた。「はい、これは{次|つぎ}のお{知|し}らせ。ゆっくりでいいからね」",
+     "「春天看看夏日祭典的照片，也挺好的。」老奶奶说着，从里屋又拿来一块「回覧板」。「给，这是下一份通知。慢慢来就行。」",
+     "\"It's rather nice to look at pictures of the summer festival in spring,\" she said, and fetched another board from the back. \"Here, this is the next one. Take your time.\""
+    ],
+    [
+     "",
+     "{健太|けんた}さんが{手|て}を{出|だ}すより{早|はや}く、{美咲|みさき}さんがそれを{受|う}け{取|と}った。",
+     "健太还没伸手，美咲就先接了过去。",
+     "Before Kenta could put out his hand, Misaki had taken it."
+    ],
+    [
+     "女",
+     "これは、{今日中|きょうじゅう}に、{私|わたし}が{回|まわ}します。",
+     "这个，我今天之内传下去。",
+     "I'll see to it that this one goes on today."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{回覧板|かいらんばん}は、どうして{五|ご}か{月|げつ}も{止|と}まっていましたか。",
+     "o": [
+      "おばあさんが{受|う}け{取|と}らなかったから",
+      "{美咲|みさき}さんが{持|も}って{帰|かえ}ってしまったから",
+      "{夏祭|なつまつ}りが{中止|ちゅうし}になったから",
+      "{健太|けんた}さんが{雑誌|ざっし}の{下|した}に{置|お}いたまま{忘|わす}れていたから"
+     ],
+     "a": 4,
+     "x": "「雑誌の山の下」找到的，「健太のところで、五か月も止まってた」。",
+     "xe": "It was 「雑誌の山の下」: 「健太のところで、五か月も止まってた」."
+    },
+    {
+     "q": "おばあさんは、どうして「{今年|ことし}は{早|はや}いのね」と{言|い}いましたか。",
+     "o": [
+      "{祭|まつ}りがまだ{始|はじ}まっていないから",
+      "{去年|きょねん}は、もっと{遅|おそ}く{届|とど}いたから",
+      "{健太|けんた}さんが{朝|あさ}{早|はや}く{来|き}たから",
+      "{次|つぎ}のお{知|し}らせを{頼|たの}むつもりだったから"
+     ],
+     "a": 2,
+     "x": "「去年は、桜が咲いてから来たのに」：去年等到了春天，今年一月就到，算早的。",
+     "xe": "「去年は、桜が咲いてから来たのに」: last time it took until spring, so January is early."
+    }
+   ],
+   "v": [
+    [
+     "薄い",
+     "薄い",
+     "うすい",
+     "薄",
+     "thin"
+    ],
+    [
+     "順番",
+     "順番",
+     "じゅんばん",
+     "顺序，轮流",
+     "turn, order"
+    ],
+    [
+     "渡さなきゃ",
+     "渡す",
+     "わたす",
+     "交给",
+     "to hand over"
+    ],
+    [
+     "お知らせ",
+     "お知らせ",
+     "おしらせ",
+     "通知",
+     "notice"
+    ],
+    [
+     "祭り",
+     "祭り",
+     "まつり",
+     "祭典，庙会",
+     "festival"
+    ],
+    [
+     "夜中",
+     "夜中",
+     "よなか",
+     "半夜",
+     "the middle of the night"
+    ],
+    [
+     "謝ろう",
+     "謝る",
+     "あやまる",
+     "道歉",
+     "to apologise"
+    ],
+    [
+     "向かい",
+     "向かい",
+     "むかい",
+     "对面",
+     "opposite, across"
+    ],
+    [
+     "差し出した",
+     "差し出す",
+     "さしだす",
+     "递出",
+     "to hold out"
+    ],
+    [
+     "受け取った",
+     "受け取る",
+     "うけとる",
+     "接过",
+     "to take, receive"
+    ]
+   ],
+   "g": [
+    [
+     "〜ばいい",
+     "lesson54#2",
+     "「何て言えばいい？」＝该说什么好？",
+     "「何て言えばいい？」: what should I say?"
+    ],
+    [
+     "〜ものだ",
+     "lesson56#5",
+     "「いいものよ」＝（这样）也是挺好的。说一般的感受。",
+     "「いいものよ」: it's a nice thing. A general feeling."
+    ],
+    [
+     "〜てあげる",
+     "lesson20#3",
+     "「一緒に行ってあげる」＝我陪你去。为对方做某事。",
+     "「一緒に行ってあげる」: I'll go with you (for your sake)."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "匂いの代金",
+   "tz": "香味的钱",
+   "te": "The price of a smell",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{上|うえ}の{階|かい}の{人|ひと}"
+   },
+   "s": [
+    [
+     "",
+     "日曜日の昼、チャイムが鳴った。ドアの前に、見知らぬ男の人が、思い詰めた様子で立っていた。",
+     "星期天中午，门铃响了。门口站着一个不认识的男人，一副下定决心的样子。",
+     "Sunday noon. The doorbell rang. At the door stood a man she had never seen, with the look of someone who has made up his mind."
+    ],
+    [
+     "男",
+     "上の階の者です。お支払いに、伺いました。",
+     "我是楼上的。我来付钱。",
+     "I live upstairs. I've come to pay."
+    ],
+    [
+     "女",
+     "お支払い……？ 何の、でしょうか。",
+     "付钱……？付什么钱？",
+     "To pay …? For what?"
+    ],
+    [
+     "男",
+     "匂いの、です。この十日ほど、夜になると、お宅の台所から、鍋のいい匂いが上がってくるんです。私は、それをおかずに、白いご飯を食べておりました。",
+     "香味的钱。这十来天，一到晚上，您家厨房就飘上来火锅的香味。我一直拿它当菜，下白米饭吃。",
+     "For the smell. These ten days or so, every evening, a lovely smell of hot pot has come up from your kitchen. I've been eating my plain rice with it."
+    ],
+    [
+     "女",
+     "……匂いで、ご飯を。",
+     "……就着香味，吃饭。",
+     "… Rice, with the smell."
+    ],
+    [
+     "男",
+     "はい。先週の日曜日など、{何種類|なんしゅるい}もの匂いが一度に来て、お代わりまでしてしまいました。さすがに、ただで済ませるわけにはいきません。",
+     "是的。上个星期天，好几种香味一起飘上来，我还添了一碗。再怎么说，也不能白吃。",
+     "Yes. Last Sunday so many kinds came at once that I even had a second bowl. I really can't go on getting it for nothing."
+    ],
+    [
+     "女",
+     "落語みたいですね。うなぎ屋の匂いで、ご飯を食べる人の。",
+     "好像那个落语段子啊，就着鳗鱼店的香味吃饭的人。",
+     "It's like the old comic tale, about the man who eats his rice with the smell from the eel shop."
+    ],
+    [
+     "男",
+     "まさに、その気分でした。……ところが、{昨夜|さくや}は、何の匂いもしなくて。お留守でしたか。",
+     "正是那种感觉。……可是昨晚什么味道都没有。您不在家吗？",
+     "That's just how I felt. … But last night there was no smell at all. Were you out?"
+    ],
+    [
+     "",
+     "陳さんは、はっとした。{昨夜|さくや}も、鍋は作ったのだ。ただ、初めて、一度もふたを開けずに煮てみた。",
+     "小陈心头一震。昨晚她也煮了锅，只是第一次试着从头到尾没开过锅盖。",
+     "Ms. Chen caught her breath. She had made a hot pot last night, too. Only, for the first time, she had let it cook without once lifting the lid."
+    ],
+    [
+     "女",
+     "家におりました。仕事で、小さな土鍋を試しているんです。……上まで、まったく匂わなかったんですね。",
+     "我在家。因为工作，我正在试用一种小砂锅。……楼上一点都没闻到，是吧？",
+     "I was at home. I'm trying out a small earthenware pot for my work. … And you couldn't smell it at all?"
+    ],
+    [
+     "男",
+     "ええ、まったく。",
+     "嗯，一点都没有。",
+     "No, not at all."
+    ],
+    [
+     "女",
+     "すばらしい！ 湯気が逃げていない証拠です！ ふたは、重いままで正解です！",
+     "太棒了！这证明蒸汽没有跑掉！锅盖就该这么重！",
+     "Wonderful! It proves that no steam gets out! The lid is right to be heavy!"
+    ],
+    [
+     "男",
+     "……ということは、鍋がよくなればなるほど、私のおかずは、なくなるわけですね。",
+     "……也就是说，锅越好，我的菜就越没了。",
+     "… Which means that the better the pot gets, the less I have to eat."
+    ],
+    [
+     "",
+     "喜んでいた陳さんは、急に申し訳なさそうな顔になった。",
+     "正高兴的小陈，脸上忽然露出歉意。",
+     "She had been overjoyed. Now all at once she looked sorry."
+    ],
+    [
+     "女",
+     "それは、考えておりませんでした……。あの、今度は、中身のほうを召し上がりませんか。",
+     "这一点我倒没想到……那个，下次要不要来尝尝锅里的东西？",
+     "I hadn't thought of that … Um, next time, would you care for what's in the pot?"
+    ],
+    [
+     "男",
+     "よろしいんですか。……いや、その前に、これまでの分を、お支払いしないと。",
+     "可以吗？……不，在那之前，得先把之前的付清。",
+     "May I? … No, first I must pay for what I've had so far."
+    ],
+    [
+     "",
+     "男の人は財布を取り出し、陳さんの耳元で軽く振った。小銭が、ちゃりんと鳴った。匂いの代金は、お金の音で払う。落語の終わりと、同じだった。",
+     "男人掏出钱包，在小陈耳边轻轻晃了晃。零钱叮当一响。香味的钱，用钱的声音来付：和那个落语的结尾一样。",
+     "He took out his purse and shook it lightly beside her ear. The coins jingled. For the smell of food you pay with the sound of money: that is how the old tale ends."
+    ],
+    [
+     "女",
+     "……確かに、頂戴いたしました。",
+     "……我确实收到了。",
+     "… Received with thanks."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{昨夜|さくや}、上の階で匂いがしなかったのは、なぜか。",
+     "o": [
+      "陳さんが、出かけていたから",
+      "陳さんが、鍋を作らなかったから",
+      "上の階の窓が、閉まっていたから",
+      "鍋のふたを、一度も開けなかったから"
+     ],
+     "a": 4,
+     "x": "「一度もふたを開けずに煮てみた」，所以「湯気が逃げていない」。她在家，也煮了锅。",
+     "xe": "「一度もふたを開けずに煮てみた」, so 「湯気が逃げていない」. She was at home, and she did cook."
+    },
+    {
+     "q": "男の人は、匂いの代金をどうやって払ったか。",
+     "o": [
+      "お金の音を、聞かせた",
+      "小銭を、陳さんの手に渡した",
+      "落語を、一つ話して聞かせた",
+      "うなぎを、ごちそうした"
+     ],
+     "a": 1,
+     "x": "「耳元で軽く振った」：用零钱的响声来付，和落语的结尾一样，钱并没有交给她。",
+     "xe": "「耳元で軽く振った」: he pays with the jingle, as in the tale. No coin changes hands."
+    }
+   ],
+   "v": [
+    [
+     "見知らぬ",
+     "見知らぬ",
+     "みしらぬ",
+     "不认识的",
+     "unknown, strange"
+    ],
+    [
+     "思い詰めた",
+     "思い詰める",
+     "おもいつめる",
+     "钻牛角尖，下了决心似的",
+     "to brood over, be desperate"
+    ],
+    [
+     "代金",
+     "代金",
+     "だいきん",
+     "货款，费用",
+     "price, payment"
+    ],
+    [
+     "おかず",
+     "おかず",
+     "おかず",
+     "（下饭的）菜",
+     "dish eaten with rice"
+    ],
+    [
+     "落語",
+     "落語",
+     "らくご",
+     "落语（日本的单口相声）",
+     "comic storytelling"
+    ],
+    [
+     "うなぎ",
+     "うなぎ",
+     "うなぎ",
+     "鳗鱼",
+     "eel"
+    ],
+    [
+     "湯気",
+     "湯気",
+     "ゆげ",
+     "蒸汽，热气",
+     "steam"
+    ],
+    [
+     "証拠",
+     "証拠",
+     "しょうこ",
+     "证据",
+     "proof"
+    ],
+    [
+     "中身",
+     "中身",
+     "なかみ",
+     "里面的东西",
+     "contents"
+    ],
+    [
+     "小銭",
+     "小銭",
+     "こぜに",
+     "零钱",
+     "small change"
+    ]
+   ],
+   "g": [
+    [
+     "〜ば〜ほど",
+     "lesson40#3",
+     "「よくなればなるほど」＝越变好越……。",
+     "「よくなればなるほど」: the better it gets, the more …"
+    ],
+    [
+     "〜ずに",
+     "lesson49#4",
+     "「ふたを開けずに」＝不开锅盖。「ないで」的书面说法。",
+     "「開けずに」: without opening. The written form of 〜ないで."
+    ],
+    [
+     "〜わけにはいかない",
+     "lesson56#1",
+     "「ただで済ませるわけにはいきません」＝不能白占便宜。",
+     "「済ませるわけにはいきません」: I can't very well get away without paying."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "壁の向こうの答え",
+   "tz": "墙那边的回答",
+   "te": "Answers through the wall",
+   "s": [
+    [
+     "",
+     "取材の相手が、当日の朝になって熱を出した。代わりを探しあぐねた私は、思い切って、隣の部屋のベルを押した。五年も隣どうしとはいえ、会釈しか交わしたことがない。事情を話すと、男性は妙に落ち着いて言った。",
+     "采访对象到了当天早上突然发烧了。我怎么也找不到替补，便鼓起勇气按了隔壁的门铃。虽说做了五年邻居，却只点过头。我说明缘由后，他异常镇定地说：",
+     "On the very morning of the interview my guest came down with a fever. Unable to find anyone else, I took a deep breath and rang the bell next door. We had been neighbours for five years but had never exchanged more than a nod. When I explained, the man said, oddly calm:"
+    ],
+    [
+     "男",
+     "いつか、いらっしゃると思っていました。",
+     "我就想着，您总有一天会来的。",
+     "I thought you'd come one day."
+    ],
+    [
+     "女",
+     "……と、おっしゃいますと。",
+     "……您的意思是？",
+     "… What do you mean?"
+    ],
+    [
+     "男",
+     "毎晩、質問の練習をなさっているでしょう。聞き耳を立てるまでもなく、聞こえてしまうもので。",
+     "您每天晚上都在练习提问吧。用不着竖起耳朵，自己就传过来了。",
+     "You practise your questions every night, don't you? I don't have to prick up my ears. It just comes through."
+    ],
+    [
+     "女",
+     "……申し訳ありません。五年間、ずっと。",
+     "……对不起。整整五年。",
+     "… I'm so sorry. For five years."
+    ],
+    [
+     "男",
+     "いえ。はじめは、電話だと思ったんです。でも、「どうして、そのお仕事を」と聞いたあと、しんとする。その沈黙が、どうも落ち着かなくて。それで、つい。",
+     "没关系。起初我以为是在打电话。可是您问完「您为什么做这份工作」，就没声音了。那段沉默让人很不自在。于是，不知不觉就……",
+     "Not at all. At first I took it for a phone call. But after \"What made you choose that work?\" it goes quiet. That silence bothered me. And so, before I knew it …"
+    ],
+    [
+     "女",
+     "つい？",
+     "不知不觉？",
+     "Before you knew it?"
+    ],
+    [
+     "男",
+     "答えてしまって。",
+     "就回答了。",
+     "I answered."
+    ],
+    [
+     "女",
+     "……私の、質問に。",
+     "……回答我的问题？",
+     "… My question."
+    ],
+    [
+     "男",
+     "小声で、ですよ。私、給食を作っているんです。鍋が大きいので、かき混ぜると、ボートをこいでいるみたいで。そんなことを、壁に向かって。一度やったら、癖になりました。",
+     "很小声的。我是做学校午餐的。锅太大了，搅起来就像在划船。我就对着墙讲这些。有过一次，就成了习惯。",
+     "Only in a low voice. I cook school lunches. The pots are so big that stirring them is like rowing a boat. That sort of thing, to the wall. Once I'd done it, it became a habit."
+    ],
+    [
+     "女",
+     "どの質問が、いちばん難しかったですか。",
+     "哪个问题最难答？",
+     "Which was the hardest?"
+    ],
+    [
+     "男",
+     "「いちばん怖かったことは」に、三日。それから、先週の「やめようと思ったことはありますか」は、まだ考え中です。",
+     "「最害怕的一次是什么」，花了三天。还有上周的「您有没有想过放弃」，还在想。",
+     "\"What frightened you most?\" took me three days. And last week's, \"Have you ever thought of giving up?\" I'm still thinking about that one."
+    ],
+    [
+     "",
+     "録音機を回すのも忘れて、私は聞き入っていた。男性は、二つの湯飲みに茶を{注|つ}ぎ足した。",
+     "我听得入了神，连录音机都忘了开。他往两只茶杯里添了茶。",
+     "I was listening so hard that I had forgotten to start the recorder. He poured more tea into both our cups."
+    ],
+    [
+     "男",
+     "私からも、一つ、伺っていいですか。",
+     "我也可以问您一个问题吗？",
+     "May I ask you one, too?"
+    ],
+    [
+     "女",
+     "どうぞ。",
+     "请。",
+     "Please do."
+    ],
+    [
+     "男",
+     "いつも、途中で止まる質問があるでしょう。「お父さん、あのとき」と言って、そこで終わる。あの続きが、五年、気になっているんです。",
+     "您有个问题，总是说到一半就停了吧。「爸爸，那个时候……」说到这儿就没了。后面是什么，我惦记了五年。",
+     "There's one question that always stops halfway, isn't there? \"Dad, that time,\" you say, and there it ends. I've been wondering for five years how it goes on."
+    ],
+    [
+     "女",
+     "……考え中です。私も。",
+     "……我也还在想。",
+     "… I'm still thinking about it. I, too."
+    ],
+    [
+     "",
+     "最後に十秒の静けさを録った。あとで聞くと、低いうなりが、かすかに入っていた。壁の向こうで鳴る、私の部屋の冷蔵庫だった。",
+     "最后我录了十秒寂静。事后一听，里面隐约有低低的嗡嗡声。那是墙的另一边，我房间里的冰箱。",
+     "At the end I recorded ten seconds of silence. When I played it back there was a faint, low hum in it. It was my own refrigerator, running on the other side of the wall."
+    ]
+   ],
+   "q": [
+    {
+     "q": "男性が、壁に向かって話すようになったのは、なぜか。",
+     "o": [
+      "話し相手が欲しくて、「私」を呼んでいたから",
+      "質問の練習を、やめてほしかったから",
+      "自分も、人前で話す練習をしていたから",
+      "質問のあとの沈黙が、気になったから"
+     ],
+     "a": 4,
+     "x": "「その沈黙が、どうも落ち着かなくて。それで、つい」就回答了。",
+     "xe": "「その沈黙が、どうも落ち着かなくて。それで、つい」: so he answered."
+    },
+    {
+     "q": "「……考え中です。私も」と「私」が言ったのは、何についてか。",
+     "o": [
+      "父に聞きたいことの、続きの言葉",
+      "仕事をやめるかどうかの、返事",
+      "隣の人に次に聞く、別の質問",
+      "熱を出した相手の、代わりの人"
+     ],
+     "a": 1,
+     "x": "他问的是「お父さん、あのとき」后面怎么说。「考え中」是他刚才说自己的话，她借来回答。",
+     "xe": "He asked how 「お父さん、あのとき」 goes on. She borrows the 「考え中」 he had just used about himself."
+    }
+   ],
+   "v": [
+    [
+     "探しあぐねた",
+     "探しあぐねる",
+     "さがしあぐねる",
+     "怎么也找不到",
+     "to look for in vain"
+    ],
+    [
+     "思い切って",
+     "思い切って",
+     "おもいきって",
+     "鼓起勇气，下决心",
+     "boldly, taking the plunge"
+    ],
+    [
+     "交わした",
+     "交わす",
+     "かわす",
+     "互相交换（话、招呼）",
+     "to exchange"
+    ],
+    [
+     "聞き耳を立てる",
+     "聞き耳を立てる",
+     "ききみみをたてる",
+     "竖起耳朵听",
+     "to prick up one's ears"
+    ],
+    [
+     "かき混ぜる",
+     "かき混ぜる",
+     "かきまぜる",
+     "搅拌",
+     "to stir"
+    ],
+    [
+     "癖になりました",
+     "癖になる",
+     "くせになる",
+     "成了习惯",
+     "to become a habit"
+    ],
+    [
+     "聞き入って",
+     "聞き入る",
+     "ききいる",
+     "听得入神",
+     "to listen intently"
+    ],
+    [
+     "注ぎ足した",
+     "注ぎ足す",
+     "つぎたす",
+     "添（茶、水）",
+     "to top up"
+    ],
+    [
+     "うなり",
+     "うなり",
+     "うなり",
+     "嗡嗡声",
+     "a hum"
+    ]
+   ],
+   "g": [
+    [
+     "〜までもない",
+     "lesson85#1",
+     "「聞き耳を立てるまでもなく」＝用不着竖起耳朵。",
+     "「聞き耳を立てるまでもなく」: with no need to strain one's ears."
+    ],
+    [
+     "〜とはいえ",
+     "lesson39#3",
+     "「五年も隣どうしとはいえ」＝虽说做了五年邻居。",
+     "「五年も隣どうしとはいえ」: although neighbours for five years."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{隣人|りんじん}"
+   }
+  }
+ ]
+}

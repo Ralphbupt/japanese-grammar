@@ -1,0 +1,1153 @@
+{
+ "slug": "gomi",
+ "ja": "ゴミの{日|ひ}",
+ "zh": "倒垃圾的日子",
+ "en": "Rubbish day",
+ "nz": "哪天倒什么垃圾，每个市、每个街区都不一样。一般在当天早上拿出去，不能前一天晚上放。",
+ "ne": "Which rubbish goes out on which day differs from town to town. It is usually put out in the morning of the day, not the night before.",
+ "pic": "A quiet Japanese residential street early in the morning: a neat pile of tied rubbish bags under a green net beside a wall, a crow on the wall looking down, pale winter sun",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{袋|ふくろ}の {中|なか}の {電話|でんわ}",
+   "tz": "袋子里的电话",
+   "te": "A phone call from the bag",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の {朝|あさ} {八時|はちじ}です。けんさんは パジャマと {赤|あか}い {靴下|くつした}で {外|そと}を {走|はし}って います。ごみの {袋|ふくろ}を {持|も}って います。",
+     "星期二早上八点。阿健穿着睡衣和红袜子在外面跑，手里提着垃圾袋。",
+     "It is eight o'clock on Tuesday morning. Ken is running down the street in pyjamas and red socks. He is carrying a bag of rubbish."
+    ],
+    [
+     "女",
+     "けんさん、おはようございます。{今日|きょう}は {早|はや}いですね。",
+     "阿健，早上好。今天好早啊。",
+     "Good morning, Ken. You're up early today."
+    ],
+    [
+     "男",
+     "{先週|せんしゅう}は {寝|ね}て いて、{出|だ}す ことが できませんでした。",
+     "上周睡过头，没扔成。",
+     "Last week I slept and couldn't put it out."
+    ],
+    [
+     "女",
+     "よかったですね。ごみの {車|くるま}は もうすぐ {来|き}ますよ。",
+     "太好了。垃圾车马上就来了。",
+     "Good for you. The rubbish truck will be here soon."
+    ],
+    [
+     "男",
+     "はい。……あれ？ スマホが ありません。",
+     "嗯。……咦？手机不见了。",
+     "Yes. … Huh? My phone is gone."
+    ],
+    [
+     "女",
+     "{家|いえ}に ありませんか。",
+     "不在家里吗？",
+     "Isn't it at home?"
+    ],
+    [
+     "男",
+     "ありません。さっきまで {手|て}に {持|も}って いました。",
+     "不在。刚才还拿在手上。",
+     "No. I had it in my hand a moment ago."
+    ],
+    [
+     "女",
+     "じゃあ、{私|わたし}が {電話|でんわ}しますね。",
+     "那我给你打个电话。",
+     "Then I'll ring it."
+    ],
+    [
+     "",
+     "どこかで {小|ちい}さい {音|おと}が {鳴|な}りました。{二人|ふたり}は {後|うし}ろを {見|み}て、{下|した}を {見|み}ました。",
+     "不知哪里响起了微弱的声音。两人看看后面，又看看脚下。",
+     "Somewhere there was a small sound. They looked behind them, and then they looked down."
+    ],
+    [
+     "男",
+     "えっ、ごみの {袋|ふくろ}ですか！",
+     "啊，在垃圾袋里？",
+     "What, in the rubbish?"
+    ],
+    [
+     "女",
+     "けんさん、{車|くるま}が {来|き}ましたよ！ {早|はや}く！",
+     "阿健，车来了！快！",
+     "Ken, the truck's coming! Quick!"
+    ],
+    [
+     "男",
+     "{待|ま}って ください！ それは まだ ごみじゃないです！",
+     "请等一下！那还不是垃圾！",
+     "Please wait! That isn't rubbish yet!"
+    ],
+    [
+     "",
+     "けんさんは {袋|ふくろ}を {開|あ}けて、スマホを {出|だ}しました。バナナの {皮|かわ}も {出|で}ました。",
+     "阿健打开袋子，掏出了手机。香蕉皮也一起出来了。",
+     "Ken opened the bag and took out his phone. A banana skin came out with it."
+    ],
+    [
+     "男",
+     "もしもし、リンさん。ありました。",
+     "喂，小琳，找到了。",
+     "Hello, Lin? I've got it."
+    ],
+    [
+     "女",
+     "もしもし、けんさん。スマホは {木曜日|もくようび}の ごみですよ。",
+     "喂，阿健，手机是星期四的垃圾哦。",
+     "Hello, Ken? Phones go out on Thursdays."
+    ]
+   ],
+   "q": [
+    {
+     "q": "けんさんは どうして {早|はや}く {起|お}きましたか。",
+     "o": [
+      "ごみを {出|だ}したかったですから",
+      "リンさんが {電話|でんわ}しましたから",
+      "{外|そと}を {走|はし}りたかったですから",
+      "スマホを さがして いましたから"
+     ],
+     "a": 1,
+     "x": "上周睡过头「出すことができませんでした」，今天要赶在垃圾车来之前扔。",
+     "xe": "Last week he slept and 「出すことができませんでした」. Today he wants to be there before the truck."
+    },
+    {
+     "q": "スマホは どこに ありましたか。",
+     "o": [
+      "けんさんの {家|いえ}",
+      "けんさんの ポケット",
+      "ごみの {車|くるま}の {中|なか}",
+      "ごみの {袋|ふくろ}の {中|なか}"
+     ],
+     "a": 4,
+     "x": "电话一响，声音从下面传来：「袋を開けて、スマホを出しました」。还没到垃圾车里。",
+     "xe": "It rang from below: 「袋を開けて、スマホを出しました」. It never got as far as the truck."
+    }
+   ],
+   "v": [
+    [
+     "ごみ",
+     "ごみ",
+     "ごみ",
+     "垃圾",
+     "rubbish, trash"
+    ],
+    [
+     "走って",
+     "走る",
+     "はしる",
+     "跑",
+     "to run"
+    ],
+    [
+     "早い",
+     "早い",
+     "はやい",
+     "早",
+     "early"
+    ],
+    [
+     "もうすぐ",
+     "もうすぐ",
+     "もうすぐ",
+     "马上，快要",
+     "soon"
+    ],
+    [
+     "音",
+     "音",
+     "おと",
+     "（东西的）声音",
+     "sound"
+    ],
+    [
+     "鳴りました",
+     "鳴る",
+     "なる",
+     "响",
+     "to ring, to sound"
+    ],
+    [
+     "後ろ",
+     "後ろ",
+     "うしろ",
+     "后面",
+     "behind"
+    ],
+    [
+     "出しました",
+     "出す",
+     "だす",
+     "拿出来",
+     "to take out"
+    ]
+   ],
+   "g": [
+    [
+     "〜ことができる",
+     "lesson15#1",
+     "「出すことができませんでした」＝没能扔成。",
+     "「出すことができませんでした」: I couldn't put it out."
+    ],
+    [
+     "て形（连续动作）",
+     "lesson04#2",
+     "「袋を開けて、スマホを出しました」＝打开袋子，拿出手机。用て形把动作按顺序连起来。",
+     "「袋を開けて、スマホを出しました」: he opened the bag and took out the phone. The て-form puts actions in order."
+    ],
+    [
+     "よ・ね",
+     "lesson02#9",
+     "「来ますよ」告诉对方不知道的事；「早いですね」是对两人都看得到的事发表感想。",
+     "「来ますよ」 tells someone something new; 「早いですね」 comments on something both can see."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{駅|えき}に{来|き}たごみ",
+   "tz": "来到车站的垃圾",
+   "te": "Rubbish at the Station",
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の{朝|あさ}、お{父|とう}さんは、{小|ちい}さいごみの{袋|ふくろ}と{弁当|べんとう}の{袋|ふくろ}を{持|も}って{出|で}かけました。{十分後|じゅっぷんご}、さくらさんのスマホが{鳴|な}りました。",
+     "星期二早上，爸爸提着一小袋垃圾和便当袋出了门。十分钟后，小樱的手机响了。",
+     "On Tuesday morning Dad left home with a small bag of rubbish and his lunch bag. Ten minutes later Sakura's phone rang."
+    ],
+    [
+     "男",
+     "さくら、{今|いま}、{駅|えき}なんだけど。この{弁当|べんとう}、{変|へん}なにおいがするんだ。",
+     "小樱，我在车站呢。这便当有股怪味。",
+     "Sakura, I'm at the station. My lunch smells funny."
+    ],
+    [
+     "女",
+     "どんなにおい？",
+     "什么味儿？",
+     "What kind of smell?"
+    ],
+    [
+     "男",
+     "{日曜日|にちようび}の{魚|さかな}のような……。{開|あ}けてみようか。",
+     "像星期天的鱼……要不我打开看看？",
+     "Like Sunday's fish... Shall I open it?"
+    ],
+    [
+     "女",
+     "{開|あ}けないで！ お{父|とう}さん、それ、ごみだよ！",
+     "别打开！爸，那是垃圾！",
+     "Don't open it! Dad, that's the rubbish!"
+    ],
+    [
+     "男",
+     "えっ。じゃあ、{弁当|べんとう}は……。",
+     "啊？那便当呢……",
+     "What? Then my lunch is..."
+    ],
+    [
+     "女",
+     "ごみの{場所|ばしょ}だよ。もうすぐ{車|くるま}が{来|く}る！",
+     "在扔垃圾的地方啊。车马上就来了！",
+     "Where the rubbish goes. The lorry will be here any minute!"
+    ],
+    [
+     "男",
+     "さくら、お{願|ねが}い。{取|と}ってきて。",
+     "小樱，求你了，去拿回来。",
+     "Sakura, please. Go and get it."
+    ],
+    [
+     "女",
+     "{嫌|いや}だよ。{学校|がっこう}に{遅|おく}れるから。",
+     "不要。我上学要迟到了。",
+     "No. I'll be late for school."
+    ],
+    [
+     "",
+     "{電話|でんわ}を{切|き}って{三秒後|さんびょうご}、さくらさんは{走|はし}っていました。ごみの{場所|ばしょ}には、{白|しろ}い{袋|ふくろ}がたくさんありました。その{一番|いちばん}{上|うえ}に、{青|あお}い{布|ぬの}の{袋|ふくろ}が、きちんと{座|すわ}っていました。",
+     "挂断电话三秒后，小樱已经在跑了。扔垃圾的地方有好多白色袋子。最上面，端端正正地坐着一个蓝布袋。",
+     "Three seconds after she hung up, Sakura was running. There were a lot of white bags. On top of them sat a blue cloth bag, very neatly."
+    ],
+    [
+     "女",
+     "あったよ。{猫|ねこ}が{見|み}てたけど、{無事|ぶじ}。",
+     "找到了。有只猫在盯着，不过没事。",
+     "Found it. A cat was watching it, but it's safe."
+    ],
+    [
+     "男",
+     "よかった！ じゃあ、{駅|えき}の{改札|かいさつ}で{交換|こうかん}しよう。",
+     "太好了！那在车站检票口交换吧。",
+     "Thank goodness! Let's swap at the ticket gate."
+    ],
+    [
+     "",
+     "{五分後|ごふんご}、{二人|ふたり}は{改札|かいさつ}の{前|まえ}で、{黙|だま}って{袋|ふくろ}を{交換|こうかん}しました。{駅員|えきいん}さんが、じっと{見|み}ていました。",
+     "五分钟后，两人在检票口前默默地交换了袋子。站务员一直盯着他们。",
+     "Five minutes later, at the gate, they swapped bags without a word. A station clerk watched them closely."
+    ],
+    [
+     "男",
+     "ありがとう。……なんだか、スパイみたいだな。",
+     "谢谢……感觉像间谍似的。",
+     "Thank you... I feel like a spy."
+    ],
+    [
+     "女",
+     "スパイは、ごみを{持|も}って{駅|えき}に{来|こ}ないよ。",
+     "间谍才不会提着垃圾来车站。",
+     "Spies don't bring rubbish to the station."
+    ],
+    [
+     "男",
+     "じゃあ、{行|い}ってきます。……さくら、その{袋|ふくろ}、どうするの？",
+     "那我走啦……小樱，那个袋子你怎么办？",
+     "Well, I'm off... Sakura, what are you going to do with that bag?"
+    ],
+    [
+     "女",
+     "どうするって……。あ。",
+     "怎么办……啊。",
+     "What am I going to... Oh."
+    ],
+    [
+     "",
+     "そのとき、{遠|とお}くで、ごみの{車|くるま}の{音楽|おんがく}が{聞|き}こえました。さくらさんは、また{走|はし}りました。",
+     "就在这时，远处传来了垃圾车的音乐。小樱又跑了起来。",
+     "Just then, far away, she heard the music of the rubbish lorry. Sakura ran again."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、どうして{弁当|べんとう}を{持|も}っていませんでしたか。",
+     "o": [
+      "{家|いえ}の{台所|だいどころ}に{忘|わす}れたから",
+      "{変|へん}なにおいがしたから",
+      "ごみと{間違|まちが}えて{置|お}いてきたから",
+      "{猫|ねこ}に{取|と}られたから"
+     ],
+     "a": 3,
+     "x": "他把两个袋子弄混了：便当放在了「ごみの場所」，手里提的是垃圾。有怪味的是垃圾。猫只是看着。",
+     "xe": "He mixed up the two bags: his lunch was at 「ごみの場所」 and he was carrying the rubbish. The cat only watched."
+    },
+    {
+     "q": "さくらさんは、{最後|さいご}にどうして{走|はし}りましたか。",
+     "o": [
+      "{車|くるま}が{行|い}く{前|まえ}に、ごみを{出|だ}したいから",
+      "{弁当|べんとう}をお{父|とう}さんに{渡|わた}したいから",
+      "{駅員|えきいん}さんに{見|み}られたから",
+      "{音楽|おんがく}を{近|ちか}くで{聞|き}きたいから"
+     ],
+     "a": 1,
+     "x": "交换之后，垃圾到了她手里。听见「ごみの車の音楽」，得赶在车走之前扔掉。便当已经给了爸爸。",
+     "xe": "After the swap she has the rubbish. When she hears 「ごみの車の音楽」 she must get there before the lorry leaves. Dad already has his lunch."
+    }
+   ],
+   "v": [
+    [
+     "弁当",
+     "弁当",
+     "べんとう",
+     "便当，盒饭",
+     "packed lunch"
+    ],
+    [
+     "場所",
+     "場所",
+     "ばしょ",
+     "地方",
+     "place"
+    ],
+    [
+     "鳴りました",
+     "鳴る",
+     "なる",
+     "响",
+     "to ring"
+    ],
+    [
+     "布",
+     "布",
+     "ぬの",
+     "布",
+     "cloth"
+    ],
+    [
+     "無事",
+     "無事",
+     "ぶじ",
+     "平安无事",
+     "safe"
+    ],
+    [
+     "改札",
+     "改札",
+     "かいさつ",
+     "检票口",
+     "ticket gate"
+    ],
+    [
+     "交換しよう",
+     "交換する",
+     "こうかんする",
+     "交换",
+     "to exchange, to swap"
+    ],
+    [
+     "黙って",
+     "黙る",
+     "だまる",
+     "不说话，沉默",
+     "to say nothing, to be silent"
+    ]
+   ],
+   "g": [
+    [
+     "〜がする",
+     "lesson32#5",
+     "「変なにおいがする」＝有股怪味。气味、声音、味道用「がする」。",
+     "「変なにおいがする」: it smells strange. Smells, sounds and tastes take がする."
+    ],
+    [
+     "〜のような",
+     "lesson32#3",
+     "「日曜日の魚のような」＝像星期天的鱼那样的。",
+     "「日曜日の魚のような」: like Sunday's fish."
+    ],
+    [
+     "〜ないでください",
+     "lesson05#2",
+     "「開けないで！」是「開けないでください」的简短说法：别打开！",
+     "「開けないで！」 is short for 開けないでください: don't open it!"
+    ]
+   ],
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   }
+  },
+  {
+   "lv": "N3",
+   "t": "{最後|さいご}の{一冊|いっさつ}",
+   "tz": "最后一本",
+   "te": "The last volume",
+   "who": {
+    "女": "{隣|となり}の{人|ひと}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{火曜日|かようび}の{朝|あさ}。{古|ふる}い{新聞|しんぶん}を{出|だ}しに{来|き}た{健太|けんた}さんは、{隣|となり}の{部屋|へや}の{女|おんな}の{人|ひと}が、{漫画|まんが}の{束|たば}を{置|お}こうとしているのを{見|み}た。",
+     "星期二早上。健太来扔旧报纸，看见隔壁房间的女士正要放下一捆漫画。",
+     "Tuesday morning. Kenta had come to put out his old newspapers when he saw the woman from the flat next door about to put down a bundle of comics."
+    ],
+    [
+     "男",
+     "あっ、『{黒|くろ}い{家|いえ}の{秘密|ひみつ}』！ {捨|す}てちゃうんですか。",
+     "啊，《黑屋的秘密》！您要扔掉吗？",
+     "Oh, \"The Secret of the Black House\"! Are you throwing it away?"
+    ],
+    [
+     "女",
+     "ええ。{一巻|いっかん}から{九巻|きゅうかん}まではあるんですけど、{最後|さいご}の{十巻|じゅっかん}だけ、なくしてしまって。",
+     "嗯。第一卷到第九卷都有，只有最后的第十卷弄丢了。",
+     "Yes. I have volumes one to nine, but I've lost the tenth, the last one."
+    ],
+    [
+     "男",
+     "もったいない！",
+     "太可惜了！",
+     "What a waste!"
+    ],
+    [
+     "女",
+     "{犯人|はんにん}がわからないまま、もう{三年|さんねん}です。{店|みせ}でも{売|う}っていないので、あきらめて{捨|す}てることにしました。",
+     "不知道凶手是谁，就这么过了三年。店里也买不到了，我死了心，决定扔掉。",
+     "I've gone three years without knowing who did it. The shops don't have it any more, so I've given up and decided to throw them out."
+    ],
+    [
+     "男",
+     "……{十巻|じゅっかん}、うちにありますよ。",
+     "……第十卷，我家有。",
+     "… I've got volume ten at home."
+    ],
+    [
+     "女",
+     "えっ！",
+     "真的！",
+     "What!"
+    ],
+    [
+     "男",
+     "{前|まえ}に{住|す}んでいた{人|ひと}が、{置|お}いていったんです。だから{僕|ぼく}、{最後|さいご}の{巻|かん}だけ、{十回|じゅっかい}も{読|よ}みました。",
+     "是以前的住户留下的。所以我只把最后一卷看了十遍。",
+     "The person who lived there before left it behind. So I've read the last volume, and only that one, ten times."
+    ],
+    [
+     "女",
+     "じゃあ、{犯人|はんにん}を……。",
+     "那凶手是谁……",
+     "Then you know who …"
+    ],
+    [
+     "男",
+     "{知|し}っています。{何|なに}をした{犯人|はんにん}なのかは、わかりませんけど。",
+     "我知道。不过不知道他到底干了什么。",
+     "I do. I just don't know what he did."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{顔|かお}を{見合|みあ}わせた。{遠|とお}くから、ゴミの{車|くるま}の{音|おと}が{近|ちか}づいてくる。",
+     "两人面面相觑。垃圾车的声音从远处越来越近。",
+     "They looked at each other. From far away came the sound of the rubbish truck."
+    ],
+    [
+     "女",
+     "これ、{全部|ぜんぶ}お{貸|か}しします。その{代|か}わりに、{十巻|じゅっかん}を{貸|か}していただけませんか。",
+     "这些全都借给您。作为交换，能把第十卷借给我吗？",
+     "I'll lend you all of these. Would you lend me volume ten in return?"
+    ],
+    [
+     "男",
+     "もちろんです！ いやあ、やっとわかるんですね。あのやさしいお{医者|いしゃ}さんが、どうしてあんなことを……。",
+     "当然！哎呀，终于能弄明白了。那么和善的医生，怎么会做出那种事……",
+     "Of course! At last I'll find out why that nice doctor did such a thing …"
+    ],
+    [
+     "女",
+     "……え。",
+     "……咦。",
+     "… Oh?"
+    ],
+    [
+     "男",
+     "あ。",
+     "啊。",
+     "Oh."
+    ],
+    [
+     "女",
+     "……お{医者|いしゃ}さん、なんですね。",
+     "……是医生啊。",
+     "… So it's the doctor."
+    ],
+    [
+     "男",
+     "い、いえ、{今|いま}のは、その……。",
+     "不、不是，刚才那个是……",
+     "N-no, I mean, that was …"
+    ],
+    [
+     "",
+     "{女|おんな}の{人|ひと}は、{漫画|まんが}の{束|たば}を、ゴミ{置|お}き{場|ば}にそっと{置|お}いた。",
+     "那位女士把那捆漫画轻轻地放在了垃圾投放点。",
+     "Gently the woman put the bundle down at the collection point."
+    ],
+    [
+     "女",
+     "{三年間|さんねんかん}、{待|ま}ったんですけどね。",
+     "我可是等了三年呢。",
+     "And I had waited three years."
+    ],
+    [
+     "男",
+     "すみません！ ……あの、その{九冊|きゅうさつ}、{僕|ぼく}がもらってもいいですか。",
+     "对不起！……那个，那九本，能给我吗？",
+     "I'm so sorry! … Um, those nine books, may I have them?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "{女|おんな}の{人|ひと}は、はじめ、どうして{漫画|まんが}を{捨|す}てようとしていましたか。",
+     "o": [
+      "{十回|じゅっかい}も{読|よ}んで、つまらなくなったから",
+      "{引|ひ}っ{越|こ}しで、{荷物|にもつ}を{減|へ}らしたかったから",
+      "{犯人|はんにん}がだれか、わかってしまったから",
+      "{最後|さいご}の{巻|かん}がなくて、{続|つづ}きが{読|よ}めないから"
+     ],
+     "a": 4,
+     "x": "「最後の十巻だけ、なくしてしまって」「犯人がわからないまま、もう三年です」。看了十遍的是健太。",
+     "xe": "「最後の十巻だけ、なくしてしまって」「犯人がわからないまま、もう三年です」. It was Kenta who had read a volume ten times."
+    },
+    {
+     "q": "{健太|けんた}さんは、どんな{失敗|しっぱい}をしましたか。",
+     "o": [
+      "{十巻|じゅっかん}をなくしてしまった",
+      "{犯人|はんにん}がだれか、{言|い}ってしまった",
+      "{漫画|まんが}を{先|さき}に{捨|す}ててしまった",
+      "{違|ちが}う{日|ひ}にゴミを{出|だ}してしまった"
+     ],
+     "a": 2,
+     "x": "「あのやさしいお医者さんが、どうしてあんなことを」：一高兴就把凶手说了出来。",
+     "xe": "「あのやさしいお医者さんが、どうしてあんなことを」: in his excitement he gave the culprit away."
+    }
+   ],
+   "v": [
+    [
+     "漫画",
+     "漫画",
+     "まんが",
+     "漫画",
+     "comic, manga"
+    ],
+    [
+     "束",
+     "束",
+     "たば",
+     "捆，束",
+     "bundle"
+    ],
+    [
+     "捨て",
+     "捨てる",
+     "すてる",
+     "扔掉",
+     "to throw away"
+    ],
+    [
+     "巻",
+     "巻",
+     "かん",
+     "卷，册",
+     "volume"
+    ],
+    [
+     "もったいない",
+     "もったいない",
+     "もったいない",
+     "可惜，浪费",
+     "what a waste"
+    ],
+    [
+     "犯人",
+     "犯人",
+     "はんにん",
+     "犯人，凶手",
+     "culprit"
+    ],
+    [
+     "あきらめて",
+     "あきらめる",
+     "あきらめる",
+     "放弃，死心",
+     "to give up"
+    ],
+    [
+     "見合わせた",
+     "見合わせる",
+     "みあわせる",
+     "互相看",
+     "to look at each other"
+    ],
+    [
+     "近づいて",
+     "近づく",
+     "ちかづく",
+     "靠近",
+     "to come closer"
+    ],
+    [
+     "貸して",
+     "貸す",
+     "かす",
+     "借给（别人）",
+     "to lend"
+    ]
+   ],
+   "g": [
+    [
+     "〜まま",
+     "lesson49#1",
+     "「わからないまま、もう三年です」＝一直不知道，就这样过了三年。",
+     "「わからないまま」: still not knowing."
+    ],
+    [
+     "〜代わりに",
+     "lesson50#1",
+     "「その代わりに、十巻を貸して」＝作为交换，把第十卷借给我。",
+     "「その代わりに」: in return for that."
+    ],
+    [
+     "〜ようとする",
+     "lesson44#1",
+     "「置こうとしている」＝正要放下。",
+     "「置こうとしている」: to be about to put down."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "丁寧すぎる貼り紙",
+   "tz": "客气过头的告示",
+   "te": "The far too polite notice",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{隣|となり}の{棟|とう}の{人|ひと}"
+   },
+   "s": [
+    [
+     "",
+     "火曜日の朝、ごみ置き場の壁に、貼り紙がまた一枚増えていた。陳さんの横で、隣の{棟|とう}の男の人が、それを感心したように読み上げた。",
+     "星期二早上，垃圾站的墙上又多了一张告示。在小陈身旁，隔壁楼的一位男士佩服似的把它念了出来。",
+     "On Tuesday morning there was one more notice on the wall by the rubbish. Next to Ms. Chen, a man from the building next door read it aloud, as if impressed."
+    ],
+    [
+     "男",
+     "「袋の口は固くお結びくださいますよう、何とぞお願い申し上げます」。……また一段と丁寧になりましたね。",
+     "「恳请各位务必将袋口扎紧。」……又客气了一层啊。",
+     "\"We humbly entreat you to be so kind as to tie your bags firmly.\" … It's grown even more polite."
+    ],
+    [
+     "女",
+     "ええ。最初の紙は「散らかすな」の一言でしたのに。",
+     "是啊，最初那张只有「别乱丢」几个字。",
+     "Yes. The first one only said, \"Don't make a mess.\""
+    ],
+    [
+     "男",
+     "次が「当方は散らかしておりません」。その次が「失礼ながら、当方も同様でございます」。もう、裁判でも始まるんじゃないかと。",
+     "接着是「我方并未乱丢」，再接着是「恕我直言，我方亦然」。我都怕要打官司了。",
+     "Then came \"This party has made no mess.\" Then \"With respect, neither has this party.\" I thought it would end up in court."
+    ],
+    [
+     "女",
+     "裁判……。",
+     "打官司……",
+     "In court …"
+    ],
+    [
+     "男",
+     "この見事な敬語、弁護士さんですかね。正直、怖いですよ。",
+     "这么漂亮的敬语，是律师写的吧？说实话，挺吓人的。",
+     "Such magnificent keigo. A lawyer, do you think? Frankly, it scares me."
+    ],
+    [
+     "女",
+     "……私です。",
+     "……是我。",
+     "… It's me."
+    ],
+    [
+     "男",
+     "え？",
+     "啊？",
+     "Sorry?"
+    ],
+    [
+     "女",
+     "「何とぞ」は、私が書きました。辞書を引いて、三回も書き直したんです。",
+     "「恳请」那张是我写的。我查着词典，重写了三遍。",
+     "I wrote \"humbly entreat\". I used a dictionary and rewrote it three times."
+    ],
+    [
+     "男",
+     "……「失礼ながら」は、私です。最初の「散らかすな」も。負けまいとして、ビジネス文書の本まで買いました。",
+     "……「恕我直言」那张是我。最初的「别乱丢」也是。为了不输，我连商务文书的书都买了。",
+     "… \"With respect\" was me. So was the first one, \"Don't make a mess.\" I wasn't going to be beaten, so I even bought a book on business letters."
+    ],
+    [
+     "",
+     "二人はごみ袋を提げたまま、深々と頭を下げ合った。",
+     "两人提着垃圾袋，互相深深地鞠了一躬。",
+     "Still holding their rubbish bags, they bowed deeply to each other."
+    ],
+    [
+     "女",
+     "では、どちらも、散らかしてはいなかったんですね。",
+     "这么说，我们俩谁都没有乱丢。",
+     "So neither of us was making the mess."
+    ],
+    [
+     "男",
+     "そうなりますね。じゃあ、いったい誰が。",
+     "是这么回事。那到底是谁？",
+     "So it seems. Then who on earth was?"
+    ],
+    [
+     "",
+     "そのとき、頭の上で、カア、と声がした。電線の上から、大きなカラスが、二人の袋をじっくり見比べている。",
+     "这时，头顶传来「嘎」的一声。电线上，一只大乌鸦正仔细比较着两人的袋子。",
+     "Just then there was a \"caw\" above their heads. From the power line a large crow was studying their two bags, one after the other."
+    ],
+    [
+     "男",
+     "……犯人、上から全部読んでいましたね。",
+     "……犯人在上面全都读过了呢。",
+     "… The culprit has been reading it all from up there."
+    ],
+    [
+     "女",
+     "網を掛けましょう。それと、貼り紙も、二人で書き直しませんか。",
+     "我们盖上网吧。还有，告示要不要也一起重写？",
+     "Let's put a net over it. And shall we rewrite the notice together?"
+    ],
+    [
+     "男",
+     "いいですね。宛名は、どうします？",
+     "好啊。抬头写谁呢？",
+     "Good idea. Who do we address it to?"
+    ],
+    [
+     "",
+     "次の収集日の朝、新しい紙が貼られていた。「カラスの皆様へ。早朝よりのお勤め、お疲れさまです。誠に勝手ながら、本日より網を掛けさせていただきます」。",
+     "下一个收垃圾的早上，贴出了一张新告示：「各位乌鸦：一大早就来上班，辛苦了。恕我们擅自决定，自今日起将加盖防护网。」",
+     "On the morning of the next collection a new notice was up. \"To all crows. Thank you for your hard work from so early in the day. We regret to inform you that from today a net will be in place.\""
+    ],
+    [
+     "男",
+     "……{端|はし}のほう、つついた跡がありますね。三か所も。",
+     "……边上有啄过的痕迹呢，有三处。",
+     "… There are peck marks along the edge. Three of them."
+    ],
+    [
+     "女",
+     "お読みになったようです。",
+     "看来已经过目了。",
+     "It appears they have read it."
+    ]
+   ],
+   "q": [
+    {
+     "q": "貼り紙がどんどん丁寧になったのは、なぜか。",
+     "o": [
+      "弁護士が、文章を直していたから",
+      "二人が、相手に負けまいと書き合っていたから",
+      "カラスに、わかりやすく伝えたかったから",
+      "住民から、失礼だと苦情が来たから"
+     ],
+     "a": 2,
+     "x": "「負けまいとして、ビジネス文書の本まで買いました」「三回も書き直した」：是两人在较劲。律师只是他的猜测。",
+     "xe": "「負けまいとして、ビジネス文書の本まで買いました」: the two had been outdoing each other. The lawyer was only his guess."
+    },
+    {
+     "q": "「お読みになったようです」と陳さんが言ったのは、なぜか。",
+     "o": [
+      "男の人が、紙を声に出して読んだから",
+      "袋の口が、固く結んであったから",
+      "カラスが、電線の上で鳴いたから",
+      "紙に、カラスがつついた跡があったから"
+     ],
+     "a": 4,
+     "x": "告示是写给乌鸦的，边上「つついた跡」有三处，所以她用敬语说对方「已经过目」。",
+     "xe": "The notice is addressed to the crows, and there are peck marks, 「つついた跡」, so she says, in honorific language, that they have read it."
+    }
+   ],
+   "v": [
+    [
+     "貼り紙",
+     "貼り紙",
+     "はりがみ",
+     "告示，贴纸",
+     "notice stuck on a wall"
+    ],
+    [
+     "一段と",
+     "一段と",
+     "いちだんと",
+     "更加，越发",
+     "even more"
+    ],
+    [
+     "当方",
+     "当方",
+     "とうほう",
+     "我方（书面）",
+     "we, this party (written)"
+    ],
+    [
+     "同様",
+     "同様",
+     "どうよう",
+     "同样",
+     "the same"
+    ],
+    [
+     "裁判",
+     "裁判",
+     "さいばん",
+     "打官司，审判",
+     "court case"
+    ],
+    [
+     "見事",
+     "見事",
+     "みごと",
+     "漂亮，出色",
+     "splendid"
+    ],
+    [
+     "見比べて",
+     "見比べる",
+     "みくらべる",
+     "比较着看",
+     "look from one to the other"
+    ],
+    [
+     "宛名",
+     "宛名",
+     "あてな",
+     "收件人姓名，抬头",
+     "addressee"
+    ],
+    [
+     "つついた",
+     "つつく",
+     "つつく",
+     "啄，捅",
+     "peck, poke"
+    ]
+   ],
+   "g": [
+    [
+     "〜まい",
+     "lesson72#4",
+     "「負けまいとして」＝为了不输。「まい」表示否定的意志。",
+     "「負けまいとして」: determined not to lose. まい is a negative intention."
+    ],
+    [
+     "〜させていただく",
+     "lesson28#3",
+     "「網を掛けさせていただきます」＝请允许我们加网。用这么客气的话对乌鸦说，好笑就在这里。",
+     "「網を掛けさせていただきます」: very humble, and said to crows, which is the joke."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "カラスの部長",
+   "tz": "乌鸦部长",
+   "te": "The crow they call the Director",
+   "s": [
+    [
+     "",
+     "火曜の朝七時、住宅街のごみ{集積所|しゅうせきじょ}。三年前から見張りを買って出ている男性は、電線の上の一羽のカラスと、にらみ合っていた。",
+     "星期二早上七点，住宅区的垃圾投放点。一位三年前起主动担任看守的男士，正和电线上的一只乌鸦大眼瞪小眼。",
+     "Seven on Tuesday morning, at the rubbish collection point in a residential street. A man who volunteered three years ago to keep watch was locked in a staring match with a crow on the power line."
+    ],
+    [
+     "男",
+     "あれです。ちょっと肩を揺すって歩くやつ。私は「部長」と呼んでいます。",
+     "就是它。走路时肩膀一晃一晃的那只。我管它叫「部长」。",
+     "That's him. The one that walks with a bit of a swagger. I call him the Director."
+    ],
+    [
+     "女",
+     "部長、ですか。",
+     "部长？",
+     "The Director?"
+    ],
+    [
+     "男",
+     "昔の上司に、歩き方がそっくりで。もっとも、頭は、あっちのほうが切れますがね。",
+     "走路的样子和我以前的上司一模一样。不过论脑子，还是它更灵光。",
+     "He walks exactly like an old boss of mine. Though this one's the sharper of the two."
+    ],
+    [
+     "女",
+     "網をかけていても、だめなんですか。",
+     "罩了网也不管用吗？",
+     "Doesn't the net help?"
+    ],
+    [
+     "男",
+     "重しを石にしようが瓶にしようが、一つずつどけるんです。おもちゃの蛇を置いた日には、その蛇をくわえて、うちの玄関先まで返しに来ました。",
+     "不管压网的是石头还是瓶子，它都一个一个挪开。有一天我放了条玩具蛇，它竟叼着那条蛇，送还到我家门口来了。",
+     "Weight it with stones, weight it with bottles, he shifts them one by one. The day I put out a toy snake, he picked it up and returned it to my front door."
+    ],
+    [
+     "女",
+     "……ご丁寧に。",
+     "……还挺有礼貌。",
+     "… How polite."
+    ],
+    [
+     "男",
+     "こっちも引けません。この役を引き受けてからというもの、妻には、会社にいたころより生き生きしていると言われます。",
+     "我也不能认输。自从揽下这差事，我太太就说我比上班那会儿还有精神。",
+     "And I can't back down either. Ever since I took this on, my wife says I've been livelier than I ever was at the office."
+    ],
+    [
+     "女",
+     "最近の勝負は、どうですか。",
+     "最近战况如何？",
+     "How has it been going lately?"
+    ],
+    [
+     "男",
+     "それが、昨日ですよ。五時に起きて網をかけて、待っていたのに、六時になっても、七時になっても、部長が来ない。具合でも悪いのかと、公園まで見に行きました。",
+     "说的就是昨天。我五点起床罩好网等着，可到了六点，到了七点，部长都没来。我担心它是不是不舒服，还跑到公园去看。",
+     "Well, yesterday. I was up at five, got the net on and waited. Six o'clock, seven o'clock, no Director. I wondered if he was ill, and went as far as the park to look."
+    ],
+    [
+     "女",
+     "心配に、なったんですね。",
+     "您担心它了。",
+     "You were worried about him."
+    ],
+    [
+     "男",
+     "……敵情視察です。で、がっくりして引き揚げてきたら、隣の奥さんに言われたんですよ。「今日は祝日だから、うちの町は収集がお休みですよ」と。",
+     "……那是侦察敌情。我垂头丧气地回来，隔壁太太对我说：「今天是节假日，咱们町不收垃圾哦。」",
+     "… It was reconnaissance. And when I trudged back, the lady next door said, \"It's a holiday. There's no collection round here today.\""
+    ],
+    [
+     "女",
+     "では、カラスのほうは、それを承知で。",
+     "这么说，乌鸦是知道的。",
+     "Then the crow knew."
+    ],
+    [
+     "男",
+     "何を見て知るのかは、わかりませんがね。ともかく、この町内で、休みだと知らずに起きていたのは、私ひとりだったわけです。",
+     "它是凭什么知道的，我不清楚。总之这一带不知道休息、还爬起来的，只有我一个。",
+     "What tells him, I don't know. But in this whole neighbourhood, the only one up and about who didn't know was me."
+    ],
+    [
+     "",
+     "そのとき、収集車が角を曲がってきた。網の下の袋は、どれも無傷である。",
+     "这时，垃圾车从街角拐了过来。网下的袋子，个个完好无损。",
+     "Just then the collection truck came round the corner. Under the net, not one bag had been touched."
+    ],
+    [
+     "女",
+     "今朝は、勝ちましたね。",
+     "今天早上，您赢了。",
+     "You've won this morning."
+    ],
+    [
+     "男",
+     "ええ、完勝です。……あっ。うちのごみ、出すの忘れた。",
+     "是啊，大获全胜。……啊！我家的垃圾，忘了拿出来。",
+     "Yes, a clean sweep. … Oh no. I forgot to put out our own rubbish."
+    ],
+    [
+     "",
+     "走り出した男性の頭の上で、部長が、ひと声、高く鳴いた。",
+     "他撒腿就跑，头顶上，部长高高地叫了一声。",
+     "As he broke into a run, the Director, overhead, gave one loud caw."
+    ]
+   ],
+   "q": [
+    {
+     "q": "昨日、カラスが来なかったのは、なぜだと考えられるか。",
+     "o": [
+      "ごみの収集がない日だったから",
+      "男性の網が、頑丈になっていたから",
+      "具合が悪くて、公園で休んでいたから",
+      "おもちゃの蛇を、怖がっていたから"
+     ],
+     "a": 1,
+     "x": "「今日は祝日だから、うちの町は収集がお休み」。「具合でも悪いのか」只是男士的担心。",
+     "xe": "「今日は祝日だから、うちの町は収集がお休み」. That the crow was ill was only his worry."
+    },
+    {
+     "q": "男性の「敵情視察です」という言葉には、どんな気持ちが表れているか。",
+     "o": [
+      "カラスを、早く追い払いたい気持ち",
+      "心配したことを、認めたくない気持ち",
+      "公園のカラスの数を、知りたい気持ち",
+      "祝日を忘れたことを、悔やむ気持ち"
+     ],
+     "a": 2,
+     "x": "被说「心配に、なったんですね」，他却说是去「敵情視察」：明明是「具合でも悪いのか」才去看的。",
+     "xe": "Told 「心配に、なったんですね」, he calls it reconnaissance, though he had gone because he thought 「具合でも悪いのか」."
+    }
+   ],
+   "v": [
+    [
+     "見張り",
+     "見張り",
+     "みはり",
+     "看守",
+     "keeping watch"
+    ],
+    [
+     "買って出ている",
+     "買って出る",
+     "かってでる",
+     "主动承担",
+     "to volunteer for"
+    ],
+    [
+     "にらみ合って",
+     "にらみ合う",
+     "にらみあう",
+     "互相瞪视",
+     "to glare at each other"
+    ],
+    [
+     "頭は、あっちのほうが切れます",
+     "頭が切れる",
+     "あたまがきれる",
+     "脑子灵光",
+     "to be sharp, clever"
+    ],
+    [
+     "重し",
+     "重し",
+     "おもし",
+     "压在上面的重物",
+     "a weight"
+    ],
+    [
+     "くわえて",
+     "くわえる",
+     "くわえる",
+     "叼",
+     "to hold in the mouth"
+    ],
+    [
+     "がっくりして",
+     "がっくりする",
+     "がっくりする",
+     "垂头丧气",
+     "to be crestfallen"
+    ],
+    [
+     "承知で",
+     "承知",
+     "しょうち",
+     "知道，清楚",
+     "being aware"
+    ],
+    [
+     "無傷",
+     "無傷",
+     "むきず",
+     "完好无损",
+     "unharmed"
+    ]
+   ],
+   "g": [
+    [
+     "〜（よ）うが",
+     "lesson80#6",
+     "「石にしようが瓶にしようが」＝不管换成石头还是瓶子。",
+     "「石にしようが瓶にしようが」: whether I use stones or bottles."
+    ],
+    [
+     "〜てからというもの",
+     "lesson76#5",
+     "「引き受けてからというもの」＝自从揽下以来（一直都变了样）。",
+     "「引き受けてからというもの」: ever since I took it on."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "ごみ{当番|とうばん}"
+   }
+  }
+ ]
+}

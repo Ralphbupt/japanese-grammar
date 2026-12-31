@@ -1,0 +1,1195 @@
+{
+ "slug": "ryokou",
+ "ja": "{小|ちい}さな{旅|たび}",
+ "zh": "一次小旅行",
+ "en": "A small trip",
+ "nz": "很多车站卖当地的盒饭，叫「駅弁」。坐着慢车，看着窗外吃一份，也是日本人喜欢的旅行。",
+ "ne": "Many stations sell a lunch box with local food, called 駅弁. A slow train, a window and an ekiben: many people in Japan like to travel this way.",
+ "pic": "A small rural Japanese station by the sea in winter: a one-carriage train at the platform, a wooden bench with a rucksack and a wrapped station lunch box, blue sea and low hills",
+ "levels": [
+  {
+   "lv": "N5",
+   "t": "{初|はじ}めての {一人旅|ひとりたび}",
+   "tz": "第一次一个人旅行",
+   "te": "The first trip alone",
+   "who": {
+    "女": "リン",
+    "男": "けん"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}の {昼|ひる}、けんさんの {電話|でんわ}が {鳴|な}りました。リンさんからです。リンさんは {今日|きょう}、{初|はじ}めて {一人|ひとり}で {海|うみ}へ {行|い}きました。",
+     "星期六中午，阿健的电话响了，是小琳打来的。小琳今天第一次一个人去看海。",
+     "On Saturday at noon Ken's phone rang. It was Lin. Today, for the first time, she had set out for the sea by herself."
+    ],
+    [
+     "男",
+     "もしもし、リンさん。{海|うみ}は どうですか。",
+     "喂，小琳，大海怎么样？",
+     "Hello, Lin. How's the sea?"
+    ],
+    [
+     "女",
+     "とても きれいです！ ぜんぶ {白|しろ}いです！",
+     "美极了！全是白色的！",
+     "It's so beautiful! It's all white!"
+    ],
+    [
+     "男",
+     "{白|しろ}い {海|うみ}ですか。",
+     "白色的海？",
+     "A white sea?"
+    ],
+    [
+     "女",
+     "いいえ、{雪|ゆき}です。ここは {山|やま}ですから。",
+     "不，是雪，因为这里是山。",
+     "No, it's snow. I'm in the mountains."
+    ],
+    [
+     "男",
+     "えっ、どうして {山|やま}ですか。",
+     "咦，怎么是山？",
+     "What? Why the mountains?"
+    ],
+    [
+     "女",
+     "{駅|えき}で、{右|みぎ}の {電車|でんしゃ}は {海|うみ}へ、{左|ひだり}の {電車|でんしゃ}は {山|やま}へ {行|い}きます。{私|わたし}は {左|ひだり}に {乗|の}りました。",
+     "在车站，右边的电车开往海边，左边的开往山里。我坐了左边的。",
+     "At the station the train on the right goes to the sea, the one on the left to the mountains. I got on the left one."
+    ],
+    [
+     "男",
+     "{一人|ひとり}で {大丈夫|だいじょうぶ}ですか。",
+     "一个人没问题吗？",
+     "Are you all right on your own?"
+    ],
+    [
+     "女",
+     "はい！ おばあさんと お{茶|ちゃ}を {飲|の}んで、{大|おお}きい {雪|ゆき}だるまも {作|つく}りました。",
+     "没问题！我和一位老奶奶喝了茶，还堆了个大雪人。",
+     "Yes! I had tea with an old lady and made a big snowman, too."
+    ],
+    [
+     "男",
+     "よかったですね。{海|うみ}は {見|み}なくても いいですか。",
+     "那就好。不看海也行吗？",
+     "I'm glad. So you don't mind about the sea?"
+    ],
+    [
+     "女",
+     "はい。{海|うみ}は {来月|らいげつ} {行|い}きます。じゃあ、もう {電車|でんしゃ}の {時間|じかん}です。",
+     "嗯，海下个月再去。那我得去坐车了。",
+     "No, I'll go to the sea next month. Well, it's time for my train."
+    ],
+    [
+     "男",
+     "{帰|かえ}りは {電車|でんしゃ}を まちがえないで くださいね。",
+     "回来可别坐错车啊。",
+     "Don't take the wrong train on the way back."
+    ],
+    [
+     "女",
+     "{大丈夫|だいじょうぶ}です！",
+     "没问题！",
+     "I won't!"
+    ],
+    [
+     "",
+     "{四時間後|よじかんご}、けんさんの スマホに {写真|しゃしん}が {来|き}ました。{夕方|ゆうがた}の、とても きれいな {海|うみ}の {写真|しゃしん}です。",
+     "四个小时后，阿健的手机收到了一张照片，是傍晚的大海，美极了。",
+     "Four hours later a photo arrived on Ken's phone. It showed the sea in the evening light, very beautiful."
+    ],
+    [
+     "男",
+     "……リンさん、また まちがえましたね。",
+     "……小琳，你又坐错了吧。",
+     "… Lin, you've done it again."
+    ]
+   ],
+   "q": [
+    {
+     "q": "リンさんは どうして {山|やま}へ {行|い}きましたか。",
+     "o": [
+      "{電車|でんしゃ}を まちがえましたから",
+      "{海|うみ}が {好|す}きじゃないですから",
+      "{雪|ゆき}を {見|み}たかったですから",
+      "けんさんが「{山|やま}が いい」と {言|い}いましたから"
+     ],
+     "a": 1,
+     "x": "她本来要去海边，却坐了左边那趟：「左の電車は山へ行きます。私は左に乗りました」。",
+     "xe": "She was going to the sea but took the train on the left: 「左の電車は山へ行きます。私は左に乗りました」."
+    },
+    {
+     "q": "{四時間後|よじかんご}の {写真|しゃしん}は {何|なん}の {写真|しゃしん}でしたか。",
+     "o": [
+      "{白|しろ}い {山|やま}",
+      "{大|おお}きい {雪|ゆき}だるま",
+      "{夕方|ゆうがた}の {海|うみ}",
+      "おばあさんの お{茶|ちゃ}"
+     ],
+     "a": 3,
+     "x": "「夕方の、とてもきれいな海の写真です」：回家的车又坐错了，结果看到了海。",
+     "xe": "「夕方の、とてもきれいな海の写真です」: on the way home she took the wrong train again and got to the sea after all."
+    }
+   ],
+   "v": [
+    [
+     "昼",
+     "昼",
+     "ひる",
+     "中午，白天",
+     "noon, daytime"
+    ],
+    [
+     "初めて",
+     "初めて",
+     "はじめて",
+     "第一次",
+     "for the first time"
+    ],
+    [
+     "海",
+     "海",
+     "うみ",
+     "海",
+     "sea"
+    ],
+    [
+     "山",
+     "山",
+     "やま",
+     "山",
+     "mountain"
+    ],
+    [
+     "右",
+     "右",
+     "みぎ",
+     "右边",
+     "right"
+    ],
+    [
+     "左",
+     "左",
+     "ひだり",
+     "左边",
+     "left"
+    ],
+    [
+     "来月",
+     "来月",
+     "らいげつ",
+     "下个月",
+     "next month"
+    ],
+    [
+     "写真",
+     "写真",
+     "しゃしん",
+     "照片",
+     "photo"
+    ]
+   ],
+   "g": [
+    [
+     "へ（方向）",
+     "lesson02#7",
+     "「右の電車は海へ行きます」：「へ」表示去的方向，读作「え」。",
+     "「右の電車は海へ行きます」: へ shows the direction and is read え."
+    ],
+    [
+     "〜なくてもいい",
+     "lesson06#3",
+     "「見なくてもいいですか」＝不看也可以吗？",
+     "「見なくてもいいですか」: is it all right not to see it?"
+    ],
+    [
+     "な形容词 + 名词",
+     "lesson08#2",
+     "「きれいな海」：な形容词修饰名词时加「な」。",
+     "「きれいな海」: a な-adjective takes な before a noun."
+    ]
+   ]
+  },
+  {
+   "lv": "N4",
+   "t": "{駅前|えきまえ}の{窓|まど}",
+   "tz": "车站前的橱窗",
+   "te": "The Window by the Station",
+   "who": {
+    "女": "さくら",
+    "男": "お{父|とう}さん"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}、さくらさんとお{父|とう}さんは、{電車|でんしゃ}で{二時間|にじかん}の{町|まち}へ{出|で}かけました。さくらさんが{行|い}きたい{大学|だいがく}を{見|み}るためです。{門|もん}を{入|はい}ると、{木|き}とガラスの{図書館|としょかん}がありました。",
+     "星期六，小樱和爸爸坐两个小时电车去了一座小城，去看小樱想上的大学。一进校门，就看见一座木头和玻璃建成的图书馆。",
+     "On Saturday Sakura and Dad went to a town two hours away by train, to see the university Sakura wanted to go to. Inside the gate stood a library of wood and glass."
+    ],
+    [
+     "女",
+     "わあ……。あの{屋根|やね}、どうやって{作|つく}ったのかな。",
+     "哇……那个屋顶是怎么做出来的呢？",
+     "Wow … I wonder how they made that roof."
+    ],
+    [
+     "男",
+     "ゆっくり{見|み}ておいで。お{父|とう}さんは、ちょっと{散歩|さんぽ}してくるから。",
+     "你慢慢看吧。我去散散步。",
+     "Take your time. I'll go for a little walk."
+    ],
+    [
+     "",
+     "さくらさんは、{図書館|としょかん}の{絵|え}を、ノートに{何枚|なんまい}もかきました。{一時間|いちじかん}たっても、お{父|とう}さんが{戻|もど}ってきません。{探|さが}しに{行|い}くと、{駅前|えきまえ}の{不動産屋|ふどうさんや}の{前|まえ}にいました。{窓|まど}の{広告|こうこく}を、{一枚|いちまい}ずつ、まじめに{読|よ}んでいます。",
+     "小樱在本子上画了好几张图书馆。过了一个小时，爸爸还没回来。她去找，发现爸爸站在车站前的房产中介门口，正一张一张认真地看橱窗里的广告。",
+     "Sakura filled page after page with drawings of the library. An hour later Dad still hadn't come back. She found him by the station, in front of an estate agent's. He was reading the adverts in the window one by one, very seriously."
+    ],
+    [
+     "女",
+     "お{父|とう}さん、{何|なに}してるの？",
+     "爸，你在干什么？",
+     "Dad, what are you doing?"
+    ],
+    [
+     "男",
+     "あ……。この{部屋|へや}、{面白|おもしろ}いよ。{台所|だいどころ}より、お{風呂|ふろ}のほうが{広|ひろ}い。",
+     "啊……这房子挺有意思，浴室比厨房还大。",
+     "Oh … This flat is funny. The bath is bigger than the kitchen."
+    ],
+    [
+     "女",
+     "{部屋|へや}を{探|さが}してたの？",
+     "你在找房子？",
+     "Were you looking for a flat?"
+    ],
+    [
+     "男",
+     "{家|いえ}から{二時間|にじかん}だと、{毎日|まいにち}は{通|かよ}えないだろう。……ここは{駅|えき}から{近|ちか}いな。",
+     "离家两个小时，没法每天来回吧。……这个离车站近。",
+     "Two hours is too far to go every day. … This one is near the station."
+    ],
+    [
+     "女",
+     "まだ、{入|はい}れるかどうかもわからないのに。",
+     "都还不知道考不考得上呢。",
+     "We don't even know if I'll get in."
+    ],
+    [
+     "男",
+     "{見|み}ているだけだよ。……これは、{一人|ひとり}には{広|ひろ}すぎるかな。",
+     "只是看看嘛。……这个一个人住会不会太大？",
+     "I'm only looking. … Is this one too big for one person?"
+    ],
+    [
+     "女",
+     "「{二人|ふたり}で{住|す}めます」って{書|か}いてあるよ。お{父|とう}さん、{来|く}るつもり？",
+     "上面写着「可供两人居住」。你也打算来？",
+     "It says \"Suitable for two\". Are you planning to come?"
+    ],
+    [
+     "男",
+     "……{土曜|どよう}と{日曜|にちよう}だけ。",
+     "……就星期六和星期天。",
+     "… Only on Saturdays and Sundays."
+    ],
+    [
+     "女",
+     "だめ。",
+     "不行。",
+     "No."
+    ],
+    [
+     "",
+     "{帰|かえ}りの{電車|でんしゃ}で、お{父|とう}さんが{聞|き}きました。",
+     "回去的电车上，爸爸问道。",
+     "On the train home Dad asked her."
+    ],
+    [
+     "男",
+     "{大学|だいがく}は、どうだった？",
+     "大学怎么样？",
+     "How was the university?"
+    ],
+    [
+     "女",
+     "……{私|わたし}、あそこで{勉強|べんきょう}したい。",
+     "……我想在那里上学。",
+     "… I want to study there."
+    ],
+    [
+     "男",
+     "そうか。じゃあ、{台所|だいどころ}が{広|ひろ}い{部屋|へや}にしよう。",
+     "是吗。那就找个厨房大的房子。",
+     "I see. Then we'll find one with a big kitchen."
+    ],
+    [
+     "女",
+     "だから、まだ{早|はや}いって。",
+     "都说了还早呢。",
+     "I told you, it's too early."
+    ]
+   ],
+   "q": [
+    {
+     "q": "お{父|とう}さんは、{駅前|えきまえ}で{何|なに}をしていましたか。",
+     "o": [
+      "{大学|だいがく}への{道|みち}を{聞|き}いていた",
+      "{自分|じぶん}の{新|あたら}しい{家|いえ}を{買|か}っていた",
+      "さくらさんが{住|す}む{部屋|へや}を{見|み}ていた",
+      "{図書館|としょかん}の{写真|しゃしん}を{撮|と}っていた"
+     ],
+     "a": 3,
+     "x": "「家から二時間だと、毎日は通えないだろう」：他在替小樱看将来住的房子。",
+     "xe": "「家から二時間だと、毎日は通えないだろう」: he was looking at flats for the time when she studies there."
+    },
+    {
+     "q": "{帰|かえ}りの{電車|でんしゃ}で、さくらさんは{何|なん}と{言|い}いましたか。",
+     "o": [
+      "この{大学|だいがく}で{勉強|べんきょう}したい",
+      "{一人|ひとり}で{住|す}むのは{怖|こわ}い",
+      "お{父|とう}さんと{一緒|いっしょ}に{住|す}みたい",
+      "もっと{近|ちか}い{大学|だいがく}がいい"
+     ],
+     "a": 1,
+     "x": "「私、あそこで勉強したい」。和爸爸一起住，她当场就说了「だめ」。",
+     "xe": "「私、あそこで勉強したい」. To living with Dad she had said 「だめ」 at once."
+    }
+   ],
+   "v": [
+    [
+     "門",
+     "門",
+     "もん",
+     "大门",
+     "gate"
+    ],
+    [
+     "屋根",
+     "屋根",
+     "やね",
+     "屋顶",
+     "roof"
+    ],
+    [
+     "散歩",
+     "散歩",
+     "さんぽ",
+     "散步",
+     "walk"
+    ],
+    [
+     "戻って",
+     "戻る",
+     "もどる",
+     "返回",
+     "to come back"
+    ],
+    [
+     "不動産屋",
+     "不動産屋",
+     "ふどうさんや",
+     "房产中介",
+     "estate agent"
+    ],
+    [
+     "広告",
+     "広告",
+     "こうこく",
+     "广告",
+     "advert"
+    ],
+    [
+     "通えない",
+     "通う",
+     "かよう",
+     "往返，通勤，上学",
+     "to go regularly, commute"
+    ],
+    [
+     "広すぎる",
+     "広い",
+     "ひろい",
+     "宽敞，大",
+     "wide, big"
+    ],
+    [
+     "住めます",
+     "住む",
+     "すむ",
+     "居住",
+     "to live"
+    ]
+   ],
+   "g": [
+    [
+     "〜ずつ",
+     "lesson33#8",
+     "「一枚ずつ読んでいます」＝一张一张地读。",
+     "「一枚ずつ」: one by one."
+    ],
+    [
+     "〜すぎる",
+     "lesson31#1",
+     "「広すぎる」＝太大了。",
+     "「広すぎる」: too big."
+    ],
+    [
+     "〜かどうか",
+     "lesson32#2",
+     "「入れるかどうかわからない」＝不知道考不考得上。",
+     "「入れるかどうか」: whether I'll get in."
+    ]
+   ]
+  },
+  {
+   "lv": "N3",
+   "t": "{一分|いっぷん}ごとの{計画|けいかく}",
+   "tz": "以分钟为单位的计划",
+   "te": "A plan for every minute",
+   "who": {
+    "女": "{美咲|みさき}",
+    "男": "{健太|けんた}"
+   },
+   "s": [
+    [
+     "",
+     "{土曜日|どようび}、{二人|ふたり}は{電車|でんしゃ}で{海|うみ}の{町|まち}へ{出|で}かけた。{健太|けんた}さんは、この{日|ひ}のために、{一分|いっぷん}ごとの{計画|けいかく}{表|ひょう}を{作|つく}ってきた。",
+     "星期六，两人坐电车去了海边的小镇。健太为了这一天，做了一张精确到每分钟的计划表。",
+     "On Saturday the two of them took a train to a town by the sea. For this day Kenta had drawn up a plan for every single minute."
+    ],
+    [
+     "男",
+     "{十一時|じゅういちじ}{十二分|じゅうにふん}、{駅|えき}に{到着|とうちゃく}。{計画|けいかく}どおりだ！",
+     "十一点十二分，到站。和计划一模一样！",
+     "11:12, arrival at the station. Exactly as planned!"
+    ],
+    [
+     "女",
+     "すごいね。トイレの{時間|じかん}まで{書|か}いてある。",
+     "真厉害。连上厕所的时间都写了。",
+     "Impressive. You've even got the toilet breaks in."
+    ],
+    [
+     "男",
+     "{今日|きょう}は、{完璧|かんぺき}な{旅行|りょこう}にするんだ。{次|つぎ}は{十一時半|じゅういちじはん}、{有名|ゆうめい}な{食堂|しょくどう}で{海鮮丼|かいせんどん}。",
+     "今天我要来一次完美的旅行。接下来是十一点半，在有名的食堂吃海鲜盖饭。",
+     "Today's going to be the perfect trip. Next, half past eleven, seafood on rice at a famous little restaurant."
+    ],
+    [
+     "",
+     "ところが、{食堂|しょくどう}のドアには「{準備中|じゅんびちゅう}」の{札|ふだ}がかかっていた。",
+     "可是，食堂的门上挂着「准备中」的牌子。",
+     "But on the restaurant door hung a sign: \"Not open yet\"."
+    ],
+    [
+     "男",
+     "{変|へん}だな。{十一時|じゅういちじ}に{開|あ}くはずなのに。",
+     "奇怪，应该十一点就开门了啊。",
+     "That's odd. It should have opened at eleven."
+    ],
+    [
+     "女",
+     "{少|すこ}し{待|ま}ってみようか。",
+     "稍微等等看吧。",
+     "Let's wait a bit."
+    ],
+    [
+     "",
+     "{二人|ふたり}は{店|みせ}の{前|まえ}のベンチに{座|すわ}った。{十二時|じゅうにじ}になっても、{札|ふだ}は{変|か}わらなかった。",
+     "两人坐在店门口的长椅上。到了十二点，牌子还是没变。",
+     "They sat down on the bench outside. Twelve o'clock came, and still the sign hadn't changed."
+    ],
+    [
+     "男",
+     "ああ、お{寺|てら}の{時間|じかん}が{過|す}ぎた。お{土産|みやげ}の{時間|じかん}も……。",
+     "啊，去寺庙的时间过了。买特产的时间也……",
+     "Oh no, there goes the temple. And the time for souvenirs …"
+    ],
+    [
+     "女",
+     "ねえ、{健太|けんた}。{海|うみ}は{見|み}た？",
+     "喂，健太。海你看了吗？",
+     "Kenta. Have you looked at the sea?"
+    ],
+    [
+     "男",
+     "{海|うみ}？ どこの？",
+     "海？哪儿的海？",
+     "The sea? Where?"
+    ],
+    [
+     "女",
+     "{目|め}の{前|まえ}の。",
+     "就在眼前。",
+     "Right in front of you."
+    ],
+    [
+     "",
+     "{健太|けんた}さんは、やっと{計画|けいかく}{表|ひょう}から{顔|かお}を{上|あ}げた。{冬|ふゆ}の{海|うみ}が、{一面|いちめん}にきらきら{光|ひか}っていた。",
+     "健太终于从计划表上抬起了头。冬天的大海，一片波光粼粼。",
+     "At last Kenta looked up from his plan. The winter sea lay glittering as far as the eye could see."
+    ],
+    [
+     "男",
+     "……{海|うみ}は、{計画|けいかく}に{入|い}れてなかった。",
+     "……我没把海放进计划里。",
+     "… I forgot to put the sea in the plan."
+    ],
+    [
+     "女",
+     "{猫|ねこ}も{来|き}たよ。",
+     "猫也来了。",
+     "And here's a cat."
+    ],
+    [
+     "男",
+     "{猫|ねこ}も、{入|い}れてなかった。",
+     "猫也没放进去。",
+     "I didn't put the cat in either."
+    ],
+    [
+     "",
+     "{二人|ふたり}が{猫|ねこ}と{遊|あそ}んでいると、{店|みせ}の{中|なか}から、おばあさんが{出|で}てきた。「あら、どうして{入|はい}らないの？」",
+     "两人正逗着猫，一位老奶奶从店里走了出来：「哎呀，你们怎么不进来？」",
+     "They were playing with the cat when an old woman came out of the restaurant. \"Goodness, why don't you come in?\""
+    ],
+    [
+     "男",
+     "だって、{準備中|じゅんびちゅう}って……。",
+     "可是，写着准备中……",
+     "But it says you're not open …"
+    ],
+    [
+     "",
+     "おばあさんは{札|ふだ}を{見|み}て、{大|おお}きな{声|こえ}で{笑|わら}った。「また{裏返|うらがえ}すのを{忘|わす}れてた。どうりで、だれも{来|こ}ないと{思|おも}った」",
+     "老奶奶看看牌子，大声笑了：「又忘了翻过来。难怪一个人都没来。」",
+     "She looked at the sign and laughed out loud. \"I forgot to turn it round again. No wonder nobody came!\""
+    ],
+    [
+     "女",
+     "「また」だって。……なんだか、{他人|たにん}とは{思|おも}えないね。",
+     "她说「又」。……总觉得不像是外人呢。",
+     "\"Again\", she says. … She reminds me of someone."
+    ],
+    [
+     "男",
+     "おなかすいたなあ。",
+     "肚子好饿啊。",
+     "I'm starving."
+    ],
+    [
+     "",
+     "{帰|かえ}りの{電車|でんしゃ}で、{健太|けんた}さんは{計画|けいかく}{表|ひょう}に{何|なに}か{書|か}いていた。",
+     "回程的电车上，健太在计划表上写着什么。",
+     "On the train home Kenta was writing something on his plan."
+    ],
+    [
+     "女",
+     "{今|いま}から{書|か}いて、どうするの？",
+     "现在才写，有什么用？",
+     "What's the use of writing in it now?"
+    ],
+    [
+     "男",
+     "「{十一時半|じゅういちじはん}から{一時間|いちじかん}、{海|うみ}と{猫|ねこ}」。ほら、{全部|ぜんぶ}、{計画|けいかく}どおりだ。",
+     "「十一点半起一小时，海和猫。」看，全都和计划一样。",
+     "\"From half past eleven, one hour: sea and cat.\" There. Everything went exactly as planned."
+    ]
+   ],
+   "q": [
+    {
+     "q": "{食堂|しょくどう}は、どうして「{準備中|じゅんびちゅう}」になっていましたか。",
+     "o": [
+      "{魚|さかな}がまだ{届|とど}いていなかったから",
+      "おばあさんが{札|ふだ}を{裏返|うらがえ}すのを{忘|わす}れたから",
+      "{十二時|じゅうにじ}に{開|あ}く{店|みせ}だったから",
+      "おばあさんが{猫|ねこ}と{遊|あそ}んでいたから"
+     ],
+     "a": 2,
+     "x": "「また裏返すのを忘れてた」：其实早就开门了。",
+     "xe": "「また裏返すのを忘れてた」: it had been open all along."
+    },
+    {
+     "q": "{健太|けんた}さんは、{帰|かえ}りの{電車|でんしゃ}で{何|なに}をしましたか。",
+     "o": [
+      "{次|つぎ}の{旅行|りょこう}の{計画|けいかく}を{立|た}てた",
+      "{行|い}けなかった{場所|ばしょ}を、{表|ひょう}から{消|け}した",
+      "{実際|じっさい}にしたことを、{計画|けいかく}{表|ひょう}に{書|か}き{入|い}れた",
+      "おばあさんに、お{礼|れい}の{手紙|てがみ}を{書|か}いた"
+     ],
+     "a": 3,
+     "x": "他把实际发生的「海と猫」补写进去，好说成「全部、計画どおり」。",
+     "xe": "He wrote in what had really happened, 「海と猫」, so that it was 「全部、計画どおり」."
+    }
+   ],
+   "v": [
+    [
+     "計画",
+     "計画",
+     "けいかく",
+     "计划",
+     "plan"
+    ],
+    [
+     "到着",
+     "到着",
+     "とうちゃく",
+     "到达",
+     "arrival"
+    ],
+    [
+     "食堂",
+     "食堂",
+     "しょくどう",
+     "食堂，小饭馆",
+     "small restaurant, diner"
+    ],
+    [
+     "札",
+     "札",
+     "ふだ",
+     "牌子",
+     "sign, tag"
+    ],
+    [
+     "お土産",
+     "お土産",
+     "おみやげ",
+     "特产，伴手礼",
+     "souvenir"
+    ],
+    [
+     "きらきら",
+     "きらきら",
+     "きらきら",
+     "闪闪发光",
+     "glittering"
+    ],
+    [
+     "裏返す",
+     "裏返す",
+     "うらがえす",
+     "翻面",
+     "to turn over"
+    ],
+    [
+     "どうりで",
+     "どうりで",
+     "どうりで",
+     "难怪",
+     "no wonder"
+    ],
+    [
+     "他人",
+     "他人",
+     "たにん",
+     "外人，不相干的人",
+     "stranger, someone unrelated"
+    ]
+   ],
+   "g": [
+    [
+     "〜ごとに",
+     "lesson52#4",
+     "「一分ごとの計画」＝每一分钟都有安排的计划。",
+     "「一分ごとの計画」: a plan for each minute."
+    ],
+    [
+     "〜とおり（に）",
+     "lesson51#4",
+     "「計画どおり」＝和计划一样。接名词时读「どおり」。",
+     "「計画どおり」: as planned. After a noun it is 「どおり」."
+    ],
+    [
+     "〜ても",
+     "lesson30#1",
+     "「十二時になっても」＝即使到了十二点（也还是）。",
+     "「十二時になっても」: even when twelve o'clock came."
+    ]
+   ]
+  },
+  {
+   "lv": "N2",
+   "t": "終点の食堂",
+   "tz": "终点站的食堂",
+   "te": "The eating house at the end of the line",
+   "who": {
+    "女": "{陳|ちん}さん",
+    "男": "{食堂|しょくどう}の{主人|しゅじん}"
+   },
+   "s": [
+    [
+     "",
+     "陳さんが目を覚ますと、電車は知らない駅に止まっていた。終点である。降りるはずだった海辺の駅は、一時間も前に過ぎていた。駅前には、古い食堂が一軒あるだけだった。",
+     "小陈醒来时，电车停在一个陌生的车站。是终点站。原本要下车的海边车站，一个小时前就过了。站前只有一家老旧的食堂。",
+     "When Ms. Chen woke, the train was standing at a station she didn't know. It was the end of the line. The seaside station where she should have got off had gone by an hour ago. In front of the station there was nothing but one old eating house."
+    ],
+    [
+     "男",
+     "いらっしゃい。寝過ごしたね。",
+     "欢迎光临。坐过站了吧。",
+     "Come in. Slept past your stop, did you?"
+    ],
+    [
+     "女",
+     "どうして、おわかりになるんですか。",
+     "您怎么知道的？",
+     "How can you tell?"
+    ],
+    [
+     "男",
+     "頬に、窓枠の跡がついてるよ。うちは、寝過ごした人でもってる店なんだ。",
+     "你脸上还印着窗框的印子呢。我这店，就是靠坐过站的人撑着的。",
+     "There's a mark from the window frame on your cheek. This place lives off people who sleep past their stop."
+    ],
+    [
+     "女",
+     "次の電車は、すぐに来ますよね？",
+     "下一班电车马上就来吧？",
+     "There'll be another train soon, won't there?"
+    ],
+    [
+     "男",
+     "一時間五十分後。はい、寝過ごし定食。",
+     "一小时五十分钟后。来，坐过站套餐。",
+     "In an hour and fifty minutes. Here you are: the oversleeper's special."
+    ],
+    [
+     "女",
+     "まだ、何も注文しておりませんが。",
+     "我还什么都没点呢。",
+     "But I haven't ordered anything."
+    ],
+    [
+     "男",
+     "それしか、ないんだよ。",
+     "只有这个。",
+     "It's all there is."
+    ],
+    [
+     "",
+     "出てきたのは、小さな古い土鍋だった。ふたを取ると、湯気と一緒に、ぐつぐつと、にぎやかな音が上がった。",
+     "端上来的是一口小小的旧砂锅。一揭开盖子，热气和咕嘟咕嘟的热闹声响一起冒了上来。",
+     "What came was a small old earthenware pot. When she took off the lid, up came the steam and with it a cheerful bubbling."
+    ],
+    [
+     "女",
+     "これ、一人分なんですね。",
+     "这是一人份的呢。",
+     "It's for one person."
+    ],
+    [
+     "男",
+     "寝過ごすのは、たいてい一人の人だからね。……いい鍋だよ、こいつは。ちゃんと返事をする。",
+     "坐过站的，大多是一个人嘛。……这锅可好了，它会好好答应你。",
+     "It's mostly people on their own who oversleep. … It's a good pot, this one. It answers you."
+    ],
+    [
+     "女",
+     "返事、ですか。",
+     "答应？",
+     "It answers?"
+    ],
+    [
+     "男",
+     "買い物から戻って、「ただいま」って言うだろう。誰もいない。でも、火にかけてしばらくすると、こいつが、ぐつぐつ言うんだ。「おかえり」って聞こえるんだよ。",
+     "买东西回来，总会说一声「我回来了」吧，可屋里没人。但是放到火上过一会儿，它就咕嘟咕嘟地说起来，听着就像「你回来啦」。",
+     "I come back from shopping and say, \"I'm home.\" There's nobody there. But put it on the fire, and after a while it starts to bubble. To me it sounds like \"Welcome back.\""
+    ],
+    [
+     "",
+     "陳さんは、箸を持ったまま、じっと鍋の音を聞いていた。自分の会社で作る小さな土鍋に、もう何週間も、いい名前が見つからなかったのだ。",
+     "小陈拿着筷子，一动不动地听着锅里的声音。自己公司要做的那口小砂锅，已经好几个星期都没找到一个好名字了。",
+     "Chopsticks in hand, Ms. Chen sat quite still and listened to the pot. For weeks she had been unable to find a good name for the small pot her own company was going to make."
+    ],
+    [
+     "女",
+     "あの……今のお言葉、鍋の名前に、頂戴してもよろしいでしょうか。",
+     "请问……您刚才的话，能让我用作锅的名字吗？",
+     "Um … might I have those words you just said, as the name of a pot?"
+    ],
+    [
+     "男",
+     "「おかえり」をかい？",
+     "你是说「你回来啦」？",
+     "\"Welcome back\", you mean?"
+    ],
+    [
+     "女",
+     "いいえ、「ただいま」のほうを。「おかえり」は、鍋が言ってくれますから。",
+     "不，是「我回来了」这句。「你回来啦」，锅会替我们说的。",
+     "No, \"I'm home\". The pot will say \"Welcome back\"."
+    ],
+    [
+     "男",
+     "……うまいこと言うね。いいよ、持っていきな。その代わり、次は、ちゃんと起きて来るんだよ。",
+     "……你可真会说。行，拿去吧。不过，下次可要醒着来哦。",
+     "… Nicely put. All right, take it. But in return, next time you come, come awake."
+    ],
+    [
+     "女",
+     "はい。必ず、起きて参ります。",
+     "好的，我一定醒着来。",
+     "I will. I promise to come awake."
+    ],
+    [
+     "",
+     "帰りの電車で、陳さんは、今度こそ海を見ようと、窓に顔を寄せた。波が光る海辺の駅を電車が出たとき、その頬には、また新しい窓枠の跡がついていた。",
+     "回程的电车上，小陈把脸凑近车窗，心想这次一定要看到海。当电车驶出波光粼粼的海边车站时，她的脸颊上，又印上了新的窗框印子。",
+     "On the train back Ms. Chen put her face close to the window, determined to see the sea this time. When the train pulled out of the seaside station, where the waves were shining, there was a fresh mark from the window frame on her cheek."
+    ]
+   ],
+   "q": [
+    {
+     "q": "主人が「ちゃんと返事をする」と言っているのは、何のことか。",
+     "o": [
+      "誰もいない店でも、電話が鳴ること",
+      "寝過ごした客が、お礼を言うこと",
+      "鍋の音が、「おかえり」と聞こえること",
+      "注文しなくても、料理が出てくること"
+     ],
+     "a": 3,
+     "x": "他说锅「ぐつぐつ言う」，听起来就像「おかえり」。",
+     "xe": "The pot 「ぐつぐつ言う」, he says, and it sounds like 「おかえり」."
+    },
+    {
+     "q": "帰りの電車で、陳さんはどうなったか。",
+     "o": [
+      "また眠ってしまい、海を見られなかった",
+      "海辺の駅で降りて、海を眺めた",
+      "窓に顔を寄せて、ずっと海を見ていた",
+      "食堂に忘れ物をして、引き返した"
+     ],
+     "a": 1,
+     "x": "脸上「また新しい窓枠の跡がついていた」，和来时一样，说明她又靠着窗睡着了。",
+     "xe": "「また新しい窓枠の跡がついていた」: just as on the way there, she had fallen asleep against the window."
+    }
+   ],
+   "v": [
+    [
+     "終点",
+     "終点",
+     "しゅうてん",
+     "终点站",
+     "end of the line"
+    ],
+    [
+     "海辺",
+     "海辺",
+     "うみべ",
+     "海边",
+     "seaside"
+    ],
+    [
+     "寝過ごした",
+     "寝過ごす",
+     "ねすごす",
+     "睡过头，坐过站",
+     "oversleep, sleep past one's stop"
+    ],
+    [
+     "頬",
+     "頬",
+     "ほお",
+     "脸颊",
+     "cheek"
+    ],
+    [
+     "窓枠",
+     "窓枠",
+     "まどわく",
+     "窗框",
+     "window frame"
+    ],
+    [
+     "もってる",
+     "もつ",
+     "もつ",
+     "维持，撑下去",
+     "keep going, survive"
+    ],
+    [
+     "定食",
+     "定食",
+     "ていしょく",
+     "套餐",
+     "set meal"
+    ],
+    [
+     "ぐつぐつ",
+     "ぐつぐつ",
+     "ぐつぐつ",
+     "咕嘟咕嘟（煮东西的声音）",
+     "bubbling (of a pot)"
+    ],
+    [
+     "頂戴して",
+     "頂戴する",
+     "ちょうだいする",
+     "收下，得到（谦让语）",
+     "receive (humble)"
+    ]
+   ],
+   "g": [
+    [
+     "〜しか〜ない",
+     "lesson41#2",
+     "「それしか、ないんだよ」＝只有那个。",
+     "「それしか、ないんだよ」: that's all there is."
+    ],
+    [
+     "〜こそ",
+     "lesson52#2",
+     "「今度こそ海を見よう」＝这次一定要看海。",
+     "「今度こそ海を見よう」: this time I really will see the sea."
+    ]
+   ]
+  },
+  {
+   "lv": "N1",
+   "t": "船長、客になる",
+   "tz": "船长当乘客",
+   "te": "The captain as a passenger",
+   "s": [
+    [
+     "",
+     "土曜は、よく晴れた。前の日に買った傘は、まだ包みのままだ。港から向かいの島まで、{渡|わた}し{船|ぶね}で二十五分。二十七年この船の舵を取ってきた船長と、客席に並んで腰を下ろした。今日は、{非番|ひばん}である。",
+     "星期六，天气晴好。前一天买的伞还包着。从港口到对面的岛，坐渡船二十五分钟。我和掌了二十七年舵的船长，并排坐在客舱里。今天他休班。",
+     "Saturday was bright and clear. The umbrella I had bought the day before was still in its wrapping. From the harbour to the island opposite is twenty-five minutes by ferry. I sat down among the passengers next to the captain, who has been at the wheel of this boat for twenty-seven years. Today was his day off."
+    ],
+    [
+     "女",
+     "お客さんとして乗るのは、初めてだそうですね。",
+     "听说您是第一次以乘客身份坐船。",
+     "I hear it's your first time as a passenger."
+    ],
+    [
+     "男",
+     "女房が、一度くらい島を見てこいって言うんだ。女房の頼みとあれば、しょうがねえ。着いて{十分|じゅっぷん}で折り返すもんだから、桟橋の先は知らねえんだよ。",
+     "老伴说，你好歹也去岛上看一回。老伴都开口了，没办法。每次靠岸十分钟就得返航，栈桥往里头什么样，我不知道。",
+     "The wife says I ought to see the island for once. If she's the one asking, what can I do? We turn round ten minutes after we dock, so I've never been past the pier."
+    ],
+    [
+     "女",
+     "二十七年、毎日通っていて。",
+     "二十七年，天天去。",
+     "After twenty-seven years of going there every day."
+    ],
+    [
+     "男",
+     "島の人間は、赤ん坊の時分から知ってるよ。家は一軒も知らねえ。……おい、舵が甘いな。今の波は、斜めに受けるもんだ。",
+     "岛上的人，我从他们吃奶时就认识。家却一户也不认得。……喂，这舵打得不到位啊。刚才那浪，得斜着迎。",
+     "I've known the islanders since they were babies. Couldn't tell you where one of them lives. … Hey, that's sloppy steering. You take a wave like that at an angle."
+    ],
+    [
+     "女",
+     "運転席が、気になりますか。",
+     "您惦记驾驶舱？",
+     "Is your mind on the wheelhouse?"
+    ],
+    [
+     "男",
+     "気になるも何も……俺なら、もっと……。",
+     "岂止是惦记……换了我，会更……",
+     "On it? I should say … Now if it were me, I'd …"
+    ],
+    [
+     "女",
+     "船長？　お顔の色が。",
+     "船长？您的脸色……",
+     "Captain? You look pale."
+    ],
+    [
+     "男",
+     "……酔った。",
+     "……我晕船了。",
+     "… I'm seasick."
+    ],
+    [
+     "女",
+     "えっ。船長が、ですか。",
+     "啊？船长您？",
+     "What? You, captain?"
+    ],
+    [
+     "男",
+     "でかい声で言うな。……舵を握ってりゃ、台風の翌日だって平気なんだ。次の揺れが、手でわかるからな。人に任せると、こうも揺れるもんか。",
+     "别那么大声。……只要握着舵，台风第二天我都没事。下一个浪头，手就能感觉到。交给别人，原来这么晃啊。",
+     "Keep your voice down. … With the wheel in my hands I'm fine even the day after a typhoon. My hands tell me when the next one's coming. Leave it to someone else, and it rolls like this?"
+    ],
+    [
+     "女",
+     "父も、そうでした。自分で運転しているあいだは何ともないのに、隣に乗ると、必ず酔うんです。",
+     "我父亲也是。自己开的时候一点事没有，一坐到旁边就准晕。",
+     "My father was the same. As long as he was driving, not a thing. But put him in the passenger seat and he was always sick."
+    ],
+    [
+     "男",
+     "……船かい。",
+     "……开船的？",
+     "… Boats, was it?"
+    ],
+    [
+     "女",
+     "バスです。",
+     "是公交车。",
+     "Buses."
+    ],
+    [
+     "男",
+     "そうか。……お互い、客にゃ向いてねえな。",
+     "这样啊。……我们都不是当乘客的料。",
+     "Right. … Neither of us was cut out to be a passenger."
+    ],
+    [
+     "女",
+     "着くまで、あとどのくらいでしょう。",
+     "到岸还要多久？",
+     "How much longer until we're there?"
+    ],
+    [
+     "男",
+     "四分だ。エンジンの音がもう一段下がったら、二分。",
+     "四分钟。等引擎声再低一档，就是两分钟。",
+     "Four minutes. When the engine drops another note, two."
+    ],
+    [
+     "",
+     "目を閉じたままの予言は、寸分の狂いもなく当たった。船長は桟橋を渡り、初めて島の土を踏んだ。海を背に、大きく息を吸う。青ざめた顔に、ようやく赤みが差した。",
+     "他闭着眼睛说的预言，分秒不差地应验了。船长走过栈桥，第一次踏上了岛上的土地。他背对大海，深深吸了一口气。苍白的脸上，总算有了血色。",
+     "The prophecy, made with eyes shut, came true to the second. The captain crossed the pier and for the first time set foot on the soil of the island. With his back to the sea he drew a deep breath. At last some colour returned to his ashen face."
+    ],
+    [
+     "女",
+     "いかがですか、島は。",
+     "岛上怎么样？",
+     "Well, what do you think of the island?"
+    ],
+    [
+     "男",
+     "いいとこだな。二十七年も、もったいないことをしたよ。……なあ、帰りは、俺が舵を取っちゃ、だめかな。",
+     "是个好地方。这二十七年，可惜了。……我说，回去的时候，让我来掌舵，不行吗？",
+     "Nice place. Twenty-seven years, what a waste. … Say, on the way back, d'you think they'd let me take the wheel?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "船長が、これまで島の中を知らなかったのは、なぜか。",
+     "o": [
+      "船酔いがひどくて、降りられなかったから",
+      "着いても、すぐに折り返していたから",
+      "島の人と、付き合いがなかったから",
+      "妻に、行かないよう止められていたから"
+     ],
+     "a": 2,
+     "x": "「着いて十分で折り返すもんだから、桟橋の先は知らねえ」。岛上的人他全认识，妻子反而劝他去看看。",
+     "xe": "「着いて十分で折り返すもんだから、桟橋の先は知らねえ」. He knows all the islanders, and it was his wife who sent him."
+    },
+    {
+     "q": "船長と「私」の父の、似ているところはどこか。",
+     "o": [
+      "長いあいだ、同じ島に通っていたところ",
+      "他人の運転に、すぐ口を出すところ",
+      "自分で運転していないと、酔ってしまうところ",
+      "目を閉じていても、着く時間がわかるところ"
+     ],
+     "a": 3,
+     "x": "船长「舵を握ってりゃ……平気」，父亲「自分で運転しているあいだは何ともない」，一当乘客就晕。",
+     "xe": "The captain is fine 「舵を握ってりゃ」, her father 「自分で運転しているあいだは」; as passengers both get sick."
+    }
+   ],
+   "v": [
+    [
+     "渡し船",
+     "渡し船",
+     "わたしぶね",
+     "渡船",
+     "ferry boat"
+    ],
+    [
+     "舵",
+     "舵",
+     "かじ",
+     "舵",
+     "rudder, wheel"
+    ],
+    [
+     "非番",
+     "非番",
+     "ひばん",
+     "休班，不当班",
+     "off duty"
+    ],
+    [
+     "折り返す",
+     "折り返す",
+     "おりかえす",
+     "折返",
+     "to turn back"
+    ],
+    [
+     "桟橋",
+     "桟橋",
+     "さんばし",
+     "栈桥，码头",
+     "pier"
+    ],
+    [
+     "斜め",
+     "斜め",
+     "ななめ",
+     "斜",
+     "slanting, at an angle"
+    ],
+    [
+     "何ともない",
+     "何ともない",
+     "なんともない",
+     "没什么事",
+     "to be perfectly all right"
+    ],
+    [
+     "寸分の狂いもなく",
+     "寸分の狂いもない",
+     "すんぶんのくるいもない",
+     "分毫不差",
+     "without the slightest error"
+    ],
+    [
+     "赤みが差した",
+     "赤みが差す",
+     "あかみがさす",
+     "泛起血色",
+     "colour comes into (the face)"
+    ]
+   ],
+   "g": [
+    [
+     "〜とあれば",
+     "lesson81#3",
+     "「女房の頼みとあれば」＝既然是老伴的请求（那就没办法）。",
+     "「女房の頼みとあれば」: if it's my wife who asks."
+    ],
+    [
+     "〜ものだから",
+     "lesson60#5",
+     "「折り返すもんだから」＝因为得马上返航，口语里解释原因。",
+     "「折り返すもんだから」: because we turn straight back. Colloquial, explaining oneself."
+    ],
+    [
+     "〜まま",
+     "lesson49#1",
+     "「目を閉じたまま」＝一直闭着眼睛。",
+     "「目を閉じたまま」: with his eyes still shut."
+    ]
+   ],
+   "who": {
+    "女": "{森|もり}さん",
+    "男": "{船長|せんちょう}"
+   }
+  }
+ ]
+}

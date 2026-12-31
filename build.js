@@ -26,7 +26,7 @@ const STEPS = [
   "learn/audio-page",         // grammar and vocabulary audio: page body and player
   "practice/quiz-page",       // the shell of a practice page
   "practice/about",           // the text under it
-  "read/news",                // /n5-news/ …
+  "read/life",                // /n5-news/ … (生活日语)
   "practice/levels",          // /n5-practice/ … every page a level has
   "practice/past",            // /past/ (invited readers)
   "practice/hubs",            // /practice/, /listening/, /reading/ …
