@@ -44,6 +44,8 @@ const HOME_TRY_SLOT = "<!--home-try-->";
 // the hero; progress-index.json's address is known only after the question banks are built.
 const WORD_COUNT = {};   // N5: how many different words its study page (/n5-words/) has
 const HOME_DASH_SLOT = "<!--home-dash-->";
+// Today's story (每日日语) on the home page: both are filled in by build/read/life.js, which knows the stories.
+const HOME_STORY_SLOT = "<!--home-story-->", HOME_STORY_DATA = "<!--home-story-data-->";
 const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"${process.env.TEAM_PAGE === "0" ? "" : " data-team"} data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
 // browser only; jp_lessons = the same, the last one of each level). Written when the page is left, after ten seconds on it.
@@ -281,7 +283,7 @@ function run(site) {
   })();
   // The hero shows what the site is by being it: one sentence, marked the way
   // a teacher marks a notebook (the grammar point in red, a note beside it).
-  const homeMainHtml = `${quizPages("N5").length ? HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
+  const homeMainHtml = `${quizPages("N5").length ? HOME_STORY_DATA + HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
     <div class="hero-copy">
       <h1><span class="lang-zh">免费学日语、备考 JLPT：N5～N1 练习题、语法和听力</span><span class="lang-en">Free JLPT practice and Japanese lessons, N5 to N1</span></h1>
       <p class="home-sub"><span class="lang-zh">从 N5 到 N1，按自己的节奏学。制定每日学习计划，安排单词、语法、练习与复习，一步步完成 JLPT 备考。</span><span class="lang-en">At your own pace: a daily plan of words, grammar, practice and reviews, step by step to the JLPT.</span></p>
@@ -289,7 +291,7 @@ function run(site) {
         <span class="lang-zh"><strong>${homeQuestionCount} 道题</strong>，每题都有解析 · 听力、阅读、模拟考 · <strong>${totalLessons} 课</strong>语法讲解</span>
         <span class="lang-en"><strong>${homeQuestionCount} questions</strong>, each one explained · listening, reading, mock tests · <strong>${totalLessons} grammar lessons</strong></span>
       </p>
-      ${quizPages("N5").length ? `${homePickHtml()}<script>${HOME_PICK_JS}</script>` : ""}
+      ${quizPages("N5").length ? `${homePickHtml()}<script>${HOME_PICK_JS}</script>${HOME_STORY_SLOT}` : ""}
     </div>
     <div class="home-actions">${quizPages("N5").length ? `
         <a class="btn-primary" id="home-start" href="${SITE_PATH}practice/"><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></a>

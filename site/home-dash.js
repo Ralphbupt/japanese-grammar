@@ -403,7 +403,7 @@
   function startHtml(S, lv, TD, CO) {
     return '<h1 tabindex="-1">' + b('今天学点什么？', 'What’s on for today?') + '</h1><p class="hd-first">' + b('从 ' + lv + ' 开始。先做哪一项都可以，每天学多少在「学习计划」里改。', 'Starting with ' + lv + '. Begin with any of these; the study plan sets how much a day.') +
       ' <button type="button" data-restart>' + b('重新选级别', 'Pick another level') + '</button></p>' + (lv === 'N5' ? '<p class="hd-first">' + b('还不认识假名？', 'Can’t read kana yet? ') + a('lesson00/', 'kana', '', b('先看五十音图', 'Start with the kana chart') + ' →') + '</p>' : '') +
-      '<div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>';
+      '<div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>' + storyHtml(lv);
   }
   // The year's recap (/2026/, site/recap.js): from December 31 to January 10, for a reader with a day of 2026 in the record.
   function yearHtml(S) {
@@ -412,11 +412,23 @@
     for (k in S.words || {}) has = true;
     return has ? '<p class="hd-year">' + a('2026/', 'year', '', '<b>' + b('我的 2026 日语小结', 'My Japanese, 2026') + '</b><span><i>' + b('你的「今年の漢字」是哪个？', 'Which kanji was your year?') + '</i> →</span>') + '</p>' : '';
   }
+  // Today's story of 每日日语, above the tasks and in the introduction (#home-story); the same markup as storyCard in build/read/life.js.
+  // The days are in the page (#home-story-data); Tokyo's date, as on the stories' pages.
+  var SD = null; try { SD = JSON.parse(document.getElementById('home-story-data').textContent); } catch (e) {}
+  function storyHtml(lv) {
+    var n = new Date(Date.now() + 324e5).toISOString().slice(0, 10), d = Object.keys(SD || {}).filter(function (k) { return k <= n; }).sort().pop(), x = d && SD[d][lv]; if (!x) return '';
+    var was = (ls('jp_articles') || {})[x[0]], s = Math.round(x[5]), h = lv.toLowerCase() + '-news/', zh = /^zh/.test(document.documentElement.lang);
+    return '<a class="hs' + (was ? ' hs-done' : '') + '" data-h="' + h + '" data-slv="' + lv + '" href="' + (zh ? '/zh/' : '/') + h + '">' + (x[4] ? '<img src="' + x[4] + '" alt="" width="165" height="110">' : '') + '<span class="hs-t"><small>' + b('今天的故事', 'Today’s story') + ' · ' + lv + (was ? ' · ' + b('学过', 'done') : '') + '</small><b lang="ja">' + x[1] + '</b><span>' + esc(x[2]) + '</span></span>' +
+      (s ? '<span class="hs-p"><i></i>' + Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2) + '</span>' : '') + '</a>';
+  }
+  window.jpStory = function () { var p = document.getElementById('home-story'), v = localStorage.getItem('jp_sb_lv'), h; if (p && (h = storyHtml(LV.indexOf(v) >= 0 ? v : 'N5')) && h !== p.jpH) p.innerHTML = p.jpH = h; };
+  document.addEventListener('click', function (e) { var x = e.target.closest && e.target.closest('a.hs'); if (x && window.gaEvent) window.gaEvent('home_story', { lv: x.getAttribute('data-slv') || 'N5', at: x.closest('#home-dash') ? 'tasks' : 'intro', read: x.classList.contains('hs-done') ? 1 : 0 }); });
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
+    if (!has) window.jpStory();
     if (!has && !(L && L.id)) { el.hidden = true; return; }
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
@@ -425,7 +437,7 @@
     var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv, start) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
-    else el.innerHTML = yearHtml(S) + '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
+    else el.innerHTML = yearHtml(S) + '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1>' + storyHtml(R.lv) + '<div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
@@ -507,7 +519,7 @@
   ['pointerover', 'pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, lvLink, true); });
   // Back on this page, on this tab, another day, the account's copy, another tab: the numbers are read again.
   T.watch(function (why) { if (why !== 'show' || !el.hidden) render(); });
-  addEventListener('storage', function (e) { if (/^jp_(last_lesson|lessons|time|slip)$/.test(e.key || '')) render(); });
+  addEventListener('storage', function (e) { if (/^jp_(last_lesson|lessons|time|slip|articles)$/.test(e.key || '')) render(); });
   document.addEventListener('jp-time', render);   // the account brought another device's study time
   // What is due, and which grammar cards there are, needs two small files (site/today.js); render() asks for them.
   function load() { busy = true; var on = function () { busy = false; render(); }; T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(on, on); }

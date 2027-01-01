@@ -9,7 +9,7 @@ const path = require("path");
 const crypto = require("crypto");
 const sharp = require("sharp");
 const { fixReadings } = require("../../lib/ruby-fixes");
-const { ROOT, extHint, SITE, SITE_PATH, PAGE_LANGS } = require("../config");
+const { ROOT, extHint, SITE, SITE_PATH, PAGE_LANGS, HOME_FILES } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
 const { minifyCss } = require("../frame/scripts");
 const { gaEsc } = require("../learn/audio-page");
@@ -65,6 +65,9 @@ function still({ T, l, zh, c, tt, title, body, img, au, w }) {
 <section class="lf-qs"><h3>${t("读懂了吗", "Did you follow the story?")}</h3><p>${t("两道小题，想做就做。", "Two short questions, if you feel like it.")}</p><div class="lf-qq">${l.q.map((q, i) => `<div class="lf-q"><p class="lf-qt" lang="ja"><b>${i + 1}</b><span>${ruby(q.q)}</span></p>${q.o.map((o, k) => `<button type="button" lang="ja" disabled><i>${k + 1}</i><span>${ruby(o)}</span></button>`).join("")}</div>`).join("")}</div></section>`;
 }
 
+// The card as site/home-dash.js draws it (same markup there: storyHtml).
+const storyCard = ([, t, tr, tp, pic, len], lv, zh, href) => `<a class="hs" href="${href}">${pic ? `<img src="${pic}" alt="" width="165" height="110">` : ""}<span class="hs-t"><small>${zh ? "今天的故事" : "Today’s story"} · ${lv}</small><b lang="ja">${t}</b><span>${gaEsc(tr)}</span></span>${len ? `<span class="hs-p"><i></i>${Math.floor(len / 60)}:${String(Math.round(len) % 60).padStart(2, "0")}</span>` : ""}</a>`;
+
 async function run(site) {
   const { kuro, localizedPageIds, quizPageIds, storyDate } = site, OUT = path.join(ROOT, "dist", "life-data"), PICS = path.join(ROOT, "images", "life"), POUT = path.join(ROOT, "dist", "images", "life"), rows = {}, first = {};   // first: the day's story as html, per level and language
   if (!TOPICS.length) return;
@@ -95,6 +98,20 @@ async function run(site) {
       if (T.day === LIFE_DATE || OWN.has(l.lv) && T.day <= today) first[`${id}-${code}`] = still({ T, l, zh, c, tt, title, body, img, au, w });
       (rows[`${l.lv}-${code}`] ||= []).push([id, `<li data-id="${id}" data-day="${T.day}"><a href="#${id}"><span class="lf-d"><b>${d}</b>${zh ? m + "月" : MON[m - 1]}</span><span><span class="lf-t" lang="ja">${title}</span><span class="lf-s">${gaEsc(tt)}</span><span class="lf-m">${gaEsc(T[code])}</span></span>${img ? `<img src="${SITE_PATH}images/life/${pic}-s.jpg${pv}" alt="" width="120" height="80" loading="lazy">` : ""}</a></li>`, T.day, title, tt]);
     }
+  }
+  // The home page's card (site/home-dash.js storyHtml): yesterday to three days ahead, as the daily build can be late; the preview is built rarely.
+  // N5's story of the day stands in the page itself, the script puts the reader's level and day there.
+  const near = TOPICS.filter((x) => { const n = (Date.parse(x.day) - Date.parse(today)) / 864e5; return x.day === LIFE_DATE || n >= -1 && n <= (FAR ? 21 : 3); });
+  for (const f of HOME_FILES.filter((x) => fs.existsSync(path.join(ROOT, x)))) {
+    const code = f.includes("/zh/") ? "zh" : "en", zh = code === "zh", days = {};
+    for (const x of near) for (const l of x.levels) {
+      const id = `${x.slug}-${l.lv.toLowerCase()}`, r = rows[`${l.lv}-${code}`].find((y) => y[0] === id), pic = (/src="([^"]+)"/.exec(r[1]) || [])[1] || "";
+      (days[x.day] ||= {})[l.lv] = [id, r[3], r[4], x[code], pic, (AUDIO[id] || {}).len || 0];
+    }
+    const p = path.join(ROOT, f), n5 = days[LIFE_DATE].N5;
+    fs.writeFileSync(p, fs.readFileSync(p, "utf-8")
+      .replace("<!--home-story-data-->", () => `<script type="application/json" id="home-story-data">${JSON.stringify(days).replace(/</g, "\\u003c")}</script>`)
+      .replace("<!--home-story-->", () => `<div id="home-story">${n5 ? storyCard(n5, "N5", zh, `${SITE_PATH}${zh ? "zh/" : ""}n5-news/`) : ""}</div><script>if(window.jpStory)jpStory()</script>`), "utf-8");
   }
   const V = md5(JSON.stringify(rows) + JSON.stringify(TOPICS) + JSON.stringify(AUDIO));
   const writeArticlePages = async (level, { renderQuiz }) => {
